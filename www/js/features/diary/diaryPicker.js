@@ -50,8 +50,18 @@ export function openDiaryPicker({ bookIndex, bookName, chapterIndex, verseIndex,
   }
 
   function desenharLista() {
-    const temas = diaryRepository.listar();
+    const estado = diaryRepository.estado();
     lista.innerHTML = '';
+
+    const formulario = overlay.querySelector('#diarioNovo');
+    if (estado.protegido) {
+      formulario.hidden = true;
+      lista.innerHTML = '<div class="diary-empty" role="alert" style="padding:12px;"><strong>Diário protegido.</strong><p>Não foi possível validar os dados (' + estado.motivo + '). As alterações foram bloqueadas para preservar suas informações.</p></div>';
+      return;
+    }
+
+    formulario.hidden = false;
+    const temas = diaryRepository.listar();
     if (!temas.length) {
       lista.innerHTML = '<div class="diary-empty" style="padding:12px;">Nenhum tema ainda. Crie o primeiro abaixo.</div>';
       return;
@@ -65,8 +75,26 @@ export function openDiaryPicker({ bookIndex, bookName, chapterIndex, verseIndex,
       if (ligado) b.style.borderColor = 'var(--gold)';
       b.textContent = (ligado ? '✓ ' : '○ ') + t.nome;
       b.addEventListener('click', () => {
-        const ligou = diaryRepository.alternarIntervalos(t.id, info, intervalos);
-        toast.success(ligou ? 'Adicionado a "' + t.nome + '"' : 'Removido de "' + t.nome + '"');
+        const estadoAtual = diaryRepository.estado();
+        if (estadoAtual.protegido) {
+          toast.error('Diário protegido. A alteração foi bloqueada.');
+          desenharLista();
+          return;
+        }
+
+        const resultado = diaryRepository.alternarIntervalos(t.id, info, intervalos);
+        if (resultado === 'protegido') {
+          toast.error('Diário protegido. A alteração foi bloqueada.');
+          desenharLista();
+          return;
+        }
+        if (resultado === 'falha' || typeof resultado !== 'boolean') {
+          toast.error('Não foi possível atualizar as passagens.');
+          desenharLista();
+          return;
+        }
+
+        toast.success(resultado ? 'Adicionado a "' + t.nome + '"' : 'Removido de "' + t.nome + '"');
         desenharLista();
       });
       lista.appendChild(b);
@@ -75,13 +103,35 @@ export function openDiaryPicker({ bookIndex, bookName, chapterIndex, verseIndex,
 
   overlay.querySelector('#diarioNovo').addEventListener('submit', (e) => {
     e.preventDefault();
-    const campo = overlay.querySelector('#diarioNome');
-    const tema = diaryRepository.criar({ nome: campo.value, descricao: '' });
-    if (!tema) {
-      toast.info('Digite o nome do tema.');
+
+    const estadoAtual = diaryRepository.estado();
+    if (estadoAtual.protegido) {
+      toast.error('Diário protegido. A criação foi bloqueada.');
+      desenharLista();
       return;
     }
-    diaryRepository.alternarIntervalos(tema.id, info, intervalos);
+
+    const campo = overlay.querySelector('#diarioNome');
+    const tema = diaryRepository.criarComIntervalos(
+      { nome: campo.value, descricao: '' },
+      info,
+      intervalos
+    );
+
+    if (tema === 'protegido') {
+      toast.error('Diário protegido. A criação foi bloqueada.');
+      desenharLista();
+      return;
+    }
+    if (tema === 'falha') {
+      toast.error('Não foi possível salvar o tema e suas passagens. Os dados anteriores foram preservados.');
+      return;
+    }
+    if (!tema) {
+      toast.info('Informe um nome válido e confira a seleção de versículos.');
+      return;
+    }
+
     campo.value = '';
     toast.success('Tema criado e versículos adicionados!');
     desenharLista();

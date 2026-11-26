@@ -26,6 +26,12 @@ export const diaryThemePage = {
   async render(container, params, isCurrent = () => true) {
     if (!isCurrent()) return;
 
+    const estadoInicial = diaryRepository.estado();
+    if (estadoInicial.protegido) {
+      container.innerHTML = '<div class="state-message error" role="alert"><strong>Diário protegido.</strong><p>Não foi possível validar os dados (' + esc(estadoInicial.motivo) + '). As operações desta tela foram bloqueadas para preservar suas informações.</p></div>';
+      return;
+    }
+
     let tema = diaryRepository.obter(params.id);
     if (!tema) {
       container.innerHTML = '<div class="state-message error">Tema não encontrado.</div>';
@@ -58,11 +64,12 @@ export const diaryThemePage = {
       return versos.slice(p.verseStart, p.verseEnd + 1).join(' ');
     }
 
-    async function montarTexto() {
-      const linhas = ['📓 ' + tema.nome];
-      if (tema.descricao) linhas.push(tema.descricao);
+    async function montarTexto(temaFonte) {
+      const snapshot = JSON.parse(JSON.stringify(temaFonte));
+      const linhas = ['📓 ' + snapshot.nome];
+      if (snapshot.descricao) linhas.push(snapshot.descricao);
       linhas.push('');
-      for (const p of tema.passagens) {
+      for (const p of snapshot.passagens) {
         linhas.push('• ' + referencia(p) + ' — ' + (await textoDe(p)));
         if (p.nota) linhas.push('   📝 ' + p.nota);
       }
@@ -73,7 +80,18 @@ export const diaryThemePage = {
     async function desenhar() {
       if (!isCurrent()) return;
 
-      tema = diaryRepository.obter(tema.id) || tema;
+      const estadoAtual = diaryRepository.estado();
+      if (estadoAtual.protegido) {
+        container.innerHTML = '<div class="state-message error" role="alert"><strong>Diário protegido.</strong><p>As operações foram bloqueadas para preservar suas informações.</p></div>';
+        return;
+      }
+
+      const temaAtual = diaryRepository.obter(tema.id);
+      if (!temaAtual) {
+        container.innerHTML = '<div class="state-message error">Tema não encontrado ou indisponível.</div>';
+        return;
+      }
+      tema = temaAtual;
       setHeaderTitle(tema.nome);
       const opcoes = livros.map((b, i) => '<option value="' + (Number.isInteger(b.index) ? b.index : i) + '">' + esc(b.name) + '</option>').join('');
       const itens = tema.passagens.map((p) => `
@@ -138,6 +156,15 @@ export const diaryThemePage = {
         e.preventDefault();
         if (!isCurrent()) return;
         const r = diaryRepository.atualizar(tema.id, { nome: q('#diaryEditNome').value, descricao: q('#diaryEditDesc').value });
+        if (r === 'protegido') {
+          toast.error('Diário protegido. A alteração foi bloqueada.');
+          await desenhar();
+          return;
+        }
+        if (r === 'falha') {
+          toast.error('Não foi possível salvar a alteração.');
+          return;
+        }
         if (!r) {
           toast.info('Digite o nome do tema.');
           return;
@@ -174,41 +201,89 @@ export const diaryThemePage = {
           return;
         }
         const r = diaryRepository.adicionarPassagem(tema.id, { bookIndex, bookName: livro.name, chapterIndex: cap - 1, verseStart: ini - 1, verseEnd: fim - 1 });
+        if (r === 'protegido') {
+          toast.error('Diário protegido. A inclusão foi bloqueada.');
+          await desenhar();
+          return;
+        }
+        if (r === 'falha') {
+          toast.error('Não foi possível salvar a passagem.');
+          return;
+        }
         if (r === 'duplicada') toast.info('Essa passagem já está no tema.');
         if (r === 'ok') toast.success('Passagem adicionada!');
+        if (r === null) {
+          toast.error('Não foi possível validar a passagem.');
+          return;
+        }
         await desenhar();
       });
 
       q('#diaryShare').addEventListener('click', async () => {
-        if (!isCurrent()) return;
+      if (!isCurrent()) return;
 
-        if (!tema.passagens.length) {
-          toast.info('Adicione passagens antes de compartilhar.');
-          return;
-        }
-        const texto = await montarTexto();
-        if (!isCurrent()) return;
+      const temaFonte = JSON.parse(JSON.stringify(tema));
 
-        const r = await shareText({ title: tema.nome, text: texto });
-        if (!isCurrent()) return;
+      if (!temaFonte.passagens.length) {
+        toast.info('Adicione passagens antes de compartilhar.');
+        return;
+      }
 
-        if (r === 'copied') toast.success('Texto copiado!');
-        if (r === 'unsupported') toast.info('Compartilhamento não suportado neste aparelho');
-        if (r === 'error') toast.error('Não foi possível compartilhar agora.');
-      });
+      const texto = await montarTexto(temaFonte);
+      if (!isCurrent()) return;
+
+      const estadoAtual = diaryRepository.estado();
+      if (estadoAtual.protegido) {
+        toast.error('O Diário está protegido. Compartilhamento cancelado.');
+        return;
+      }
+
+      const temaAtual = diaryRepository.obter(temaFonte.id);
+      if (!temaAtual || JSON.stringify(temaAtual) !== JSON.stringify(temaFonte)) {
+        toast.info('O tema foi alterado durante a preparação. Atualize a tela antes de compartilhar.');
+        return;
+      }
+
+      const r = await shareText({ title: temaFonte.nome, text: texto });
+      if (!isCurrent()) return;
+
+      if (r === 'copied') toast.success('Texto copiado!');
+      if (r === 'unsupported') toast.info('Compartilhamento não suportado neste aparelho');
+      if (r === 'error') toast.error('Não foi possível compartilhar agora.');
+    });
 
       q('#diaryExport').addEventListener('click', async () => {
         if (!isCurrent()) return;
 
-        const r = await exportarJson(nomeArquivo(tema.nome), diaryRepository.exportar([tema.id]), tema.nome);
+        const dados = diaryRepository.exportar([tema.id]);
+        if (!dados) {
+          toast.error('Diário protegido. A exportação foi bloqueada.');
+          await desenhar();
+          return;
+        }
+
+        const r = await exportarJson(nomeArquivo(tema.nome), dados, tema.nome);
         if (!isCurrent()) return;
 
         if (r === 'erro') toast.error('Não foi possível exportar agora.');
       });
 
-      q('#diaryDelete').addEventListener('click', () => {
+      q('#diaryDelete').addEventListener('click', async () => {
         if (!window.confirm('Excluir o tema "' + tema.nome + '" e suas passagens?')) return;
-        diaryRepository.excluir(tema.id);
+        const resultado = diaryRepository.excluir(tema.id);
+        if (resultado === 'protegido') {
+          toast.error('Diário protegido. A exclusão foi bloqueada.');
+          await desenhar();
+          return;
+        }
+        if (resultado === 'falha') {
+          toast.error('Não foi possível excluir o tema.');
+          return;
+        }
+        if (resultado !== true) {
+          toast.error('O tema não foi encontrado.');
+          return;
+        }
         toast.info('Tema excluído');
         navigateTo('/diario');
       });
@@ -223,14 +298,42 @@ export const diaryThemePage = {
         item.querySelector('[data-acao="nota"]').addEventListener('click', () => { notaForm.hidden = !notaForm.hidden; });
         item.querySelector('[data-acao="remover"]').addEventListener('click', async () => {
           if (!isCurrent()) return;
-          diaryRepository.removerPassagem(tema.id, id);
+          const resultado = diaryRepository.removerPassagem(tema.id, id);
+          if (resultado === 'protegido') {
+            toast.error('Diário protegido. A remoção foi bloqueada.');
+            await desenhar();
+            return;
+          }
+          if (resultado === 'falha') {
+            toast.error('Não foi possível remover a passagem.');
+            return;
+          }
+          if (resultado !== true) {
+            toast.error('A passagem não foi encontrada.');
+            return;
+          }
           toast.info('Passagem removida');
           await desenhar();
         });
         notaForm.addEventListener('submit', async (e) => {
           e.preventDefault();
           if (!isCurrent()) return;
-          diaryRepository.salvarNota(tema.id, id, notaForm.querySelector('textarea').value);
+          const resultado = diaryRepository.salvarNota(
+            tema.id, id, notaForm.querySelector('textarea').value
+          );
+          if (resultado === 'protegido') {
+            toast.error('Diário protegido. A anotação não foi salva.');
+            await desenhar();
+            return;
+          }
+          if (resultado === 'falha') {
+            toast.error('Não foi possível salvar a anotação.');
+            return;
+          }
+          if (resultado !== true) {
+            toast.error('A passagem não foi encontrada.');
+            return;
+          }
           toast.success('Nota salva!');
           await desenhar();
         });
@@ -239,7 +342,8 @@ export const diaryThemePage = {
       tema.passagens.forEach(async (p) => {
         if (!isCurrent()) return;
 
-        const alvo = container.querySelector('[data-texto="' + p.id + '"]');
+        const alvo = [...container.querySelectorAll('[data-texto]')]
+          .find((elemento) => elemento.dataset.texto === p.id);
         if (!alvo) return;
 
         const texto = await textoDe(p);
