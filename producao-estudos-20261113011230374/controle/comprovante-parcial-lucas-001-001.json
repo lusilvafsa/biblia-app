@@ -1,0 +1,14 @@
+{
+  "book": "Lucas",
+  "range": "001-001",
+  "studies": 7,
+  "markdownFiles": 2,
+  "files": {
+    "lucas-capitulo-01.md": "a9d5bbb9d1f524911baa29d70d46f761a1e9a10ff0fc988f73d29aff58ba7a4e",
+    "relatorio-parcial-001-001.md": "3a5577e9c758ee85a2b317c0eb5ef5ebc3cda187ff1f7695a1a26fd7ec8e66d3",
+    "hashes-parcial-001-001.sha256": "333c8dba051c3f18d31f45516f76729f16cb6e4070b8a152512e1bcc86748f17"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas",
+  "hashesVerified": true,
+  "bookComplete": false
+}

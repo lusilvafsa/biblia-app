@@ -1,0 +1,95 @@
+{
+  "book": "Atos",
+  "batch": 75,
+  "range": "Atos 21:22–31",
+  "evaluatedCumulative": 750,
+  "total": 1007,
+  "classificationCumulative": {
+    "A": 128,
+    "B": 553,
+    "C": 37,
+    "D": 32
+  },
+  "candidatesCumulative": 580,
+  "humanReview": [
+    "Atos 1:18",
+    "Atos 1:25",
+    "Atos 2:20",
+    "Atos 2:38",
+    "Atos 3:19",
+    "Atos 3:26",
+    "Atos 5:31",
+    "Atos 5:32",
+    "Atos 5:39",
+    "Atos 7:14",
+    "Atos 7:16",
+    "Atos 7:43",
+    "Atos 7:60",
+    "Atos 8:15",
+    "Atos 8:16",
+    "Atos 8:17",
+    "Atos 8:21",
+    "Atos 9:7",
+    "Atos 9:29",
+    "Atos 10:35",
+    "Atos 11:20",
+    "Atos 13:18",
+    "Atos 13:48",
+    "Atos 15:16",
+    "Atos 15:17",
+    "Atos 15:21",
+    "Atos 17:22",
+    "Atos 18:10",
+    "Atos 19:2",
+    "Atos 20:22",
+    "Atos 21:4"
+  ],
+  "next": "Atos 21:32–22:1",
+  "officialHashAtStart": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "complete": false,
+  "officialHashAfter": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "operationalOccurrences": [
+    "Uma tentativa anterior parou em EEXIST ao criar pasta atos16 preexistente; nenhum arquivo foi escrito nessa tentativa. Reutilizada a subpasta existente, sem alterações destrutivas.",
+    "Lote 063: dois módulos iniciais foram preservados após falha de montagem (chave undefined); sucessores v2 gravados e validados.",
+    "Correção sucessora: candidatesCumulative corrigido de 501 para 491; ver OCORRENCIA-LOTE-065-CONTAGEM-001.md.",
+    "Contagem do lote 068 corrigida em sucessor; ver OCORRENCIA-LOTE-068-CONTAGEM-001.md.",
+    "Resumo do Lote 070 corrigido em sucessor: Atos 20:7 é D do Lote 069, não do 070; ver OCORRENCIA-LOTE-070-CONTAGEM-001.md."
+  ],
+  "generalReport": "RELATORIO-GERAL-AUDITORIA-ATOS-v86.md",
+  "supersedes": "PROGRESSO-LOTE-070.json; preservado",
+  "candidateFiles": [
+    "atos21/lote-004.mjs"
+  ],
+  "downloadVerified": true,
+  "occurrences": [
+    "Atos 15:10 classificado C: comentário anterior enfraquecia “não pudemos suportar” e omitia “tentais a Deus”.",
+    "Atos 15:12 classificado C: comentário anterior antecipava a fala de Tiago, iniciada em 15:13.",
+    "Atos 15:18 contém grafia ACF “sào”; preservada sem alteração.",
+    "Atos 15:24 classificado C: comentário qualificava “guardar a Lei” como observância integral, não expresso na ACF.",
+    "Atos 16:25 C: comentário original acrescentava que os presos escutavam em silêncio, sem apoio na ACF.",
+    "Atos 16:31 C: comentário original podia sugerir salvação automática de toda a casa pela fé do carcereiro.",
+    "Atos 16:37 classificado C: comentário original substituía “sem sermos condenados” por “sem julgamento”.",
+    "Atos 16:39 classificado C: comentário original dizia que magistrados pediram desculpas, sem afirmação explícita na ACF.",
+    "A execução do Lote 059 foi interrompida depois da criação de candidato e relatório e antes dos controles; os artefatos parciais foram preservados e os controles são completados nesta sucessão."
+  ],
+  "lastBatchClassification": {
+    "A": 4,
+    "B": 5,
+    "C": 1,
+    "D": 0
+  },
+  "lastBatchCandidates": 6,
+  "candidateCountDiscrepancy": {
+    "declared": 580,
+    "classifiedBC": 590,
+    "legacyDifference": 10,
+    "note": "Divergência herdada preservada."
+  },
+  "progressVersion": 2,
+  "downloadDirectory": "/storage/emulated/0/Download/auditoria-editorial-atos-2026-11-16/lote-063-conferido-2026-11-16T18-24-00-000Z",
+  "operationalOccurrence": "OCORRENCIA-LOTE-063-OPERACAO-002.md",
+  "sourceManifest": "SHA256-LOTE-063-v3.sha256",
+  "sourceAnomalies": [
+    "Atos 20:9: caractere corrompido no nome do jovem, ver OCORRENCIA-LOTE-069-FONTE-001.md"
+  ]
+}

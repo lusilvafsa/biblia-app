@@ -1,0 +1,10 @@
+{
+  "id": "ocorrencia-lote0060-operacao-0003",
+  "type": "montagem-de-pacote-incompleta-recuperada",
+  "error": "ENOENT ao montar pacote: tentou ler Download/lote-0060-controles/HASHES-CANDIDATOS-LOTE-0060.sha256 antes de copiar os controles-fonte para Downloads.",
+  "cause": "O script de recuperação inicial copiava snapshots e controles sucessores, mas omitia a cópia dos controles-base antes de enumerá-los no manifesto do pacote.",
+  "impact": "A execução terminou antes de gravar o manifesto de pacote. As cópias Markdown e controles feitos anteriormente foram preservados e comparados; nenhum arquivo existente foi sobrescrito.",
+  "resolution": "Na finalização sucessora, todos os arquivos-base do controle são copiados com COPYFILE_EXCL, destinos existentes só são aceitos se byte a byte idênticos, e o pacote é montado após a conferência de todas as cópias.",
+  "overwrites": 0,
+  "officialFilesTouched": false
+}

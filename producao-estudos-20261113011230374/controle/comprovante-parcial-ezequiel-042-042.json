@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "042-042",
+  "studies": 1,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-42.md": "7ddab67742a9ca0bbcf8cb248e86a4656e9ef18732389a1041e63188550ebfdf",
+    "relatorio-parcial-042-042.md": "4c2bfdc626421cda6018c97cfb75514f01954cb1e712b3c6630c640415b94363",
+    "hashes-parcial-042-042.sha256": "61c8a3998d55b04669926cef544b34188f038bd3230e588435d8f2b6ed14a706"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

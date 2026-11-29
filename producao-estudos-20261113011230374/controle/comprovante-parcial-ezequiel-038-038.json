@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "038-038",
+  "studies": 1,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-38.md": "b589a73fc8554026bc00c02c1dbbfeaebb0d220957ffff6dc19ad8b63c524756",
+    "relatorio-parcial-038-038.md": "ed9cc922208d6f282bf90e7608be75e362192525ee78586251907a560241ab4c",
+    "hashes-parcial-038-038.sha256": "c6c8bedb76e90523eecd86c92296aa477fe1cde197103625822629dde652923e"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

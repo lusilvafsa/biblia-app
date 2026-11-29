@@ -1,0 +1,25 @@
+{
+  "id": "ocorrencia-lote0055-fonte-0001",
+  "batch": "0055",
+  "source": "ACF",
+  "status": "registrada-sem-normalizacao",
+  "anomalies": [
+    {
+      "reference": "46-0-2",
+      "excerpt": "Mas já em nós mesmos tínha- mos a sentença de morte, para que não confiássemos em nós, mas em Deus, que ressuscita os mortos;"
+    },
+    {
+      "reference": "46-5-0",
+      "excerpt": "(Porque diz:Ouvi-te em tempo aceitável e socorri-te no dia da salvação;eis aqui agora o tempo aceitável, eis aqui agora o dia da salvação)."
+    },
+    {
+      "reference": "46-5-13",
+      "excerpt": "Por isso saí do meio deles, e apartai-vos, diz o Senhor;E não toqueis nada imundo,E eu vos receberei;"
+    },
+    {
+      "reference": "46-5-13",
+      "excerpt": "E eu serei para vós Pai,E vós sereis para mim filhos e filhas, Diz o Senhor Todo-Poderoso."
+    }
+  ],
+  "resolution": "Transcrição-fonte mantida sem correção. Não propagar junções e quebras tipográficas à redação explicativa."
+}

@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "045-045",
+  "studies": 1,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-45.md": "a4baf22d44cd3e021e42343005e9be10f90df44d089117bedc8b6a0526b20d5c",
+    "relatorio-parcial-045-045.md": "5439c7da1135bb163ae4110e6f63e733287a6859d3b21108391d68b2b3ed7f32",
+    "hashes-parcial-045-045.sha256": "a3d7b4739a676f040e1da0799c17342cf4ef8b3e66fd086ac419f2f13bd85d71"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

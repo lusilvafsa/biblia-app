@@ -1,0 +1,28 @@
+{
+  "checked": 2727,
+  "changed": [
+    {
+      "file": "www/data/verseCommentaryExtra.js",
+      "before": "532aa8017093930f09b0ba85fedeb1d3bca3d51f26c3b4568e6290508a9f3266",
+      "after": "36e09f7ea2db3c6fbf24fd46af10fda49b9c435afafa0c7d34c44612b041ea7f"
+    }
+  ],
+  "missing": [],
+  "official": [
+    {
+      "file": "www/data/titleStudies.js",
+      "before": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+      "after": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7"
+    },
+    {
+      "file": "www/data/verseCommentaryExtra.js",
+      "before": "532aa8017093930f09b0ba85fedeb1d3bca3d51f26c3b4568e6290508a9f3266",
+      "after": "36e09f7ea2db3c6fbf24fd46af10fda49b9c435afafa0c7d34c44612b041ea7f"
+    },
+    {
+      "file": "www/js/features/bible/reader.js",
+      "before": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa",
+      "after": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+    }
+  ]
+}

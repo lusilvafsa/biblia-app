@@ -1,0 +1,3 @@
+# Ocorrência operacional — Lote 063, exportação
+
+A exportação inicial falhou com `TypeError: mode must be int32 or null/undefined` ao passar um objeto de opções a `fs.copyFileSync` no Node v26.13.0. A falha ocorreu antes de copiar o primeiro arquivo. Nenhum arquivo oficial foi alterado. A cópia foi refeita em diretório exclusivo usando a assinatura sem opções, seguida de comparação SHA-256. As duas tentativas anteriores de montagem dos comandos também foram interrompidas antes da gravação (require com top-level await ambíguo; sintaxe inválida). Módulos de primeira tentativa lote-005.mjs e lote-001.mjs foram preservados e não são válidos nem contabilizados; seus sucessores v2 são os candidatos auditados.

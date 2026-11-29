@@ -1,0 +1,13 @@
+{
+  "timestampUTC": "2026-11-14T09:22:08.511Z",
+  "batch": "daniel-lote09.json",
+  "studyKey": "26-8-0",
+  "passage": "Daniel 9:1–19 — A Oração de Daniel",
+  "error": "TypeError: row[5] is not iterable",
+  "cause": "A linha do lote continha cinco elementos: o campo conceitos foi omitido, deslocando as referências da posição esperada.",
+  "stage": "processar-lote.v3.cjs, antes da criação de candidato; nenhuma pasta de candidato foi criada para 26-8-0.",
+  "resolution": "Preservado o lote original com erro e refeito o estudo em daniel-lote09-retry01.json; o gerador e o validador passaram com zero avisos.",
+  "filesPreserved": true,
+  "toolImplementationModified": false,
+  "officialFilesModified": false
+}

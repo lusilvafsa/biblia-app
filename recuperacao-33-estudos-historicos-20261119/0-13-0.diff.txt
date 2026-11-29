@@ -1,0 +1,7 @@
+    +  '0-13-0': {
+    +    ref: 'Gênesis 14:1',
+    +    explicacao: 'O capítulo começa nomeando quatro reis e seus territórios, situando um conflito regional no tempo de Abrão.',
+    +    contexto: 'A lista introduz a guerra entre alianças de reis que acabará envolvendo Sodoma e a família de Ló.',
+    +    aplicacao: 'Conflitos entre governantes podem alcançar comunidades e pessoas que não os iniciaram.',
+    +    conceitos: 'As identificações históricas de Anrafel, Arioque e Quedorlaomer com reis conhecidos são debatidas e não são comprovadas pelo texto.',
+    +  },

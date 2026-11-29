@@ -1,0 +1,9 @@
+export const VERSE_COMMENTARY_EXTRA = {
+  "43-4-24": {
+    "ref": "Atos 5:25",
+    "explicacao": "Enquanto as autoridades ainda tentavam compreender o desaparecimento dos apóstolos, uma pessoa chega e anuncia que eles estavam no templo, ensinando ao povo. A notícia aumenta o espanto dos líderes, pois os homens que deveriam estar presos haviam retornado justamente ao local onde anteriormente anunciavam a mensagem de Jesus. O relato evidencia a continuidade da missão dos apóstolos e demonstra que a tentativa de impedir sua pregação não havia produzido o resultado esperado. Mesmo diante da prisão e da oposição, eles permaneciam comprometidos com o anúncio do evangelho.",
+    "contexto": "Depois de serem libertados por um anjo do Senhor durante a noite, os apóstolos receberam a orientação de voltar ao templo e anunciar ao povo as palavras da vida. Eles obedeceram e começaram a ensinar novamente. Enquanto isso, o sumo sacerdote e os demais líderes haviam convocado o conselho e enviado servidores à prisão para buscar os discípulos. Ao descobrirem que o cárcere estava vazio, ficaram perplexos. Agora, recebem a notícia de que os apóstolos estavam no templo, continuando exatamente a atividade que havia motivado sua prisão.",
+    "aplicacao": "A atitude dos apóstolos nos ensina a permanecer fiéis à missão que Deus nos confia, mesmo quando enfrentamos oposição, dificuldades ou tentativas de nos desanimar. Eles não permitiram que a prisão interrompesse seu compromisso com a Palavra. Da mesma forma, somos chamados a perseverar na fé e a compartilhar a verdade do evangelho com coragem e responsabilidade. A fidelidade a Deus deve ser maior que o medo das circunstâncias, pois nossa confiança está naquele que nos fortalece para cumprir sua vontade.",
+    "conceitos": "Perseverança na missão; anúncio do evangelho; retorno ao templo; obediência a Deus; coragem dos apóstolos; oposição religiosa; fidelidade à Palavra."
+  }
+};

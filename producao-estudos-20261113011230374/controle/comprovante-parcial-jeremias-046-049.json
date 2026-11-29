@@ -1,0 +1,17 @@
+{
+  "book": "Jeremias",
+  "range": "046-049",
+  "studies": 7,
+  "markdownFiles": 5,
+  "files": {
+    "jeremias-capitulo-46.md": "8d7b228b843e0081b1bca6c9685493d2493680e2b3deddd0d6b1dca823b7486e",
+    "jeremias-capitulo-47.md": "4f3ec9a3df7ab59ea9c07ee3fe8a9dde1941c1ce9afeff30975e5bbac6ec02b2",
+    "jeremias-capitulo-48.md": "b7798e4be87b86b484ce57566e03ed1d8c1d87eaf3e254d7190d6ef2f68490ae",
+    "jeremias-capitulo-49.md": "cdaad46b416b24a94081bdd22f17bd284eee9354c543f42cd9dbd65594be5ce8",
+    "relatorio-parcial-046-049.md": "f1640fc8e0ec0488fc8c358e0ed74c897e7892ba3d928be66fcb856cbe9a584c",
+    "hashes-parcial-046-049.sha256": "68cd51b383ef7b92848c0b9ceeef9e83c985d80033b7cad649fbb0dd115658f3"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/jeremias",
+  "hashesVerified": true,
+  "bookComplete": false
+}

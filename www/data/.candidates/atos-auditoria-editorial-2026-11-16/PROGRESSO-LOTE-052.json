@@ -1,0 +1,56 @@
+{
+  "book": "Atos",
+  "batch": 52,
+  "range": "Atos 15:4–13",
+  "evaluatedCumulative": 520,
+  "total": 1007,
+  "classificationCumulative": {
+    "A": 121,
+    "B": 355,
+    "C": 21,
+    "D": 23
+  },
+  "candidatesCumulative": 366,
+  "humanReview": [
+    "Atos 1:18",
+    "Atos 1:25",
+    "Atos 2:20",
+    "Atos 2:38",
+    "Atos 3:19",
+    "Atos 3:26",
+    "Atos 5:31",
+    "Atos 5:32",
+    "Atos 5:39",
+    "Atos 7:14",
+    "Atos 7:16",
+    "Atos 7:43",
+    "Atos 7:60",
+    "Atos 8:15",
+    "Atos 8:16",
+    "Atos 8:17",
+    "Atos 8:21",
+    "Atos 9:7",
+    "Atos 9:29",
+    "Atos 10:35",
+    "Atos 11:20",
+    "Atos 13:18",
+    "Atos 13:48"
+  ],
+  "next": "Atos 15:14–23",
+  "officialHashAtStart": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "complete": false,
+  "officialHashAfter": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "operationalOccurrences": [
+    "A contagem inicialmente registrada para Atos 14:22–28; 15:1–2 foi corrigida ao observar que o intervalo soma nove versículos; Atos 15:3 completou dez avaliações. Uma tentativa de gravação falhou porque atos15 ainda não existia; os candidatos válidos foram preservados. Pasta vazia de Downloads criada na tentativa preservada."
+  ],
+  "generalReport": "RELATORIO-GERAL-AUDITORIA-ATOS-v56-v2.md",
+  "supersedes": "RELATORIO-GERAL-AUDITORIA-ATOS-v56.md (percentuais com denominador inadequado; preservado)",
+  "candidateFiles": [
+    "atos15/lote-003.mjs"
+  ],
+  "downloadVerified": true,
+  "occurrences": [
+    "Atos 15:10 classificado C: comentário anterior enfraquecia “não pudemos suportar” e omitia “tentais a Deus”.",
+    "Atos 15:12 classificado C: comentário anterior antecipava a fala de Tiago, iniciada em 15:13."
+  ]
+}

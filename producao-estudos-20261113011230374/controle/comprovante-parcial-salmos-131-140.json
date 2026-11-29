@@ -1,0 +1,23 @@
+{
+  "book": "Salmos",
+  "range": "131-140",
+  "studies": 10,
+  "markdownFiles": 11,
+  "files": {
+    "salmos-capitulo-131.md": "7c2627f217551549754ef050a7223baef41ec1d6a3e3f09be56707d6ff3f25d1",
+    "salmos-capitulo-132.md": "1ac6272e0c7e679c4a329ea001345bb6874ada2debefe83fc9db05323438edbe",
+    "salmos-capitulo-133.md": "5eb9494675ff1d03c70d0a0e6df5673d03395e24b549c95fed032767c3b45156",
+    "salmos-capitulo-134.md": "d0263804d88655fe814b3fe69a37cb882a02a0f7d075f1d06325fdbab09f4914",
+    "salmos-capitulo-135.md": "455ff8adc4358c446db8681e7460e5782cfff8d49974a32b6f36b0487c15b71f",
+    "salmos-capitulo-136.md": "58f13e5bbe6c60f890663945aebf01a7b1d57c543f4f066b0a867542f689a595",
+    "salmos-capitulo-137.md": "cb6b78dd31c8697c03198e3b9466f08b4da10329f448c64622c63391bb7109f9",
+    "salmos-capitulo-138.md": "40ed5e377d026775b1c9e2e4b5d24fa3b44e700bb68413e5c9f3a8eb897f678e",
+    "salmos-capitulo-139.md": "232075df0a031d07322b6f1ff189260d0534b99b49ec5b13745a055ce9f41b54",
+    "salmos-capitulo-140.md": "98795b6f601a1f9c6c1f80703bc234a00decfa415b65673c1c10c5c1d96611ca",
+    "relatorio-parcial-131-140.md": "846f051a01b7ecebb476edd47d230360cb5cd98c694fbcb572ae85df217e695b",
+    "hashes-parcial-131-140.sha256": "aa3a0fe2439f9e4cc4553224f389fede9fe43c1d5f8707b095282e8bb694fb0f"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/salmos",
+  "hashesVerified": true,
+  "bookComplete": false
+}

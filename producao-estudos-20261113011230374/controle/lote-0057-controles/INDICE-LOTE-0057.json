@@ -1,0 +1,649 @@
+{
+  "stage": "0057",
+  "produced": 40,
+  "validated": 40,
+  "keys": [
+    {
+      "key": "48-5-4",
+      "identificacao": "Efésios 6:5–9 — Servos e Senhores",
+      "book": "Efésios",
+      "chapter": 6,
+      "start": 5,
+      "end": 9,
+      "candidate": "efesios/estudos/48-5-4__servos-e-senhores/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "63008bffef10e1ca26589ba4b095637cbf1a47788c3960b692404cdee4d7f68f"
+    },
+    {
+      "key": "48-5-9",
+      "identificacao": "Efésios 6:10–20 — A Armadura de Deus",
+      "book": "Efésios",
+      "chapter": 6,
+      "start": 10,
+      "end": 20,
+      "candidate": "efesios/estudos/48-5-9__a-armadura-de-deus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "70710aff45854a3672b6081150ad12795631875a5ace99512c38aa2138f9a302"
+    },
+    {
+      "key": "48-5-20",
+      "identificacao": "Efésios 6:21–24 — Saudações Finais",
+      "book": "Efésios",
+      "chapter": 6,
+      "start": 21,
+      "end": 24,
+      "candidate": "efesios/estudos/48-5-20__saudacoes-finais/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c2f6ca5098469b263bdd93a4f3fdc1ae3320ced684fe7f6826f61bd87b6f652f"
+    },
+    {
+      "key": "49-0-0",
+      "identificacao": "Filipenses 1:1–2 — Saudação",
+      "book": "Filipenses",
+      "chapter": 1,
+      "start": 1,
+      "end": 2,
+      "candidate": "filipenses/estudos/49-0-0__saudacao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "5e50543dc723b367e24b85e8ff1ed4c1981cec414f63afd3d9a61e8baccac86d"
+    },
+    {
+      "key": "49-0-2",
+      "identificacao": "Filipenses 1:3–11 — Ação de Graças e Oração",
+      "book": "Filipenses",
+      "chapter": 1,
+      "start": 3,
+      "end": 11,
+      "candidate": "filipenses/estudos/49-0-2__acao-de-gracas-e-oracao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "97017f3226f918e906ac3e0cb759ac14b32a75fa43a51277d5b62b7a8748a53f"
+    },
+    {
+      "key": "49-0-11",
+      "identificacao": "Filipenses 1:12–26 — O Progresso do Evangelho",
+      "book": "Filipenses",
+      "chapter": 1,
+      "start": 12,
+      "end": 26,
+      "candidate": "filipenses/estudos/49-0-11__o-progresso-do-evangelho/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d524b0c6bfe61844d904cc475ed41aa47a070540705eb252ac5adf4b53111b3b"
+    },
+    {
+      "key": "49-0-26",
+      "identificacao": "Filipenses 1:27–30 — Vivei de Modo Digno do Evangelho",
+      "book": "Filipenses",
+      "chapter": 1,
+      "start": 27,
+      "end": 30,
+      "candidate": "filipenses/estudos/49-0-26__vivei-de-modo-digno-do-evangelho/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "9ef0befd917bd8d966b2149c907a1d01b9c581985f1edadb9db963e329efac11"
+    },
+    {
+      "key": "49-1-0",
+      "identificacao": "Filipenses 2:1–4 — Unidade e Humildade",
+      "book": "Filipenses",
+      "chapter": 2,
+      "start": 1,
+      "end": 4,
+      "candidate": "filipenses/estudos/49-1-0__unidade-e-humildade/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c4ed6858fe9eaa321bacf69577a88e0b007bfd86ef7330b81d8910f52384cfbe"
+    },
+    {
+      "key": "49-1-4",
+      "identificacao": "Filipenses 2:5–11 — O Exemplo de Cristo",
+      "book": "Filipenses",
+      "chapter": 2,
+      "start": 5,
+      "end": 11,
+      "candidate": "filipenses/estudos/49-1-4__o-exemplo-de-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "11f315e38a1e9efde2bae11653deed42ca4bc3a25ba6a2725650f52ee788fa75"
+    },
+    {
+      "key": "49-1-11",
+      "identificacao": "Filipenses 2:12–18 — Luzeiros no Mundo",
+      "book": "Filipenses",
+      "chapter": 2,
+      "start": 12,
+      "end": 18,
+      "candidate": "filipenses/estudos/49-1-11__luzeiros-no-mundo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "dcf58b10f47dde8c86cb606b6c44f46cee20d6f9be155c45634dfeaf146d4282"
+    },
+    {
+      "key": "49-1-18",
+      "identificacao": "Filipenses 2:19–30 — Timóteo e Epafrodito",
+      "book": "Filipenses",
+      "chapter": 2,
+      "start": 19,
+      "end": 30,
+      "candidate": "filipenses/estudos/49-1-18__timoteo-e-epafrodito/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "59f8425ed9d3fa4db9587dac13ed4336b22df9083c2a61e44c6eb6f27e0e313e"
+    },
+    {
+      "key": "49-2-0",
+      "identificacao": "Filipenses 3:1–6 — Cuidado com os Falsos Mestres",
+      "book": "Filipenses",
+      "chapter": 3,
+      "start": 1,
+      "end": 6,
+      "candidate": "filipenses/estudos/49-2-0__cuidado-com-os-falsos-mestres/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "2f3dd9245fba1121a3cf343db14f0a0ee72ae3603be482406ecc7050aedabe23"
+    },
+    {
+      "key": "49-2-6",
+      "identificacao": "Filipenses 3:7–11 — Conhecer a Cristo",
+      "book": "Filipenses",
+      "chapter": 3,
+      "start": 7,
+      "end": 11,
+      "candidate": "filipenses/estudos/49-2-6__conhecer-a-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e215422c0471ed3f17e1ccb1cebf4a0a6014bada3fb614905dfe85fdcfd960ef"
+    },
+    {
+      "key": "49-2-11",
+      "identificacao": "Filipenses 3:12–21 — Prosseguir para o Alvo",
+      "book": "Filipenses",
+      "chapter": 3,
+      "start": 12,
+      "end": 21,
+      "candidate": "filipenses/estudos/49-2-11__prosseguir-para-o-alvo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f289dc523b20b72b7b505c3f37c517ebf2bf51584941df7ff14fa92e105601bd"
+    },
+    {
+      "key": "49-3-0",
+      "identificacao": "Filipenses 4:1–9 — Exortações Finais",
+      "book": "Filipenses",
+      "chapter": 4,
+      "start": 1,
+      "end": 9,
+      "candidate": "filipenses/estudos/49-3-0__exortacoes-finais/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c3a60635c1971aa1acad6a5a09afb01bde5c37ed7ce1d9a121042748bf8e4425"
+    },
+    {
+      "key": "49-3-9",
+      "identificacao": "Filipenses 4:10–20 — Gratidão pela Ajuda dos Filipenses",
+      "book": "Filipenses",
+      "chapter": 4,
+      "start": 10,
+      "end": 20,
+      "candidate": "filipenses/estudos/49-3-9__gratidao-pela-ajuda-dos-filipenses/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1e5f821e8cd468818e73bf3788d8f665a7f504d5b06c394c12c20c4f08f55fcb"
+    },
+    {
+      "key": "49-3-20",
+      "identificacao": "Filipenses 4:21–23 — Saudações Finais",
+      "book": "Filipenses",
+      "chapter": 4,
+      "start": 21,
+      "end": 23,
+      "candidate": "filipenses/estudos/49-3-20__saudacoes-finais/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "2a73e53a121513920e9340ae11b500592d4a620433fec9f75b05c8b52317d433"
+    },
+    {
+      "key": "50-0-0",
+      "identificacao": "Colossenses 1:1–2 — Saudação",
+      "book": "Colossenses",
+      "chapter": 1,
+      "start": 1,
+      "end": 2,
+      "candidate": "colossenses/estudos/50-0-0__saudacao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4700611604baae3d755739b3616eb9fba2f197c55c46501bcaba5544e28e4aba"
+    },
+    {
+      "key": "50-0-2",
+      "identificacao": "Colossenses 1:3–14 — Ação de Graças e Oração",
+      "book": "Colossenses",
+      "chapter": 1,
+      "start": 3,
+      "end": 14,
+      "candidate": "colossenses/estudos/50-0-2__acao-de-gracas-e-oracao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "772bdee97fb6f3c469e5b16970551b4a92f639ea7b779bfffa5f53d1e713ad18"
+    },
+    {
+      "key": "50-0-14",
+      "identificacao": "Colossenses 1:15–23 — A Supremacia de Cristo",
+      "book": "Colossenses",
+      "chapter": 1,
+      "start": 15,
+      "end": 23,
+      "candidate": "colossenses/estudos/50-0-14__a-supremacia-de-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b01ecd475b3bee32a3fdef608ea90273afae584eed4c3132218379e2f8a6fb5f"
+    },
+    {
+      "key": "50-0-23",
+      "identificacao": "Colossenses 1:24–29 — O Ministério de Paulo",
+      "book": "Colossenses",
+      "chapter": 1,
+      "start": 24,
+      "end": 29,
+      "candidate": "colossenses/estudos/50-0-23__o-ministerio-de-paulo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "932bf75eb1365b0baf12d046d532b28c98f79138b9ae9fbb5436cd48e2579b3e"
+    },
+    {
+      "key": "50-1-0",
+      "identificacao": "Colossenses 2:1–15 — A Plenitude em Cristo",
+      "book": "Colossenses",
+      "chapter": 2,
+      "start": 1,
+      "end": 15,
+      "candidate": "colossenses/estudos/50-1-0__a-plenitude-em-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "62793c1e0133f5b9f82f756c921749ac3783a5d8596203cf66e8fdbbf85371dd"
+    },
+    {
+      "key": "50-1-15",
+      "identificacao": "Colossenses 2:16–23 — Advertência contra Falsos Ensinos",
+      "book": "Colossenses",
+      "chapter": 2,
+      "start": 16,
+      "end": 23,
+      "candidate": "colossenses/estudos/50-1-15__advertencia-contra-falsos-ensinos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a9593c7237eef536c1e2e0972ea433450b7fa6d6b5846e573c90b811a98ff15e"
+    },
+    {
+      "key": "50-2-0",
+      "identificacao": "Colossenses 3:1–4 — A Nova Vida em Cristo",
+      "book": "Colossenses",
+      "chapter": 3,
+      "start": 1,
+      "end": 4,
+      "candidate": "colossenses/estudos/50-2-0__a-nova-vida-em-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b87c5b00f5857833c50afdcb00ef6afadc4eb5b6326dcb6b5435f8bc195b6b0e"
+    },
+    {
+      "key": "50-2-4",
+      "identificacao": "Colossenses 3:5–11 — Deixar o Velho Homem",
+      "book": "Colossenses",
+      "chapter": 3,
+      "start": 5,
+      "end": 11,
+      "candidate": "colossenses/estudos/50-2-4__deixar-o-velho-homem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "63df782b8d99d8dc354a65937f81652d80075cf3f3194f27ac68bb5d2a4a8548"
+    },
+    {
+      "key": "50-2-11",
+      "identificacao": "Colossenses 3:12–17 — Revesti-vos do Novo Homem",
+      "book": "Colossenses",
+      "chapter": 3,
+      "start": 12,
+      "end": 17,
+      "candidate": "colossenses/estudos/50-2-11__revesti-vos-do-novo-homem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e73581d6cc7dd1251cf5f4c7f81744d176407751011d88bed68fe3b3e7d31cd8"
+    },
+    {
+      "key": "50-2-17",
+      "identificacao": "Colossenses 3:18–25 — A Vida em Família e no Trabalho",
+      "book": "Colossenses",
+      "chapter": 3,
+      "start": 18,
+      "end": 25,
+      "candidate": "colossenses/estudos/50-2-17__a-vida-em-familia-e-no-trabalho/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f8bc2b7238f6d863e4b772ddcd0b749b3532a1488f701b5964b6caaac1716db6"
+    },
+    {
+      "key": "50-3-1",
+      "identificacao": "Colossenses 4:2–6 — Oração e Sabedoria",
+      "book": "Colossenses",
+      "chapter": 4,
+      "start": 2,
+      "end": 6,
+      "candidate": "colossenses/estudos/50-3-1__oracao-e-sabedoria/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1b2b14d2321a69721b96871d13c017126cbe0dca47df89af68d57165e0700af9"
+    },
+    {
+      "key": "50-3-6",
+      "identificacao": "Colossenses 4:7–18 — Saudações Finais",
+      "book": "Colossenses",
+      "chapter": 4,
+      "start": 7,
+      "end": 18,
+      "candidate": "colossenses/estudos/50-3-6__saudacoes-finais/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f8095daf5e98bdfea2e78d8d5364445f81161072d0a889286a58386285f3c5bd"
+    },
+    {
+      "key": "51-0-0",
+      "identificacao": "1 Tessalonicenses 1:1 — Saudação",
+      "book": "1 Tessalonicenses",
+      "chapter": 1,
+      "start": 1,
+      "end": 1,
+      "candidate": "1-tessalonicenses/estudos/51-0-0__saudacao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8118136150d8259dccdbfbb663b6dc34debf1fca9a0b77bd264b0ccaa9bb13d2"
+    },
+    {
+      "key": "51-0-1",
+      "identificacao": "1 Tessalonicenses 1:2–10 — A Fé dos Tessalonicenses",
+      "book": "1 Tessalonicenses",
+      "chapter": 1,
+      "start": 2,
+      "end": 10,
+      "candidate": "1-tessalonicenses/estudos/51-0-1__a-fe-dos-tessalonicenses/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "763817b4198aa4fcc339bd15433b441675717ed9345aece9258784ca14303a52"
+    },
+    {
+      "key": "51-1-0",
+      "identificacao": "1 Tessalonicenses 2:1–16 — O Ministério de Paulo em Tessalônica",
+      "book": "1 Tessalonicenses",
+      "chapter": 2,
+      "start": 1,
+      "end": 16,
+      "candidate": "1-tessalonicenses/estudos/51-1-0__o-ministerio-de-paulo-em-tessalonica/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d0a878f3050e0d381c48c3b18f14d2594fa2dfe6fdc8d84363ca4cadc1962be0"
+    },
+    {
+      "key": "51-1-16",
+      "identificacao": "1 Tessalonicenses 2:17–20 — O Desejo de Rever os Tessalonicenses",
+      "book": "1 Tessalonicenses",
+      "chapter": 2,
+      "start": 17,
+      "end": 20,
+      "candidate": "1-tessalonicenses/estudos/51-1-16__o-desejo-de-rever-os-tessalonicenses/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6f2bb6f6183d686894f5c72b440416100c1cb099f5b215891d15abb6d0f25c04"
+    },
+    {
+      "key": "51-2-0",
+      "identificacao": "1 Tessalonicenses 3:1–13 — Timóteo Traz Boas Notícias",
+      "book": "1 Tessalonicenses",
+      "chapter": 3,
+      "start": 1,
+      "end": 13,
+      "candidate": "1-tessalonicenses/estudos/51-2-0__timoteo-traz-boas-noticias/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e623b6cc449c6699ff7fb7a67b46e01e122ad1c9f5a991f2534a06f3ee959626"
+    },
+    {
+      "key": "51-3-0",
+      "identificacao": "1 Tessalonicenses 4:1–12 — A Vida Santa",
+      "book": "1 Tessalonicenses",
+      "chapter": 4,
+      "start": 1,
+      "end": 12,
+      "candidate": "1-tessalonicenses/estudos/51-3-0__a-vida-santa/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "519d380c11cd6345239e1c963a920454b8d75b7871f95693485cbcc68508b2be"
+    },
+    {
+      "key": "51-3-12",
+      "identificacao": "1 Tessalonicenses 4:13–18 — A Vinda do Senhor",
+      "book": "1 Tessalonicenses",
+      "chapter": 4,
+      "start": 13,
+      "end": 18,
+      "candidate": "1-tessalonicenses/estudos/51-3-12__a-vinda-do-senhor/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "380154fa133e1279b100170480788712c0f71d1415a029397c03edc9d6f8c209"
+    },
+    {
+      "key": "51-4-0",
+      "identificacao": "1 Tessalonicenses 5:1–11 — O Dia do Senhor",
+      "book": "1 Tessalonicenses",
+      "chapter": 5,
+      "start": 1,
+      "end": 11,
+      "candidate": "1-tessalonicenses/estudos/51-4-0__o-dia-do-senhor/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6a78bb53db866a50b7a9e88a3c65528cb14d79e050ef0953d05dfbd8a4fa0d51"
+    },
+    {
+      "key": "51-4-11",
+      "identificacao": "1 Tessalonicenses 5:12–28 — Exortações Finais",
+      "book": "1 Tessalonicenses",
+      "chapter": 5,
+      "start": 12,
+      "end": 28,
+      "candidate": "1-tessalonicenses/estudos/51-4-11__exortacoes-finais/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6aef4f8a4c1303b503dced245affdbfcfb6c5e1387b00a8dbf8b44f0ce397c04"
+    },
+    {
+      "key": "52-0-0",
+      "identificacao": "2 Tessalonicenses 1:1–2 — Saudação",
+      "book": "2 Tessalonicenses",
+      "chapter": 1,
+      "start": 1,
+      "end": 2,
+      "candidate": "2-tessalonicenses/estudos/52-0-0__saudacao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "009b4ba54fd87b4a611db3928e636fac422d2cfd668eeb9c097fa4875be9bbbc"
+    },
+    {
+      "key": "52-0-2",
+      "identificacao": "2 Tessalonicenses 1:3–4 — Encorajamento em Meio à Perseguição",
+      "book": "2 Tessalonicenses",
+      "chapter": 1,
+      "start": 3,
+      "end": 4,
+      "candidate": "2-tessalonicenses/estudos/52-0-2__encorajamento-em-meio-a-perseguicao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "762947752ccb5734c0f3e2d2e4f7c37aa62b209b89ca2b9b38a54afe4e3bd5c4"
+    }
+  ],
+  "markdown": [
+    {
+      "book": "Efésios",
+      "chapter": 6,
+      "file": "efesios/markdown-lote-0057/efesios-capitulo-06.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/efesios/lote-0057/efesios-capitulo-06.md",
+      "sha256": "b914e9449837906c49d665e029467368df463506825dfe7ad37f3978378caa73",
+      "complete": true,
+      "studyCount": 4,
+      "expected": 4,
+      "keys": [
+        "48-5-0",
+        "48-5-4",
+        "48-5-9",
+        "48-5-20"
+      ]
+    },
+    {
+      "book": "Filipenses",
+      "chapter": 1,
+      "file": "filipenses/markdown-lote-0057/filipenses-capitulo-01.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/filipenses/lote-0057/filipenses-capitulo-01.md",
+      "sha256": "f23b99c0f83ce03bef92415c81318c07e39e30e1bc9261163edbc1d0fcc60ae8",
+      "complete": true,
+      "studyCount": 4,
+      "expected": 4,
+      "keys": [
+        "49-0-0",
+        "49-0-2",
+        "49-0-11",
+        "49-0-26"
+      ]
+    },
+    {
+      "book": "Filipenses",
+      "chapter": 2,
+      "file": "filipenses/markdown-lote-0057/filipenses-capitulo-02.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/filipenses/lote-0057/filipenses-capitulo-02.md",
+      "sha256": "858e59cc73d4c5f670c719430f18e0abdc13975c80c22920b7d6c0099b5bbb59",
+      "complete": true,
+      "studyCount": 4,
+      "expected": 4,
+      "keys": [
+        "49-1-0",
+        "49-1-4",
+        "49-1-11",
+        "49-1-18"
+      ]
+    },
+    {
+      "book": "Filipenses",
+      "chapter": 3,
+      "file": "filipenses/markdown-lote-0057/filipenses-capitulo-03.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/filipenses/lote-0057/filipenses-capitulo-03.md",
+      "sha256": "ece866bd4946e66290df19994123e16e7382acbaa39ce00bc01dfc1b2408e2e3",
+      "complete": true,
+      "studyCount": 3,
+      "expected": 3,
+      "keys": [
+        "49-2-0",
+        "49-2-6",
+        "49-2-11"
+      ]
+    },
+    {
+      "book": "Filipenses",
+      "chapter": 4,
+      "file": "filipenses/markdown-lote-0057/filipenses-capitulo-04.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/filipenses/lote-0057/filipenses-capitulo-04.md",
+      "sha256": "4429be8590b2f3c18af19acf5061ee6cd32ab8f4354bc03b76da82035ceb9050",
+      "complete": true,
+      "studyCount": 3,
+      "expected": 3,
+      "keys": [
+        "49-3-0",
+        "49-3-9",
+        "49-3-20"
+      ]
+    },
+    {
+      "book": "Colossenses",
+      "chapter": 1,
+      "file": "colossenses/markdown-lote-0057/colossenses-capitulo-01.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/colossenses/lote-0057/colossenses-capitulo-01.md",
+      "sha256": "84f9d3a6e906c20e74ed5f2508dc6ec36f899d225fa6672d4fdd6624e2c89e54",
+      "complete": true,
+      "studyCount": 4,
+      "expected": 4,
+      "keys": [
+        "50-0-0",
+        "50-0-2",
+        "50-0-14",
+        "50-0-23"
+      ]
+    },
+    {
+      "book": "Colossenses",
+      "chapter": 2,
+      "file": "colossenses/markdown-lote-0057/colossenses-capitulo-02.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/colossenses/lote-0057/colossenses-capitulo-02.md",
+      "sha256": "198e451ad4a3e3cb5feee699daea80b3901b80e63a6897e9a5af0d535d7ed5a1",
+      "complete": true,
+      "studyCount": 2,
+      "expected": 2,
+      "keys": [
+        "50-1-0",
+        "50-1-15"
+      ]
+    },
+    {
+      "book": "Colossenses",
+      "chapter": 3,
+      "file": "colossenses/markdown-lote-0057/colossenses-capitulo-03.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/colossenses/lote-0057/colossenses-capitulo-03.md",
+      "sha256": "aae9380383be4b6ffbc61cee476955764978842726808ada6d1d628d3fb53ff1",
+      "complete": true,
+      "studyCount": 4,
+      "expected": 4,
+      "keys": [
+        "50-2-0",
+        "50-2-4",
+        "50-2-11",
+        "50-2-17"
+      ]
+    },
+    {
+      "book": "Colossenses",
+      "chapter": 4,
+      "file": "colossenses/markdown-lote-0057/colossenses-capitulo-04.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/colossenses/lote-0057/colossenses-capitulo-04.md",
+      "sha256": "7cad15b135438e2f507573f3d6207b898ddc8d7d01a6426667b7224f4dc90a4c",
+      "complete": true,
+      "studyCount": 2,
+      "expected": 2,
+      "keys": [
+        "50-3-1",
+        "50-3-6"
+      ]
+    },
+    {
+      "book": "1 Tessalonicenses",
+      "chapter": 1,
+      "file": "1-tessalonicenses/markdown-lote-0057/1-tessalonicenses-capitulo-01.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/1-tessalonicenses/lote-0057/1-tessalonicenses-capitulo-01.md",
+      "sha256": "a68849e557a22f6336ae37e52dfc2f7f153f241cc5a45664872f083df606daff",
+      "complete": true,
+      "studyCount": 2,
+      "expected": 2,
+      "keys": [
+        "51-0-0",
+        "51-0-1"
+      ]
+    },
+    {
+      "book": "1 Tessalonicenses",
+      "chapter": 2,
+      "file": "1-tessalonicenses/markdown-lote-0057/1-tessalonicenses-capitulo-02.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/1-tessalonicenses/lote-0057/1-tessalonicenses-capitulo-02.md",
+      "sha256": "f96492d731e689b4fa1556a3e33ef64de445ea6ce6eac758dfe0393a3477282c",
+      "complete": true,
+      "studyCount": 2,
+      "expected": 2,
+      "keys": [
+        "51-1-0",
+        "51-1-16"
+      ]
+    },
+    {
+      "book": "1 Tessalonicenses",
+      "chapter": 3,
+      "file": "1-tessalonicenses/markdown-lote-0057/1-tessalonicenses-capitulo-03.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/1-tessalonicenses/lote-0057/1-tessalonicenses-capitulo-03.md",
+      "sha256": "508c9cf2fe33dd081962917e2d81907b9ca00679b5a83f3516210d82e1d5064f",
+      "complete": true,
+      "studyCount": 1,
+      "expected": 1,
+      "keys": [
+        "51-2-0"
+      ]
+    },
+    {
+      "book": "1 Tessalonicenses",
+      "chapter": 4,
+      "file": "1-tessalonicenses/markdown-lote-0057/1-tessalonicenses-capitulo-04.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/1-tessalonicenses/lote-0057/1-tessalonicenses-capitulo-04.md",
+      "sha256": "df117a8aeddc6a632e9a4ba1e7a251815df8be459bdde8b2f2e99dc9cfda26d9",
+      "complete": true,
+      "studyCount": 2,
+      "expected": 2,
+      "keys": [
+        "51-3-0",
+        "51-3-12"
+      ]
+    },
+    {
+      "book": "1 Tessalonicenses",
+      "chapter": 5,
+      "file": "1-tessalonicenses/markdown-lote-0057/1-tessalonicenses-capitulo-05.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/1-tessalonicenses/lote-0057/1-tessalonicenses-capitulo-05.md",
+      "sha256": "28eb19a5a616530695a2a452c3e5b5c3014bf0d544194ca9ad110f91f8619315",
+      "complete": true,
+      "studyCount": 2,
+      "expected": 2,
+      "keys": [
+        "51-4-0",
+        "51-4-11"
+      ]
+    },
+    {
+      "book": "2 Tessalonicenses",
+      "chapter": 1,
+      "file": "2-tessalonicenses/markdown-lote-0057/2-tessalonicenses-capitulo-01-parcial.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/2-tessalonicenses/lote-0057/2-tessalonicenses-capitulo-01-parcial.md",
+      "sha256": "9b42fefe83d7261c8906558cafad3ec07712128d393ceaa9e98eecfc20547353",
+      "complete": false,
+      "studyCount": 2,
+      "expected": 3,
+      "keys": [
+        "52-0-0",
+        "52-0-2"
+      ]
+    }
+  ],
+  "chapterStatus": {
+    "Efésios": "completo (15/15; capítulo 6 reexportado integralmente)",
+    "Filipenses": "completo (14/14)",
+    "Colossenses": "completo (12/12)",
+    "1 Tessalonicenses": "completo (9/9)",
+    "2 Tessalonicenses": "parcial (2/8; capítulo 1 parcial)"
+  },
+  "cumulative": {
+    "produced": 1841,
+    "total": 2016,
+    "pending": 175,
+    "completedBooks": 51
+  },
+  "next": {
+    "book": "2 Tessalonicenses",
+    "key": "52-0-4",
+    "identificacao": "2 Tessalonicenses 1:5–12 — O Justo Juízo de Deus"
+  },
+  "editorialStatus": "pendente"
+}

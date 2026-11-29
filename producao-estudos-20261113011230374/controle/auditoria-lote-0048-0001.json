@@ -1,0 +1,188 @@
+{
+  "batch": "0048",
+  "timestampUTC": "2026-11-14T18:55:37.598925+00:00",
+  "resumeSource": "RETOMADA-0047-v2.json",
+  "firstKey": "41-17-14",
+  "lastKey": "42-0-18",
+  "candidateCount": 40,
+  "uniqueKeys": 40,
+  "candidateValidations": 40,
+  "errors": 0,
+  "warnings": 0,
+  "acfPassageEquality": true,
+  "protectedRecordsDeepEqual": true,
+  "markdown": {
+    "lucas": {
+      "batch": "0048",
+      "book": "Lucas",
+      "bookIndex": 41,
+      "newStudies": 36,
+      "chapters": [
+        {
+          "chapter": 18,
+          "file": "lucas-capitulo-18.md",
+          "complete": true,
+          "studies": 6,
+          "expectedTitles": 6,
+          "sha256": "2cff4b8847f1fb950b8a447bc22558bb86f1f530be18ccd011fdf6bc5323c121",
+          "newStudies": 4,
+          "keys": [
+            "41-17-0",
+            "41-17-8",
+            "41-17-14",
+            "41-17-17",
+            "41-17-30",
+            "41-17-34"
+          ]
+        },
+        {
+          "chapter": 19,
+          "file": "lucas-capitulo-19.md",
+          "complete": true,
+          "studies": 5,
+          "expectedTitles": 5,
+          "sha256": "92c63d4c895a2b76ee065756e1b7f53ed3cb19162a049a40b1381711cb4f4a2f",
+          "newStudies": 5,
+          "keys": [
+            "41-18-0",
+            "41-18-10",
+            "41-18-27",
+            "41-18-40",
+            "41-18-44"
+          ]
+        },
+        {
+          "chapter": 20,
+          "file": "lucas-capitulo-20.md",
+          "complete": true,
+          "studies": 6,
+          "expectedTitles": 6,
+          "sha256": "5d3bbace75735ef0cefbebae1a931e2bc313c0329303265e0d27953f1a603646",
+          "newStudies": 6,
+          "keys": [
+            "41-19-0",
+            "41-19-8",
+            "41-19-19",
+            "41-19-26",
+            "41-19-40",
+            "41-19-44"
+          ]
+        },
+        {
+          "chapter": 21,
+          "file": "lucas-capitulo-21.md",
+          "complete": true,
+          "studies": 5,
+          "expectedTitles": 5,
+          "sha256": "6ab9b97222547dd0c2ac110ee29ec1e3109197231c35b72328221bd11db2f118",
+          "newStudies": 5,
+          "keys": [
+            "41-20-0",
+            "41-20-4",
+            "41-20-24",
+            "41-20-28",
+            "41-20-33"
+          ]
+        },
+        {
+          "chapter": 22,
+          "file": "lucas-capitulo-22.md",
+          "complete": true,
+          "studies": 8,
+          "expectedTitles": 8,
+          "sha256": "6be6f99f9511652094935bc77bae6864e0e4ddbf902f0e6fce77add38ba49862",
+          "newStudies": 8,
+          "keys": [
+            "41-21-0",
+            "41-21-6",
+            "41-21-23",
+            "41-21-30",
+            "41-21-38",
+            "41-21-46",
+            "41-21-53",
+            "41-21-62"
+          ]
+        },
+        {
+          "chapter": 23,
+          "file": "lucas-capitulo-23.md",
+          "complete": true,
+          "studies": 4,
+          "expectedTitles": 4,
+          "sha256": "e4d9d8de596d6168ee54d8765f912a6120392639702befeb36eae2d8575cc523",
+          "newStudies": 4,
+          "keys": [
+            "41-22-0",
+            "41-22-25",
+            "41-22-43",
+            "41-22-49"
+          ]
+        },
+        {
+          "chapter": 24,
+          "file": "lucas-capitulo-24.md",
+          "complete": true,
+          "studies": 4,
+          "expectedTitles": 4,
+          "sha256": "16ef9b9141637e20b9827204f1bf7f8f1ddcb55cc64504b589b4355648d9f2d9",
+          "newStudies": 4,
+          "keys": [
+            "41-23-0",
+            "41-23-12",
+            "41-23-35",
+            "41-23-49"
+          ]
+        }
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "editorialStatus": "pendente",
+      "previousBatchPreserved": true
+    },
+    "joao": {
+      "batch": "0048",
+      "book": "João",
+      "bookIndex": 42,
+      "newStudies": 4,
+      "chapters": [
+        {
+          "chapter": 1,
+          "file": "joao-capitulo-01-parcial.md",
+          "complete": false,
+          "studies": 4,
+          "expectedTitles": 7,
+          "sha256": "bb878778b88ded82eaf050352931c4429b610870a3931b1e7b75be4f5171d239",
+          "newStudies": 4,
+          "keys": [
+            "42-0-0",
+            "42-0-5",
+            "42-0-13",
+            "42-0-18"
+          ]
+        }
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "editorialStatus": "pendente",
+      "previousBatchPreserved": true
+    }
+  },
+  "downloadFilesVerified": 14,
+  "manifest": {
+    "path": "controle/HASHES-LOTE-0048.sha256",
+    "entries": 321,
+    "sha256": "302907905858fc00916859c7005d0c1ad40fe07f9d1bca445c994321989cd392"
+  },
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "officialFilesUnmodified": true,
+  "next": {
+    "book": "João",
+    "key": "42-0-28",
+    "identificacao": "João 1:29–34 — O Cordeiro de Deus"
+  },
+  "editorialStatus": "pendente"
+}

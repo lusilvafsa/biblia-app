@@ -1,0 +1,74 @@
+{
+  "timestampUTC": "2026-11-13T21:11:57.920091+00:00",
+  "scope": "Todos os títulos de Êxodo a Apocalipse, em ordem canônica; autorização de continuidade mantida.",
+  "collectionComplete": false,
+  "completedProductionBooks": 22,
+  "deliveredFullBookStudies": 944,
+  "currentBook": "Jeremias",
+  "currentBookExpected": 64,
+  "currentBookProduced": 8,
+  "currentBookPending": 56,
+  "currentBookChapterMarkdownDelivered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "producedTotal": 952,
+  "structurallyValidatedTotal": 952,
+  "pendingToProduce": 1064,
+  "pendingEditorial": 952,
+  "chapterMarkdownDelivered": 701,
+  "next": {
+    "book": "Jeremias",
+    "key": "23-6-0",
+    "identificacao": "Jeremias 7:1–34 — O Sermão no Templo"
+  },
+  "technicalRoot": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374",
+  "temporaryRoot": "/data/data/com.termux/files/usr/tmp/title-studies-lbMoqx",
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "fullAudit": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/auditoria-retomada-20261113T210426507001Z.json",
+  "partialAudit": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/auditoria-parciais-20261113T210954800371Z.json",
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa",
+    "scripts/title-studies/core.cjs": "8917076c6ee73c53d3b337ecfc91996996d1d848575f6e37981d6ab6060a4141",
+    "tests/fixtures/title-studies/existing.json": "1d8d68d568c12f87c7395cedb36b1379be75481fdb450d7d6acf625d41a5f29e"
+  },
+  "preexistingFilesChecked": 18036,
+  "sourcePending": [
+    "1 Crônicas 3:12: omissão local de Azarias na sequência genealógica, já documentada.",
+    "Salmos 119:127: versículo local truncado; ACF externa conferida e lacuna registrada, sem corrigir o original.",
+    "Eclesiastes 12:5: grafia local pranteadore, preservada e documentada.",
+    "Isaías: formas superficiais de grafia/concordância em 26:21, 34:17 e 64:7 preservadas e registradas na nota de fonte; revisão humana pendente."
+  ],
+  "concurrentAtos": "Mudanças concorrentes restritas a Atos 5:38 e 5:39 nesta execução: 6eb5ba4a… → f0314f7e… → 2a67f1cc…. Cadeia e objetos comparados em divergencias-concorrentes-atos5-38a39-0001.json. Não escritas por esta produção; não foi presumida aprovação editorial nem feita restauração. Classificações anteriores de Atos permanecem preservadas.",
+  "leviticusManifest": "Original vazio preservado; manifesto adicional verificado mantido.",
+  "resumePolicy": "Continuar exatamente em Jeremias 7:1–34, chave 23-6-0, sem repetir os oito estudos iniciais. Concluir os 64 títulos e os 52 Markdown de Jeremias antes de marcá-lo entregue integralmente; seguir em ordem canônica até Apocalipse. Somente arquivos novos, sem sobrescrever material anterior.",
+  "executed": "Gerador e validador originais ACF por candidato; comparação integral dos quatro registros protegidos; sintaxe ES Module; correspondência dos campos Markdown; hashes de candidatos, cópias temporárias e Downloads.",
+  "restrictions": "Somente arquivos novos de produção e controle. Sem edição de originais, incorporação, Git, publicação, build ou APK.",
+  "stage": "Isaías integral entregue; Jeremias 1–6 entregue e conferido",
+  "progressSource": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/progresso-0952.json",
+  "officialChangesSinceResume0003": [
+    {
+      "path": "/data/data/com.termux/files/home/biblia-app/www/data/verseCommentaryExtra.js",
+      "before": "6eb5ba4ac5f7fe2a3b0b36e583a2e0613b585e0fa829102d0afe244264c4edc1",
+      "after": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+      "status": "divergente"
+    }
+  ],
+  "integrityThisStage": "18.036 arquivos anteriores e 165 backups comparados; única diferença: arquivo de comentários com a cadeia concorrente de Atos documentada. Demais arquivos anteriores idênticos. Índices, manifestos e cópias de Downloads conferidos.",
+  "editorialApproval": "pendente para todos os novos candidatos",
+  "executionIntegrityManifest": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/integridade-execucao-20261113T201116515224Z.json",
+  "executionIntegrityAudit": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/auditoria-integridade-execucao-20261113T211043790180Z.json",
+  "preexistingBackupsChecked": 165,
+  "allPreviousBackupsIdentical": true,
+  "officialTitleStudiesUnchanged": true,
+  "newStudiesThisExecution": 75,
+  "newChapterMarkdownThisExecution": 60,
+  "technicalErrorsThisExecution": 0,
+  "technicalWarningsThisExecution": 0
+}

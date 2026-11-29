@@ -1,0 +1,62 @@
+{
+  "book": "Ezequiel",
+  "bookIndex": 25,
+  "first": 33,
+  "last": 33,
+  "expected": 62,
+  "producedSoFar": 41,
+  "pending": 21,
+  "exported": 1,
+  "editorialPending": 1,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/ezequiel/markdown-parcial-033-033-lote2",
+  "slug": "ezequiel",
+  "manifestName": "hashes-parcial-033-lote2.sha256",
+  "manifestSHA256": "7cf07f4e504cafec90811a18d02000158f606b653e1f85ca07869c9b21972ac0",
+  "files": {
+    "ezequiel-capitulo-33-parte-02.md": "1dc13a2b46a8c2e445c5eab9ea3bf6f366dddf0bb6c113a02d0adf04dc052413",
+    "relatorio-parcial-033-lote2.md": "e34f92a703644087759fb125c9f868fe5e9bc5a65d0047f90ad53278eed7a46c"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "25-32-20",
+        "book": "Ezequiel",
+        "chapter": 33,
+        "start": 21,
+        "end": 33,
+        "title": "A Queda de Jerusalém Anunciada",
+        "identificacao": "Ezequiel 33:21–33 — A Queda de Jerusalém Anunciada",
+        "version": "acf",
+        "verses": [
+          "E sucedeu que, no ano duodécimo do nosso cativeiro, no décimo mês, aos cinco do mês, veio a mim um que tinha escapado de Jerusalém, dizendo: A cidade está ferida.",
+          "Ora, a mão do Senhor estivera sobre mim pela tarde, antes que viesse o que tinha escapado; e ele abrira a minha boca antes que esse homem viesse ter comigo pela manhã; e abriu-se a minha boca, e não fiquei mais calado.",
+          "Então veio a mim a palavra do Senhor, dizendo:",
+          "Filho do homem, os moradores destes lugares desertos da terra de Israel falam, dizendo: Abraão era um só, e possuiu esta terra; mas nós somos muitos, esta terra nos foi dada em possessão.",
+          "Dize-lhes portanto: Assim diz o Senhor DEUS: Comeis a carne com o sangue, e levantais os vossos olhos para os vossos ídolos, e derramais o sangue! Porventura possuireis a terra?",
+          "Vós vos estribais sobre a vossa espada, cometeis abominação, e cada um contamina a mulher do seu próximo! E possuireis a terra?",
+          "Assim lhes dirás: Assim disse o Senhor DEUS: Vivo eu, que os que estiverem em lugares desertos, cairão à espada, e o que estiver em campo aberto o entregarei às feras, para que o devorem, e os que estiverem em lugares fortes e em cavernas morrerão de peste.",
+          "E tornarei a terra em desolação e espanto e cessará a soberba do seu poder; e os montes de Israel ficarão tão desolados que ninguém passará por eles.",
+          "Então saberão que eu sou o Senhor, quando eu tornar a terra em desolação e espanto, por causa de todas as abominações que cometeram.",
+          "Quanto a ti, ó filho do homem, os filhos do teu povo falam de ti junto às paredes e nas portas das casas; e fala um com o outro, cada um a seu irmão, dizendo: Vinde, peço-vos, e ouvi qual seja a palavra que procede do Senhor.",
+          "E eles vêm a ti, como o povo costumava vir, e se assentam diante de ti, como meu povo, e ouvem as tuas palavras, mas não as põem por obra; pois lisonjeiam com a sua boca, mas o seu coração segue a sua avareza.",
+          "E eis que tu és para eles como uma canção de amores, de quem tem voz suave, e que bem tange; porque ouvem as tuas palavras, mas não as põem por obra.",
+          "Mas, quando vier isto (eis que está para vir), então saberão que houve no meio deles um profeta."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/ezequiel/estudos/25-32-20__a-queda-de-jerusalem-anunciada/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a3c31245870395b52ec71d1cd64249829db5e72542c7c33139e6e4278ac38ad9",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "ezequiel-capitulo-33-parte-02.md"
+    }
+  ],
+  "bookComplete": false,
+  "partialChapter": true,
+  "previousChapterFile": {
+    "name": "ezequiel-capitulo-33.md",
+    "sha256": "a5abd549756fdd84b9458d5e5f7dabe2bae974d92f208f9479d81ab71da2629d"
+  }
+}

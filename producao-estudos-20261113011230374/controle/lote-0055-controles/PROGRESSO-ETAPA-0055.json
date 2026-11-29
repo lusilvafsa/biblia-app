@@ -1,0 +1,43 @@
+{
+  "batch": "0055",
+  "producedThisExecution": 40,
+  "validatedThisExecution": 40,
+  "totalProduced": 1761,
+  "totalValidated": 1761,
+  "pending": 255,
+  "completedBooks": 45,
+  "currentBook": "2 Coríntios",
+  "currentBookExpected": 26,
+  "currentBookProduced": 14,
+  "currentBookPending": 12,
+  "chaptersCompletedThisExecution": [
+    "1-corintios:4",
+    "1-corintios:5",
+    "1-corintios:6",
+    "1-corintios:7",
+    "1-corintios:8",
+    "1-corintios:9",
+    "1-corintios:10",
+    "1-corintios:11",
+    "1-corintios:12",
+    "1-corintios:13",
+    "1-corintios:14",
+    "1-corintios:15",
+    "1-corintios:16",
+    "2-corintios:1",
+    "2-corintios:2",
+    "2-corintios:3",
+    "2-corintios:4",
+    "2-corintios:5",
+    "2-corintios:6",
+    "2-corintios:7"
+  ],
+  "markdownThisExecution": 20,
+  "editorialStatus": "pendente",
+  "next": {
+    "book": "2 Coríntios",
+    "key": "46-7-0",
+    "identificacao": "2 Coríntios 8:1–15 — A Generosidade das Igrejas da Macedônia"
+  },
+  "legacyCountDivergencePreserved": true
+}

@@ -1,0 +1,65 @@
+{
+  "book": "Ezequiel",
+  "bookIndex": 25,
+  "first": 29,
+  "last": 29,
+  "expected": 62,
+  "producedSoFar": 36,
+  "exported": 1,
+  "pending": 26,
+  "editorialPending": 1,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/ezequiel/markdown-parcial-029-029",
+  "slug": "ezequiel",
+  "manifestName": "hashes-parcial-029-029.sha256",
+  "manifestSHA256": "921e91ba1f37be7dbad23413d709188eaaf2ee914cb72a8693849774d033e359",
+  "files": {
+    "ezequiel-capitulo-29.md": "608ee118070398750d531ce4d9c117c345922e5be7093baf557683b39ab006fd",
+    "relatorio-parcial-029-029.md": "e944ae475beaefb9e7b69d8100e4fd5661155d0ed9cddb5cef3b3543536dd333"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "25-28-0",
+        "book": "Ezequiel",
+        "chapter": 29,
+        "start": 1,
+        "end": 21,
+        "title": "Profecia contra o Egito",
+        "identificacao": "Ezequiel 29:1–21 — Profecia contra o Egito",
+        "version": "acf",
+        "verses": [
+          "No décimo ano, no décimo mês, no dia doze do mês, veio a mim a palavra do SENHOR, dizendo:",
+          "Filho do homem, dirige o teu rosto contra Faraó, rei do Egito, e profetiza contra ele e contra todo o Egito.",
+          "Fala, e dize: Assim diz o Senhor DEUS: Eis-me contra ti, ó Faraó, rei do Egito, grande dragão, que pousas no meio dos teus rios, e que dizes: O meu rio é meu, e eu o fiz para mim.",
+          "Mas eu porei anzóis em teus queixos, e farei que os peixes dos teus rios se apeguem às tuas escamas; e tirar-te-ei do meio dos teus rios, e todos os peixes dos teus rios se apegarem às tuas escamas.",
+          "E te deixarei no deserto, a ti e a todo o peixe dos teus rios; sobre a face do campo cairás; não serás recolhido nem ajuntado; aos animais da terra e às aves do céu te dei por mantimento.",
+          "E saberão todos os moradores do Egito que eu sou o Senhor, porquanto se tornaram um bordão de cana para a casa de Israel.",
+          "Tomando-te eles pela mão, te quebraste, e lhes rasgaste todo o ombro; e quando se apoiaram em ti, te quebraste, e lhes fazias tremer todos os seus lombos.",
+          "Portanto, assim diz o Senhor DEUS: Eis que eu trarei sobre ti a espada, e de ti destruirei homem e animal,",
+          "E a terra do Egito se tornará em desolação e deserto; e saberão que eu sou o Senhor, porquanto disse: O rio é meu, e eu o fiz.",
+          "Portanto, eis que eu estou contra ti, e contra os teus rios; e tornarei a terra do Egito deserta, em completa desolação, desde a torre de Syene até aos confins da Etiópia.",
+          "Não passará por ela pé de homem, nem pé de animal passará por ela, nem será habitada quarenta anos.",
+          "Porque tornarei a terra do Egito em desolação no meio das terras desoladas; e as suas cidades entre as cidades desertas se tornarão em desolação por quarenta anos; e espalharei os egípcios entre as nações, e os dispersarei pelas terras.",
+          "Porém, assim diz o Senhor DEUS: Ao fim de quarenta anos ajuntarei os egípcios dentre os povos entre os quais foram espalhados.",
+          "E removerei o cativeiro dos egípcios, e os farei voltar à terra de Patros, à terra de sua origem; e serão ali um reino humilde;",
+          "Mais humilde se fará do que os outros reinos, e nunca mais se exalçará sobre as nações; porque os diminuirei, para que não dominem sobre as nações.",
+          "E não será mais a confiança da casa de Israel, para lhes trazer à lembrança a sua iniqüidade, quando olharem para trás deles; antes saberão que eu sou o Senhor DEUS.",
+          "E sucedeu que, no ano vinte e sete, no primeiro mês, no primeiro dia do mês, veio a mim a palavra do Senhor, dizendo:",
+          "Filho do homem, Nabucodonosor, rei de babilônia, fez com que o seu exército prestasse um grande serviço contra Tiro; toda a cabeça se tornou calva, e todo o ombro se pelou; e não houve paga de Tiro para ele, nem para o seu exército, pelo serviço que prestou contra ela.",
+          "Portanto, assim diz o Senhor DEUS: Eis que eu darei a Nabucodonosor, rei de babilônia, a terra do Egito; e levará a sua multidão, e tomará o seu despojo, e roubará a sua presa, e isto será a recompensa para o seu exército.",
+          "Como recompensa do seu trabalho, com que serviu contra ela, lhe dei a terra do Egito; porquanto trabalharam por mim, diz o Senhor DEUS.",
+          "Naquele dia farei brotar o poder na casa de Israel, e abrirei a tua boca no meio deles; e saberão que eu sou o Senhor."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/ezequiel/estudos/25-28-0__profecia-contra-o-egito/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8604b61fb43748b841661c34b585648092f4699e63d01f2dd5657ae394371a82",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "ezequiel-capitulo-29.md"
+    }
+  ],
+  "bookComplete": false
+}

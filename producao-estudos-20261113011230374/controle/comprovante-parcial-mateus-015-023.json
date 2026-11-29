@@ -1,0 +1,22 @@
+{
+  "book": "Mateus",
+  "range": "015-023",
+  "studies": 38,
+  "markdownFiles": 10,
+  "files": {
+    "mateus-capitulo-15.md": "44710f5557ab6b57603aa2f4979cb2581eba727ce1b0bdcfdf41438fc43ea9c3",
+    "mateus-capitulo-16.md": "b7ad726937e19447059383f843a9fe891efd7602e78bd47da8478205b1bcb134",
+    "mateus-capitulo-17.md": "7e12108bdc9df6042f1f8bd3c9592ef7d12c1195e3b39174a331ecea0c72cf88",
+    "mateus-capitulo-18.md": "6cb27372fe063848528e473c63487d681f6ea9f04e7b3293a1455b7bce860162",
+    "mateus-capitulo-19.md": "bb724325dd6d6eb2b773a7b1e32e7917f95bea54bda6ef987ce23cd7662f18cc",
+    "mateus-capitulo-20.md": "8b6a1ca7411d03af15e674a3f9dfb511b0cae3ff7f4e56cc0bf15654f021c381",
+    "mateus-capitulo-21.md": "99e46a80bf07af9c05b265c206045d4becdde5a8fd1b37486a4a91dba8627452",
+    "mateus-capitulo-22.md": "b575626ff233464045d6ebdf803fa167f32ccfa8bb1fd30ac1765286db6be9c9",
+    "mateus-capitulo-23.md": "efdb68210cc52a4b61a2b1d47f50b63ccc32590b1a58e2061207bdde742b0797",
+    "relatorio-parcial-015-023.md": "81672abc9847a02e2271da1af4b863a624daa595cb5dfec1c4463a4036849efc",
+    "hashes-parcial-015-023.sha256": "dd9aba41bb30e526b8ddaae575c8b23ceb04e8f4749ac553e2ee7fa164fb06fc"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus",
+  "hashesVerified": true,
+  "bookComplete": false
+}

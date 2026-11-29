@@ -1,0 +1,231 @@
+{
+  "timestampUTC": "2026-11-14T12:44:28.367649+00:00",
+  "scope": "Todos os títulos de Êxodo a Apocalipse, em ordem canônica; autorização de continuidade mantida.",
+  "collectionComplete": false,
+  "completedProductionBooks": 38,
+  "deliveredFullBookStudies": 1179,
+  "currentBook": "Mateus",
+  "currentBookExpected": 136,
+  "currentBookProduced": 71,
+  "currentBookPending": 65,
+  "currentBookChapterMarkdownDelivered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "producedTotal": 1250,
+  "structurallyValidatedTotal": 1250,
+  "pendingToProduce": 766,
+  "pendingEditorial": 1250,
+  "chapterMarkdownDelivered": 946,
+  "next": {
+    "book": "Mateus",
+    "key": "39-14-31",
+    "identificacao": "Mateus 15:32–39 — A Alimentação dos Quatro Mil"
+  },
+  "technicalRoot": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374",
+  "temporaryRoot": "/data/data/com.termux/files/usr/tmp/title-studies-lbMoqx",
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "fullAudit": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/auditoria-retomada-20261113T221840418678Z.json",
+  "partialAudit": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/auditoria-parciais-20261113T221846482929Z.json",
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa",
+    "scripts/title-studies/core.cjs": "8917076c6ee73c53d3b337ecfc91996996d1d848575f6e37981d6ab6060a4141",
+    "tests/fixtures/title-studies/existing.json": "1d8d68d568c12f87c7395cedb36b1379be75481fdb450d7d6acf625d41a5f29e"
+  },
+  "preexistingFilesChecked": 19522,
+  "sourcePending": [
+    "1 Crônicas 3:12: omissão local de Azarias na sequência genealógica, já documentada.",
+    "Salmos 119:127: versículo local truncado; ACF externa conferida e lacuna registrada, sem corrigir o original.",
+    "Eclesiastes 12:5: grafia local pranteadore, preservada e documentada.",
+    "Isaías: formas superficiais de grafia/concordância em 26:21, 34:17 e 64:7 preservadas e registradas na nota de fonte; revisão humana pendente.",
+    "Jeremias 52:31: Jeoiaquim na ACF local e Joaquim no título e no paralelo 2 Reis 25:27; preservar e conferir a fonte. Nota também documenta 27:1,3,12 e diferenças superficiais.",
+    "Ezequiel 24:14: forma local viva isso; nota de fonte registra esta pendência e outras formas preservadas."
+  ],
+  "concurrentAtos": "Atos 5:38–39 confirmados pelo usuário como alterações paralelas autorizadas. Arquivo e backups preservados. Qualquer diferença nova permanece separadamente documentada, sem restauração.",
+  "leviticusManifest": "Original vazio preservado; manifesto adicional verificado mantido.",
+  "resumePolicy": "Continuar exatamente em next, sem repetir candidatos ou sobrescrever arquivos. Concluir e conferir todos os Markdown do livro antes de marcar entrega integral; seguir até Apocalipse.",
+  "executed": "Gerador e validador originais ACF por candidato; comparação integral dos quatro registros protegidos; sintaxe ES Module; correspondência dos campos Markdown; hashes de candidatos, cópias temporárias e Downloads.",
+  "restrictions": "Somente arquivos novos de produção e controle. Sem edição de originais, incorporação, Git, publicação, build ou APK.",
+  "stage": "lote-0041-mateus-8-a-15-parcial",
+  "progressSource": "producao-estudos-20261113011230374/controle/progresso-1250.json",
+  "officialChangesSinceResume0003": [
+    {
+      "file": "www/data/verseCommentaryExtra.js",
+      "previous": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+      "current": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2"
+    }
+  ],
+  "integrityThisStage": "40 candidatos de Mateus 8:5–13 a 15:29–31 validados pela ACF, sem erros ou avisos. Sete capítulos completos (8–14) e um Markdown parcial do capítulo 15 (3 de 4 títulos) foram entregues; todos os arquivos entregues foram conferidos por SHA-256. O índice inicial do Markdown parcial computou incorretamente o total cumulativo como 74; foi preservado e corrigido por índice sucessor para 71, documentado separadamente.",
+  "editorialApproval": "pendente para todos os novos candidatos",
+  "executionIntegrityManifest": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/integridade-execucao-20261113T212213193960Z.json",
+  "executionIntegrityAudit": null,
+  "preexistingBackupsChecked": 166,
+  "allPreviousBackupsIdentical": true,
+  "officialTitleStudiesUnchanged": true,
+  "newStudiesThisExecution": 40,
+  "newChapterMarkdownThisExecution": 8,
+  "technicalErrorsThisExecution": 0,
+  "technicalWarningsThisExecution": 0,
+  "concurrentEvidence": [
+    "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/esclarecimento-atos5-38a39-0001.json",
+    "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/divergencias-concorrentes-atos5-40a42-0001.json",
+    "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/divergencias-concorrentes-atos6-1a2-0001.json"
+  ],
+  "currentBookComplete": false,
+  "currentBookChaptersCompleted": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "currentBookRemainingChapters": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "technicalAuditLimitations": "O campo nextBook da auditoria integral ignora livros parciais; a referência válida de continuidade é next neste registro. O aviso fixo antigo do auditor de parciais menciona Isaías em produção; o inventário e as entregas atuais comprovam Isaías concluído. Aprovação editorial, precisão histórica e questões interpretativas exigem revisão humana.",
+  "generalReport": "producao-estudos-20261113011230374/controle/LOTE-0041.md",
+  "generalReportDownloads": "/storage/emulated/0/Download/estudos-titulos-biblia/relatorio-geral-retomada-0005.md",
+  "deliveryHashManifest": "producao-estudos-20261113011230374/controle/HASHES-LOTE-0041.sha256",
+  "officialChangesSinceResume0006": [
+    {
+      "file": "www/data/verseCommentaryExtra.js",
+      "before": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+      "after": "efe8ead80bd238e3e016416a25d21f55f82a31524647e6719b4cbfb1ae9326f0",
+      "classification": "concorrência documentada; preservada; não escrita pela produção"
+    }
+  ],
+  "generalReportSHA256": "b4f766eb1a720a18b168cf27457e6d7f0434e610ac64518ea373cc423557edba",
+  "deliveryHashManifestSHA256": "f64444ed0216908387e477409ce9797d8f32babf2ee924ecae68f0bf5bf382a3",
+  "deliveryHashManifestMarkdownCount": 900,
+  "authorizedConcurrentHashUpdates": [
+    {
+      "file": "www/data/verseCommentaryExtra.js",
+      "previousHash": "bd0d186bd236bff196f6908a791c3ae89a0d6c53c351a8e716f83b1d6e356d29",
+      "authorizedCurrentHash": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+      "cause": "Incorporação autorizada de Atos 6:8 no fluxo editorial paralelo.",
+      "backupEvidence": "Backup de Atos 6:9 informado como criado e conferido pelo usuário; arquivo oficial preservado."
+    }
+  ],
+  "metadataCorrection": {
+    "sourceResume": "RETOMADA-0038.json",
+    "priorRecordsPreserved": true,
+    "actualNewStudiesThisBatch": 40,
+    "actualCompleteChapterMarkdownThisBatch": 30,
+    "partialMarkdownThisBatch": 1,
+    "existingMarkdownVerifiedIdentical": 2,
+    "errorRecord": "ocorrencia-lote-malaquias-exportacao-0001.json"
+  },
+  "exportOccurrence": "ocorrencia-lote-malaquias-exportacao-0001.json",
+  "pendingChapterMarkdown": {
+    "book": "Malaquias",
+    "chapter": 1,
+    "keyAlreadyProduced": "38-0-0",
+    "keyStillPending": "38-0-5",
+    "resolution": "Exportar a passagem completa após produzir 38-0-5, sem sobrescrever ou remover o diretório vazio criado pela tentativa."
+  },
+  "newCompleteChapterMarkdownThisExecution": 7,
+  "newPartialChapterMarkdownThisExecution": 1,
+  "verifiedPreexistingChapterMarkdownThisExecution": 2,
+  "currentBookPartialChapterMarkdownDelivered": [
+    15
+  ],
+  "partialDelivery": {
+    "book": "Malaquias",
+    "chapter": 1,
+    "key": "38-0-0",
+    "file": "malaquias-capitulo-01-parcial-lote-0037.md",
+    "sha256": "541c6745c308b83b9bfbcdb200b1ef9a6ba8e042afa5224f737fd2d6735cdbe5",
+    "nextTitleSameChapter": "38-0-5",
+    "completeChapter": false
+  },
+  "validationErrorsThisExecution": 0,
+  "prevalidationOccurrencesThisExecution": 1,
+  "deliveryHashManifestFileCount": 62,
+  "chapterMarkdownCountReconciliation": {
+    "previousRecorded": 938,
+    "actualObserved": 946,
+    "difference": 8,
+    "method": "contagem direta em Downloads após as entregas deste lote"
+  },
+  "malaquiasDelivery": {
+    "receipt": "producao-estudos-20261113011230374/controle/entrega-malaquias-0001.json",
+    "studies": 10,
+    "chapters": 4,
+    "manifestSHA256": "ad7d8a5fe813d573b47c39fbe878bd57d0008ea029b19376d492748f8d5b6546",
+    "hashesVerified": true
+  },
+  "mateusPartialDelivery": {
+    "receipt": "producao-estudos-20261113011230374/controle/comprovante-parcial-mateus-001-007.json",
+    "studies": 30,
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "manifestSHA256": "182b72db55b0a39540f5c40f6e425e83e6482613675894892f0964027add2a2d",
+    "hashesVerified": true
+  },
+  "occurrence": "ocorrencia-lote-0040-referencia-0001.json",
+  "metadataCorrectionsThisExecution": 1,
+  "mateusDelivery008014": {
+    "receipt": "comprovante-parcial-mateus-008-014.json",
+    "studies": 38,
+    "chapterMarkdown": 7,
+    "manifestSHA256": "6a113e9c3c8d68ba86a8bdec8576e7a5e95b868e185f78c263c29477cb167782",
+    "hashesVerified": true
+  },
+  "mateusPartialChapter15": {
+    "receipt": "comprovante-parcial-mateus-015-015.json",
+    "studies": 3,
+    "chapterMarkdown": 1,
+    "chapterTitlesExpected": 4,
+    "nextTitle": "Mateus 15:32–39 — A Alimentação dos Quatro Mil",
+    "nextKey": "39-14-31",
+    "manifestSHA256": "e3aab09e1a9b85ed0d62dd11d1be0f680778e8cd4a8260778e5e1da8428a6b8e",
+    "hashesVerified": true,
+    "correctedIndex": "mateus/indice-parcial-015-015-v3.json"
+  },
+  "occurrences": [
+    "correcao-indice-mateus-015-lote-0041.json"
+  ]
+}

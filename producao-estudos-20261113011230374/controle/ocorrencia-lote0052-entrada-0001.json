@@ -1,0 +1,11 @@
+{
+  "id": "lote0052-entrada-0001",
+  "date": "2026-11-14",
+  "type": "referencia-de-revisao-antes-da-geracao",
+  "finding": "O processador rejeitou Gênesis 1:1–2:3 como referência que atravessa capítulo; a execução parou antes de gerar candidatos.",
+  "sourceInput": "controle/atos-romanos-lote0052-01.json",
+  "successorInput": "controle/atos-romanos-lote0052-01-v2.json",
+  "correction": "A referência foi dividida em Gênesis 1:1–31 e Gênesis 2:1–3, ambas delimitadas dentro de um único capítulo.",
+  "candidatesGeneratedFromSource": 0,
+  "sourceInputPreserved": true
+}

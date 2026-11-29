@@ -1,0 +1,15 @@
+{
+  "book": "Daniel",
+  "studies": 13,
+  "chapters": 12,
+  "markdownFiles": 12,
+  "hashFile": 1,
+  "bookComplete": true,
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/daniel",
+  "hashesVerified": true,
+  "editorialPending": 13,
+  "errors": 0,
+  "warnings": 0,
+  "reportSHA256": "5bb9d8f8f570c51c8f70a9ed825be01fa6354d014fff19d1927aaaa36d03386f",
+  "manifestSHA256": "c97ac5425283a1f06560d84b45165bfbaa2844c2401d0f4471eb65d1d35181f2"
+}

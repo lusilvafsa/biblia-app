@@ -1,0 +1,14 @@
+{
+  "book": "Daniel",
+  "range": "012-012",
+  "studies": 1,
+  "markdownFiles": 2,
+  "files": {
+    "daniel-capitulo-12.md": "451df1d2b9488e9b69adae1ba100aff4910ff36d5bdb22797581208922b30017",
+    "relatorio-parcial-012-012.md": "bed7bbd465e6afb815c74b19e5e7c0c8d5412a59d99079038e5bda748e39e71a",
+    "hashes-parcial-012-012.sha256": "4d9462d225f0edf5c1e88be1adc09a112673770e0e0f75de5df36344fcb9a15c"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/daniel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

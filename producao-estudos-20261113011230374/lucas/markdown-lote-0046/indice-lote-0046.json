@@ -1,0 +1,498 @@
+{
+  "book": "Lucas",
+  "bookIndex": 41,
+  "batch": "0046",
+  "chapters": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "newStudies": 40,
+  "includedPreexistingStudies": 1,
+  "chapterFiles": [
+    {
+      "name": "lucas-capitulo-02.md",
+      "sha256": "3ab4d6c5b0ed273745d1508389f239a9dd8b65554966ad865461adbcbfbdae68",
+      "studies": 4,
+      "expected": 4,
+      "complete": true
+    },
+    {
+      "name": "lucas-capitulo-03.md",
+      "sha256": "ae7bb9550cd1f2cb5dfff862ae266da37c2837f340c1a925e3d1cbd11b2f4ce4",
+      "studies": 3,
+      "expected": 3,
+      "complete": true
+    },
+    {
+      "name": "lucas-capitulo-04.md",
+      "sha256": "55f02fd4f24e494cd2cbd995219e2f64323c47b1c4d157c5178ffa05f77a8eb5",
+      "studies": 5,
+      "expected": 5,
+      "complete": true
+    },
+    {
+      "name": "lucas-capitulo-05.md",
+      "sha256": "f4dcb6cd229fb277eb11bcd603349d2a3ba8fd27ac92be8f9b14e248358d90eb",
+      "studies": 5,
+      "expected": 5,
+      "complete": true
+    },
+    {
+      "name": "lucas-capitulo-06.md",
+      "sha256": "a0b5652b57347e683e5403b13f6888fe2ce659af92eaa5d98cf6dc6f50246767",
+      "studies": 8,
+      "expected": 8,
+      "complete": true
+    },
+    {
+      "name": "lucas-capitulo-07.md",
+      "sha256": "d3a621ac1b19d10b96f2816507b408021c133be4774b5eadbbb9412c80513b18",
+      "studies": 4,
+      "expected": 4,
+      "complete": true
+    },
+    {
+      "name": "lucas-capitulo-08.md",
+      "sha256": "40fbdeca4c23ba550a97599ad0054bb467217cd21a23a95a4290bd71ed029c2f",
+      "studies": 7,
+      "expected": 7,
+      "complete": true
+    },
+    {
+      "name": "lucas-capitulo-09-parcial.md",
+      "sha256": "543e75cc9194690b4ea2345ef1a6d5c50d74d07202ead9df023b7a5323b216f9",
+      "studies": 5,
+      "expected": 9,
+      "complete": false
+    },
+    {
+      "name": "relatorio-lote-0046.md",
+      "sha256": "ae9d35a97dc3a211c0f631ee4b7ebd9dfd62a35cfcde5996853d9bbfa454fe4e",
+      "studies": 0,
+      "expected": 0,
+      "complete": true
+    }
+  ],
+  "entries": [
+    {
+      "key": "41-1-0",
+      "identificacao": "Lucas 2:1–7 — O Nascimento de Jesus",
+      "chapter": 2,
+      "range": "1–7",
+      "candidate": "lucas/estudos/41-1-0__o-nascimento-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f9dbf03c77f9e30a13c8c6628259ffe97b26cd631b5a2409852fa72e5892fa81",
+      "markdown": "lucas-capitulo-02.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-1-7",
+      "identificacao": "Lucas 2:8–20 — Os Pastores e os Anjos",
+      "chapter": 2,
+      "range": "8–20",
+      "candidate": "lucas/estudos/41-1-7__os-pastores-e-os-anjos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c744c3f989715cc9af39211a32e962674a57fee5a10f0cf01c5f65973505c3f7",
+      "markdown": "lucas-capitulo-02.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-1-20",
+      "identificacao": "Lucas 2:21–40 — A Circuncisão e a Apresentação no Templo",
+      "chapter": 2,
+      "range": "21–40",
+      "candidate": "lucas/estudos/41-1-20__a-circuncisao-e-a-apresentacao-no-templo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a64cd28e67ae72e4e47b808748bdaf84da2c69dce2b711dba3ac5fccf2a63569",
+      "markdown": "lucas-capitulo-02.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-1-40",
+      "identificacao": "Lucas 2:41–52 — Jesus aos Doze Anos no Templo",
+      "chapter": 2,
+      "range": "41–52",
+      "candidate": "lucas/estudos/41-1-40__jesus-aos-doze-anos-no-templo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "05eb0c1f9ed2357a8d3e81937c723109231e2c4018e56449032d3e0fc1cb9dde",
+      "markdown": "lucas-capitulo-02.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-2-0",
+      "identificacao": "Lucas 3:1–20 — A Pregação de João Batista",
+      "chapter": 3,
+      "range": "1–20",
+      "candidate": "lucas/estudos/41-2-0__a-pregacao-de-joao-batista/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "fa7e3758fe3ce28be2d71a8cc73c6b1e35ee1a247081741c24b5ec124e0717a7",
+      "markdown": "lucas-capitulo-03.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-2-20",
+      "identificacao": "Lucas 3:21–22 — O Batismo de Jesus",
+      "chapter": 3,
+      "range": "21–22",
+      "candidate": "lucas/estudos/41-2-20__o-batismo-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "777faa807f9cb3ca1c3b4d4d181b2f2f1e55ea509b5ac355488ca44b4b3cece9",
+      "markdown": "lucas-capitulo-03.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-2-22",
+      "identificacao": "Lucas 3:23–38 — A Genealogia de Jesus",
+      "chapter": 3,
+      "range": "23–38",
+      "candidate": "lucas/estudos/41-2-22__a-genealogia-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "69610b9675b63adbe574a6a1dbc7127887b07296562c3b0027ec4eb7428ae933",
+      "markdown": "lucas-capitulo-03.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-3-0",
+      "identificacao": "Lucas 4:1–13 — A Tentação de Jesus",
+      "chapter": 4,
+      "range": "1–13",
+      "candidate": "lucas/estudos/41-3-0__a-tentacao-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "12912ce230e3fe2d5044c9dd99399d52b0abc6815f4310319093ce10f856d2d0",
+      "markdown": "lucas-capitulo-04.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-3-13",
+      "identificacao": "Lucas 4:14–30 — Jesus Rejeitado em Nazaré",
+      "chapter": 4,
+      "range": "14–30",
+      "candidate": "lucas/estudos/41-3-13__jesus-rejeitado-em-nazare/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "790af1a1f91ce65fbfc0e7cecbe8c80083359cebce1e886082307b7aea1e70d6",
+      "markdown": "lucas-capitulo-04.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-3-30",
+      "identificacao": "Lucas 4:31–37 — O Homem com Espírito Impuro",
+      "chapter": 4,
+      "range": "31–37",
+      "candidate": "lucas/estudos/41-3-30__o-homem-com-espirito-impuro/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0b994187104a99619f4b363d2ef9f37bf77049291a3953a45d0c5249f1a976cd",
+      "markdown": "lucas-capitulo-04.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-3-37",
+      "identificacao": "Lucas 4:38–41 — A Sogra de Pedro e Outros Enfermos",
+      "chapter": 4,
+      "range": "38–41",
+      "candidate": "lucas/estudos/41-3-37__a-sogra-de-pedro-e-outros-enfermos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b5d1025ee1ef36dc642c58f4b0822c4f0aa44f72718b8ebfa9e3b23562626f21",
+      "markdown": "lucas-capitulo-04.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-3-41",
+      "identificacao": "Lucas 4:42–44 — Jesus Prega nas Sinagogas",
+      "chapter": 4,
+      "range": "42–44",
+      "candidate": "lucas/estudos/41-3-41__jesus-prega-nas-sinagogas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "eb7cb877f82722accd7ab9b5265e0986fe248544404b938314a567068b68ce84",
+      "markdown": "lucas-capitulo-04.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-4-0",
+      "identificacao": "Lucas 5:1–11 — A Pesca Maravilhosa",
+      "chapter": 5,
+      "range": "1–11",
+      "candidate": "lucas/estudos/41-4-0__a-pesca-maravilhosa/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e52cf996e3f4b48abc175ec9b4a246bb748d489fde819e1a84e8f6a907e6897e",
+      "markdown": "lucas-capitulo-05.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-4-11",
+      "identificacao": "Lucas 5:12–16 — A Cura de um Leproso",
+      "chapter": 5,
+      "range": "12–16",
+      "candidate": "lucas/estudos/41-4-11__a-cura-de-um-leproso/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7627a8592d5f7063fd8ad91357602ff5aa700a66d54ac704200cbbbd9224b37e",
+      "markdown": "lucas-capitulo-05.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-4-16",
+      "identificacao": "Lucas 5:17–26 — A Cura de um Paralítico",
+      "chapter": 5,
+      "range": "17–26",
+      "candidate": "lucas/estudos/41-4-16__a-cura-de-um-paralitico/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "cccfd106b8b254f0b6132e06cdfca22aabe21cf7cbbf481c2d36c2920da67223",
+      "markdown": "lucas-capitulo-05.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-4-26",
+      "identificacao": "Lucas 5:27–32 — O Chamado de Levi",
+      "chapter": 5,
+      "range": "27–32",
+      "candidate": "lucas/estudos/41-4-26__o-chamado-de-levi/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e77260044d122acae1481a6443f6bade1437e7b61ff50f77566a26d9886aa03b",
+      "markdown": "lucas-capitulo-05.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-4-32",
+      "identificacao": "Lucas 5:33–39 — A Questão do Jejum",
+      "chapter": 5,
+      "range": "33–39",
+      "candidate": "lucas/estudos/41-4-32__a-questao-do-jejum/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "362e3c191876c7a1d826febf485ea5af37337c790eb65b18954826ff966b588d",
+      "markdown": "lucas-capitulo-05.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-5-0",
+      "identificacao": "Lucas 6:1–5 — O Senhor do Sábado",
+      "chapter": 6,
+      "range": "1–5",
+      "candidate": "lucas/estudos/41-5-0__o-senhor-do-sabado/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4a5090c7f51a3284cd09885b6a3a69974eb36dc57f4d9a0cabadad1521cc6e90",
+      "markdown": "lucas-capitulo-06.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-5-5",
+      "identificacao": "Lucas 6:6–11 — O Homem da Mão Ressequida",
+      "chapter": 6,
+      "range": "6–11",
+      "candidate": "lucas/estudos/41-5-5__o-homem-da-mao-ressequida/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a9c1953f997e0c82e03ca5cc7f2f680e15e73f7cb8691f939bea80656b9bd759",
+      "markdown": "lucas-capitulo-06.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-5-11",
+      "identificacao": "Lucas 6:12–16 — A Escolha dos Doze",
+      "chapter": 6,
+      "range": "12–16",
+      "candidate": "lucas/estudos/41-5-11__a-escolha-dos-doze/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3fdf294b64203565eedb1badcd4e515e52245dd925ed1bf2c3996242379b9f7e",
+      "markdown": "lucas-capitulo-06.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-5-16",
+      "identificacao": "Lucas 6:17–26 — O Sermão da Planície",
+      "chapter": 6,
+      "range": "17–26",
+      "candidate": "lucas/estudos/41-5-16__o-sermao-da-planicie/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e6e8a9eca44d644709f7614649701a7cd4b70eb052f62d57df4add53a0283a2b",
+      "markdown": "lucas-capitulo-06.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-5-26",
+      "identificacao": "Lucas 6:27–36 — Amai os Vossos Inimigos",
+      "chapter": 6,
+      "range": "27–36",
+      "candidate": "lucas/estudos/41-5-26__amai-os-vossos-inimigos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b1e24fc75bc9cb23796a1e709eae83b391744c4f83d34d481619b2142dce5fb8",
+      "markdown": "lucas-capitulo-06.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-5-36",
+      "identificacao": "Lucas 6:37–42 — Não Julgueis",
+      "chapter": 6,
+      "range": "37–42",
+      "candidate": "lucas/estudos/41-5-36__nao-julgueis/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f6864698e9d4dbcf7cf6f716289bc2e5d638779c373761b37560f4c026e48455",
+      "markdown": "lucas-capitulo-06.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-5-42",
+      "identificacao": "Lucas 6:43–45 — A Árvore e Seu Fruto",
+      "chapter": 6,
+      "range": "43–45",
+      "candidate": "lucas/estudos/41-5-42__a-arvore-e-seu-fruto/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b95013c68ab840c962ae88081e67ad778857d5c11a1837359af51ec5c51a70ee",
+      "markdown": "lucas-capitulo-06.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-5-45",
+      "identificacao": "Lucas 6:46–49 — Os Dois Alicerces",
+      "chapter": 6,
+      "range": "46–49",
+      "candidate": "lucas/estudos/41-5-45__os-dois-alicerces/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "033b0328a08e4724f7ca7d7484b1f70bb25a8f3ee8d662d288b6a2eac8064041",
+      "markdown": "lucas-capitulo-06.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-6-0",
+      "identificacao": "Lucas 7:1–10 — A Fé do Centurião",
+      "chapter": 7,
+      "range": "1–10",
+      "candidate": "lucas/estudos/41-6-0__a-fe-do-centuriao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "08a9735068614ae3db407e41b6e5a801151b86e534bdc9abd68a92376445d1e8",
+      "markdown": "lucas-capitulo-07.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-6-10",
+      "identificacao": "Lucas 7:11–17 — O Filho da Viúva de Naim",
+      "chapter": 7,
+      "range": "11–17",
+      "candidate": "lucas/estudos/41-6-10__o-filho-da-viuva-de-naim/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6babe1247b6080831a36fcf9d51dd694f87c6327eba745b87a0405b4822875a0",
+      "markdown": "lucas-capitulo-07.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-6-17",
+      "identificacao": "Lucas 7:18–35 — Jesus e João Batista",
+      "chapter": 7,
+      "range": "18–35",
+      "candidate": "lucas/estudos/41-6-17__jesus-e-joao-batista/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a09c2e2be956bfb4a1895c3ff6cf84838701b3b50b8c6c2f64e0b5b09be28caa",
+      "markdown": "lucas-capitulo-07.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-6-35",
+      "identificacao": "Lucas 7:36–50 — A Mulher Pecadora Unge Jesus",
+      "chapter": 7,
+      "range": "36–50",
+      "candidate": "lucas/estudos/41-6-35__a-mulher-pecadora-unge-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4865b5aa2b5ceb178a6892651965da31ca8d69c5bd7266c5d9e930b807813861",
+      "markdown": "lucas-capitulo-07.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-7-0",
+      "identificacao": "Lucas 8:1–3 — Mulheres que Serviam a Jesus",
+      "chapter": 8,
+      "range": "1–3",
+      "candidate": "lucas/estudos/41-7-0__mulheres-que-serviam-a-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "aa4de85327cba5a5a562443e44d2aa46b205d5fc9ca4301c465a037069b86589",
+      "markdown": "lucas-capitulo-08.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-7-3",
+      "identificacao": "Lucas 8:4–15 — A Parábola do Semeador",
+      "chapter": 8,
+      "range": "4–15",
+      "candidate": "lucas/estudos/41-7-3__a-parabola-do-semeador/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0b2ab92b998007ada10f2a8a8de0c854f981632fe6b17fde0a572f9e1c8bb9ec",
+      "markdown": "lucas-capitulo-08.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-7-15",
+      "identificacao": "Lucas 8:16–18 — A Candeia",
+      "chapter": 8,
+      "range": "16–18",
+      "candidate": "lucas/estudos/41-7-15__a-candeia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1fdb0f75075ad4fc5678601ac348b9d112115c2be83cc7d0625c5edf9893c2d7",
+      "markdown": "lucas-capitulo-08.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-7-18",
+      "identificacao": "Lucas 8:19–21 — A Mãe e os Irmãos de Jesus",
+      "chapter": 8,
+      "range": "19–21",
+      "candidate": "lucas/estudos/41-7-18__a-mae-e-os-irmaos-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "9a9621f73112b9fd820462dd8b2d205e87f77366bfa266a8b1fc9044b299d204",
+      "markdown": "lucas-capitulo-08.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-7-21",
+      "identificacao": "Lucas 8:22–25 — Jesus Acalma a Tempestade",
+      "chapter": 8,
+      "range": "22–25",
+      "candidate": "lucas/estudos/41-7-21__jesus-acalma-a-tempestade/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "30bfc3587b4a619e16930671d3f4c7aa2df1ccc5641cd84c1ea97cd686e595ee",
+      "markdown": "lucas-capitulo-08.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-7-25",
+      "identificacao": "Lucas 8:26–39 — O Endemoninhado Geraseno",
+      "chapter": 8,
+      "range": "26–39",
+      "candidate": "lucas/estudos/41-7-25__o-endemoninhado-geraseno/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ee7943a6603c68585757a7f455afc835e9a0ff148cc4316404ca9193236ad235",
+      "markdown": "lucas-capitulo-08.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-7-39",
+      "identificacao": "Lucas 8:40–56 — A Filha de Jairo e a Mulher com Hemorragia",
+      "chapter": 8,
+      "range": "40–56",
+      "candidate": "lucas/estudos/41-7-39__a-filha-de-jairo-e-a-mulher-com-hemorragia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b85d9c23dd9b0216574b4b2cfe97ef8991a666a3be3d7a89f7de42972662b830",
+      "markdown": "lucas-capitulo-08.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-8-0",
+      "identificacao": "Lucas 9:1–6 — O Envio dos Doze",
+      "chapter": 9,
+      "range": "1–6",
+      "candidate": "lucas/estudos/41-8-0__o-envio-dos-doze/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f23038637e46855e192cc268cec43df415197cf0af8d0fe644772bce02a764ed",
+      "markdown": "lucas-capitulo-09-parcial.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-8-6",
+      "identificacao": "Lucas 9:7–9 — Herodes Fica Perplexo",
+      "chapter": 9,
+      "range": "7–9",
+      "candidate": "lucas/estudos/41-8-6__herodes-fica-perplexo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "23d1ce90c6fcb602577570b6b5296661ea711b327a0c216b066f8363f678805b",
+      "markdown": "lucas-capitulo-09-parcial.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-8-9",
+      "identificacao": "Lucas 9:10–17 — A Alimentação dos Cinco Mil",
+      "chapter": 9,
+      "range": "10–17",
+      "candidate": "lucas/estudos/41-8-9__a-alimentacao-dos-cinco-mil/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "de2cd761abd2acca363349839ec9205ae67d1f5461ecbd03e70c0fcdfc2b286b",
+      "markdown": "lucas-capitulo-09-parcial.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-8-17",
+      "identificacao": "Lucas 9:18–27 — A Confissão de Pedro",
+      "chapter": 9,
+      "range": "18–27",
+      "candidate": "lucas/estudos/41-8-17__a-confissao-de-pedro/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c9a4a710e255e709f65645e5edc00aeff84ef7156fa087c2f47cc3c35a0d5171",
+      "markdown": "lucas-capitulo-09-parcial.md",
+      "editorial": "pendente"
+    },
+    {
+      "key": "41-8-27",
+      "identificacao": "Lucas 9:28–36 — A Transfiguração",
+      "chapter": 9,
+      "range": "28–36",
+      "candidate": "lucas/estudos/41-8-27__a-transfiguracao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "16de2af13331eb665ef4062952e494213cc118f7d73515d9d64d2a61b488e130",
+      "markdown": "lucas-capitulo-09-parcial.md",
+      "editorial": "pendente"
+    }
+  ],
+  "hashManifestSHA256": "2f049cec3f222913809417aed91e4cd0ab1106dc13f6da9a848cbd34f50dbba8",
+  "errors": 0,
+  "warnings": 0,
+  "editorialApproval": "pendente"
+}

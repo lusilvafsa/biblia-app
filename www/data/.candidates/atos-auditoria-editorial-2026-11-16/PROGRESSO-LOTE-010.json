@@ -1,0 +1,26 @@
+{
+  "book": "Atos",
+  "batch": 10,
+  "range": "Atos 3:18–26; 4:1",
+  "evaluatedCumulative": 100,
+  "total": 1007,
+  "classificationCumulative": {
+    "A": 59,
+    "B": 34,
+    "C": 1,
+    "D": 6
+  },
+  "candidatesCumulative": 37,
+  "humanReview": [
+    "Atos 1:18",
+    "Atos 1:25",
+    "Atos 2:20",
+    "Atos 2:38",
+    "Atos 3:19",
+    "Atos 3:26"
+  ],
+  "next": "Atos 4:2–11",
+  "officialHashAtStart": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "complete": false,
+  "correction": "www/data/.candidates/atos-auditoria-editorial-2026-11-16/CORRECAO-RETOMADA-LOTE-009-001.json"
+}

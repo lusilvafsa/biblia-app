@@ -1,0 +1,11 @@
+{
+  "id": "lote0050-exportacao-0001",
+  "date": "2026-11-14",
+  "type": "exportacao-inicial-nao-utilizada",
+  "description": "A primeira tentativa escreveu o Markdown do estudo 42-12-0 no diretório novo markdown-lote-0050 e falhou ao tentar gravar novamente o mesmo nome ao processar o segundo título do capítulo 13. A causa foi gerar por título em vez de agrupar por capítulo. O arquivo parcial foi preservado sem alteração; não foi copiado para Downloads nem considerado entregue. A exportação completa foi produzida em markdown-lote-0050-v3, com um arquivo por capítulo.",
+  "preservedFile": "joao/markdown-lote-0050/joao-capitulo-13.md",
+  "preservedFileSHA256": "6150eae9402a9bafeaadcda23ee9daed3097d71009b923b219e0c0e3b06957a2",
+  "supersedingExport": "joao/markdown-lote-0050-v3/joao-capitulo-13.md",
+  "supersedingSHA256": "c7a2b041bea95a25fda3023a183f5237a36caf6e080196359ed49c7b4ad2e8b6",
+  "noExistingFileOverwritten": true
+}

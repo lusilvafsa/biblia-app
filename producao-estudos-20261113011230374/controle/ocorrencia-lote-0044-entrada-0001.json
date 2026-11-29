@@ -1,0 +1,18 @@
+{
+  "stage": "lote-0044",
+  "input": "marcos-lote0044-01.json",
+  "occurrence": "The references field for row 40-4-0 was an empty string instead of an array; the processor stopped after validating seven studies and left an empty directory. Rows 40-4-20 and 40-5-0 were not processed by that attempt and were processed later from a successor input.",
+  "preservedInputs": [
+    "marcos-lote0044-01.json"
+  ],
+  "preservedEmptyDirectory": "producao-estudos-20261113011230374/marcos/estudos/40-4-0__o-endemoninhado-geraseno",
+  "successorCandidate": "producao-estudos-20261113011230374/marcos/estudos/40-4-0__a-cura-geraseno-sucessor/titleStudies.v1.candidate.mjs",
+  "successorCandidateSHA256": "8d1f81e4dd72c07a006a27c2e7d356874baacb45e7e6737ad38ef2b73b561e4e",
+  "successorValidation": "producao-estudos-20261113011230374/marcos/estudos/40-4-0__a-cura-geraseno-sucessor/validacao.v1.json",
+  "recoveredRows": [
+    "40-4-20",
+    "40-5-0"
+  ],
+  "unresolvedErrors": 0,
+  "editorialApproval": "pendente"
+}

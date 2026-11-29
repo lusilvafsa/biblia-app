@@ -1,0 +1,9 @@
+{
+  "key": "18-12-0",
+  "failure": "Livro desconhecido: Lamentações",
+  "correctionInNewCandidate": "Lamentações de Jeremias 3:21–26",
+  "originalAttemptPreserved": true,
+  "recoveryDirectorySuffix": "__revisao-02",
+  "partialExport11to20FailedBeforeMarkdown": "Preservar diretório e logs. Usar exportações 011-012 e 013-020.",
+  "newHelpers": "Versões novas filtram somente diretórios com validação; auxiliares anteriores intactos. Pré-validação de referências antes de criar novos diretórios."
+}

@@ -1,0 +1,23 @@
+{
+  "book": "Salmos",
+  "range": "021-030",
+  "studies": 10,
+  "markdownFiles": 11,
+  "files": {
+    "salmos-capitulo-21.md": "7b15d006f8e4e44790def928204bcf94e8a9f651c05ef8ccd6838db1e5cbe619",
+    "salmos-capitulo-22.md": "bfc6eab70721284ea7fe072ad22a8999c88fbab362cac7df625378bb53827a03",
+    "salmos-capitulo-23.md": "d2a39222172e269dff7d5cd10b12b90d02b5d84d9134a135aee4d2a402a876e2",
+    "salmos-capitulo-24.md": "ad6cbc097aa3ccc030721efaa0009a21de5936c508a5a0b594ab0ba1ea7e275f",
+    "salmos-capitulo-25.md": "9d2f47afc02a410d513ab8e2bf95bc0b75270b9c043f789672fc5f8565d04762",
+    "salmos-capitulo-26.md": "b5692f07e467e122f7008469ef58f2b6bf27403148e1b5b3035f05d532af0346",
+    "salmos-capitulo-27.md": "c480ed3e02c043f807d0cd0de64ac35843cbbcd5c73f35920636f116e30290e1",
+    "salmos-capitulo-28.md": "70a5fbbfd828ba5450d23dc300d6f030f4a21a06b2c833bc642ba603fd61dbea",
+    "salmos-capitulo-29.md": "d74a7d2e51e1a350e804010f0247e4e4d5c692ba1a51a01212810c8bb96e0f32",
+    "salmos-capitulo-30.md": "cc52f5433464cd2654af9a0402efcaefc429e12ce3f30267a95b69578aef055c",
+    "relatorio-parcial-021-030.md": "a40bdb7ff9371bc70145acc9d4033db7d2767ce2f410832bc9c44401c09021e3",
+    "hashes-parcial-021-030.sha256": "d0915057b2d8419d93fb8d5b7f06b87cf7f7ea945787d7f5fcc8e36aa5df7fbe"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/salmos",
+  "hashesVerified": true,
+  "bookComplete": false
+}

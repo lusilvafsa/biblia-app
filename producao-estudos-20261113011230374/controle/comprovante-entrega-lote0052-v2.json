@@ -1,0 +1,34 @@
+{
+  "batch": "0052",
+  "status": "copiado-e-verificado",
+  "filesCopied": 52,
+  "breakdown": {
+    "bookFiles": 24,
+    "controls": 28
+  },
+  "destinations": [
+    "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0052",
+    "/storage/emulated/0/Download/estudos-titulos-biblia/romanos/lote-0052",
+    "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0052-controles"
+  ],
+  "manifestChecks": {
+    "atos": "15/15",
+    "romanos": "9/9",
+    "controls": "26/26",
+    "mainManifest": "381/381",
+    "packageManifest": "385/385"
+  },
+  "manifestHashes": {
+    "main": "270f6ffe55ed4c62680d8b5e2bb8e81bd3935718376c0c74a0b2ce3dc93bcacc",
+    "package": "fe46d0ded42ca08f0234e102cfb64d6a8e239e37a54447b7d77dbe9dbd45aeab",
+    "controls": "b524d05405c5468d79715fb0a8832855b07ed74b6a00ada8ecde851654d45854",
+    "atos": "0237230cb3814d6a3aacc61d79a56bb36ea863238d37fa0e1496cd975600334d",
+    "romanos": "b82919e3228e8e0d1fa7229fb22a15bd7fda43a03a7ea9117af5633dc20a5675"
+  },
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "officialFilesUnchanged": true
+}

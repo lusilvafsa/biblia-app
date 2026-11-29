@@ -1,0 +1,64 @@
+{
+  "stage": "0056",
+  "producedThisExecution": 40,
+  "validatedThisExecution": 40,
+  "cumulativeProduced": 1801,
+  "totalTitles": 2016,
+  "pending": 215,
+  "completedBooks": 47,
+  "books": {
+    "2 Coríntios": {
+      "produced": 26,
+      "expected": 26,
+      "complete": true
+    },
+    "Gálatas": {
+      "produced": 16,
+      "expected": 16,
+      "complete": true
+    },
+    "Efésios": {
+      "produced": 12,
+      "expected": 32,
+      "complete": false
+    }
+  },
+  "completeChapters": {
+    "2 Coríntios": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "Gálatas": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "Efésios": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "partialChapters": {
+    "Efésios": [
+      6
+    ]
+  },
+  "downloadFilesVerified": 37,
+  "legacyCountDivergencePreserved": true,
+  "next": {
+    "book": "Efésios",
+    "key": "48-5-4",
+    "identificacao": "Efésios 6:5–9 — Servos e Senhores"
+  },
+  "editorialStatus": "pendente"
+}

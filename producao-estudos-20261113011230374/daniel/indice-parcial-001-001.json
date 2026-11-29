@@ -1,0 +1,65 @@
+{
+  "book": "Daniel",
+  "bookIndex": 26,
+  "first": 1,
+  "last": 1,
+  "expected": 13,
+  "producedSoFar": 1,
+  "exported": 1,
+  "pending": 12,
+  "editorialPending": 1,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/daniel/markdown-parcial-001-001",
+  "slug": "daniel",
+  "manifestName": "hashes-parcial-001-001.sha256",
+  "manifestSHA256": "10091e580b8a089c57fcbe76dbc10652185cb2f9c7f8b12b010f3a05fb0439dd",
+  "files": {
+    "daniel-capitulo-01.md": "ce1f1dd886c282c79814b3681d3021df50e5e9c6c2e5653c1aeb7092577530bf",
+    "relatorio-parcial-001-001.md": "46fa68136cdfd3c87f5e351667d1c165822f9baa63d824a22a82a62f2804a631"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "26-0-0",
+        "book": "Daniel",
+        "chapter": 1,
+        "start": 1,
+        "end": 21,
+        "title": "Daniel e Seus Amigos na Babilônia",
+        "identificacao": "Daniel 1:1–21 — Daniel e Seus Amigos na Babilônia",
+        "version": "acf",
+        "verses": [
+          "No ano terceiro do reinado de Jeoiaquim, rei de Judá, veio Nabucodonosor, rei de babilônia, a Jerusalém, e a sitiou.",
+          "E o Senhor entregou nas suas mãos a Jeoiaquim, rei de Judá, e uma parte dos utensílios da casa de Deus, e ele os levou para a terra de Sinar, para a casa do seu deus, e pôs os utensílios na casa do tesouro do seu deus.",
+          "E disse o rei a Aspenaz, chefe dos seus eunucos, que trouxesse alguns dos filhos de Israel, e da linhagem real e dos príncipes,",
+          "Jovens em quem não houvesse defeito algum, de boa aparência, e instruídos em toda a sabedoria, e doutos em ciência, e entendidos no conhecimento, e que tivessem habilidade para assistirem no palácio do rei, e que lhes ensinassem as letras e a língua dos caldeus.",
+          "E o rei lhes determinou a porção diária, das iguarias do rei, e do vinho que ele bebia, e que assim fossem mantidos por três anos, para que no fim destes pudessem estar diante do rei.",
+          "E entre eles se achavam, dos filhos de Judá, Daniel, Hananias, Misael e Azarias;",
+          "E o chefe dos eunucos lhes pôs outros nomes, a saber: a Daniel pôs o de Beltessazar, e a Hananias o de Sadraque, e a Misael o de Mesaque, e a Azarias o de Abednego.",
+          "E Daniel propôs no seu coração não se contaminar com a porção das iguarias do rei, nem com o vinho que ele bebia; portanto pediu ao chefe dos eunucos que lhe permitisse não se contaminar.",
+          "Ora, Deus fez com que Daniel achasse graça e misericórdia diante do chefe dos eunucos.",
+          "E disse o chefe dos eunucos a Daniel: Tenho medo do meu senhor, o rei, que determinou a vossa comida e a vossa bebida; pois por que veria ele os vossos rostos mais tristes do que os dos outros jovens da vossa idade? Assim porias em perigo a minha cabeça para com o rei.",
+          "Então disse Daniel ao despenseiro a quem o chefe dos eunucos havia constituído sobre Daniel, Hananias, Misael e Azarias:",
+          "Experimenta, peço-te, os teus servos dez dias, e que se nos dêem legumes a comer, e água a beber.",
+          "Então se examine diante de ti a nossa aparência, e a aparência dos jovens que comem a porção das iguarias do rei; e, conforme vires, procederás para com os teus servos.",
+          "E ele consentiu isto, e os experimentou dez dias.",
+          "E, ao fim dos dez dias, apareceram os seus semblantes melhores, e eles estavam mais gordos de carne do que todos os jovens que comiam das iguarias do rei.",
+          "Assim o despenseiro tirou-lhes a porção das iguarias, e o vinho de que deviam beber, e lhes dava legumes.",
+          "Quanto a estes quatro jovens, Deus lhes deu o conhecimento e a inteligência em todas as letras, e sabedoria; mas a Daniel deu entendimento em toda a visão e sonhos.",
+          "E ao fim dos dias, em que o rei tinha falado que os trouxessem, o chefe dos eunucos os trouxe diante de Nabucodonosor.",
+          "E o rei falou com eles; entre todos eles não foram achados outros tais como Daniel, Hananias, Misael e Azarias; portanto ficaram assistindo diante do rei.",
+          "E em toda a matéria de sabedoria e de discernimento, sobre o que o rei lhes perguntou, os achou dez vezes mais doutos do que todos os magos astrólogos que havia em todo o seu reino.",
+          "E Daniel permaneceu até ao primeiro ano do rei Ciro."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/daniel/estudos/26-0-0__daniel-e-seus-amigos-na-babilonia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b805dc2a3a249f7a3b869812527034dc15a253eb4136e5a5402d627761b81710",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "daniel-capitulo-01.md"
+    }
+  ],
+  "bookComplete": false
+}

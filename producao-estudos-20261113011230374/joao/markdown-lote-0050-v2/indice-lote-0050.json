@@ -1,0 +1,330 @@
+{
+  "batch": "0050",
+  "book": "João",
+  "chapterMarkdown": 9,
+  "studies": [
+    {
+      "key": "42-12-0",
+      "title": "Jesus Lava os Pés dos Discípulos",
+      "identificacao": "João 13:1–20 — Jesus Lava os Pés dos Discípulos",
+      "interval": "João 13:1–20",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-12-0__jesus-lava-os-pes-dos-discipulos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "bb0faaa7272cf9230cfe155314062b0966ec19e651f9d53836984cf96f0be278",
+      "markdown": "joao-capitulo-13.md",
+      "markdownSHA256": "c7a2b041bea95a25fda3023a183f5237a36caf6e080196359ed49c7b4ad2e8b6"
+    },
+    {
+      "key": "42-12-20",
+      "title": "O Anúncio da Traição",
+      "identificacao": "João 13:21–30 — O Anúncio da Traição",
+      "interval": "João 13:21–30",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-12-20__o-anuncio-da-traicao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "bdf3ddaeeeaa33f7f5d47e66ff95cf9abd42c7ab312d2efc4fd8e07eb38f9841",
+      "markdown": "joao-capitulo-13.md",
+      "markdownSHA256": "c7a2b041bea95a25fda3023a183f5237a36caf6e080196359ed49c7b4ad2e8b6"
+    },
+    {
+      "key": "42-12-30",
+      "title": "O Novo Mandamento",
+      "identificacao": "João 13:31–35 — O Novo Mandamento",
+      "interval": "João 13:31–35",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-12-30__o-novo-mandamento/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8ca26a30ea3efdc585cb2312db3aabb0aa7c93aa0c5ac649aea9839d25263ed0",
+      "markdown": "joao-capitulo-13.md",
+      "markdownSHA256": "c7a2b041bea95a25fda3023a183f5237a36caf6e080196359ed49c7b4ad2e8b6"
+    },
+    {
+      "key": "42-12-35",
+      "title": "A Negação de Pedro Anunciada",
+      "identificacao": "João 13:36–38 — A Negação de Pedro Anunciada",
+      "interval": "João 13:36–38",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-12-35__a-negacao-de-pedro-anunciada/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "cd51cc3e744abccb1cb246e91103cd1d07d50d02f57fa6acd65a38d47c3a03f2",
+      "markdown": "joao-capitulo-13.md",
+      "markdownSHA256": "c7a2b041bea95a25fda3023a183f5237a36caf6e080196359ed49c7b4ad2e8b6"
+    },
+    {
+      "key": "42-13-0",
+      "title": "Jesus, o Caminho para o Pai",
+      "identificacao": "João 14:1–14 — Jesus, o Caminho para o Pai",
+      "interval": "João 14:1–14",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-13-0__jesus-o-caminho-para-o-pai/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "dc0258a9524c47321210c5002ca3dad721e7401cb7a5b45552af0d559e69fc68",
+      "markdown": "joao-capitulo-14.md",
+      "markdownSHA256": "c0110662ab201b709ede18d087abe821d4225e40208d3699b2e5dab9989a2008"
+    },
+    {
+      "key": "42-13-14",
+      "title": "A Promessa do Consolador",
+      "identificacao": "João 14:15–26 — A Promessa do Consolador",
+      "interval": "João 14:15–26",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-13-14__a-promessa-do-consolador/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0ba19bbde3629094e9f283f8e710b9502ce129677378cde6eb4c2a6548f00e66",
+      "markdown": "joao-capitulo-14.md",
+      "markdownSHA256": "c0110662ab201b709ede18d087abe821d4225e40208d3699b2e5dab9989a2008"
+    },
+    {
+      "key": "42-13-26",
+      "title": "A Paz de Cristo",
+      "identificacao": "João 14:27–31 — A Paz de Cristo",
+      "interval": "João 14:27–31",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-13-26__a-paz-de-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d80cbace17a17b4b7e8cd4894027363e5522512a9e77882af3f53b2200183f36",
+      "markdown": "joao-capitulo-14.md",
+      "markdownSHA256": "c0110662ab201b709ede18d087abe821d4225e40208d3699b2e5dab9989a2008"
+    },
+    {
+      "key": "42-14-0",
+      "title": "A Videira e os Ramos",
+      "identificacao": "João 15:1–17 — A Videira e os Ramos",
+      "interval": "João 15:1–17",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-14-0__a-videira-e-os-ramos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "99e3bb01b15a00b3edfe6469603d8108c4faea90cafd402bace696d99fd35027",
+      "markdown": "joao-capitulo-15.md",
+      "markdownSHA256": "4d692a5f0f3029fb7a7059fba8b27ade64b9f47c60ddc980b4accbd12f909658"
+    },
+    {
+      "key": "42-14-17",
+      "title": "O Ódio do Mundo",
+      "identificacao": "João 15:18–27 — O Ódio do Mundo",
+      "interval": "João 15:18–27",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-14-17__o-odio-do-mundo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4613cc55a7a3b7a02db3636d30a94695c1bfb75057246069a0ddb749515b38b3",
+      "markdown": "joao-capitulo-15.md",
+      "markdownSHA256": "4d692a5f0f3029fb7a7059fba8b27ade64b9f47c60ddc980b4accbd12f909658"
+    },
+    {
+      "key": "42-15-0",
+      "title": "Aviso sobre a Perseguição",
+      "identificacao": "João 16:1–4 — Aviso sobre a Perseguição",
+      "interval": "João 16:1–4",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-15-0__aviso-sobre-a-perseguicao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ce3f4e9fd182645469320fe13b493da3c23828e7e6c349c3e510dd525a182d9a",
+      "markdown": "joao-capitulo-16.md",
+      "markdownSHA256": "77a7b07b96a66c18192722a89da50d80dfea146487116de892dcd63b90acaf06"
+    },
+    {
+      "key": "42-15-4",
+      "title": "A Obra do Espírito Santo",
+      "identificacao": "João 16:5–15 — A Obra do Espírito Santo",
+      "interval": "João 16:5–15",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-15-4__a-obra-do-espirito-santo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3a38e9d06f8afcb104bf29bd0a6c140411a107c7c35958815178ed92e1666c2e",
+      "markdown": "joao-capitulo-16.md",
+      "markdownSHA256": "77a7b07b96a66c18192722a89da50d80dfea146487116de892dcd63b90acaf06"
+    },
+    {
+      "key": "42-15-15",
+      "title": "Tristeza que se Tornará em Alegria",
+      "identificacao": "João 16:16–24 — Tristeza que se Tornará em Alegria",
+      "interval": "João 16:16–24",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-15-15__tristeza-que-se-tornara-em-alegria/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d6056706eb2feab201b15dbd733c563809ecb2d8385469f6b3e8ef1b18add9a6",
+      "markdown": "joao-capitulo-16.md",
+      "markdownSHA256": "77a7b07b96a66c18192722a89da50d80dfea146487116de892dcd63b90acaf06"
+    },
+    {
+      "key": "42-15-24",
+      "title": "A Vitória sobre o Mundo",
+      "identificacao": "João 16:25–33 — A Vitória sobre o Mundo",
+      "interval": "João 16:25–33",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-15-24__a-vitoria-sobre-o-mundo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8f34a97463beba89b42b2d21ae1fd1373c9126172f930234ff35fa476a333727",
+      "markdown": "joao-capitulo-16.md",
+      "markdownSHA256": "77a7b07b96a66c18192722a89da50d80dfea146487116de892dcd63b90acaf06"
+    },
+    {
+      "key": "42-16-0",
+      "title": "A Oração de Jesus por Si Mesmo",
+      "identificacao": "João 17:1–5 — A Oração de Jesus por Si Mesmo",
+      "interval": "João 17:1–5",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-16-0__a-oracao-de-jesus-por-si-mesmo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "93fb218dc8a9a1ed25db7c7af666c8ca2c168e72f4c72b9dbfb3726231d95bdc",
+      "markdown": "joao-capitulo-17.md",
+      "markdownSHA256": "367f7121225036920822808f5d79155426eb40aea971ddbe4cec7f0e4359e06b"
+    },
+    {
+      "key": "42-16-5",
+      "title": "A Oração pelos Discípulos",
+      "identificacao": "João 17:6–19 — A Oração pelos Discípulos",
+      "interval": "João 17:6–19",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-16-5__a-oracao-pelos-discipulos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6b3c9bed38e4533f568de4d9194923e616af3ab3319c7129c5d4bd04e640c926",
+      "markdown": "joao-capitulo-17.md",
+      "markdownSHA256": "367f7121225036920822808f5d79155426eb40aea971ddbe4cec7f0e4359e06b"
+    },
+    {
+      "key": "42-16-19",
+      "title": "A Oração por Todos os Crentes",
+      "identificacao": "João 17:20–26 — A Oração por Todos os Crentes",
+      "interval": "João 17:20–26",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-16-19__a-oracao-por-todos-os-crentes/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "35e42ba05adfeae18603b9dd86b6f1e509a2e52bfa259b8dff80abba8924f832",
+      "markdown": "joao-capitulo-17.md",
+      "markdownSHA256": "367f7121225036920822808f5d79155426eb40aea971ddbe4cec7f0e4359e06b"
+    },
+    {
+      "key": "42-17-0",
+      "title": "A Prisão de Jesus",
+      "identificacao": "João 18:1–11 — A Prisão de Jesus",
+      "interval": "João 18:1–11",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-17-0__a-prisao-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3c42c298fc22d7b5e7e6bc3d2c8672708ddea62e9c557e10243e8e1357f1fcff",
+      "markdown": "joao-capitulo-18.md",
+      "markdownSHA256": "74871b01d852454664859a07f728fe2f0f45de6ea5f575c4ca56fb7a0ee2fa9d"
+    },
+    {
+      "key": "42-17-11",
+      "title": "Jesus Diante de Anás",
+      "identificacao": "João 18:12–27 — Jesus Diante de Anás",
+      "interval": "João 18:12–27",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-17-11__jesus-diante-de-anas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "548157a682ec52a2785bbd8400b520bebef49431a34e047902ce7c9443f5c484",
+      "markdown": "joao-capitulo-18.md",
+      "markdownSHA256": "74871b01d852454664859a07f728fe2f0f45de6ea5f575c4ca56fb7a0ee2fa9d"
+    },
+    {
+      "key": "42-17-27",
+      "title": "Jesus Diante de Pilatos",
+      "identificacao": "João 18:28–40 — Jesus Diante de Pilatos",
+      "interval": "João 18:28–40",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-17-27__jesus-diante-de-pilatos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e955b39329d18268443c12dfbdc8bdacc3eccb41bf65439794cb55f7ba08ea08",
+      "markdown": "joao-capitulo-18.md",
+      "markdownSHA256": "74871b01d852454664859a07f728fe2f0f45de6ea5f575c4ca56fb7a0ee2fa9d"
+    },
+    {
+      "key": "42-18-0",
+      "title": "Jesus É Flagelado e Condenado",
+      "identificacao": "João 19:1–16 — Jesus É Flagelado e Condenado",
+      "interval": "João 19:1–16",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-18-0__jesus-e-flagelado-e-condenado/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "52b091b809ee0777a8c737e1d8872f29ce0252130463cb4b82b3d87e97720454",
+      "markdown": "joao-capitulo-19.md",
+      "markdownSHA256": "6be0bc9bcb8ddc909bfbb56e309a06689d7f3d8e605050358888baa158672900"
+    },
+    {
+      "key": "42-18-16",
+      "title": "A Crucificação",
+      "identificacao": "João 19:17–27 — A Crucificação",
+      "interval": "João 19:17–27",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-18-16__a-crucificacao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8c81689f25f1631b0ef3d185d1cba6fd88cab899f6ff9739b3790e0fe7b41308",
+      "markdown": "joao-capitulo-19.md",
+      "markdownSHA256": "6be0bc9bcb8ddc909bfbb56e309a06689d7f3d8e605050358888baa158672900"
+    },
+    {
+      "key": "42-18-27",
+      "title": "A Morte de Jesus",
+      "identificacao": "João 19:28–37 — A Morte de Jesus",
+      "interval": "João 19:28–37",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-18-27__a-morte-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "09261a5d9c4a8d8f80a09404d365acee5b6820fe40021cac6ffbf0bac5a06ab6",
+      "markdown": "joao-capitulo-19.md",
+      "markdownSHA256": "6be0bc9bcb8ddc909bfbb56e309a06689d7f3d8e605050358888baa158672900"
+    },
+    {
+      "key": "42-18-37",
+      "title": "O Sepultamento de Jesus",
+      "identificacao": "João 19:38–42 — O Sepultamento de Jesus",
+      "interval": "João 19:38–42",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-18-37__o-sepultamento-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b15f445e97717bd47305847ee05b883a8cf2449ac09f336e4418cf924d0ca9bc",
+      "markdown": "joao-capitulo-19.md",
+      "markdownSHA256": "6be0bc9bcb8ddc909bfbb56e309a06689d7f3d8e605050358888baa158672900"
+    },
+    {
+      "key": "42-19-0",
+      "title": "A Ressurreição de Jesus",
+      "identificacao": "João 20:1–10 — A Ressurreição de Jesus",
+      "interval": "João 20:1–10",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-19-0__a-ressurreicao-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3dd79d8ca51cb00c709eab26e43bd6d22a636086ba44de84e813ba6512466117",
+      "markdown": "joao-capitulo-20.md",
+      "markdownSHA256": "1811c54891e8c04529e6b5da3d49b1ae63aa43c7134c632c1e85152587b80d09"
+    },
+    {
+      "key": "42-19-10",
+      "title": "Jesus Aparece a Maria Madalena",
+      "identificacao": "João 20:11–18 — Jesus Aparece a Maria Madalena",
+      "interval": "João 20:11–18",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-19-10__jesus-aparece-a-maria-madalena/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "bf02e8da9f2f71976b6c0367d3f39f8e7fb63d5f61958e54a1fd0cfc811fd87c",
+      "markdown": "joao-capitulo-20.md",
+      "markdownSHA256": "1811c54891e8c04529e6b5da3d49b1ae63aa43c7134c632c1e85152587b80d09"
+    },
+    {
+      "key": "42-19-18",
+      "title": "Jesus Aparece aos Discípulos",
+      "identificacao": "João 20:19–23 — Jesus Aparece aos Discípulos",
+      "interval": "João 20:19–23",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-19-18__jesus-aparece-aos-discipulos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d1ba669582179ef7c05a1677257711e1109894d97bfb7f5b61dadd7642a7e965",
+      "markdown": "joao-capitulo-20.md",
+      "markdownSHA256": "1811c54891e8c04529e6b5da3d49b1ae63aa43c7134c632c1e85152587b80d09"
+    },
+    {
+      "key": "42-19-23",
+      "title": "Jesus e Tomé",
+      "identificacao": "João 20:24–29 — Jesus e Tomé",
+      "interval": "João 20:24–29",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-19-23__jesus-e-tome/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3855d6c3a91e9c1535a8517d60d13d69cc6bd88de1f95a7806897bafb9e69fed",
+      "markdown": "joao-capitulo-20.md",
+      "markdownSHA256": "1811c54891e8c04529e6b5da3d49b1ae63aa43c7134c632c1e85152587b80d09"
+    },
+    {
+      "key": "42-19-29",
+      "title": "O Propósito deste Evangelho",
+      "identificacao": "João 20:30–31 — O Propósito deste Evangelho",
+      "interval": "João 20:30–31",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-19-29__o-proposito-deste-evangelho/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "94382ac7c2cc901e5812ea6bc45e8bb6447b666ed125fa2b754ede88a2f5ef80",
+      "markdown": "joao-capitulo-20.md",
+      "markdownSHA256": "1811c54891e8c04529e6b5da3d49b1ae63aa43c7134c632c1e85152587b80d09"
+    },
+    {
+      "key": "42-20-0",
+      "title": "A Pesca Maravilhosa",
+      "identificacao": "João 21:1–14 — A Pesca Maravilhosa",
+      "interval": "João 21:1–14",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-20-0__a-pesca-maravilhosa/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c437a842aab7c7afe373de5bf3aee73c26e30983e5b48adff45eefedbd8e8041",
+      "markdown": "joao-capitulo-21.md",
+      "markdownSHA256": "d16d81a8e12bd13e3abeb65031c5c5d2a9886a6328fbc4f8af6169800b34bc06"
+    },
+    {
+      "key": "42-20-14",
+      "title": "Jesus Restaura Pedro",
+      "identificacao": "João 21:15–23 — Jesus Restaura Pedro",
+      "interval": "João 21:15–23",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-20-14__jesus-restaura-pedro/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "fcca57f5dfe39b7994259c683d54660ca29e48025cfb6ba17895eb80be432870",
+      "markdown": "joao-capitulo-21.md",
+      "markdownSHA256": "d16d81a8e12bd13e3abeb65031c5c5d2a9886a6328fbc4f8af6169800b34bc06"
+    },
+    {
+      "key": "42-20-23",
+      "title": "Conclusão do Evangelho",
+      "identificacao": "João 21:24–25 — Conclusão do Evangelho",
+      "interval": "João 21:24–25",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/joao/estudos/42-20-23__conclusao-do-evangelho/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "485c1f329820bce02b811cf5caf4d6c3e7380d31966a0188446af83bf3e74d7b",
+      "markdown": "joao-capitulo-21.md",
+      "markdownSHA256": "d16d81a8e12bd13e3abeb65031c5c5d2a9886a6328fbc4f8af6169800b34bc06"
+    }
+  ],
+  "completeChapters": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "partialChapters": [],
+  "editorialStatus": "pendente"
+}

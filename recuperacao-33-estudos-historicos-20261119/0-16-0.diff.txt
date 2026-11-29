@@ -1,0 +1,7 @@
+    +  '0-16-0': {
+    +    ref: 'Gênesis 17:1',
+    +    explicacao: 'Aos noventa e nove anos, Abrão recebe a ordem de viver diante de Deus com integridade.',
+    +    contexto: 'Deus aparece muitos anos depois da promessa de descendência e reafirma sua relação com Abrão.',
+    +    aplicacao: 'A fidelidade é apresentada como uma caminhada contínua, não como perfeição sem falhas.',
+    +    conceitos: 'A ACF traduz o hebraico tamim como "perfeito"; neste contexto, a ideia pode ser integridade ou inteireza.',
+    +  },

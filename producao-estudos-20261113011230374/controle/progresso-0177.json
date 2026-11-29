@@ -1,0 +1,29 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 56,
+      "expected": 56
+    }
+  ],
+  "produced": 177,
+  "validated": 177,
+  "pending": 1839,
+  "next": {
+    "book": "Deuteronômio",
+    "key": "4-0-0",
+    "identificacao": "Deuteronômio 1:1–18 — Moisés Recorda a Partida do Horebe"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

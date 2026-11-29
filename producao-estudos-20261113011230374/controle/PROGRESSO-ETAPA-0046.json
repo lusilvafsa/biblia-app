@@ -1,0 +1,44 @@
+{
+  "batch": "0046",
+  "newStudies": 40,
+  "validated": 40,
+  "accumulated": 1450,
+  "pendingProduction": 566,
+  "booksCompleted": 40,
+  "currentBook": {
+    "name": "Lucas",
+    "produced": 48,
+    "expected": 124,
+    "pending": 76
+  },
+  "chapterStatus": {
+    "complete": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "partial": [
+      {
+        "chapter": 9,
+        "produced": 5,
+        "expected": 9
+      }
+    ]
+  },
+  "downloadFilesVerified": 11,
+  "next": {
+    "book": "Lucas",
+    "key": "41-8-36",
+    "identificacao": "Lucas 9:37–45 — A Cura de um Menino Endemoninhado"
+  },
+  "resume": "RETOMADA-0046.json",
+  "resumeSHA256": "12d6b02f6e65036bdef23137d799ba1b65ad2d648f4fc2115d64e7fdec35e7e4",
+  "reportSHA256": "4fc0cc71de258bf9f89123edacccf1805f907fcf9af8d1eb3fff7dd8bc17df3a",
+  "candidateManifestSHA256": "e6680594b29c90aac5712d7d2c68db6be6d4ff6da2cf3ea7b471efa9c98795e0",
+  "editorialStatus": "pendente",
+  "chapterMarkdownDelivered": 988
+}

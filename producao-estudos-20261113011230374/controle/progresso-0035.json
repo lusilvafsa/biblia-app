@@ -1,0 +1,19 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 35,
+      "expected": 81
+    }
+  ],
+  "produced": 35,
+  "validated": 35,
+  "pending": 1981,
+  "next": {
+    "book": "Êxodo",
+    "key": "1-18-0",
+    "identificacao": "Êxodo 19:1–25 — Israel no Sinai"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

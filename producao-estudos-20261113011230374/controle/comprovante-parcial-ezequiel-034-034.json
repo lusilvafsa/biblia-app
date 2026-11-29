@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "034-034",
+  "studies": 1,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-34.md": "4f6af5e56fde269052af2a3cb6553469b9c659d223e53fbcadb24ab35d716804",
+    "relatorio-parcial-034-034.md": "7720b67050ea2049a057f005c6f6ba74a230bee3e413c7a2b8ea1c7a84e464c7",
+    "hashes-parcial-034-034.sha256": "c47959bc33d89f9b95eb5236860edf471092bb60cca8e9667a8ce339da9f4293"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

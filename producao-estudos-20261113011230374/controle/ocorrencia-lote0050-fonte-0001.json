@@ -1,0 +1,24 @@
+{
+  "id": "lote0050-fonte-0001",
+  "date": "2026-11-14",
+  "type": "anomalias-tipograficas-na-fonte-acf",
+  "source": "Texto ACF local, conferido com o inventário ACF do projeto; nenhuma fonte foi alterada.",
+  "findings": [
+    {
+      "reference": "João 20:23",
+      "sourceText": "«queles a quem perdoardes",
+      "note": "Forma inicial anômala preservada na fonte; não foi reproduzida na redação explicativa nem corrigida na ACF."
+    },
+    {
+      "reference": "Atos 1:13",
+      "sourceText": "irmào de Tiago",
+      "note": "Grafia anômala preservada na fonte ACF; não afeta a identificação do grupo e não foi propagada à redação explicativa."
+    },
+    {
+      "reference": "Atos 2:34–35",
+      "sourceText": "disse:Disse o Senhor ao meu Senhor:Assenta-te",
+      "note": "Espaçamento/pontuação irregular no dado ACF local preservado; não altera a análise do argumento de Pedro e não foi reproduzido desnecessariamente."
+    }
+  ],
+  "impact": "Nenhuma anomalia observada alterou a interpretação dos estudos. Os versos de fonte nos Markdown refletem o texto ACF local sem edição."
+}

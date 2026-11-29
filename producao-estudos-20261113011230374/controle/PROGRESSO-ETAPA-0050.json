@@ -1,0 +1,71 @@
+{
+  "batch": "0050",
+  "sourceResume": "RETOMADA-0049.json",
+  "producedThisExecution": 40,
+  "producedAccumulated": 1610,
+  "remaining": 406,
+  "completedBooks": 42,
+  "completedBookNames": [
+    "João"
+  ],
+  "currentBook": "Atos",
+  "currentBookProduced": 12,
+  "currentBookExpected": 78,
+  "currentBookPending": 66,
+  "completedChaptersThisExecution": [
+    {
+      "book": "João",
+      "chapters": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "book": "Atos",
+      "chapters": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "partialChaptersThisExecution": [],
+  "chapterMarkdownNew": 13,
+  "downloadFilesCopied": 19,
+  "validation": {
+    "structural": 40,
+    "acf": 40,
+    "errors": 0,
+    "warnings": 0
+  },
+  "editorialStatus": "all 40 pending human review",
+  "next": {
+    "book": "Atos",
+    "key": "43-4-0",
+    "identificacao": "Atos 5:1–11 — Ananias e Safira"
+  },
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "officialFilesUnmodified": true,
+  "deliveryManifest": {
+    "path": "controle/HASHES-LOTE-0050.sha256",
+    "entries": 354,
+    "sha256": "cc285dd65c4b12785395b240df75068e77a3d07117742e2f40c5e1e8ba181a26"
+  },
+  "downloadsReceipt": "controle/comprovante-entrega-lote0050.json",
+  "occurrences": [
+    "controle/ocorrencia-lote0050-exportacao-0001.json",
+    "controle/ocorrencia-lote0050-fonte-0001.json"
+  ]
+}

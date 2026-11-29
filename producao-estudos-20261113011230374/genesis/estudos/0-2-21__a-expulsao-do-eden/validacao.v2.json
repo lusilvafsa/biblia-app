@@ -1,0 +1,60 @@
+{
+  "status": "validado_tecnicamente_pendente_de_aprovacao_editorial",
+  "createdAt": "2026-11-18T15:04:35.741Z",
+  "reference": "Gênesis 3:22–24",
+  "title": "A Expulsão do Éden",
+  "key": "0-2-21",
+  "sourceCandidate": "/data/data/com.termux/files/usr/tmp/title-studies-EMYaOa/genesis-03-22-24__0-2-21__a-expulsao-do-eden/titleStudies.v1.candidate.mjs",
+  "sourceCandidateSha256": "b5e4d7236ac98c807fdff82dcf1c30812056485f1d6ace31c3ca414f19b3681d",
+  "sourceMarkdown": "/storage/emulated/0/Download/estudos-titulos-biblia/genesis/genesis-capitulo-03.md",
+  "titleIndex": {
+    "path": "/data/data/com.termux/files/home/biblia-app/www/data/titles/0.json",
+    "entry": "0/3/22",
+    "title": "A Expulsão do Éden"
+  },
+  "acf": {
+    "path": "/data/data/com.termux/files/home/biblia-app/www/data/bible/acf/0.json",
+    "book": "Gênesis",
+    "chapter": 3,
+    "start": 22,
+    "end": 24,
+    "verseCount": 3,
+    "archivedPassageMatchesCurrentAcf": true
+  },
+  "candidate": {
+    "path": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/genesis/estudos/0-2-21__a-expulsao-do-eden/titleStudies.v2.revisado.candidate.mjs",
+    "sha256": "97e913e10011413d80516bab9bb56124ef020c490c54ff6140f0d4b36083b14f",
+    "keys": [
+      "0-2-21"
+    ],
+    "requiredFields": [
+      "identificacao",
+      "explicacao",
+      "contexto",
+      "aplicacao",
+      "conceitos",
+      "referencias"
+    ],
+    "referenceCount": 4
+  },
+  "checks": {
+    "destinationWasAbsent": true,
+    "createdWithoutOverwrite": true,
+    "esModuleSyntaxAndImport": "PASS",
+    "singleExpectedKey": "PASS",
+    "allSixFieldsNonemptyAndSchemaValid": "PASS",
+    "titleAndReferenceConfirmed": "PASS",
+    "acfTextAndLimitsConfirmed": "PASS",
+    "sourceCandidatePreserved": "PASS",
+    "priorGenesisStudiesConsultedAndPreserved": "PASS",
+    "officialFileUnchanged": "PASS"
+  },
+  "officialFile": {
+    "path": "/data/data/com.termux/files/home/biblia-app/www/data/titleStudies.js",
+    "sha256Before": "0a731e5b70fb7fc945653ba3cc680825b36bd91914cda379bbfb756155c972de",
+    "sha256After": "0a731e5b70fb7fc945653ba3cc680825b36bd91914cda379bbfb756155c972de",
+    "targetKeyInitiallyAbsent": true,
+    "fourKnownOfficialGenesisKeysEachPresentOnce": true
+  },
+  "note": "Validação estrutural e de correspondência; não equivale à aprovação editorial humana."
+}

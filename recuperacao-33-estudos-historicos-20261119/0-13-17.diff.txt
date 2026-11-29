@@ -1,0 +1,7 @@
+    +  '0-13-17': {
+    +    ref: 'Gênesis 14:18',
+    +    explicacao: 'Melquisedeque, rei de Salém e sacerdote do Deus Altíssimo, oferece pão e vinho a Abrão.',
+    +    contexto: 'Sua aparição interrompe o encontro com o rei de Sodoma e introduz uma bênção sacerdotal.',
+    +    aplicacao: 'O alimento oferecido pode ser visto como hospitalidade e provisão depois do retorno de uma campanha difícil.',
+    +    conceitos: 'Salém é tradicionalmente associada a Jerusalém; Hebreus 7 retomará a figura de Melquisedeque, mas o versículo não o identifica com Cristo.',
+    +  },

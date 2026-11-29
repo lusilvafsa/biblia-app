@@ -1,0 +1,184 @@
+{
+  "batch": "0052",
+  "book": "Romanos",
+  "newStudiesInBatch": 14,
+  "completeChapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "partialChapters": [],
+  "chapters": [
+    {
+      "chapter": 1,
+      "studies": 4,
+      "expected": 4,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-01.md",
+      "newStudies": 4,
+      "preexistingStudies": 0
+    },
+    {
+      "chapter": 2,
+      "studies": 2,
+      "expected": 2,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-02.md",
+      "newStudies": 2,
+      "preexistingStudies": 0
+    },
+    {
+      "chapter": 3,
+      "studies": 3,
+      "expected": 3,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-03.md",
+      "newStudies": 3,
+      "preexistingStudies": 0
+    },
+    {
+      "chapter": 4,
+      "studies": 1,
+      "expected": 1,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-04.md",
+      "newStudies": 1,
+      "preexistingStudies": 0
+    },
+    {
+      "chapter": 5,
+      "studies": 2,
+      "expected": 2,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-05.md",
+      "newStudies": 2,
+      "preexistingStudies": 0
+    },
+    {
+      "chapter": 6,
+      "studies": 2,
+      "expected": 2,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-06.md",
+      "newStudies": 2,
+      "preexistingStudies": 0
+    }
+  ],
+  "studies": [
+    {
+      "key": "44-0-0",
+      "identificacao": "Romanos 1:1–7 — Saudação",
+      "range": "Romanos 1:1–7",
+      "candidate": "romanos/estudos/44-0-0__saudacao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0b66aa72e97895c676f6249ec6172719703e54f43cae9f2382006150618e21d7",
+      "source": "lote-0052"
+    },
+    {
+      "key": "44-0-7",
+      "identificacao": "Romanos 1:8–15 — Paulo Deseja Visitar Roma",
+      "range": "Romanos 1:8–15",
+      "candidate": "romanos/estudos/44-0-7__paulo-deseja-visitar-roma/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "31a8be1ea3f6649d7f69bb8f2adc1020a215626ec74dec3df946cd46322bc89e",
+      "source": "lote-0052"
+    },
+    {
+      "key": "44-0-15",
+      "identificacao": "Romanos 1:16–17 — O Evangelho, Poder de Deus",
+      "range": "Romanos 1:16–17",
+      "candidate": "romanos/estudos/44-0-15__o-evangelho-poder-de-deus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "29b2c4ef91b77930960e035253b362c885c003e81530c70cc570fca9351e8d7a",
+      "source": "lote-0052"
+    },
+    {
+      "key": "44-0-17",
+      "identificacao": "Romanos 1:18–32 — A Ira de Deus contra a Impiedade",
+      "range": "Romanos 1:18–32",
+      "candidate": "romanos/estudos/44-0-17__a-ira-de-deus-contra-a-impiedade/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "2826cd2ab82c75d2d6085925fe03a18d8f8fcd7ab377fc4e36342b5c9c020579",
+      "source": "lote-0052"
+    },
+    {
+      "key": "44-1-0",
+      "identificacao": "Romanos 2:1–16 — O Justo Juízo de Deus",
+      "range": "Romanos 2:1–16",
+      "candidate": "romanos/estudos/44-1-0__o-justo-juizo-de-deus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b18fe96b32b63c445fafbc6e19f6554b298f18369f029d024193b31035283e0f",
+      "source": "lote-0052"
+    },
+    {
+      "key": "44-1-16",
+      "identificacao": "Romanos 2:17–29 — Os Judeus e a Lei",
+      "range": "Romanos 2:17–29",
+      "candidate": "romanos/estudos/44-1-16__os-judeus-e-a-lei/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "95180023d0d7d8d1d1b3d51770496216c89aa13743a02c3e011d883294d37ce6",
+      "source": "lote-0052"
+    },
+    {
+      "key": "44-2-0",
+      "identificacao": "Romanos 3:1–8 — A Fidelidade de Deus",
+      "range": "Romanos 3:1–8",
+      "candidate": "romanos/estudos/44-2-0__a-fidelidade-de-deus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "459fbbf9cb0c37d5acc8fd8b02e110a29eac7ef7512b3dd39678ae4a295086a8",
+      "source": "lote-0052"
+    },
+    {
+      "key": "44-2-8",
+      "identificacao": "Romanos 3:9–20 — Todos São Pecadores",
+      "range": "Romanos 3:9–20",
+      "candidate": "romanos/estudos/44-2-8__todos-sao-pecadores/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "15d34df135db34708a12283a21276b8ff0e4fb4f75144ed197de9ebc8123e24b",
+      "source": "lote-0052"
+    },
+    {
+      "key": "44-2-20",
+      "identificacao": "Romanos 3:21–31 — Justificação pela Fé",
+      "range": "Romanos 3:21–31",
+      "candidate": "romanos/estudos/44-2-20__justificacao-pela-fe/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "564990ff34030f676ac2f8a76723b8f29f8ead394b9b7a44c3510a04b58b20d0",
+      "source": "lote-0052"
+    },
+    {
+      "key": "44-3-0",
+      "identificacao": "Romanos 4:1–25 — A Fé de Abraão",
+      "range": "Romanos 4:1–25",
+      "candidate": "romanos/estudos/44-3-0__a-fe-de-abraao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "5e16f522b5c43fa3dde55e48b5e8a111d655cc2a7a0b77b3653acc802b058039",
+      "source": "lote-0052"
+    },
+    {
+      "key": "44-4-0",
+      "identificacao": "Romanos 5:1–11 — Paz com Deus",
+      "range": "Romanos 5:1–11",
+      "candidate": "romanos/estudos/44-4-0__paz-com-deus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a0f8d1aed8e73b16fac9aaed95817434db546ef3ae5fd05cda30ae2f467a728c",
+      "source": "lote-0052"
+    },
+    {
+      "key": "44-4-11",
+      "identificacao": "Romanos 5:12–21 — Adão e Cristo",
+      "range": "Romanos 5:12–21",
+      "candidate": "romanos/estudos/44-4-11__adao-e-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f6ac28c6da9cb1a564f88dcf912a450fee3903b740458e033d7292fa84319811",
+      "source": "lote-0052"
+    },
+    {
+      "key": "44-5-0",
+      "identificacao": "Romanos 6:1–14 — Mortos para o Pecado",
+      "range": "Romanos 6:1–14",
+      "candidate": "romanos/estudos/44-5-0__mortos-para-o-pecado/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "532bc9b0b044468e26d356567f7736e60bec462a3372b4b3af9d14c566f1f748",
+      "source": "lote-0052"
+    },
+    {
+      "key": "44-5-14",
+      "identificacao": "Romanos 6:15–23 — Escravos da Justiça",
+      "range": "Romanos 6:15–23",
+      "candidate": "romanos/estudos/44-5-14__escravos-da-justica/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7ce5d8a294000893df715fc1f42edd61af9e30ec14e15d721a1ce9169dacbcc8",
+      "source": "lote-0052"
+    }
+  ]
+}

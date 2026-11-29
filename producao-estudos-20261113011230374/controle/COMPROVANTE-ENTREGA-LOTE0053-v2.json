@@ -1,0 +1,19 @@
+{
+  "id": "COMPROVANTE-ENTREGA-LOTE0053-v2",
+  "batch": "0053",
+  "root": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "markdown": {
+    "path": "romanos/lote-0053",
+    "filesIncludingManifest": 11,
+    "sha256Manifest": "HASHES-MARKDOWN-LOTE-0053.sha256",
+    "verifiedEntries": 10
+  },
+  "controls": {
+    "path": "lote-0053-controles",
+    "filesIncludingManifest": 27,
+    "sha256Manifest": "HASHES-DOWNLOADS-CONTROLES-LOTE-0053-v3.sha256",
+    "verifiedEntries": 26
+  },
+  "copyPolicy": "cp -n; destination names checked absent before adding successors",
+  "status": "copies and hashes verified"
+}

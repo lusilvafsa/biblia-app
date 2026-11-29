@@ -1,0 +1,16 @@
+{
+  "book": "Ezequiel",
+  "studies": 62,
+  "chapters": 48,
+  "markdownFiles": 48,
+  "hashFile": 1,
+  "bookComplete": true,
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "editorialPending": 62,
+  "errors": 0,
+  "warnings": 0,
+  "reportSHA256": "d69c34283fbc1d6d10fb774c6693608f26f90f5aa94db0ff4a42d68ed7281ce2",
+  "manifestSHA256": "bcf0cefc5fc1021d7b94f64b32390b6be5bc18100a0b04e28d4881fc499b3330",
+  "completeChapterMarkdown": 48
+}

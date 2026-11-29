@@ -1,0 +1,46 @@
+{
+  "stage": "lote-0043",
+  "candidateCount": 40,
+  "allCandidatesSyntaxAndACFValid": true,
+  "downloadsCopies": [
+    {
+      "name": "LOTE-0043.md",
+      "sha256": "e424c0aa22e9ee547d1e0f66d397a565187ca795dd513368a073b4400693716d"
+    },
+    {
+      "name": "HASHES-LOTE-0043.sha256",
+      "sha256": "7819f704d48847a9e5dd09366d1ae9be334429c610374fecfeeb7143a9ee3c4e"
+    },
+    {
+      "name": "RETOMADA-0043.json",
+      "sha256": "0b275c318d87a1c5d37f06b2935f6b0b92efdb332a1bf5d8808772fffc13b515"
+    },
+    {
+      "name": "PROGRESSO-ETAPA-0043.md",
+      "sha256": "e3a017cbe33fb7cebf38f5b855d54b4a490acf84a0ae543cf8c2b4614a3be8f6"
+    },
+    {
+      "name": "PROGRESSO-ETAPA-0043.md.sha256",
+      "sha256": "aa93ae5c7d0e161eaed9bfea25ae0963cc19126376a388071146b9120f67cf48"
+    },
+    {
+      "name": "PACOTE-LOTE-0043.sha256",
+      "sha256": "64f9f629a182232cb70836c2e20218070475fe32860728fc7e3bfb50823d7889"
+    },
+    {
+      "name": "ADENDO-LOTE-0043.md",
+      "sha256": "94daee3b9c48ba8c9af6a54b778f45ce3d18c05116d6839d7b77379b5c6271df"
+    },
+    {
+      "name": "HASHES-ADENDO-LOTE-0043.sha256",
+      "sha256": "1cb872e1a29b6e80250a290db5dc860107764ef5ad4412f0ade052fa67619ba7"
+    },
+    {
+      "name": "COMPLEMENTO-RETOMADA-0043.json",
+      "sha256": "6185b1499284cea1990976f5de4df6674c288ecc91e92f97c253ef29cbbca9ee"
+    }
+  ],
+  "officialHashesVerified": true,
+  "previousResumePreserved": true,
+  "createdUTC": "2026-11-14T14:13:38.583Z"
+}

@@ -1,0 +1,23 @@
+{
+  "timestampUTC": "2026-11-13T22:23:47.867552+00:00",
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "files": {
+    "relatorio-geral-retomada-0005.md": "42646c0cc4b89363f34a83dbed8753e379b6b8425719c322d581f6277b37e36b",
+    "relatorio-geral-retomada-0005.sha256": "1039d03bbe63eb33778c4f10870e163864b20ea7fb79683201e69d680f5a75fd",
+    "HASHES-ENTREGAS-0005.sha256": "ec3cfc6f867b7d258518a94d4462bb5a45889af5fa1553717bb9d3cce0d0f06c",
+    "RETOMADA-0012.json": "903e157c641a0a451710bf9ca1816d4a51a3b9e5c0e66730ee72d2b7f75393e8"
+  },
+  "markdownHashesVerified": 900,
+  "chapterMarkdownInScope": 776,
+  "newChapterMarkdown": 75,
+  "newStudies": 92,
+  "producedTotal": 1044,
+  "remaining": 972,
+  "next": {
+    "book": "Ezequiel",
+    "key": "25-24-0",
+    "identificacao": "Ezequiel 25:1–17 — Profecias contra Amom, Moabe, Edom e Filístia"
+  },
+  "editorialApproval": "pendente",
+  "collectionComplete": false
+}

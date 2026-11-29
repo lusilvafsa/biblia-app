@@ -1,0 +1,10 @@
+{
+  "id": "ocorrencia-lote0058-operacao-0001",
+  "type": "falha-operacional-recuperada",
+  "input": "/data/data/com.termux/files/usr/tmp/title-studies-lbMoqx/lote0058-rows-04.json",
+  "originalError": "Error: Livro desconhecido: Atos 20:17, at scripts/title-studies/core.cjs:105; disparado por core.reference em processar-lote.v3.cjs:8.",
+  "cause": "O validador recebe uma referência por item e não interpreta a abreviação composta com vírgula.",
+  "resolution": "No arquivo de entrada temporário, Atos 20:17, 28 foi separado em duas referências ACF válidas: Atos 20:17 e Atos 20:28. Os dez candidatos do grupo 4 passaram com avisos=0.",
+  "preservedExistingCandidates": true,
+  "officialFilesTouched": false
+}

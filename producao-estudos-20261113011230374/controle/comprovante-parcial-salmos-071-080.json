@@ -1,0 +1,23 @@
+{
+  "book": "Salmos",
+  "range": "071-080",
+  "studies": 10,
+  "markdownFiles": 11,
+  "files": {
+    "salmos-capitulo-71.md": "e9c82edff48d63a2fd9042f7e3aace0ce845726e0bd193a0f5206c1279c72624",
+    "salmos-capitulo-72.md": "102f76cf87c3686e1637a51f90066e483ea36bb8ecb0555b762f196b0652ec35",
+    "salmos-capitulo-73.md": "ea55780a0d19afc89193c2f97360735ffebe6cc4ca6e9626ae521147a6acfd6d",
+    "salmos-capitulo-74.md": "5a491ff7e2d2ae810169ac05d939367944f3e9eb0717371129774889bc940315",
+    "salmos-capitulo-75.md": "28b93d55e0ae7e063f002fcc810dff769a64196227438bf7c00048a899916689",
+    "salmos-capitulo-76.md": "41facfefba958be4a71fde8e820e03915d0ce46b280044cc678365e8d07cfdd9",
+    "salmos-capitulo-77.md": "cb7418149b977d2f7fe700fa4bd4cd2d3eca0938092ea193ca554dbe7035ed28",
+    "salmos-capitulo-78.md": "5251dd34eaddcaa0bda5a4ec543ed36b560a0763f88ded33457d985fbe3560fa",
+    "salmos-capitulo-79.md": "288a3315452836596f908b9a6d5693e800a3e6714be7be995f1140737cfc9563",
+    "salmos-capitulo-80.md": "001b80cf85a5c5ca81afffb8084001a8abeb86c160b0ef5599df15f09c07191e",
+    "relatorio-parcial-071-080.md": "b3c69d35ae6a662cd11560f842afb4fec86f26f8924ecd3ff26ca5173ed98885",
+    "hashes-parcial-071-080.sha256": "91da2e983ba7f929a84d0c57de168235829c54505efb3c0d93d2f5dc46a61837"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/salmos",
+  "hashesVerified": true,
+  "bookComplete": false
+}

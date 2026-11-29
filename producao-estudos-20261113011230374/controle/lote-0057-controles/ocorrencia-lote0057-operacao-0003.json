@@ -1,0 +1,13 @@
+{
+  "id": "ocorrencia-lote0057-operacao-0003",
+  "stage": "0057",
+  "event": {
+    "command": "node --check /tmp/title-studies-lbMoqx/final-lote0057-v2.cjs",
+    "error": "SyntaxError: Unexpected token ';' at line 18, position near official['www/data/titleStudies.js'];",
+    "cause": "Erro de sintaxe ao montar o array do relatório no script temporário.",
+    "impact": "node --check interrompeu antes da execução do script; nenhum arquivo de produção ou controle foi gravado nessa tentativa.",
+    "resolution": "Criado e validado um sucessor temporário final-lote0057-v3.cjs; a documentação final de controles foi concluída sem alterar arquivos anteriores."
+  },
+  "integrity": "Falha pré-execução, sem efeito nos candidatos nem nas entregas; registrada sem apagar logs anteriores.",
+  "editorialStatus": "pendente"
+}

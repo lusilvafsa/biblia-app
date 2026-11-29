@@ -1,0 +1,103 @@
+{
+  "batch": "0052",
+  "sourceMarkdown": [
+    {
+      "book": "Atos",
+      "chapter": 17,
+      "file": "atos/markdown-lote-0052/atos-capitulo-17.md"
+    },
+    {
+      "book": "Atos",
+      "chapter": 18,
+      "file": "atos/markdown-lote-0052/atos-capitulo-18.md"
+    },
+    {
+      "book": "Atos",
+      "chapter": 19,
+      "file": "atos/markdown-lote-0052/atos-capitulo-19.md"
+    },
+    {
+      "book": "Atos",
+      "chapter": 20,
+      "file": "atos/markdown-lote-0052/atos-capitulo-20.md"
+    },
+    {
+      "book": "Atos",
+      "chapter": 21,
+      "file": "atos/markdown-lote-0052/atos-capitulo-21.md"
+    },
+    {
+      "book": "Atos",
+      "chapter": 22,
+      "file": "atos/markdown-lote-0052/atos-capitulo-22.md"
+    },
+    {
+      "book": "Atos",
+      "chapter": 23,
+      "file": "atos/markdown-lote-0052/atos-capitulo-23.md"
+    },
+    {
+      "book": "Atos",
+      "chapter": 24,
+      "file": "atos/markdown-lote-0052/atos-capitulo-24.md"
+    },
+    {
+      "book": "Atos",
+      "chapter": 25,
+      "file": "atos/markdown-lote-0052/atos-capitulo-25.md"
+    },
+    {
+      "book": "Atos",
+      "chapter": 26,
+      "file": "atos/markdown-lote-0052/atos-capitulo-26.md"
+    },
+    {
+      "book": "Atos",
+      "chapter": 27,
+      "file": "atos/markdown-lote-0052/atos-capitulo-27.md"
+    },
+    {
+      "book": "Atos",
+      "chapter": 28,
+      "file": "atos/markdown-lote-0052/atos-capitulo-28.md"
+    },
+    {
+      "book": "Romanos",
+      "chapter": 1,
+      "file": "romanos/markdown-lote-0052/romanos-capitulo-01.md"
+    },
+    {
+      "book": "Romanos",
+      "chapter": 2,
+      "file": "romanos/markdown-lote-0052/romanos-capitulo-02.md"
+    },
+    {
+      "book": "Romanos",
+      "chapter": 3,
+      "file": "romanos/markdown-lote-0052/romanos-capitulo-03.md"
+    },
+    {
+      "book": "Romanos",
+      "chapter": 4,
+      "file": "romanos/markdown-lote-0052/romanos-capitulo-04.md"
+    },
+    {
+      "book": "Romanos",
+      "chapter": 5,
+      "file": "romanos/markdown-lote-0052/romanos-capitulo-05.md"
+    },
+    {
+      "book": "Romanos",
+      "chapter": 6,
+      "file": "romanos/markdown-lote-0052/romanos-capitulo-06.md"
+    }
+  ],
+  "markdownCount": 18,
+  "complete": 18,
+  "partial": 0,
+  "sourceManifests": [
+    "atos/markdown-lote-0052/hashes-markdown-lote-0052.sha256",
+    "romanos/markdown-lote-0052/hashes-markdown-lote-0052.sha256"
+  ],
+  "downloadsStatus": "awaiting-copy-and-hash-confirmation"
+}

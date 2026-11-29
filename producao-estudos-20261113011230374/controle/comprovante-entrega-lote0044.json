@@ -1,0 +1,103 @@
+{
+  "stage": "lote-0044",
+  "newStudies": 40,
+  "totalProduced": 1370,
+  "pending": 646,
+  "next": {
+    "book": "Marcos",
+    "key": "40-11-0",
+    "identificacao": "Marcos 12:1–12 — Os Lavradores Maus"
+  },
+  "completedBooks": 39,
+  "currentBook": {
+    "name": "Marcos",
+    "produced": 55,
+    "expected": 87,
+    "chaptersComplete": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "chapterMarkdownDownloads": 973,
+  "mainManifest": {
+    "path": "producao-estudos-20261113011230374/controle/HASHES-LOTE-0044.sha256",
+    "sha256": "464f9ecee32bfa0f68faa1402d6f9999ffbc61417a776c595d0cfc2c17738620",
+    "entries": 73,
+    "verified": true
+  },
+  "priorManifest0043": {
+    "entries": 70,
+    "verified": true
+  },
+  "packageManifest": {
+    "sha256": "5c41cf2dff1b08bd232129d91ce438c545a39bf44c8f0c04848afcc7cc959a33",
+    "entries": 6,
+    "verified": true
+  },
+  "downloadCopies": [
+    {
+      "name": "LOTE-0044.md",
+      "sha256": "007498274515cdb277bd184317b911d90f0b40778797ae4b2ebd18e42b853f78",
+      "sourceSHA256": "007498274515cdb277bd184317b911d90f0b40778797ae4b2ebd18e42b853f78"
+    },
+    {
+      "name": "HASHES-LOTE-0044.sha256",
+      "sha256": "464f9ecee32bfa0f68faa1402d6f9999ffbc61417a776c595d0cfc2c17738620",
+      "sourceSHA256": "464f9ecee32bfa0f68faa1402d6f9999ffbc61417a776c595d0cfc2c17738620"
+    },
+    {
+      "name": "RETOMADA-0044.json",
+      "sha256": "5a33a719f814ef82d24afc9fc05ed2a90df9a73792cd0cb8ff9ccdaccbc383b3",
+      "sourceSHA256": "5a33a719f814ef82d24afc9fc05ed2a90df9a73792cd0cb8ff9ccdaccbc383b3"
+    },
+    {
+      "name": "PROGRESSO-ETAPA-0044.md",
+      "sha256": "bfd416a5ddad2f29264fd930939d7cc892af889127da1f5c3ad1e88bcb028fcc",
+      "sourceSHA256": "bfd416a5ddad2f29264fd930939d7cc892af889127da1f5c3ad1e88bcb028fcc"
+    },
+    {
+      "name": "PROGRESSO-ETAPA-0044.md.sha256",
+      "sha256": "40236a4594b2a26b696a5b858a44eba5a8a77d9c2974da3d82281aa4aab5111f",
+      "sourceSHA256": "40236a4594b2a26b696a5b858a44eba5a8a77d9c2974da3d82281aa4aab5111f"
+    },
+    {
+      "name": "PACOTE-LOTE-0044.sha256",
+      "sha256": "5c41cf2dff1b08bd232129d91ce438c545a39bf44c8f0c04848afcc7cc959a33",
+      "sourceSHA256": "5c41cf2dff1b08bd232129d91ce438c545a39bf44c8f0c04848afcc7cc959a33"
+    },
+    {
+      "name": "PROGRESSO-ETAPA-0044.json",
+      "sha256": "7c1f09a6f69c1f8edf184b40d9ebf4975fff0e163085a050261bfdf848b30a63",
+      "sourceSHA256": "7c1f09a6f69c1f8edf184b40d9ebf4975fff0e163085a050261bfdf848b30a63"
+    },
+    {
+      "name": "integridade-execucao-lote-0044.json",
+      "sha256": "9f106948071da6710695435db6c4f60026e5f864d580584cc3170d0589a20c66",
+      "sourceSHA256": "9f106948071da6710695435db6c4f60026e5f864d580584cc3170d0589a20c66"
+    },
+    {
+      "name": "ocorrencia-lote-0044-entrada-0001.json",
+      "sha256": "7a0d37e61ceb8e13f90830407998f58dfd21e96a5697abf31cdb43b8df5cc4e4",
+      "sourceSHA256": "7a0d37e61ceb8e13f90830407998f58dfd21e96a5697abf31cdb43b8df5cc4e4"
+    }
+  ],
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa",
+    "scripts/title-studies/core.cjs": "8917076c6ee73c53d3b337ecfc91996996d1d848575f6e37981d6ab6060a4141",
+    "tests/fixtures/title-studies/existing.json": "1d8d68d568c12f87c7395cedb36b1379be75481fdb450d7d6acf625d41a5f29e"
+  },
+  "officialFilesUnchanged": true,
+  "previousResumeSHA256": "0b275c318d87a1c5d37f06b2935f6b0b92efdb332a1bf5d8808772fffc13b515",
+  "editorialApproval": "pendente"
+}

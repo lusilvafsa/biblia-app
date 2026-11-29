@@ -1,0 +1,7 @@
+    +  '0-18-0': {
+    +    ref: 'Gênesis 19:1',
+    +    explicacao: 'Dois anjos chegam a Sodoma à tarde, e Ló os recebe na entrada da cidade com respeito.',
+    +    contexto: 'A visita retoma os mensageiros enviados após a intercessão de Abraão no capítulo anterior.',
+    +    aplicacao: 'A hospitalidade de Ló contrasta com o perigo que os visitantes enfrentarão naquela noite.',
+    +    conceitos: 'A porta da cidade era lugar de encontro público e decisões; Ló está sentado ali quando os visitantes chegam.',
+    +  },

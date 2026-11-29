@@ -1,0 +1,9 @@
+{
+  "id": "ocorrencia-lote0060-operacao-0004",
+  "type": "comprovante-sucessor-com-contagens-intermediarias",
+  "source": "COMPROVANTE-LOTE-0060-v4.json",
+  "finding": "O comprovante v4 foi criado antes do fechamento e registra contagens de verificações dos manifestos v3 (23 controles e 43 itens de pacote), enquanto os manifestos v4 posteriores continham 26 e 45 itens. O próprio sha256sum dos manifestos v4 confirmou suas entradas sem erro, mas os campos checks do comprovante v4 eram contagens intermediárias.",
+  "handling": "Comprovante v4 preservado como histórico. Esta ocorrência documenta que o registro autoritativo de entrega é o manifesto sucessor v6 e suas verificações finais; não se alteraram comprovantes anteriores.",
+  "overwrite": false,
+  "finalCountsWillBe": "candidate 40; source Markdown 19; progress 4; controls manifest dynamically verified; package manifest dynamically verified."
+}

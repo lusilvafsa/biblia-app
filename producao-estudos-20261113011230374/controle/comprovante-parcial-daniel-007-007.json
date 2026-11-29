@@ -1,0 +1,14 @@
+{
+  "book": "Daniel",
+  "range": "007-007",
+  "studies": 1,
+  "markdownFiles": 2,
+  "files": {
+    "daniel-capitulo-07.md": "1f932fcdb28800256a307125667c2dd4b710b02ec110192078a2543ac68ddba4",
+    "relatorio-parcial-007-007.md": "2e3084939a62fc865b3870bc0867ad855d185e893ddfcea7bc2e6aec84a914e1",
+    "hashes-parcial-007-007.sha256": "f4ae538de35b01d765548238e98123071868c514b24e157f457c74f2f485eab0"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/daniel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

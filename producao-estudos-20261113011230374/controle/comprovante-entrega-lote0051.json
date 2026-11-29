@@ -1,0 +1,109 @@
+{
+  "batch": "0051",
+  "book": "Atos",
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051",
+  "chapterMarkdown": 13,
+  "completeChapters": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "partialChapter": {
+    "chapter": 17,
+    "produced": 3,
+    "expected": 4,
+    "nextKey": "43-16-21"
+  },
+  "files": [
+    {
+      "name": "atos-capitulo-05.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/atos-capitulo-05.md",
+      "sha256": "9349f2e36eb5a01ca5f9df9bed052c451ff7a0d678af799b4fbe940aabf718ce"
+    },
+    {
+      "name": "atos-capitulo-06.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/atos-capitulo-06.md",
+      "sha256": "1ae32474b014f55c5accc68c3b114ee6aa809c801ae352b2c3f0d3c17f109930"
+    },
+    {
+      "name": "atos-capitulo-07.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/atos-capitulo-07.md",
+      "sha256": "cc853fbf20a443bc10da934341aec85f5b91252d13667246880ed56c15904328"
+    },
+    {
+      "name": "atos-capitulo-08.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/atos-capitulo-08.md",
+      "sha256": "8c0d34802ac500bbd22b5ccb5aaf294eeb7a69f4a0a2b815edb3c74f93d340d6"
+    },
+    {
+      "name": "atos-capitulo-09.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/atos-capitulo-09.md",
+      "sha256": "0e5965481e4384e5ba20113beb422eb8a7e5cb4fda4d165d935b99b20ce2baaf"
+    },
+    {
+      "name": "atos-capitulo-10.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/atos-capitulo-10.md",
+      "sha256": "40a53485c8769a4efc7f93ace47a0c08acf8d9671da9af4e8e052562b4890257"
+    },
+    {
+      "name": "atos-capitulo-11.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/atos-capitulo-11.md",
+      "sha256": "5acd715383b34679450829ddd43e4d8bd5fef362357f21b1831130681b825a6a"
+    },
+    {
+      "name": "atos-capitulo-12.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/atos-capitulo-12.md",
+      "sha256": "cc151ce93bdb2e7236796c8c7a1f34956c8a3dd8ca32dd17ec844e4163ee8cfa"
+    },
+    {
+      "name": "atos-capitulo-13.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/atos-capitulo-13.md",
+      "sha256": "b3d901be0039529f751d05630b833d37ad77931c4efd6baa3701c5307523e5eb"
+    },
+    {
+      "name": "atos-capitulo-14.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/atos-capitulo-14.md",
+      "sha256": "52b09877ea18582a864513033628ce2943245dfd8dbd2e8d929b1930f2a15448"
+    },
+    {
+      "name": "atos-capitulo-15.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/atos-capitulo-15.md",
+      "sha256": "fc0ba030a54bf903b0be4dc7b071c2a68ad2e6ffb1d7a4dad467cfb8185ea4f7"
+    },
+    {
+      "name": "atos-capitulo-16.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/atos-capitulo-16.md",
+      "sha256": "885f9c9f580461784c50432142220f2c966ad716aaa939187634b3d1804eb19b"
+    },
+    {
+      "name": "atos-capitulo-17-parcial.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/atos-capitulo-17-parcial.md",
+      "sha256": "4a98950ded7304e83ed7e371c9aacc0e73b31a3e9e8ef58282908a34097056e1"
+    },
+    {
+      "name": "hashes-markdown-lote-0051.sha256",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/hashes-markdown-lote-0051.sha256",
+      "sha256": "9a3d21d6707dcd382f7156cfda8fdfa169c023cfafb5d3af7a4be542bb98514b"
+    },
+    {
+      "name": "indice-lote-0051.json",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/indice-lote-0051.json",
+      "sha256": "18eaaef968183f83648be391a70bef9b5c95a5a7bb1b76aa426dff7d428a203e"
+    },
+    {
+      "name": "relatorio-lote-0051.md",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051/relatorio-lote-0051.md",
+      "sha256": "33f77b334e36175e7dd445bc7b6bf9bb2683746afafd861283a056213274687f"
+    }
+  ],
+  "allComparedToSource": true
+}

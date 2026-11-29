@@ -1,0 +1,29 @@
+{
+  "id": "ocorrencia-lote0059-operacao-0001",
+  "type": "execucao-em-grupos",
+  "groups": [
+    {
+      "input": "lote0059-rows-01.json",
+      "studies": 10,
+      "result": "10/10 VALIDADO avisos=0"
+    },
+    {
+      "input": "lote0059-rows-02.json",
+      "studies": 10,
+      "result": "10/10 VALIDADO avisos=0"
+    },
+    {
+      "input": "lote0059-rows-03.json",
+      "studies": 10,
+      "result": "10/10 VALIDADO avisos=0"
+    },
+    {
+      "input": "lote0059-rows-04.json",
+      "studies": 10,
+      "result": "10/10 VALIDADO avisos=0"
+    }
+  ],
+  "operationalFailures": 0,
+  "overwrites": 0,
+  "officialFilesTouched": false
+}

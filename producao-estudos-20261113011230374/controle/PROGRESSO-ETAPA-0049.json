@@ -1,0 +1,61 @@
+{
+  "batch": "0049",
+  "newStudies": 40,
+  "validated": 40,
+  "validationErrors": 0,
+  "validationWarnings": 0,
+  "accumulated": 1570,
+  "pendingProduction": 446,
+  "booksCompleted": 41,
+  "currentBook": {
+    "name": "João",
+    "produced": 44,
+    "expected": 72,
+    "pending": 28
+  },
+  "chapters": {
+    "complete": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "partial": [
+      {
+        "book": "João",
+        "chapter": 13,
+        "produced": 3,
+        "expected": 4
+      }
+    ]
+  },
+  "chapterMarkdownFiles": 13,
+  "downloadFilesVerified": 16,
+  "chapterMarkdownDelivered": 1019,
+  "next": {
+    "book": "João",
+    "key": "42-12-35",
+    "identificacao": "João 13:36–38 — A Negação de Pedro Anunciada"
+  },
+  "resume": "RETOMADA-0049.json",
+  "resumeSHA256": "29b7d3ab0a40a2604f08b0d551fcd0ae95b266e0cfe4c9401f61da4e3027b515",
+  "report": "LOTE-0049.md",
+  "reportSHA256": "8b9380e66c3157948dffe626be5a80ecac2e051357db894f38b90d5aa53cf1a8",
+  "manifest": "HASHES-LOTE-0049.sha256",
+  "manifestSHA256": "27bedaebb7fdd1d2a1a1ad637f3c6c681d1e641cbb037945c001b8a98b3d1582",
+  "manifestVerification": "326/326 OK",
+  "editorialStatus": "pendente",
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  }
+}

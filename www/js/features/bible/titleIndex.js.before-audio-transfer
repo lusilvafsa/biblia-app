@@ -1,0 +1,338 @@
+// Índice global de títulos bíblicos com narração da passagem e do estudo.
+import { el } from '../../utils/dom.js';
+import { navigateTo } from '../../router.js';
+import { getTitleIndex, normalizeTitleSearch } from '../../data-access/titleRepository.js';
+import { getChapter } from '../../data-access/bibleRepository.js';
+import { speak, stopSpeech, isSpeechSupported } from '../../utils/speech.js';
+
+function titleRow(entry, audioAvailable) {
+  const openButton = el('button', {
+    type: 'button',
+    className: 'title-index-entry',
+    dataset: { titleOpen: entry.key },
+    'aria-label': `${entry.title} — ${entry.reference}`,
+  }, [
+    el('span', { className: 'title-index-entry-main' }, [
+      el('span', { className: 'title-index-entry-name' }, entry.title),
+      el('span', { className: 'title-index-entry-reference' }, entry.reference),
+    ]),
+    el('span', { className: 'title-index-entry-arrow', 'aria-hidden': 'true' }, '›'),
+  ]);
+
+  const row = el('div', { className: 'title-index-entry-row' }, [openButton]);
+
+  if (audioAvailable) {
+    row.appendChild(el('button', {
+      type: 'button',
+      className: 'title-index-audio',
+      dataset: { titleAudio: entry.key },
+      'aria-label': `Ouvir ${entry.title} e sua passagem bíblica`,
+      title: 'Ouvir passagem e estudo',
+    }, '▶'));
+  }
+
+  return row;
+}
+
+function limparTexto(value) {
+  return typeof value === 'string' ? value.replace(/\s+/g, ' ').trim() : '';
+}
+
+function montarFilaDeAudio(entry, verses) {
+  const queue = [
+    `Passagem bíblica: ${entry.reference}. ${entry.title}.`,
+  ];
+
+  const passage = verses.slice(entry.startVerseIndex, entry.endVerse);
+
+  passage.forEach((verse, index) => {
+    const number = entry.startVerse + index;
+    const text = limparTexto(verse);
+    if (text) queue.push(`Versículo ${number}. ${text}`);
+  });
+
+  const study = entry.study;
+
+  if (!study) {
+    queue.push('O estudo explicativo desta passagem ainda não está disponível.');
+    return queue;
+  }
+
+  const add = (label, value) => {
+    const text = limparTexto(value);
+    if (text) queue.push(`${label}. ${text}`);
+  };
+
+  add('Explicação', study.explicacao);
+  add('Contexto bíblico', study.contexto);
+  add('Aplicação', study.aplicacao);
+  add('Conceitos importantes', study.conceitos);
+
+  if (Array.isArray(study.referencias) && study.referencias.length) {
+    const references = study.referencias
+      .filter((item) => item && typeof item.ref === 'string')
+      .map((item) => {
+        const explanation = limparTexto(item.explicacao);
+        return explanation
+          ? `${item.ref}. ${explanation}`
+          : item.ref;
+      });
+
+    if (references.length) {
+      queue.push(`Referências bíblicas relacionadas. ${references.join('. ')}`);
+    }
+  }
+
+  return queue;
+}
+
+export const titleIndexPage = {
+  async render(container, _params, isCurrent = () => true) {
+    container.innerHTML = `
+      <section class="title-index-page" aria-label="Índice de Títulos Bíblicos">
+        <p class="title-index-intro">Encontre uma passagem e abra seu estudo ou a leitura bíblica.</p>
+        <label class="title-index-search-label" for="titleIndexSearch">Pesquisar títulos, livros ou referências</label>
+        <input id="titleIndexSearch" class="title-index-search" type="search" autocomplete="off" placeholder="Ex.: O Bom Samaritano, Lucas ou Lucas 10:25">
+        <p class="title-index-result-count" aria-live="polite">Carregando os títulos…</p>
+        <div id="titleIndexPlayer" class="title-index-player" hidden>
+          <p id="titleIndexPlayerStatus" class="title-index-player-status" aria-live="polite">Preparando áudio…</p>
+          <div class="title-index-player-actions">
+            <button id="titleIndexPause" type="button" class="read-btn">Pausar</button>
+            <button id="titleIndexStop" type="button" class="read-btn">Parar</button>
+          </div>
+        </div>
+        <div id="titleIndexList" class="title-index-list"></div>
+      </section>`;
+
+    const search = container.querySelector('#titleIndexSearch');
+    const list = container.querySelector('#titleIndexList');
+    const count = container.querySelector('.title-index-result-count');
+    const player = container.querySelector('#titleIndexPlayer');
+    const playerStatus = container.querySelector('#titleIndexPlayerStatus');
+    const pauseButton = container.querySelector('#titleIndexPause');
+    const stopButton = container.querySelector('#titleIndexStop');
+    const audioAvailable = isSpeechSupported();
+
+    let data;
+    let playbackToken = 0;
+    let playbackQueue = [];
+    let playbackIndex = 0;
+    let currentEntryKey = null;
+    let playbackPaused = false;
+    let playbackActive = false;
+
+    function updateAudioButtons() {
+      list.querySelectorAll('[data-title-audio]').forEach((button) => {
+        const selected = button.dataset.titleAudio === currentEntryKey;
+        button.textContent = selected && playbackActive && !playbackPaused
+          ? 'Ⅱ'
+          : selected && playbackPaused
+            ? '▶'
+            : '▶';
+        button.setAttribute(
+          'aria-label',
+          selected && playbackActive && !playbackPaused
+            ? `Pausar leitura de ${button.dataset.titleAudio}`
+            : selected && playbackPaused
+              ? `Continuar leitura de ${button.dataset.titleAudio}`
+              : `Ouvir título ${button.dataset.titleAudio}`
+        );
+        button.classList.toggle('is-playing', selected && playbackActive);
+      });
+    }
+
+    function updatePlayer() {
+      player.hidden = !playbackActive && !playbackPaused;
+      pauseButton.textContent = playbackPaused ? 'Continuar' : 'Pausar';
+      pauseButton.disabled = !playbackActive && !playbackPaused;
+      updateAudioButtons();
+    }
+
+    function stopPlayback(message = 'Leitura interrompida.') {
+      playbackToken += 1;
+      playbackActive = false;
+      playbackPaused = false;
+      playbackQueue = [];
+      playbackIndex = 0;
+      currentEntryKey = null;
+      void stopSpeech();
+      playerStatus.textContent = message;
+      player.hidden = true;
+      updateAudioButtons();
+    }
+
+    function finishPlayback(token) {
+      if (token !== playbackToken) return;
+      playbackActive = false;
+      playbackPaused = false;
+      playbackQueue = [];
+      playbackIndex = 0;
+      playerStatus.textContent = 'Leitura concluída.';
+      pauseButton.disabled = true;
+      updatePlayer();
+    }
+
+    function playNext(token) {
+      if (token !== playbackToken || !playbackActive || playbackPaused) return;
+
+      if (playbackIndex >= playbackQueue.length) {
+        finishPlayback(token);
+        return;
+      }
+
+      const segment = playbackQueue[playbackIndex];
+      playerStatus.textContent = `Lendo ${playbackIndex + 1} de ${playbackQueue.length} partes…`;
+
+      speak(segment, {
+        onEnd: () => {
+          if (token !== playbackToken || !playbackActive || playbackPaused) return;
+          playbackIndex += 1;
+          playNext(token);
+        },
+        onError: () => {
+          if (token !== playbackToken) return;
+          stopPlayback('Não foi possível continuar a narração.');
+          player.hidden = false;
+        },
+      });
+    }
+
+    async function startPlayback(entry) {
+      stopPlayback('Preparando leitura…');
+      const token = playbackToken;
+
+      currentEntryKey = entry.key;
+      playbackActive = true;
+      playbackPaused = false;
+      player.hidden = false;
+      playerStatus.textContent = `Preparando ${entry.title}…`;
+      pauseButton.disabled = false;
+      updateAudioButtons();
+
+      try {
+        const verses = await getChapter(entry.bookIndex, entry.chapterIndex);
+
+        if (token !== playbackToken || !isCurrent()) return;
+
+        playbackQueue = montarFilaDeAudio(entry, verses);
+        playbackIndex = 0;
+
+        if (!playbackQueue.length) {
+          finishPlayback(token);
+          return;
+        }
+
+        playNext(token);
+      } catch (error) {
+        if (token !== playbackToken) return;
+        stopPlayback(error.message || 'Não foi possível carregar a passagem.');
+        player.hidden = false;
+      }
+    }
+
+    function pausePlayback() {
+      if (!playbackActive || playbackPaused) return;
+
+      playbackToken += 1;
+      playbackActive = false;
+      playbackPaused = true;
+      void stopSpeech();
+      playerStatus.textContent = 'Leitura pausada. Ao continuar, o trecho atual será repetido.';
+      updatePlayer();
+    }
+
+    function resumePlayback() {
+      if (!playbackPaused) return;
+
+      playbackToken += 1;
+      playbackActive = true;
+      playbackPaused = false;
+      const token = playbackToken;
+      updatePlayer();
+      playNext(token);
+    }
+
+    if (audioAvailable) {
+      pauseButton.addEventListener('click', () => {
+        if (playbackPaused) resumePlayback();
+        else pausePlayback();
+      });
+
+      stopButton.addEventListener('click', () => {
+        stopPlayback('Leitura interrompida.');
+      });
+    } else {
+      player.remove();
+    }
+
+    try {
+      data = await getTitleIndex();
+    } catch (error) {
+      if (!isCurrent()) return;
+      count.textContent = error.message || 'Não foi possível carregar o índice.';
+      count.classList.add('error');
+      return;
+    }
+
+    if (!isCurrent()) return;
+
+    function renderList(query = '') {
+      const normalized = normalizeTitleSearch(query);
+      const matches = normalized
+        ? data.entries.filter((entry) =>
+            normalized.split(/\s+/).every((token) => entry.searchText.includes(token)))
+        : data.entries;
+
+      list.replaceChildren();
+
+      count.textContent = normalized
+        ? `${matches.length} título(s) encontrado(s)`
+        : `${matches.length} títulos disponíveis`;
+
+      matches.forEach((entry) => {
+        list.appendChild(titleRow(entry, audioAvailable));
+      });
+
+      if (!matches.length) {
+        list.appendChild(el('p', { className: 'title-index-empty' },
+          'Nenhum título corresponde à pesquisa.'));
+      }
+
+      updateAudioButtons();
+    }
+
+    renderList();
+    search.addEventListener('input', () => renderList(search.value));
+
+    list.addEventListener('click', (event) => {
+      const audioButton = event.target.closest('[data-title-audio]');
+
+      if (audioButton) {
+        const entry = data.entries.find(
+          (item) => item.key === audioButton.dataset.titleAudio
+        );
+        if (!entry) return;
+
+        if (entry.key === currentEntryKey && playbackActive) {
+          pausePlayback();
+        } else if (entry.key === currentEntryKey && playbackPaused) {
+          resumePlayback();
+        } else {
+          startPlayback(entry);
+        }
+        return;
+      }
+
+      const openButton = event.target.closest('[data-title-open]');
+      if (!openButton) return;
+
+      const entry = data.entries.find(
+        (item) => item.key === openButton.dataset.titleOpen
+      );
+      if (!entry) return;
+
+      stopPlayback();
+      navigateTo(`/indice-titulos/estudo/${entry.bookIndex}/${entry.chapterIndex}/${entry.startVerseIndex}`);
+    });
+  },
+};

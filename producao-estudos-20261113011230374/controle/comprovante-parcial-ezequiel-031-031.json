@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "031-031",
+  "studies": 1,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-31.md": "ede624c37a39c37600ec15eba7e6d104d81501615c7169ed4a927ce7bedd9abe",
+    "relatorio-parcial-031-031.md": "2205f16796c979d87134e259b1f1e3e8726f7875fb0a45dbd6a59a1a506dee90",
+    "hashes-parcial-031-031.sha256": "c163c5aa58c36649eeec1bd18789cd753b8f649100de19ddbd51dd14c25058e4"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

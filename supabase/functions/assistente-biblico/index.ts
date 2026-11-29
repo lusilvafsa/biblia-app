@@ -122,7 +122,15 @@ function aguardar(ms: number) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-async function chamarGemini(texto: string, geminiApiKey: string) {
+type ConteudoGemini = {
+  role: "user" | "model";
+  parts: { text: string }[];
+};
+
+async function chamarGemini(
+  contents: ConteudoGemini[],
+  geminiApiKey: string,
+) {
   return await fetch(
     `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent?key=${encodeURIComponent(geminiApiKey)}`,
     {
@@ -134,12 +142,7 @@ async function chamarGemini(texto: string, geminiApiKey: string) {
         systemInstruction: {
           parts: [{ text: SYSTEM_INSTRUCTION }],
         },
-        contents: [
-          {
-            role: "user",
-            parts: [{ text: texto }],
-          },
-        ],
+        contents,
         generationConfig: {
           maxOutputTokens: 1600,
         },
@@ -206,6 +209,7 @@ Deno.serve(async (req: Request) => {
     tipo?: unknown;
     chave?: unknown;
     consultarUso?: unknown;
+    conversaId?: unknown;
   };
 
   try {
@@ -289,6 +293,106 @@ Deno.serve(async (req: Request) => {
 
   const userId = quem.userId;
 
+  // Recupera o histórico e confirma a propriedade da conversa.
+  const conversaId = typeof body.conversaId === "string"
+    ? body.conversaId.trim()
+    : "";
+  const uuidValido = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+
+  if (!uuidValido.test(conversaId)) {
+    return Response.json(
+      { erro: "Conversa inválida. Abra ou crie uma conversa antes de enviar sua pergunta." },
+      { status: 400, headers: corsHeaders },
+    );
+  }
+
+  const { data: conversa, error: erroConversa } = await adminClient
+    .from("assistente_conversas")
+    .select("id")
+    .eq("id", conversaId)
+    .eq("user_id", userId)
+    .maybeSingle();
+
+  if (erroConversa) {
+    console.error("[assistente-biblico] Falha ao validar conversa.");
+    return Response.json(
+      { erro: "Não foi possível carregar esta conversa agora. Tente novamente." },
+      { status: 503, headers: corsHeaders },
+    );
+  }
+
+  if (!conversa) {
+    return Response.json(
+      { erro: "Conversa não encontrada ou sem permissão de acesso." },
+      { status: 404, headers: corsHeaders },
+    );
+  }
+
+  const { data: mensagensSalvas, error: erroHistorico } = await adminClient
+    .from("assistente_mensagens")
+    .select("id, role, conteudo, created_at")
+    .eq("conversa_id", conversaId)
+    .eq("user_id", userId)
+    .order("created_at", { ascending: false })
+    .order("id", { ascending: false })
+    .limit(20);
+
+  if (erroHistorico) {
+    console.error("[assistente-biblico] Falha ao recuperar histórico.");
+    return Response.json(
+      { erro: "Não foi possível recuperar o histórico desta conversa. Tente novamente." },
+      { status: 503, headers: corsHeaders },
+    );
+  }
+
+  // Confirma que a pergunta salva é a mesma recebida nesta chamada.
+  if (
+    !mensagensSalvas?.length ||
+    mensagensSalvas[0].role !== "user" ||
+    mensagensSalvas[0].conteudo !== texto
+  ) {
+    return Response.json(
+      { erro: "A última mensagem não corresponde à pergunta enviada. Atualize a conversa e tente novamente." },
+      { status: 409, headers: corsHeaders },
+    );
+  }
+
+  // Prioriza as mensagens recentes, com limite de 24 mil caracteres.
+  const mensagensEmOrdem = mensagensSalvas.slice().reverse();
+  const selecionadas: typeof mensagensEmOrdem = [];
+  let caracteresHistorico = 0;
+
+  for (let i = mensagensEmOrdem.length - 1; i >= 0; i--) {
+    const mensagem = mensagensEmOrdem[i];
+    const tamanho = mensagem.conteudo.length;
+
+    if (caracteresHistorico + tamanho > 24000) break;
+
+    selecionadas.unshift(mensagem);
+    caracteresHistorico += tamanho;
+  }
+
+  // O Gemini espera que a primeira mensagem seja do usuário.
+  while (selecionadas.length && selecionadas[0].role !== "user") {
+    selecionadas.shift();
+  }
+
+  const conteudosGemini: ConteudoGemini[] = [];
+
+  for (const mensagem of selecionadas) {
+    const role = mensagem.role === "assistant" ? "model" : "user";
+    const anterior = conteudosGemini[conteudosGemini.length - 1];
+
+    if (anterior?.role === role) {
+      anterior.parts[0].text += "\n\n" + mensagem.conteudo;
+    } else {
+      conteudosGemini.push({
+        role,
+        parts: [{ text: mensagem.conteudo }],
+      });
+    }
+  }
+
   // Verifica a configuração antes de reservar uma pergunta na quota.
   const geminiApiKey = Deno.env.get("GEMINI_API_KEY");
 
@@ -355,7 +459,7 @@ Deno.serve(async (req: Request) => {
     let data: any = null;
 
     for (let tentativa = 1; tentativa <= MAX_TENTATIVAS_GEMINI; tentativa++) {
-      response = await chamarGemini(texto, geminiApiKey);
+      response = await chamarGemini(conteudosGemini, geminiApiKey);
       data = await response.json();
 
       if (response.ok) break;

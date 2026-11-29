@@ -1,0 +1,38 @@
+{
+  "batch": "0053",
+  "newStudies": 24,
+  "totalProduced": 1714,
+  "totalTitles": 2016,
+  "remaining": 302,
+  "bookCompleted": "Romanos",
+  "completedChapters": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "partialChapters": [],
+  "markdownFiles": 10,
+  "downloads": {
+    "markdownDirectory": "/storage/emulated/0/Download/estudos-titulos-biblia/romanos/lote-0053",
+    "controlsDirectory": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0053-controles",
+    "markdownManifestChecks": 10,
+    "controlsManifestChecks": 7,
+    "additionalManifestFilesHashChecked": 3,
+    "filesInMarkdownDirectory": 11,
+    "filesInControlsDirectory": 11
+  },
+  "editorialStatus": "pendente",
+  "next": {
+    "book": "1 Coríntios",
+    "reference": "1 Coríntios 1:1–9",
+    "key": "45-0-0"
+  },
+  "officialFilesModified": false
+}

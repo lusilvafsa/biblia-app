@@ -1,0 +1,24 @@
+{
+  "batch": 86,
+  "range": "Atos 24:26–27; 25:1–8",
+  "evaluatedCumulative": 859,
+  "total": 1007,
+  "classes": {
+    "A": 183,
+    "B": 603,
+    "C": 38,
+    "D": 35
+  },
+  "candidatesCumulative": 631,
+  "legacyDifference": 10,
+  "next": "Atos 25:9–18",
+  "lastBatch": {
+    "A": 8,
+    "B": 2,
+    "C": 0,
+    "D": 0
+  },
+  "candidateFile": "atos25/lote-001.mjs",
+  "officialHashBefore": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "officialHashAfter": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b"
+}

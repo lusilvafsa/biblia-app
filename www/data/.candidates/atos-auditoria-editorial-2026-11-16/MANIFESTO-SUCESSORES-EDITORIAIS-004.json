@@ -1,0 +1,72 @@
+{
+  "id": "sucessao-editorial-004",
+  "type": "revisao-editorial",
+  "status": "aprovado_editorialmente_pendente_de_incorporacao_oficial",
+  "createdAt": "2026-11-17",
+  "basedOnManifest": "reconciliacao-candidatos-v114/MANIFESTO-CANDIDATOS-ATIVOS-v114.json",
+  "officialFileModified": false,
+  "historicalCandidatesPreserved": true,
+  "preservedPriorRecord": {
+    "reference": "Atos 12:20",
+    "source": "atos12/lote-003-v2.mjs",
+    "sourceSha256": "85ecb3ff6bff2e3e232f9c86c17325ac69cdeceb6c8768751486319a4fbb24bf",
+    "includedUnchangedIn": "atos12/lote-003-v3.mjs"
+  },
+  "records": [
+    {
+      "reference": "Atos 12:23",
+      "key": "43-11-22",
+      "originalClass": "C",
+      "originalCandidatePath": "atos12/lote-003.mjs",
+      "originalModuleSha256": "e4c016219818729e99af63dd6f20059bb3aaca615b228acddcbbacdafe1d2916",
+      "successorCandidatePath": "atos12/lote-003-v3.mjs",
+      "successorModuleSha256": "586141276b2e65af705501ca07771d60935938f6bde2cdfa877f6deb4cd7f850",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 13:8",
+      "key": "43-12-7",
+      "originalClass": "C",
+      "originalCandidatePath": "atos13/lote-002.mjs",
+      "originalModuleSha256": "f2db09087427987d590556793949c919324fed5879300a65c94044b1e5b52abd",
+      "successorCandidatePath": "atos13/lote-002-v2.mjs",
+      "successorModuleSha256": "12be198414deed62b4b8c47e5866123ff308d449c5f37584c1f62284404b3f54",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 13:42",
+      "key": "43-12-41",
+      "originalClass": "C",
+      "originalCandidatePath": "atos13/lote-005.mjs",
+      "originalModuleSha256": "66d604d3679775bddc79f941ab6838c781bb0eb7843e5b14f2532151d0fad71b",
+      "successorCandidatePath": "atos13/lote-005-v2.mjs",
+      "successorModuleSha256": "829d951df44f4f371b548eb93a3ddbfc13a6668f46b67d22fe534785b283f788",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 15:10",
+      "key": "43-14-9",
+      "originalClass": "C",
+      "originalCandidatePath": "atos15/lote-003.mjs",
+      "originalModuleSha256": "ca5470c66fc51b062b49a84d60a98589b5d01b3c52c4bbfb83a9a7e19348b7be",
+      "successorCandidatePath": "atos15/lote-003-v2.mjs",
+      "successorModuleSha256": "db3fb0bae556de15ec65d9bdae8d07b8a2ee631b2c6fae1bd84fa48deef09fd8",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 15:12",
+      "key": "43-14-11",
+      "originalClass": "C",
+      "originalCandidatePath": "atos15/lote-003.mjs",
+      "originalModuleSha256": "ca5470c66fc51b062b49a84d60a98589b5d01b3c52c4bbfb83a9a7e19348b7be",
+      "successorCandidatePath": "atos15/lote-003-v2.mjs",
+      "successorModuleSha256": "db3fb0bae556de15ec65d9bdae8d07b8a2ee631b2c6fae1bd84fa48deef09fd8",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    }
+  ]
+}

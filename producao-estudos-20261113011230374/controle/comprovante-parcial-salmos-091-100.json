@@ -1,0 +1,23 @@
+{
+  "book": "Salmos",
+  "range": "091-100",
+  "studies": 10,
+  "markdownFiles": 11,
+  "files": {
+    "salmos-capitulo-91.md": "b04c0aa114ecb9e434bfa76f95c3c61bf1751b8bacca2ce478222d8969d6e10a",
+    "salmos-capitulo-92.md": "cd385629b1271b18bcfbbc1245a010a59dec5346457990adce967af7771be702",
+    "salmos-capitulo-93.md": "83d4cdca6bccd5d94e2d293d21a8c7cec5f6a41b15010ae5155249a0603aeb3f",
+    "salmos-capitulo-94.md": "d78d0f2864b0e47f3e90f0c5e021e9f176f356bda348ca1a8f6e31c40156e76e",
+    "salmos-capitulo-95.md": "8b81275a38801bdfbc880f6136c2ea58c2a316eb4b0d42121b4b7da905c20955",
+    "salmos-capitulo-96.md": "c206ac8efc2ba256bda4b58667fe3938e88f84f04adbb5a6e9d18ab7eb6a2dec",
+    "salmos-capitulo-97.md": "f18b1031e430778a424cebb016906bbc45d6ffce876c7c49ba6fd9176cbf2dbd",
+    "salmos-capitulo-98.md": "7e3dd8ed9c1cc216d2792e42afafb8b7574702ada86144bf67f6ed592bfd85f1",
+    "salmos-capitulo-99.md": "58bd7f6e380577667e8d1585f2e9222f4bced87c31bf0f13ce3b8391991bd57b",
+    "salmos-capitulo-100.md": "252128bb77e093c6639b7ec5992b45a978432900e782be49c2434dc8222883d1",
+    "relatorio-parcial-091-100.md": "21df6d88af471969deeb4d55d5e324da87de381e3eedc6d0ac063e99274bc0b0",
+    "hashes-parcial-091-100.sha256": "31548d42b73231694750b9773c5059ba93245900b99f1dc2f253329f64f9a1a4"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/salmos",
+  "hashesVerified": true,
+  "bookComplete": false
+}

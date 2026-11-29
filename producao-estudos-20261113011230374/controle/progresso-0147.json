@@ -1,0 +1,29 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 26,
+      "expected": 56
+    }
+  ],
+  "produced": 147,
+  "validated": 147,
+  "pending": 1869,
+  "next": {
+    "book": "Números",
+    "key": "3-16-0",
+    "identificacao": "Números 17:1–13 — A Vara de Arão Floresce"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

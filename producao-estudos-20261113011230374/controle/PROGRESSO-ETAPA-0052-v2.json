@@ -1,0 +1,41 @@
+{
+  "batch": "0052",
+  "producedThisExecution": 40,
+  "accumulated": 1690,
+  "total": 2016,
+  "remaining": 326,
+  "completedBooks": 43,
+  "currentBook": {
+    "name": "Romanos",
+    "produced": 14,
+    "expected": 38,
+    "pending": 24,
+    "chaptersComplete": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "next": {
+    "book": "Romanos",
+    "key": "44-6-0",
+    "identificacao": "Romanos 7:1–6 — Livres da Lei"
+  },
+  "validation": {
+    "acfExact": 40,
+    "structure": 40,
+    "nodeCheck": 40,
+    "errors": 0,
+    "warnings": 0,
+    "editorialReview": "pending"
+  },
+  "markdown": {
+    "complete": 18,
+    "partial": 0,
+    "downloadCopy": "52/52 copied and SHA-256 verified"
+  },
+  "officialFilesModified": false
+}

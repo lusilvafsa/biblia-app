@@ -1,0 +1,356 @@
+{
+  "batch": "0053",
+  "book": "Romanos",
+  "newStudiesInBatch": 24,
+  "completeChapters": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "partialChapters": [],
+  "chapters": [
+    {
+      "chapter": 7,
+      "studies": 2,
+      "expected": 2,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-07.md"
+    },
+    {
+      "chapter": 8,
+      "studies": 3,
+      "expected": 3,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-08.md"
+    },
+    {
+      "chapter": 9,
+      "studies": 2,
+      "expected": 2,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-09.md"
+    },
+    {
+      "chapter": 10,
+      "studies": 1,
+      "expected": 1,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-10.md"
+    },
+    {
+      "chapter": 11,
+      "studies": 3,
+      "expected": 3,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-11.md"
+    },
+    {
+      "chapter": 12,
+      "studies": 3,
+      "expected": 3,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-12.md"
+    },
+    {
+      "chapter": 13,
+      "studies": 3,
+      "expected": 3,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-13.md"
+    },
+    {
+      "chapter": 14,
+      "studies": 1,
+      "expected": 1,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-14.md"
+    },
+    {
+      "chapter": 15,
+      "studies": 3,
+      "expected": 3,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-15.md"
+    },
+    {
+      "chapter": 16,
+      "studies": 3,
+      "expected": 3,
+      "status": "COMPLETO",
+      "markdown": "romanos-capitulo-16.md"
+    }
+  ],
+  "studies": [
+    {
+      "key": "44-6-0",
+      "book": "Romanos",
+      "chapter": 7,
+      "identificacao": "Romanos 7:1–6 — Livres da Lei",
+      "range": "Romanos 7:1–6",
+      "candidate": "romanos/estudos/44-6-0__livres-da-lei/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e2d0552e3afaff56edf0b7f16c07fbcc8e3906b439b5bc0bee3075d7cbc5b696",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-6-6",
+      "book": "Romanos",
+      "chapter": 7,
+      "identificacao": "Romanos 7:7–25 — A Luta contra o Pecado",
+      "range": "Romanos 7:7–25",
+      "candidate": "romanos/estudos/44-6-6__a-luta-contra-o-pecado/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "236eb43f032db224cf10d50b7d70c529dad6551bb093475cfd8812c5abd895dd",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-7-0",
+      "book": "Romanos",
+      "chapter": 8,
+      "identificacao": "Romanos 8:1–17 — A Vida no Espírito",
+      "range": "Romanos 8:1–17",
+      "candidate": "romanos/estudos/44-7-0__a-vida-no-espirito/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e6ad1811270c130c61937369c5fd3ffa405ff24eba600b4eb53cc393d22c6fe4",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-7-17",
+      "book": "Romanos",
+      "chapter": 8,
+      "identificacao": "Romanos 8:18–30 — A Esperança da Glória",
+      "range": "Romanos 8:18–30",
+      "candidate": "romanos/estudos/44-7-17__a-esperanca-da-gloria/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0a380fc2404764deb3ed4ffbb0ee855d62dc791c2e9c30384508f6cc27d2726f",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-7-30",
+      "book": "Romanos",
+      "chapter": 8,
+      "identificacao": "Romanos 8:31–39 — O Amor de Deus em Cristo",
+      "range": "Romanos 8:31–39",
+      "candidate": "romanos/estudos/44-7-30__o-amor-de-deus-em-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3b4cac51dd70a8f2d8d5135de9b9d7bfeea77e05e94e041f6586c6d2b7ddcc8c",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-8-0",
+      "book": "Romanos",
+      "chapter": 9,
+      "identificacao": "Romanos 9:1–5 — A Tristeza de Paulo por Israel",
+      "range": "Romanos 9:1–5",
+      "candidate": "romanos/estudos/44-8-0__a-tristeza-de-paulo-por-israel/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "258dc195d1b2a1548390eae5ec06b0361f5b20a64999ee21f23fe3d927828bfa",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-8-5",
+      "book": "Romanos",
+      "chapter": 9,
+      "identificacao": "Romanos 9:6–33 — A Escolha Soberana de Deus",
+      "range": "Romanos 9:6–33",
+      "candidate": "romanos/estudos/44-8-5__a-escolha-soberana-de-deus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "aca710ebd3ae50545fa9c3af88b449c0fb39d615594af4604ec3af0f32f5cded",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-9-0",
+      "book": "Romanos",
+      "chapter": 10,
+      "identificacao": "Romanos 10:1–21 — Israel e a Justiça pela Fé",
+      "range": "Romanos 10:1–21",
+      "candidate": "romanos/estudos/44-9-0__israel-e-a-justica-pela-fe/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b44b99ee6f8068a4861f7fa634dca68c2ebdc80bbb38e80d296b3b1bfa54f4f3",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-10-0",
+      "book": "Romanos",
+      "chapter": 11,
+      "identificacao": "Romanos 11:1–10 — O Remanescente de Israel",
+      "range": "Romanos 11:1–10",
+      "candidate": "romanos/estudos/44-10-0__o-remanescente-de-israel/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "cae5f26b70499fea7d3ed2f383b4b3344bf7d1a8a56b8967fdf319a9f1119f92",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-10-10",
+      "book": "Romanos",
+      "chapter": 11,
+      "identificacao": "Romanos 11:11–32 — A Salvação dos Gentios",
+      "range": "Romanos 11:11–32",
+      "candidate": "romanos/estudos/44-10-10__a-salvacao-dos-gentios/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "2ecca4b96940c18acc4a7eb5ba8063b3d3718a5adc712c5e09fad81ab57f22a0",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-10-32",
+      "book": "Romanos",
+      "chapter": 11,
+      "identificacao": "Romanos 11:33–36 — Louvor à Sabedoria de Deus",
+      "range": "Romanos 11:33–36",
+      "candidate": "romanos/estudos/44-10-32__louvor-a-sabedoria-de-deus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "5e5b0815e5dbe09777dd79a5585f4285ddd3564331d572dfcc8d381b7f6b08a6",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-11-0",
+      "book": "Romanos",
+      "chapter": 12,
+      "identificacao": "Romanos 12:1–2 — Sacrifício Vivo",
+      "range": "Romanos 12:1–2",
+      "candidate": "romanos/estudos/44-11-0__sacrificio-vivo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ffcb3d263af2d025ff98e457020fcc23ba27bd671f08b75ac3bd29abb44c882e",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-11-2",
+      "book": "Romanos",
+      "chapter": 12,
+      "identificacao": "Romanos 12:3–8 — Os Dons na Igreja",
+      "range": "Romanos 12:3–8",
+      "candidate": "romanos/estudos/44-11-2__os-dons-na-igreja/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a7a9289e8a3deef509aeb9f49ce0b45293ac6af165cfbc42ee2e3285b9f1cb96",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-11-8",
+      "book": "Romanos",
+      "chapter": 12,
+      "identificacao": "Romanos 12:9–21 — O Amor Sincero",
+      "range": "Romanos 12:9–21",
+      "candidate": "romanos/estudos/44-11-8__o-amor-sincero/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "282db3eba7d64d7304ed435333b51aa7c16b1d3763df2a1e4c8e483626b49ef6",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-12-0",
+      "book": "Romanos",
+      "chapter": 13,
+      "identificacao": "Romanos 13:1–7 — Submissão às Autoridades",
+      "range": "Romanos 13:1–7",
+      "candidate": "romanos/estudos/44-12-0__submissao-as-autoridades/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7d090ea2160b2abcc306d2a564775b9a21dc4e1785fc248649a63eacc9feb44e",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-12-7",
+      "book": "Romanos",
+      "chapter": 13,
+      "identificacao": "Romanos 13:8–10 — Amor e Lei",
+      "range": "Romanos 13:8–10",
+      "candidate": "romanos/estudos/44-12-7__amor-e-lei/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1d7bfbbafc87ce02fb9c99f6f0603c4033fcc3b3c298a64be870305082c85b71",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-12-10",
+      "book": "Romanos",
+      "chapter": 13,
+      "identificacao": "Romanos 13:11–14 — A Noite Vai Alta",
+      "range": "Romanos 13:11–14",
+      "candidate": "romanos/estudos/44-12-10__a-noite-vai-alta/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e20b9298bc721c2ad6e648e95a2905f761c46e04c01264afcd99a17258d3aac0",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-13-0",
+      "book": "Romanos",
+      "chapter": 14,
+      "identificacao": "Romanos 14:1–23 — Não Julgueis o Irmão",
+      "range": "Romanos 14:1–23",
+      "candidate": "romanos/estudos/44-13-0__nao-julgueis-o-irmao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0dc651cdd013a5478014c3d3b06d19680818853faf084c51b7c916ed7a6c9dad",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-14-0",
+      "book": "Romanos",
+      "chapter": 15,
+      "identificacao": "Romanos 15:1–13 — Imitar a Cristo",
+      "range": "Romanos 15:1–13",
+      "candidate": "romanos/estudos/44-14-0__imitar-a-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e770fb2b55f8b561066f5f39fab84c84924f4a86e064a472ba4381aea51a8284",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-14-13",
+      "book": "Romanos",
+      "chapter": 15,
+      "identificacao": "Romanos 15:14–21 — Paulo e Seu Ministério",
+      "range": "Romanos 15:14–21",
+      "candidate": "romanos/estudos/44-14-13__paulo-e-seu-ministerio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "bd30d5d7b0277fa4964a6b90cf4cc7cf1d367ae736d268d358af85967a12c95b",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-14-21",
+      "book": "Romanos",
+      "chapter": 15,
+      "identificacao": "Romanos 15:22–33 — Os Planos de Paulo",
+      "range": "Romanos 15:22–33",
+      "candidate": "romanos/estudos/44-14-21__os-planos-de-paulo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "111e29466c05f4e233ec9a2ad4e1f8403769b61c3b877b22e0df9cf0f5211c9b",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-15-0",
+      "book": "Romanos",
+      "chapter": 16,
+      "identificacao": "Romanos 16:1–16 — Saudações Finais",
+      "range": "Romanos 16:1–16",
+      "candidate": "romanos/estudos/44-15-0__saudacoes-finais/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "fbecdcb2971480e07ecc1c51b3418053fb056cc937c9fb010d7e5518479569b2",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-15-16",
+      "book": "Romanos",
+      "chapter": 16,
+      "identificacao": "Romanos 16:17–24 — Cuidado com os que Causam Divisões",
+      "range": "Romanos 16:17–24",
+      "candidate": "romanos/estudos/44-15-16__cuidado-com-os-que-causam-divisoes/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "537a4aaed0d57f0d92d113bfdaa05e88ebaa0e5d02007bb2e1967672feb3556f",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "44-15-24",
+      "book": "Romanos",
+      "chapter": 16,
+      "identificacao": "Romanos 16:25–27 — Doxologia",
+      "range": "Romanos 16:25–27",
+      "candidate": "romanos/estudos/44-15-24__doxologia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "795762ce08094016b33002e03e769c39cb1dc69c4aab6de049db2d315986ff7a",
+      "validation": "OK",
+      "editorialStatus": "pendente"
+    }
+  ]
+}

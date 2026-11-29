@@ -1,0 +1,46 @@
+{
+  "status": "validado_tecnicamente_pendente_de_autorizacao_editorial_e_incorporacao",
+  "createdAt": "2026-11-18T15:22:45.679Z",
+  "reference": "Gênesis 3:22–24",
+  "key": "0-2-21",
+  "title": "A Expulsão do Éden",
+  "sourceV1": {
+    "path": "/data/data/com.termux/files/usr/tmp/title-studies-EMYaOa/genesis-03-22-24__0-2-21__a-expulsao-do-eden/titleStudies.v1.candidate.mjs",
+    "sha256": "b5e4d7236ac98c807fdff82dcf1c30812056485f1d6ace31c3ca414f19b3681d",
+    "preserved": true
+  },
+  "sourceV2": {
+    "path": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/genesis/estudos/0-2-21__a-expulsao-do-eden/titleStudies.v2.revisado.candidate.mjs",
+    "sha256": "97e913e10011413d80516bab9bb56124ef020c490c54ff6140f0d4b36083b14f",
+    "preserved": true
+  },
+  "candidateV3": {
+    "path": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/genesis/estudos/0-2-21__a-expulsao-do-eden/titleStudies.v3.revisado.candidate.mjs",
+    "sha256": "f5d0db3afe3f56d720fe5b81d1039e723eb296374bfc9f98a444d577755a088d"
+  },
+  "change": {
+    "field": "explicacao",
+    "from": "Deus declara que o homem conhece o bem e o mal",
+    "to": "Deus declara que o homem se tornou como um de nós, conhecendo o bem e o mal",
+    "onlyRequestedPhraseChanged": true
+  },
+  "checks": {
+    "esModuleSyntax": "PASS — node --input-type=module --check",
+    "moduleImport": "PASS",
+    "singleKey": "PASS",
+    "titleAndReference": "PASS",
+    "sixFields": "PASS",
+    "allNonempty": "PASS",
+    "referencesPreservedExactly": "PASS",
+    "otherFieldsPreservedExactly": "PASS",
+    "v1AndV2HashesUnchanged": "PASS",
+    "officialTitleStudiesUnchanged": "PASS"
+  },
+  "official": {
+    "path": "/data/data/com.termux/files/home/biblia-app/www/data/titleStudies.js",
+    "sha256Before": "0a731e5b70fb7fc945653ba3cc680825b36bd91914cda379bbfb756155c972de",
+    "sha256After": "0a731e5b70fb7fc945653ba3cc680825b36bd91914cda379bbfb756155c972de",
+    "unchanged": true
+  },
+  "note": "Validação técnica não equivale a aprovação editorial nem autoriza incorporação."
+}

@@ -1,0 +1,94 @@
+{
+  "book": "Miquéias",
+  "bookIndex": 32,
+  "first": 1,
+  "last": 2,
+  "expected": 7,
+  "producedSoFar": 2,
+  "exported": 2,
+  "pending": 5,
+  "editorialPending": 2,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/miqueias/markdown-parcial-001-002",
+  "slug": "miqueias",
+  "manifestName": "hashes-parcial-001-002.sha256",
+  "manifestSHA256": "b3dd77b7d0ff3f77ec07800590f202d8093672f23f134cf8477d343706fb4457",
+  "files": {
+    "miqueias-capitulo-01.md": "f9d2c8d24398c69c90a90604736d2f2b6d9fc5e23885e0fea687a4c3847174aa",
+    "miqueias-capitulo-02.md": "37c21c5cfd00bbeca3a9426c9ab31e4081c62b53af88fac36b1acd83beba9848",
+    "relatorio-parcial-001-002.md": "bae5930939c028edafab7050f8d595198bd62672d0944807deeff5e1cfb2b5af"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "32-0-0",
+        "book": "Miquéias",
+        "chapter": 1,
+        "start": 1,
+        "end": 16,
+        "title": "O Juízo sobre Samaria e Jerusalém",
+        "identificacao": "Miquéias 1:1–16 — O Juízo sobre Samaria e Jerusalém",
+        "version": "acf",
+        "verses": [
+          "Palavra do SENHOR, que veio a Miquéias, morastita, nos dias de Jotão, Acaz e Ezequias, reis de Judá, a qual ele viu sobre Samaria e Jerusalém.",
+          "Ouvi, todos os povos, presta atenção, ó terra, e tudo o que nela há; e seja o Senhor DEUS testemunha contra vós, o Senhor, desde o seu santo templo.",
+          "Porque eis que o Senhor está para sair do seu lugar, e descerá, e andará sobre as alturas da terra.",
+          "E os montes debaixo dele se derreterão, e os vales se fenderão, como a cera diante do fogo, como as águas que se precipitam num abismo.",
+          "Tudo isto por causa da transgressão de Jacó, e dos pecados da casa de Israel. Qual é a transgressão de Jacó? Não é Samaria? E quais os altos de Judá? Não é Jerusalém?",
+          "Por isso farei de Samaria um montão de pedras do campo, uma terra de plantar vinhas, e farei rolar as suas pedras no vale, e descobrirei os seus fundamentos.",
+          "E todas as suas imagens de escultura serão despedaçadas, e todas as suas ofertas serão queimadas pelo fogo, e de todos os seus ídolos eu farei uma assolação; porque pela paga de prostituta os ajuntou, e para a paga de prostituta voltarão.",
+          "Por isso lamentarei, e gemerei, andarei despojado e nu; farei lamentação como de chacais, e pranto como de avestruzes.",
+          "Porque a sua chaga é incurável, porque chegou até Judá; estendeu-se até à porta do meu povo, até Jerusalém.",
+          "Não o anuncieis em Gate, nem choreis muito; revolve-te no pó, na casa de Afra.",
+          "Passa, ó moradora de Safir, em vergonhosa nudez; a moradora de Zaanã não saiu; o pranto de Bete-Ezel tirará de vós a sua posição.",
+          "Porque a moradora de Marote sofre pelo bem; porque desceu do Senhor o mal até à porta de Jerusalém.",
+          "Ata os animais ligeiros ao carro, ó moradora de Laquis; esta foi o princípio do pecado para a filha de Sião, porque em ti se acharam as transgressões de Israel.",
+          "Por isso darás presentes a Moresete-Gate; as casas de Aczibe se tornarão em engano para os reis de Israel.",
+          "Ainda trarei a ti, ó moradora de Maressa, aquele que te possuirá; chegará até Adulão a glória de Israel.",
+          "Faze-te calva, e tosquia-te, por causa dos filhos das tuas delícias; alarga a tua calva como a águia, porque de ti foram levados cativos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/miqueias/estudos/32-0-0__o-juizo-sobre-samaria-e-jerusalem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "30d52c3eb30d7e56f3074c3098b86d442f9bae08eb4f3f1f5c4c40483a7c0ef8",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "miqueias-capitulo-01.md"
+    },
+    {
+      "p": {
+        "key": "32-1-0",
+        "book": "Miquéias",
+        "chapter": 2,
+        "start": 1,
+        "end": 13,
+        "title": "Ais sobre os Opressores",
+        "identificacao": "Miquéias 2:1–13 — Ais sobre os Opressores",
+        "version": "acf",
+        "verses": [
+          "Ai daqueles que nas suas camas intentam a iniqüidade, e maquinam o mal; à luz da alva o praticam, porque está no poder da sua mão!",
+          "E cobiçam campos, e roubam-nos, cobiçam casas, e arrebatam-nas; assim fazem violência a um homem e à sua casa, a uma pessoa e à sua herança.",
+          "Portanto, assim diz o Senhor: Eis que projeto um mal contra esta família, do qual não tirareis os vossos pescoços, e não andareis tão altivos, porque o tempo será mau.",
+          "Naquele dia se levantará sobre vós um provérbio, e se lamentará pranto lastimoso, dizendo: Nós estamos inteiramente desolados; a porção do meu povo ele a troca; como me despoja! Tira os nossos campos e os reparte!",
+          "Portanto, não terás tu na congregação do Senhor quem lance o cordel pela sorte.",
+          "Não profetizeis aos que profetizam; eles não profetizarão para eles, pois não se apartará a sua vergonha.",
+          "Ó vós que sois chamados casa de Jacó, porventura encurtou-se o Espírito do Senhor? São estas as suas obras? E não é assim que fazem bem as minhas palavras ao que anda retamente?",
+          "Mas ontem, se levantou o meu povo como inimigo; de sobre a vestidura tirastes a capa daqueles que passavam seguros, como homens que voltavam da guerra.",
+          "Lançastes fora as mulheres do meu povo, da casa das suas delícias; das suas crianças tirastes para sempre a minha glória.",
+          "Levantai-vos, e ide-vos, porque este não é lugar de descanso; por causa da imundícia que traz destruição, sim, destruição enorme.",
+          "Se houver alguém que, andando com espírito de falsidade, mentir, dizendo: Eu te profetizarei sobre o vinho e a bebida forte; será esse tal o profeta deste povo.",
+          "Certamente te ajuntarei todo, ó Jacó; certamente congregarei o restante de Israel; pô-los-ei todos juntos, como ovelhas de Bozra; como o rebanho no meio do seu pasto, farão estrondo por causa da multidão dos homens.",
+          "Subirá diante deles o que abrirá o caminho; eles romperão, e entrarão pela porta, e sairão por ela; e o rei irá adiante deles, e o Senhor à testa deles."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/miqueias/estudos/32-1-0__ais-sobre-os-opressores/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "827a5120f2957be93f21a8fff539ca84546159b5be06074155c1c47eb21de0cf",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "miqueias-capitulo-02.md"
+    }
+  ],
+  "bookComplete": false
+}

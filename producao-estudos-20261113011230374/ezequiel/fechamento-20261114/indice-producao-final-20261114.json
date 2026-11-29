@@ -1,0 +1,218 @@
+{
+  "book": "Ezequiel",
+  "bookIndex": 25,
+  "chapters": 48,
+  "expected": 62,
+  "produced": 62,
+  "validated": 62,
+  "pendingEditorial": 62,
+  "errors": 0,
+  "warnings": 0,
+  "validReferences": 149,
+  "completeChapterMarkdown": 48,
+  "downloadStatus": "preparado; cópia será conferida antes da retomada",
+  "files": [
+    {
+      "name": "ezequiel-capitulo-01.md",
+      "sha256": "32ec4787216fe740abe62b44d6e92eef9fb1ed13972ec635a979d7f6f956f014"
+    },
+    {
+      "name": "ezequiel-capitulo-02.md",
+      "sha256": "dbcc6839219a93a03a95d3651d7169f6f21706647964a1e88e9cc8dbff059b3c"
+    },
+    {
+      "name": "ezequiel-capitulo-03.md",
+      "sha256": "03d0e35d525e07ef765d883bcc16f9f8f8b88690ea1f89573142f49f9a996748"
+    },
+    {
+      "name": "ezequiel-capitulo-04.md",
+      "sha256": "1bed961c43e0fbb67400cffa37e444a891637a74de6411ca7b105edec575ace2"
+    },
+    {
+      "name": "ezequiel-capitulo-05.md",
+      "sha256": "d748676df81b89dc244c14d3789a0c8838ce0c612b1a4a222a910bc786b1e222"
+    },
+    {
+      "name": "ezequiel-capitulo-06.md",
+      "sha256": "07b8b700a31782ef55c19c838d4f6c32060497e2af13d9d0838731935c69b09f"
+    },
+    {
+      "name": "ezequiel-capitulo-07.md",
+      "sha256": "ea335c2bfa6bcc329351127e57fa29b7d510a9ee27159009a1c3fb81f31e516b"
+    },
+    {
+      "name": "ezequiel-capitulo-08.md",
+      "sha256": "4a2b6d393648e8dad95a07de862ddbf1ea6fe1170e88b94e30226a9404587fc7"
+    },
+    {
+      "name": "ezequiel-capitulo-09.md",
+      "sha256": "183a884aece019a2adac7a0ff0184d6a807b21dee6d325becfaf3528ec7c44df"
+    },
+    {
+      "name": "ezequiel-capitulo-10.md",
+      "sha256": "02eff6605138c359cae7bcc5f3c8a183b2791c69f972096bc031bbb09bbfe8d0"
+    },
+    {
+      "name": "ezequiel-capitulo-11.md",
+      "sha256": "a7c1ee2079c59cb8cffa7429454eaa9bbbb51303ea50e92afdf1434657d79d91"
+    },
+    {
+      "name": "ezequiel-capitulo-12.md",
+      "sha256": "c65b98f993c5848eb4f2cfc1a4e03d678580c90d05b9d295cb9d42546a6d071c"
+    },
+    {
+      "name": "ezequiel-capitulo-13.md",
+      "sha256": "ee0cb921814a64aa222e8b05df28c906b43735c83afb4982d48c91fd541bf42c"
+    },
+    {
+      "name": "ezequiel-capitulo-14.md",
+      "sha256": "5e72517063033f7518406f81bf39e9afbc5dcc883e3bc18a1988670ce0b30da2"
+    },
+    {
+      "name": "ezequiel-capitulo-15.md",
+      "sha256": "a532ebb4d21e6a554163ba997ef3270ff285c342f69ea0814938951931b51a4f"
+    },
+    {
+      "name": "ezequiel-capitulo-16.md",
+      "sha256": "d9e098fe60706c4c9fe84dd989426f60478cdd0564199232ecaabe5f7cc7a4f4"
+    },
+    {
+      "name": "ezequiel-capitulo-17.md",
+      "sha256": "4e157ba0b43105942a9492cfd7d648ad6d334ae55b1ee2a60b636ada03bed740"
+    },
+    {
+      "name": "ezequiel-capitulo-18.md",
+      "sha256": "2ee3747a47391ef63798a73a0c39298dd7e41f8245df58f9613c31264dab616f"
+    },
+    {
+      "name": "ezequiel-capitulo-19.md",
+      "sha256": "2fd3163205dcff9890b280ed3c8c19d91f4b8504dfacdbc791d4fd3684ed41f8"
+    },
+    {
+      "name": "ezequiel-capitulo-20.md",
+      "sha256": "913c0a09ced1f40e8eadc66a8695621d9bce23574592845d444a86540fb5ba99"
+    },
+    {
+      "name": "ezequiel-capitulo-21.md",
+      "sha256": "400754b43e66b39ad2323f14a934de0889c3c7a6ef6d02ecdc379cce4ca6ac65"
+    },
+    {
+      "name": "ezequiel-capitulo-22.md",
+      "sha256": "04d04af5e5fd0377bb279273cf873e5c888bc51aa39750def47482faf8f873c1"
+    },
+    {
+      "name": "ezequiel-capitulo-23.md",
+      "sha256": "265ee18c0a94e2fcd832fd71f4067af70bd5a4ab537bb3f11378dedcb04319fe"
+    },
+    {
+      "name": "ezequiel-capitulo-24.md",
+      "sha256": "fb5280d74a44ba2a3813c186496987490e6ca9077905ba24860db854bfd89505"
+    },
+    {
+      "name": "ezequiel-capitulo-25.md",
+      "sha256": "fd614de67a58eb4c20228758789024a025b0e543424e30b0b21ec89b5625fb33"
+    },
+    {
+      "name": "ezequiel-capitulo-26.md",
+      "sha256": "b77fa83a99e4d2fdea6d26c7996892768a01aac41916d7e67de48036b45cb66c"
+    },
+    {
+      "name": "ezequiel-capitulo-27.md",
+      "sha256": "70cedf58218b13d6807dbb30124ef13429cbb42ac932b551fdc10f0fa7ada848"
+    },
+    {
+      "name": "ezequiel-capitulo-28.md",
+      "sha256": "c3f481c1fecf7334b512a4ba80dde1f06d32e9b93cb2e69fbf4fec7f595d3856"
+    },
+    {
+      "name": "ezequiel-capitulo-29.md",
+      "sha256": "608ee118070398750d531ce4d9c117c345922e5be7093baf557683b39ab006fd"
+    },
+    {
+      "name": "ezequiel-capitulo-30.md",
+      "sha256": "ec0f1a5df81d96dc4a9733a0ce73f846a5ebd2769073d1dfef7a46047d045e3e"
+    },
+    {
+      "name": "ezequiel-capitulo-31.md",
+      "sha256": "ede624c37a39c37600ec15eba7e6d104d81501615c7169ed4a927ce7bedd9abe"
+    },
+    {
+      "name": "ezequiel-capitulo-32.md",
+      "sha256": "deb9a62d8ebeb49b2c10a4e6a66a21885518e4b190cab99b90ade3685dc92006"
+    },
+    {
+      "name": "ezequiel-capitulo-33-completo.md",
+      "sha256": "36f02c03eb1eee761e4f6c75cf2788a360f8eacf0a5623f7ea6fd2255baa110c"
+    },
+    {
+      "name": "ezequiel-capitulo-34.md",
+      "sha256": "4f6af5e56fde269052af2a3cb6553469b9c659d223e53fbcadb24ab35d716804"
+    },
+    {
+      "name": "ezequiel-capitulo-35.md",
+      "sha256": "d3687815f5e745cb6db3d22f30291d364757f834819410387be75b523222969f"
+    },
+    {
+      "name": "ezequiel-capitulo-36.md",
+      "sha256": "b34ef35eafbc7a50c8945f727aa42d6a198a7c9f9c43edddaf241db1270285af"
+    },
+    {
+      "name": "ezequiel-capitulo-37.md",
+      "sha256": "ffab60120e2d09cf662ad0ba604469d5b78cbb885d81c33207aae33f0f1e5084"
+    },
+    {
+      "name": "ezequiel-capitulo-38.md",
+      "sha256": "b589a73fc8554026bc00c02c1dbbfeaebb0d220957ffff6dc19ad8b63c524756"
+    },
+    {
+      "name": "ezequiel-capitulo-39.md",
+      "sha256": "e6eac667ac65950e3cfb96e2d410d8131df3ef052f9ea18e80abcb37b26adf8f"
+    },
+    {
+      "name": "ezequiel-capitulo-40.md",
+      "sha256": "f60d6ea13206fd1aeb68dc86e97e9154cd3d59064cb588b52049169bb5b30fe1"
+    },
+    {
+      "name": "ezequiel-capitulo-41.md",
+      "sha256": "1975d55a356351c1a50e140493da66fb8513fb44aa21a9340a99b32eb60b99bc"
+    },
+    {
+      "name": "ezequiel-capitulo-42.md",
+      "sha256": "7ddab67742a9ca0bbcf8cb248e86a4656e9ef18732389a1041e63188550ebfdf"
+    },
+    {
+      "name": "ezequiel-capitulo-43.md",
+      "sha256": "f3c5718a23363e2d33f7bc76404b48a775431541a7aae37e3db7ba662aba7c47"
+    },
+    {
+      "name": "ezequiel-capitulo-44.md",
+      "sha256": "7925de904ac8e20f262db5cc3da52365a82680688e8e41e985937496a8458060"
+    },
+    {
+      "name": "ezequiel-capitulo-45.md",
+      "sha256": "a4baf22d44cd3e021e42343005e9be10f90df44d089117bedc8b6a0526b20d5c"
+    },
+    {
+      "name": "ezequiel-capitulo-46.md",
+      "sha256": "f57dd8df8d4a7b7ed3c4a7fa097eae1ad32f38ee8487375e90c776fe982bed44"
+    },
+    {
+      "name": "ezequiel-capitulo-47.md",
+      "sha256": "f0e725b86bc696b8fe3f5911a2ffc12baab97e7a33168e7483ca566eda67aab8"
+    },
+    {
+      "name": "ezequiel-capitulo-48.md",
+      "sha256": "822e12fff1e381b6f4a6f9e834f84cb741bac8a80a48b1d564a49f9766b0b9aa"
+    }
+  ],
+  "report": {
+    "name": "relatorio-producao-ezequiel-final-20261114.md",
+    "sha256": "d69c34283fbc1d6d10fb774c6693608f26f90f5aa94db0ff4a42d68ed7281ce2"
+  },
+  "manifest": {
+    "name": "hashes-ezequiel-final-20261114.sha256",
+    "sha256": "bcf0cefc5fc1021d7b94f64b32390b6be5bc18100a0b04e28d4881fc499b3330"
+  },
+  "technicalDirectory": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/ezequiel/fechamento-20261114",
+  "downloadsDirectory": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel"
+}

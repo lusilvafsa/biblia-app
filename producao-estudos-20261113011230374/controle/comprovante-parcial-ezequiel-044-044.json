@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "044-044",
+  "studies": 1,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-44.md": "7925de904ac8e20f262db5cc3da52365a82680688e8e41e985937496a8458060",
+    "relatorio-parcial-044-044.md": "bacdaa4efc95fba7104012ebbb8857eb21d80314efc6f3333d4d9d310d45f7b0",
+    "hashes-parcial-044-044.sha256": "411aebb18f9454a8375a6d767d4467e7ecff026dde2b9a3f203f4e31596a9ea9"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

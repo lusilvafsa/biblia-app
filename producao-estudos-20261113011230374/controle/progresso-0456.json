@@ -1,0 +1,69 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 56,
+      "expected": 56
+    },
+    {
+      "book": "Deuteronômio",
+      "produced": 65,
+      "expected": 65
+    },
+    {
+      "book": "Josué",
+      "produced": 34,
+      "expected": 34
+    },
+    {
+      "book": "Juízes",
+      "produced": 32,
+      "expected": 32
+    },
+    {
+      "book": "Rute",
+      "produced": 6,
+      "expected": 6
+    },
+    {
+      "book": "1 Samuel",
+      "produced": 38,
+      "expected": 38
+    },
+    {
+      "book": "2 Samuel",
+      "produced": 33,
+      "expected": 33
+    },
+    {
+      "book": "1 Reis",
+      "produced": 47,
+      "expected": 47
+    },
+    {
+      "book": "2 Reis",
+      "produced": 24,
+      "expected": 51
+    }
+  ],
+  "produced": 456,
+  "validated": 456,
+  "pending": 1560,
+  "next": {
+    "book": "2 Reis",
+    "key": "11-12-13",
+    "identificacao": "2 Reis 13:14–25 — A Morte de Eliseu"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

@@ -1,0 +1,626 @@
+{
+  "batch": "0050",
+  "sourceResume": "controle/RETOMADA-0049.json",
+  "sourceResumeSHA256": "29b7d3ab0a40a2604f08b0d551fcd0ae95b266e0cfe4c9401f61da4e3027b515",
+  "startingPoint": {
+    "book": "João",
+    "key": "42-12-35",
+    "reference": "João 13:36–38"
+  },
+  "endingProduced": {
+    "book": "Atos",
+    "key": "43-3-31",
+    "reference": "Atos 4:32–37"
+  },
+  "newStudyCount": 40,
+  "uniqueKeys": 40,
+  "validated": 40,
+  "validationErrors": [],
+  "validationWarnings": [],
+  "acfMatch": "40/40: chaves, títulos, intervalos, inventário e versos ACF conferidos; fonte ACF permaneceu inalterada",
+  "candidateMarkdownConsistency": "Markdown produzido diretamente dos módulos dos candidatos; chaves e intervalos cruzados com inventário/ACF; capítulos completos",
+  "editorialApproval": "pendente",
+  "candidateRecords": [
+    {
+      "key": "42-12-35",
+      "identificacao": "João 13:36–38 — A Negação de Pedro Anunciada",
+      "range": "João 13:36–38",
+      "candidate": "joao/estudos/42-12-35__a-negacao-de-pedro-anunciada/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "cd51cc3e744abccb1cb246e91103cd1d07d50d02f57fa6acd65a38d47c3a03f2",
+      "acfVerseCount": 3,
+      "validationFile": "joao/estudos/42-12-35__a-negacao-de-pedro-anunciada/validacao.v1.json",
+      "validationLog": "joao/estudos/42-12-35__a-negacao-de-pedro-anunciada/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-13-0",
+      "identificacao": "João 14:1–14 — Jesus, o Caminho para o Pai",
+      "range": "João 14:1–14",
+      "candidate": "joao/estudos/42-13-0__jesus-o-caminho-para-o-pai/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "dc0258a9524c47321210c5002ca3dad721e7401cb7a5b45552af0d559e69fc68",
+      "acfVerseCount": 14,
+      "validationFile": "joao/estudos/42-13-0__jesus-o-caminho-para-o-pai/validacao.v1.json",
+      "validationLog": "joao/estudos/42-13-0__jesus-o-caminho-para-o-pai/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-13-14",
+      "identificacao": "João 14:15–26 — A Promessa do Consolador",
+      "range": "João 14:15–26",
+      "candidate": "joao/estudos/42-13-14__a-promessa-do-consolador/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0ba19bbde3629094e9f283f8e710b9502ce129677378cde6eb4c2a6548f00e66",
+      "acfVerseCount": 12,
+      "validationFile": "joao/estudos/42-13-14__a-promessa-do-consolador/validacao.v1.json",
+      "validationLog": "joao/estudos/42-13-14__a-promessa-do-consolador/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-13-26",
+      "identificacao": "João 14:27–31 — A Paz de Cristo",
+      "range": "João 14:27–31",
+      "candidate": "joao/estudos/42-13-26__a-paz-de-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d80cbace17a17b4b7e8cd4894027363e5522512a9e77882af3f53b2200183f36",
+      "acfVerseCount": 5,
+      "validationFile": "joao/estudos/42-13-26__a-paz-de-cristo/validacao.v1.json",
+      "validationLog": "joao/estudos/42-13-26__a-paz-de-cristo/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-14-0",
+      "identificacao": "João 15:1–17 — A Videira e os Ramos",
+      "range": "João 15:1–17",
+      "candidate": "joao/estudos/42-14-0__a-videira-e-os-ramos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "99e3bb01b15a00b3edfe6469603d8108c4faea90cafd402bace696d99fd35027",
+      "acfVerseCount": 17,
+      "validationFile": "joao/estudos/42-14-0__a-videira-e-os-ramos/validacao.v1.json",
+      "validationLog": "joao/estudos/42-14-0__a-videira-e-os-ramos/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-14-17",
+      "identificacao": "João 15:18–27 — O Ódio do Mundo",
+      "range": "João 15:18–27",
+      "candidate": "joao/estudos/42-14-17__o-odio-do-mundo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4613cc55a7a3b7a02db3636d30a94695c1bfb75057246069a0ddb749515b38b3",
+      "acfVerseCount": 10,
+      "validationFile": "joao/estudos/42-14-17__o-odio-do-mundo/validacao.v1.json",
+      "validationLog": "joao/estudos/42-14-17__o-odio-do-mundo/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-15-0",
+      "identificacao": "João 16:1–4 — Aviso sobre a Perseguição",
+      "range": "João 16:1–4",
+      "candidate": "joao/estudos/42-15-0__aviso-sobre-a-perseguicao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ce3f4e9fd182645469320fe13b493da3c23828e7e6c349c3e510dd525a182d9a",
+      "acfVerseCount": 4,
+      "validationFile": "joao/estudos/42-15-0__aviso-sobre-a-perseguicao/validacao.v1.json",
+      "validationLog": "joao/estudos/42-15-0__aviso-sobre-a-perseguicao/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-15-4",
+      "identificacao": "João 16:5–15 — A Obra do Espírito Santo",
+      "range": "João 16:5–15",
+      "candidate": "joao/estudos/42-15-4__a-obra-do-espirito-santo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3a38e9d06f8afcb104bf29bd0a6c140411a107c7c35958815178ed92e1666c2e",
+      "acfVerseCount": 11,
+      "validationFile": "joao/estudos/42-15-4__a-obra-do-espirito-santo/validacao.v1.json",
+      "validationLog": "joao/estudos/42-15-4__a-obra-do-espirito-santo/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-15-15",
+      "identificacao": "João 16:16–24 — Tristeza que se Tornará em Alegria",
+      "range": "João 16:16–24",
+      "candidate": "joao/estudos/42-15-15__tristeza-que-se-tornara-em-alegria/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d6056706eb2feab201b15dbd733c563809ecb2d8385469f6b3e8ef1b18add9a6",
+      "acfVerseCount": 9,
+      "validationFile": "joao/estudos/42-15-15__tristeza-que-se-tornara-em-alegria/validacao.v1.json",
+      "validationLog": "joao/estudos/42-15-15__tristeza-que-se-tornara-em-alegria/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-15-24",
+      "identificacao": "João 16:25–33 — A Vitória sobre o Mundo",
+      "range": "João 16:25–33",
+      "candidate": "joao/estudos/42-15-24__a-vitoria-sobre-o-mundo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8f34a97463beba89b42b2d21ae1fd1373c9126172f930234ff35fa476a333727",
+      "acfVerseCount": 9,
+      "validationFile": "joao/estudos/42-15-24__a-vitoria-sobre-o-mundo/validacao.v1.json",
+      "validationLog": "joao/estudos/42-15-24__a-vitoria-sobre-o-mundo/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-16-0",
+      "identificacao": "João 17:1–5 — A Oração de Jesus por Si Mesmo",
+      "range": "João 17:1–5",
+      "candidate": "joao/estudos/42-16-0__a-oracao-de-jesus-por-si-mesmo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "93fb218dc8a9a1ed25db7c7af666c8ca2c168e72f4c72b9dbfb3726231d95bdc",
+      "acfVerseCount": 5,
+      "validationFile": "joao/estudos/42-16-0__a-oracao-de-jesus-por-si-mesmo/validacao.v1.json",
+      "validationLog": "joao/estudos/42-16-0__a-oracao-de-jesus-por-si-mesmo/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-16-5",
+      "identificacao": "João 17:6–19 — A Oração pelos Discípulos",
+      "range": "João 17:6–19",
+      "candidate": "joao/estudos/42-16-5__a-oracao-pelos-discipulos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6b3c9bed38e4533f568de4d9194923e616af3ab3319c7129c5d4bd04e640c926",
+      "acfVerseCount": 14,
+      "validationFile": "joao/estudos/42-16-5__a-oracao-pelos-discipulos/validacao.v1.json",
+      "validationLog": "joao/estudos/42-16-5__a-oracao-pelos-discipulos/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-16-19",
+      "identificacao": "João 17:20–26 — A Oração por Todos os Crentes",
+      "range": "João 17:20–26",
+      "candidate": "joao/estudos/42-16-19__a-oracao-por-todos-os-crentes/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "35e42ba05adfeae18603b9dd86b6f1e509a2e52bfa259b8dff80abba8924f832",
+      "acfVerseCount": 7,
+      "validationFile": "joao/estudos/42-16-19__a-oracao-por-todos-os-crentes/validacao.v1.json",
+      "validationLog": "joao/estudos/42-16-19__a-oracao-por-todos-os-crentes/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-17-0",
+      "identificacao": "João 18:1–11 — A Prisão de Jesus",
+      "range": "João 18:1–11",
+      "candidate": "joao/estudos/42-17-0__a-prisao-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3c42c298fc22d7b5e7e6bc3d2c8672708ddea62e9c557e10243e8e1357f1fcff",
+      "acfVerseCount": 11,
+      "validationFile": "joao/estudos/42-17-0__a-prisao-de-jesus/validacao.v1.json",
+      "validationLog": "joao/estudos/42-17-0__a-prisao-de-jesus/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-17-11",
+      "identificacao": "João 18:12–27 — Jesus Diante de Anás",
+      "range": "João 18:12–27",
+      "candidate": "joao/estudos/42-17-11__jesus-diante-de-anas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "548157a682ec52a2785bbd8400b520bebef49431a34e047902ce7c9443f5c484",
+      "acfVerseCount": 16,
+      "validationFile": "joao/estudos/42-17-11__jesus-diante-de-anas/validacao.v1.json",
+      "validationLog": "joao/estudos/42-17-11__jesus-diante-de-anas/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-17-27",
+      "identificacao": "João 18:28–40 — Jesus Diante de Pilatos",
+      "range": "João 18:28–40",
+      "candidate": "joao/estudos/42-17-27__jesus-diante-de-pilatos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e955b39329d18268443c12dfbdc8bdacc3eccb41bf65439794cb55f7ba08ea08",
+      "acfVerseCount": 13,
+      "validationFile": "joao/estudos/42-17-27__jesus-diante-de-pilatos/validacao.v1.json",
+      "validationLog": "joao/estudos/42-17-27__jesus-diante-de-pilatos/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-18-0",
+      "identificacao": "João 19:1–16 — Jesus É Flagelado e Condenado",
+      "range": "João 19:1–16",
+      "candidate": "joao/estudos/42-18-0__jesus-e-flagelado-e-condenado/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "52b091b809ee0777a8c737e1d8872f29ce0252130463cb4b82b3d87e97720454",
+      "acfVerseCount": 16,
+      "validationFile": "joao/estudos/42-18-0__jesus-e-flagelado-e-condenado/validacao.v1.json",
+      "validationLog": "joao/estudos/42-18-0__jesus-e-flagelado-e-condenado/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-18-16",
+      "identificacao": "João 19:17–27 — A Crucificação",
+      "range": "João 19:17–27",
+      "candidate": "joao/estudos/42-18-16__a-crucificacao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8c81689f25f1631b0ef3d185d1cba6fd88cab899f6ff9739b3790e0fe7b41308",
+      "acfVerseCount": 11,
+      "validationFile": "joao/estudos/42-18-16__a-crucificacao/validacao.v1.json",
+      "validationLog": "joao/estudos/42-18-16__a-crucificacao/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-18-27",
+      "identificacao": "João 19:28–37 — A Morte de Jesus",
+      "range": "João 19:28–37",
+      "candidate": "joao/estudos/42-18-27__a-morte-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "09261a5d9c4a8d8f80a09404d365acee5b6820fe40021cac6ffbf0bac5a06ab6",
+      "acfVerseCount": 10,
+      "validationFile": "joao/estudos/42-18-27__a-morte-de-jesus/validacao.v1.json",
+      "validationLog": "joao/estudos/42-18-27__a-morte-de-jesus/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-18-37",
+      "identificacao": "João 19:38–42 — O Sepultamento de Jesus",
+      "range": "João 19:38–42",
+      "candidate": "joao/estudos/42-18-37__o-sepultamento-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b15f445e97717bd47305847ee05b883a8cf2449ac09f336e4418cf924d0ca9bc",
+      "acfVerseCount": 5,
+      "validationFile": "joao/estudos/42-18-37__o-sepultamento-de-jesus/validacao.v1.json",
+      "validationLog": "joao/estudos/42-18-37__o-sepultamento-de-jesus/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-19-0",
+      "identificacao": "João 20:1–10 — A Ressurreição de Jesus",
+      "range": "João 20:1–10",
+      "candidate": "joao/estudos/42-19-0__a-ressurreicao-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3dd79d8ca51cb00c709eab26e43bd6d22a636086ba44de84e813ba6512466117",
+      "acfVerseCount": 10,
+      "validationFile": "joao/estudos/42-19-0__a-ressurreicao-de-jesus/validacao.v1.json",
+      "validationLog": "joao/estudos/42-19-0__a-ressurreicao-de-jesus/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-19-10",
+      "identificacao": "João 20:11–18 — Jesus Aparece a Maria Madalena",
+      "range": "João 20:11–18",
+      "candidate": "joao/estudos/42-19-10__jesus-aparece-a-maria-madalena/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "bf02e8da9f2f71976b6c0367d3f39f8e7fb63d5f61958e54a1fd0cfc811fd87c",
+      "acfVerseCount": 8,
+      "validationFile": "joao/estudos/42-19-10__jesus-aparece-a-maria-madalena/validacao.v1.json",
+      "validationLog": "joao/estudos/42-19-10__jesus-aparece-a-maria-madalena/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-19-18",
+      "identificacao": "João 20:19–23 — Jesus Aparece aos Discípulos",
+      "range": "João 20:19–23",
+      "candidate": "joao/estudos/42-19-18__jesus-aparece-aos-discipulos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d1ba669582179ef7c05a1677257711e1109894d97bfb7f5b61dadd7642a7e965",
+      "acfVerseCount": 5,
+      "validationFile": "joao/estudos/42-19-18__jesus-aparece-aos-discipulos/validacao.v1.json",
+      "validationLog": "joao/estudos/42-19-18__jesus-aparece-aos-discipulos/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-19-23",
+      "identificacao": "João 20:24–29 — Jesus e Tomé",
+      "range": "João 20:24–29",
+      "candidate": "joao/estudos/42-19-23__jesus-e-tome/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3855d6c3a91e9c1535a8517d60d13d69cc6bd88de1f95a7806897bafb9e69fed",
+      "acfVerseCount": 6,
+      "validationFile": "joao/estudos/42-19-23__jesus-e-tome/validacao.v1.json",
+      "validationLog": "joao/estudos/42-19-23__jesus-e-tome/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-19-29",
+      "identificacao": "João 20:30–31 — O Propósito deste Evangelho",
+      "range": "João 20:30–31",
+      "candidate": "joao/estudos/42-19-29__o-proposito-deste-evangelho/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "94382ac7c2cc901e5812ea6bc45e8bb6447b666ed125fa2b754ede88a2f5ef80",
+      "acfVerseCount": 2,
+      "validationFile": "joao/estudos/42-19-29__o-proposito-deste-evangelho/validacao.v1.json",
+      "validationLog": "joao/estudos/42-19-29__o-proposito-deste-evangelho/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-20-0",
+      "identificacao": "João 21:1–14 — A Pesca Maravilhosa",
+      "range": "João 21:1–14",
+      "candidate": "joao/estudos/42-20-0__a-pesca-maravilhosa/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c437a842aab7c7afe373de5bf3aee73c26e30983e5b48adff45eefedbd8e8041",
+      "acfVerseCount": 14,
+      "validationFile": "joao/estudos/42-20-0__a-pesca-maravilhosa/validacao.v1.json",
+      "validationLog": "joao/estudos/42-20-0__a-pesca-maravilhosa/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-20-14",
+      "identificacao": "João 21:15–23 — Jesus Restaura Pedro",
+      "range": "João 21:15–23",
+      "candidate": "joao/estudos/42-20-14__jesus-restaura-pedro/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "fcca57f5dfe39b7994259c683d54660ca29e48025cfb6ba17895eb80be432870",
+      "acfVerseCount": 9,
+      "validationFile": "joao/estudos/42-20-14__jesus-restaura-pedro/validacao.v1.json",
+      "validationLog": "joao/estudos/42-20-14__jesus-restaura-pedro/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "42-20-23",
+      "identificacao": "João 21:24–25 — Conclusão do Evangelho",
+      "range": "João 21:24–25",
+      "candidate": "joao/estudos/42-20-23__conclusao-do-evangelho/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "485c1f329820bce02b811cf5caf4d6c3e7380d31966a0188446af83bf3e74d7b",
+      "acfVerseCount": 2,
+      "validationFile": "joao/estudos/42-20-23__conclusao-do-evangelho/validacao.v1.json",
+      "validationLog": "joao/estudos/42-20-23__conclusao-do-evangelho/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "43-0-0",
+      "identificacao": "Atos 1:1–8 — A Promessa do Espírito Santo",
+      "range": "Atos 1:1–8",
+      "candidate": "atos/estudos/43-0-0__a-promessa-do-espirito-santo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "71fdbc56bed260adbebffc39e183340fd898d641180aafb8a2b14507e7d3d471",
+      "acfVerseCount": 8,
+      "validationFile": "atos/estudos/43-0-0__a-promessa-do-espirito-santo/validacao.v1.json",
+      "validationLog": "atos/estudos/43-0-0__a-promessa-do-espirito-santo/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "43-0-8",
+      "identificacao": "Atos 1:9–11 — A Ascensão de Jesus",
+      "range": "Atos 1:9–11",
+      "candidate": "atos/estudos/43-0-8__a-ascensao-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "200d144c4f5c90d8232a7572a73341ebc4f5302933945128f565adadc7af9bb6",
+      "acfVerseCount": 3,
+      "validationFile": "atos/estudos/43-0-8__a-ascensao-de-jesus/validacao.v1.json",
+      "validationLog": "atos/estudos/43-0-8__a-ascensao-de-jesus/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "43-0-11",
+      "identificacao": "Atos 1:12–26 — Matias Substitui Judas",
+      "range": "Atos 1:12–26",
+      "candidate": "atos/estudos/43-0-11__matias-substitui-judas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "584216fb884646898fd3504d53c22444485fe23e35c39204e0a79d0a1c9400a6",
+      "acfVerseCount": 15,
+      "validationFile": "atos/estudos/43-0-11__matias-substitui-judas/validacao.v1.json",
+      "validationLog": "atos/estudos/43-0-11__matias-substitui-judas/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "43-1-0",
+      "identificacao": "Atos 2:1–13 — A Vinda do Espírito Santo",
+      "range": "Atos 2:1–13",
+      "candidate": "atos/estudos/43-1-0__a-vinda-do-espirito-santo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e29abcae481d0e93b9ab85c678981bb5e8a5a5b3bab1590944fe1151b966cbb1",
+      "acfVerseCount": 13,
+      "validationFile": "atos/estudos/43-1-0__a-vinda-do-espirito-santo/validacao.v1.json",
+      "validationLog": "atos/estudos/43-1-0__a-vinda-do-espirito-santo/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "43-1-13",
+      "identificacao": "Atos 2:14–36 — O Sermão de Pedro",
+      "range": "Atos 2:14–36",
+      "candidate": "atos/estudos/43-1-13__o-sermao-de-pedro/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "39d8201d406214304355fc428eebc8f1575c83867fa30822d9a58d3f49a280f7",
+      "acfVerseCount": 23,
+      "validationFile": "atos/estudos/43-1-13__o-sermao-de-pedro/validacao.v1.json",
+      "validationLog": "atos/estudos/43-1-13__o-sermao-de-pedro/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "43-1-36",
+      "identificacao": "Atos 2:37–41 — Três Mil Se Convertem",
+      "range": "Atos 2:37–41",
+      "candidate": "atos/estudos/43-1-36__tres-mil-se-convertem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "9689ae4a68d31a038c2c3342ed3e80d085ca55920046694c7d7d486fefc9bcff",
+      "acfVerseCount": 5,
+      "validationFile": "atos/estudos/43-1-36__tres-mil-se-convertem/validacao.v1.json",
+      "validationLog": "atos/estudos/43-1-36__tres-mil-se-convertem/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "43-1-41",
+      "identificacao": "Atos 2:42–47 — A Comunhão dos Primeiros Cristãos",
+      "range": "Atos 2:42–47",
+      "candidate": "atos/estudos/43-1-41__a-comunhao-dos-primeiros-cristaos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4e1cdf9e488ce3d25ef126a96e060e28b40872c1294cfc26d464c9ce2c0f24c9",
+      "acfVerseCount": 6,
+      "validationFile": "atos/estudos/43-1-41__a-comunhao-dos-primeiros-cristaos/validacao.v1.json",
+      "validationLog": "atos/estudos/43-1-41__a-comunhao-dos-primeiros-cristaos/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "43-2-0",
+      "identificacao": "Atos 3:1–10 — A Cura de um Coxo",
+      "range": "Atos 3:1–10",
+      "candidate": "atos/estudos/43-2-0__a-cura-de-um-coxo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "9a9991353bcb013c8f3964ee1f0289e226eea4d14ac4150d629ae93dca644567",
+      "acfVerseCount": 10,
+      "validationFile": "atos/estudos/43-2-0__a-cura-de-um-coxo/validacao.v1.json",
+      "validationLog": "atos/estudos/43-2-0__a-cura-de-um-coxo/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "43-2-10",
+      "identificacao": "Atos 3:11–26 — Pedro Prega no Pórtico de Salomão",
+      "range": "Atos 3:11–26",
+      "candidate": "atos/estudos/43-2-10__pedro-prega-no-portico-de-salomao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "18d30a8a063ed980f8f290e2bb34bea9a29e9d7137fbc86af940340e8d781357",
+      "acfVerseCount": 16,
+      "validationFile": "atos/estudos/43-2-10__pedro-prega-no-portico-de-salomao/validacao.v1.json",
+      "validationLog": "atos/estudos/43-2-10__pedro-prega-no-portico-de-salomao/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "43-3-0",
+      "identificacao": "Atos 4:1–22 — Pedro e João Diante do Sinédrio",
+      "range": "Atos 4:1–22",
+      "candidate": "atos/estudos/43-3-0__pedro-e-joao-diante-do-sinedrio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "29b346f74ec4ae7b601ffd29d95c2024671472efe34e9af329d053655d675a8c",
+      "acfVerseCount": 22,
+      "validationFile": "atos/estudos/43-3-0__pedro-e-joao-diante-do-sinedrio/validacao.v1.json",
+      "validationLog": "atos/estudos/43-3-0__pedro-e-joao-diante-do-sinedrio/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "43-3-22",
+      "identificacao": "Atos 4:23–31 — A Oração da Igreja",
+      "range": "Atos 4:23–31",
+      "candidate": "atos/estudos/43-3-22__a-oracao-da-igreja/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "114d7d63188ec7454451aaf5bb7ef80a6ed332cec9a3540043f9441fd453f08b",
+      "acfVerseCount": 9,
+      "validationFile": "atos/estudos/43-3-22__a-oracao-da-igreja/validacao.v1.json",
+      "validationLog": "atos/estudos/43-3-22__a-oracao-da-igreja/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "key": "43-3-31",
+      "identificacao": "Atos 4:32–37 — Tudo em Comum",
+      "range": "Atos 4:32–37",
+      "candidate": "atos/estudos/43-3-31__tudo-em-comum/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "36e37b5e293e19ae6cc88fb8671024b39ed63317f5ff798fbd7bdfb7c7508577",
+      "acfVerseCount": 6,
+      "validationFile": "atos/estudos/43-3-31__tudo-em-comum/validacao.v1.json",
+      "validationLog": "atos/estudos/43-3-31__tudo-em-comum/validacao.v1.log",
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "officialFilesUnmodified": true,
+  "mainManifest": {
+    "file": "controle/HASHES-LOTE-0050.sha256",
+    "entries": 354,
+    "sha256": "cc285dd65c4b12785395b240df75068e77a3d07117742e2f40c5e1e8ba181a26",
+    "verification": "verificado com sha256sum -c"
+  },
+  "deliveries": {
+    "batch": "0050",
+    "created": "2026-11-14",
+    "books": [
+      {
+        "book": "João",
+        "newStudies": 28,
+        "fullChapterMarkdown": 9,
+        "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050",
+        "manifest": "joao/markdown-lote-0050-v3/hashes-lote-0050.sha256",
+        "manifestSHA256": "b7d8fe9b24a1403c776af9f5e0c6f07c028ce3d89a501fd622d1f4390e467e00",
+        "downloadFiles": [
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/hashes-lote-0050.sha256",
+            "sha256": "b7d8fe9b24a1403c776af9f5e0c6f07c028ce3d89a501fd622d1f4390e467e00"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/indice-lote-0050.json",
+            "sha256": "4ec3d071620f03a18402156a856c21f64348ecbe7bcc31d2dbc5b66a96ba4b69"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-13.md",
+            "sha256": "c7a2b041bea95a25fda3023a183f5237a36caf6e080196359ed49c7b4ad2e8b6"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-14.md",
+            "sha256": "c0110662ab201b709ede18d087abe821d4225e40208d3699b2e5dab9989a2008"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-15.md",
+            "sha256": "4d692a5f0f3029fb7a7059fba8b27ade64b9f47c60ddc980b4accbd12f909658"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-16.md",
+            "sha256": "77a7b07b96a66c18192722a89da50d80dfea146487116de892dcd63b90acaf06"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-17.md",
+            "sha256": "367f7121225036920822808f5d79155426eb40aea971ddbe4cec7f0e4359e06b"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-18.md",
+            "sha256": "74871b01d852454664859a07f728fe2f0f45de6ea5f575c4ca56fb7a0ee2fa9d"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-19.md",
+            "sha256": "6be0bc9bcb8ddc909bfbb56e309a06689d7f3d8e605050358888baa158672900"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-20.md",
+            "sha256": "1811c54891e8c04529e6b5da3d49b1ae63aa43c7134c632c1e85152587b80d09"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-21.md",
+            "sha256": "d16d81a8e12bd13e3abeb65031c5c5d2a9886a6328fbc4f8af6169800b34bc06"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/relatorio-lote-0050.md",
+            "sha256": "0f47d5785c3eb1218b3eba48b20ba6d5ee3f33f0dadec0cd1f6d54b867af02dd"
+          }
+        ]
+      },
+      {
+        "book": "Atos",
+        "newStudies": 12,
+        "fullChapterMarkdown": 4,
+        "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050",
+        "manifest": "atos/markdown-lote-0050-v3/hashes-lote-0050.sha256",
+        "manifestSHA256": "c0785627115f249b9b5eb22856202f0d5457e99aeba1575251a259646ef80367",
+        "downloadFiles": [
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/atos-capitulo-01.md",
+            "sha256": "910bec1324db0609e8f290d0edd9ba29e6630cc40b774a452e3f19a044e9205e"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/atos-capitulo-02.md",
+            "sha256": "acedcffe9b82cea9d5a4ec29602eb86a0b5e9c66b2dfdb59d4f05f44e344cb3c"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/atos-capitulo-03.md",
+            "sha256": "00980cbb0f4c6e3358d0129293266d6efd93ac64d0e2f218f11960a28b67c6cf"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/atos-capitulo-04.md",
+            "sha256": "df728542acfa52e312dd961c2f90b2b7043c0b7f1189c97d23973a10be96ea7a"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/hashes-lote-0050.sha256",
+            "sha256": "c0785627115f249b9b5eb22856202f0d5457e99aeba1575251a259646ef80367"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/indice-lote-0050.json",
+            "sha256": "79f9454b175058f31e196971898834f8f9a72a92aa35d0662c9452547885777d"
+          },
+          {
+            "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/relatorio-lote-0050.md",
+            "sha256": "5e87fc04b724966a88c6a5d966d827816bb42955bc126caddb2a1d7e15b5b9d7"
+          }
+        ]
+      }
+    ],
+    "filesCopied": 19,
+    "allCopiesSHA256Verified": true
+  },
+  "occurrences": [
+    "controle/ocorrencia-lote0050-exportacao-0001.json",
+    "controle/ocorrencia-lote0050-fonte-0001.json"
+  ],
+  "previousRecordsPreserved": true
+}

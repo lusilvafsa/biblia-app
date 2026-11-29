@@ -1,0 +1,7 @@
+    +  '0-9-0': {
+    +    ref: 'Gênesis 10:1',
+    +    explicacao: 'O capítulo apresenta os descendentes de Sem, Cão e Jafé como origem das famílias e povos depois do dilúvio.',
+    +    contexto: 'Após a narrativa de Noé, esta genealogia organiza os povos conhecidos pelos antigos leitores em torno de uma família comum.',
+    +    aplicacao: 'A origem compartilhada retratada aqui pode inspirar respeito entre povos e culturas diferentes.',
+    +    conceitos: 'A lista é chamada tradicionalmente de Tabela das Nações; seus nomes podem representar pessoas, grupos ou regiões.',
+    +  },

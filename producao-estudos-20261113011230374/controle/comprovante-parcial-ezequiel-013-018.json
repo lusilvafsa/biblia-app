@@ -1,0 +1,19 @@
+{
+  "book": "Ezequiel",
+  "range": "013-018",
+  "studies": 7,
+  "markdownFiles": 7,
+  "files": {
+    "ezequiel-capitulo-13.md": "ee0cb921814a64aa222e8b05df28c906b43735c83afb4982d48c91fd541bf42c",
+    "ezequiel-capitulo-14.md": "5e72517063033f7518406f81bf39e9afbc5dcc883e3bc18a1988670ce0b30da2",
+    "ezequiel-capitulo-15.md": "a532ebb4d21e6a554163ba997ef3270ff285c342f69ea0814938951931b51a4f",
+    "ezequiel-capitulo-16.md": "d9e098fe60706c4c9fe84dd989426f60478cdd0564199232ecaabe5f7cc7a4f4",
+    "ezequiel-capitulo-17.md": "4e157ba0b43105942a9492cfd7d648ad6d334ae55b1ee2a60b636ada03bed740",
+    "ezequiel-capitulo-18.md": "2ee3747a47391ef63798a73a0c39298dd7e41f8245df58f9613c31264dab616f",
+    "relatorio-parcial-013-018.md": "4f6b76f55adb0e1f0e1c670d91a1b3a240966880a4d5c71ff3360830c2d1aa29",
+    "hashes-parcial-013-018.sha256": "c263cebe7c2d6a11fb2ab21f06412ea046f58c1e6c59de4a3bbab4d1df666e31"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

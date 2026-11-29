@@ -1,0 +1,15 @@
+{
+  "batch": "0054",
+  "successorOf": "PROGRESSO-ETAPA-0054.json",
+  "producedThisExecution": 7,
+  "validatedThisExecution": 7,
+  "totalProduced": 1721,
+  "pending": 295,
+  "next": {
+    "book": "1 Coríntios",
+    "key": "45-3-0",
+    "identificacao": "1 Coríntios 4:1–13 — Ministros de Cristo"
+  },
+  "preexportFailures": 2,
+  "resolved": true
+}

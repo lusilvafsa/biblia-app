@@ -1,0 +1,1276 @@
+{
+  "book": "Marcos",
+  "bookIndex": 40,
+  "first": 3,
+  "last": 11,
+  "expected": 87,
+  "producedSoFar": 55,
+  "exported": 43,
+  "pending": 32,
+  "editorialPending": 43,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/markdown-parcial-003-011",
+  "slug": "marcos",
+  "manifestName": "hashes-parcial-003-011.sha256",
+  "manifestSHA256": "56081056903c3821a655847206b005c719e6dada206ac2b729c7a3732b3cf1d1",
+  "files": {
+    "marcos-capitulo-03.md": "b30cc16a2503ef0aa7747b30e63624bcfd752a04d165ab14ae9454c4cfad687f",
+    "marcos-capitulo-04.md": "d64e68775e767a8c903d7896b11c84e2ce11d0dcd347b1ef1d321dc451ddfcf2",
+    "marcos-capitulo-05.md": "db6e696b234a3dbb0444df56b482524275219a78f55f39f7f0dafbb11bfebe77",
+    "marcos-capitulo-06.md": "5a0960d9f8113bfbc65bdb4c03842871d2b26d70401841c1988e0c042d97e807",
+    "marcos-capitulo-07.md": "47ac46675cad8a78615359240c1807301b0ad413908b716ca6a3aff745c306e4",
+    "marcos-capitulo-08.md": "3a2fcae13d1414d9c8ffd22d76f1a81f07e2c578fd453d8e00db7dbf8460693b",
+    "marcos-capitulo-09.md": "e8e3e94b956f38827a22a3032f32bf3e171f7fe5a770f530af1cad0d75c47e12",
+    "marcos-capitulo-10.md": "d7ca1fd7a814d087a48cafd9d56cf699f4c1d1de0ab819fdefdb1877f60ddd20",
+    "marcos-capitulo-11.md": "baa2d129949428c77eb5b1728fdf286662d71599ddc44a3876df9a41bd7ba8db",
+    "relatorio-parcial-003-011.md": "904592bdb2a769a1a4f2776fbd0a35cbceff171cf95053cbb0d8800a3cd4a1a0"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "40-2-0",
+        "book": "Marcos",
+        "chapter": 3,
+        "start": 1,
+        "end": 6,
+        "title": "O Homem da Mão Ressequida",
+        "identificacao": "Marcos 3:1–6 — O Homem da Mão Ressequida",
+        "version": "acf",
+        "verses": [
+          "E outra vez entrou na sinagoga, e estava ali um homem que tinha uma das mãos mirrada.",
+          "E estavam observando-o securaria no sábado, para o acusarem.",
+          "E disse ao homem que tinha a mão mirrada: Levanta-te e vem para o meio.",
+          "E perguntou-lhes: É lícito no sábado fazer bem, ou fazer mal? salvar a vida, ou matar? E eles calaram-se.",
+          "E, olhando para eles em redor com indignação, condoendo-se da dureza do seu coração, disse ao homem: Estende a tua mão. E ele a estendeu, e foi-lhe restituída a sua mão, sã como a outra.",
+          "E, tendo saído os fariseus, tomaram logo conselho com os herodianos contra ele, procurando ver como o matariam."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-2-0__o-homem-da-mao-ressequida/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "11cbbfd85507df2e06a672bebd2293995020f2bf17647f20358de316b92d6eba",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-03.md"
+    },
+    {
+      "p": {
+        "key": "40-2-6",
+        "book": "Marcos",
+        "chapter": 3,
+        "start": 7,
+        "end": 12,
+        "title": "Multidões Seguem Jesus",
+        "identificacao": "Marcos 3:7–12 — Multidões Seguem Jesus",
+        "version": "acf",
+        "verses": [
+          "E retirou-se Jesus com os seus discípulos para o mar, e seguia-o uma grande multidão da Galiléia e da Judéia,",
+          "E de Jerusalém, e da Iduméia, e de além do Jordão, e de perto de Tiro e de Sidom; uma grande multidão que, ouvindo quão grandes coisas fazia, vinha ter com ele.",
+          "E ele disse aos seus discípulos que lhe tivessem sempre pronto um barquinho junto dele, por causa da multidão, para que o não oprimisse,",
+          "Porque tinha curado a muitos, de tal maneira que todos quantos tinham algum mal se arrojavam sobre ele, para lhe tocarem.",
+          "E os espíritos imundos vendo-o, prostravam-se diante dele, e clamavam, dizendo: Tu és o Filho de Deus.",
+          "E ele os ameaçava muito, para que não o manifestassem."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-2-6__multidoes-seguem-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "046ab3b504c37e81aabc427657eaef5846a0f99febe9fce2215f5a010d2d599d",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-03.md"
+    },
+    {
+      "p": {
+        "key": "40-2-12",
+        "book": "Marcos",
+        "chapter": 3,
+        "start": 13,
+        "end": 19,
+        "title": "A Escolha dos Doze",
+        "identificacao": "Marcos 3:13–19 — A Escolha dos Doze",
+        "version": "acf",
+        "verses": [
+          "E subiu ao monte, e chamou para si os que ele quis; e vieram a ele.",
+          "E nomeou doze para que estivessem com ele e os mandasse a pregar,",
+          "E para que tivessem o poderde curar as enfermidades e expulsar os demônios:",
+          "A Simão, a quem pôs o nome de Pedro,",
+          "E a Tiago, filho de Zebedeu, e a João, irmão de Tiago, aos quais pôs o nome de Boanerges, que significa: Filhos do trovão;",
+          "E a André, e a Filipe, e a Bartolomeu, e a Mateus, e a Tomé, e a Tiago, filho de Alfeu, e a Tadeu, e a Simão, o Cananita,",
+          "E a Judas Iscariotes, o que o entregou."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-2-12__a-escolha-dos-doze/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3fc17542cfcbd99b8c85f8c1473973258b705863a59849aabf5c2fda2facfdf8",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-03.md"
+    },
+    {
+      "p": {
+        "key": "40-2-19",
+        "book": "Marcos",
+        "chapter": 3,
+        "start": 20,
+        "end": 30,
+        "title": "Jesus e Belzebu",
+        "identificacao": "Marcos 3:20–30 — Jesus e Belzebu",
+        "version": "acf",
+        "verses": [
+          "E foram para uma casa. E afluiu outra vez a multidão, de tal maneira que nem sequer podiam comer pão.",
+          "E, quando os seus ouviram isto, saíram para o prender; porque diziam: Está fora de si.",
+          "E os escribas, que tinham descido de Jerusalém, diziam: Tem Belzebu, e pelo príncipe dos demônios expulsa os demônios.",
+          "E, chamando-os a si, disse-lhes por parábolas: Como pode Satanás expulsar Satanás?",
+          "E, se um reino se dividir contra si mesmo, tal reino não pode subsistir;",
+          "E, se uma casa se dividir contra si mesma, tal casa não pode subsistir.",
+          "E, se Satanás se levantar contra si mesmo, e for dividido, não pode subsistir; antes tem fim.",
+          "Ninguém pode roubar os bens do valente, entrando-lhe em sua casa, se primeiro não maniatar o valente; e então roubará a sua casa.",
+          "Na verdade vos digo que todos os pecados serão perdoados aos filhos dos homens, e toda a sorte de blasfêmias, com que blasfemarem;",
+          "Qualquer, porém, que blasfemar contra o Espírito Santo, nunca obterá perdão, mas será réu do eterno juízo",
+          "(Porque diziam: Tem espírito imundo)."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-2-19__jesus-e-belzebu/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "07a9f4f8be56a91c3fcac1f417c06974bfc697ab8376a783a0ff6f123df5d711",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-03.md"
+    },
+    {
+      "p": {
+        "key": "40-2-30",
+        "book": "Marcos",
+        "chapter": 3,
+        "start": 31,
+        "end": 35,
+        "title": "A Mãe e os Irmãos de Jesus",
+        "identificacao": "Marcos 3:31–35 — A Mãe e os Irmãos de Jesus",
+        "version": "acf",
+        "verses": [
+          "Chegaram, então, seus irmãos e sua mãe; e, estando fora, mandaram-no chamar.",
+          "E a multidão estava assentada ao redor dele, e disseram-lhe: Eis que tua mãe e teus irmãos te procuram, e estão lá fora.",
+          "E ele lhes respondeu, dizendo: Quem é minha mãe e meus irmãos?",
+          "E, olhando em redor para os que estavam assentados junto dele, disse: Eis aqui minha mãe e meus irmãos.",
+          "Porquanto, qualquer que fizer a vontade de Deus, esse é meu irmão, e minha irmã, e minha mãe."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-2-30__a-mae-e-os-irmaos-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f38d6b0bfbc7927c5ab79886c6fa3d57b0508cac5105c37b7208279c6f903921",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-03.md"
+    },
+    {
+      "p": {
+        "key": "40-3-0",
+        "book": "Marcos",
+        "chapter": 4,
+        "start": 1,
+        "end": 20,
+        "title": "A Parábola do Semeador",
+        "identificacao": "Marcos 4:1–20 — A Parábola do Semeador",
+        "version": "acf",
+        "verses": [
+          "E outra vez começou a ensinar junto do mar, e ajuntou-se a ele grande multidão, de sorte que ele entrou e assentou-se num barco, sobre o mar; e toda a multidão estava em terra junto do mar.",
+          "E ensinava-lhes muitas coisas por parábolas, e lhes dizia na sua doutrina:",
+          "Ouvi: Eis que saiu o semeador a semear.",
+          "E aconteceu que semeando ele, uma parte da semente caiu junto do caminho, e vieram as aves do céu, e a comeram;",
+          "E outra caiu sobre pedregais, onde não havia muita terra, e nasceu logo, porque não tinha terra profunda;",
+          "Mas, saindo o sol, queimou-se; e, porque não tinha raiz, secou-se.",
+          "E outra caiu entre espinhos e, crescendo os espinhos, a sufocaram e não deu fruto.",
+          "E outra caiu em boa terra e deu fruto, que vingou e cresceu; e um produziu trinta, outro sessenta, e outro cem.",
+          "E disse-lhes: Quem tem ouvidos para ouvir, ouça.",
+          "E, quando se achou só, osque estavam junto dele com os doze interrogaram-no acerca da parábola.",
+          "E ele disse-lhes: A vós vos é dado saber os mistérios do reino de Deus, mas aos que estão de fora todas estas coisas se dizem por parábolas,",
+          "Para que, vendo, vejam, e não percebam; e, ouvindo, ouçam, e não entendam; para que não se convertam, e lhes sejam perdoados os pecados.",
+          "E disse-lhes: Não percebeis esta parábola? Como, pois, entendereis todas as parábolas?",
+          "O que semeia, semeia a palavra;",
+          "E, os que estão junto do caminho são aqueles em quem a palavra é semeada; mas, tendo-a eles ouvido, vem logo Satanás e tira a palavra que foi semeada nos seus corações.",
+          "E da mesma forma os que recebem a semente sobre pedregais; os quais, ouvindo a palavra, logo com prazer a recebem;",
+          "Mas não têm raiz em si mesmos, antes são temporãos; depois, sobrevindo tribulação ou perseguição, por causa da palavra, logo se escandalizam.",
+          "E outros são os que recebem a semente entre espinhos, os quais ouvem a palavra;",
+          "Mas os cuidados deste mundo, e os enganos das riquezas e as ambições de outras coisas, entrando, sufocam a palavra, e fica infrutífera.",
+          "E estes são os que foram semeados em boa terra, os que ouvem a palavra e a recebem, e dão fruto, um trinta, e outro sessenta, e outro cem."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-3-0__a-parabola-do-semeador/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "598a3f3d69115e28d1018dcf1ae804132ef5991be54f90a31fa06c9e4217352f",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-04.md"
+    },
+    {
+      "p": {
+        "key": "40-3-20",
+        "book": "Marcos",
+        "chapter": 4,
+        "start": 21,
+        "end": 25,
+        "title": "A Candeia",
+        "identificacao": "Marcos 4:21–25 — A Candeia",
+        "version": "acf",
+        "verses": [
+          "E disse-lhes: Vem porventura a candeia para se meter debaixo do alqueire, ou debaixo da cama? não vem antes para se colocar no velador?",
+          "Porque nada há encoberto que não haja de ser manifesto; e nada se faz para ficar oculto, mas para ser descoberto.",
+          "Se alguém tem ouvidos para ouvir, ouça.",
+          "E disse-lhes: Atendei ao que ides ouvir. Com a medida com que medirdes vos medirão a vós, e ser-vos-á ainda acrescentada a vós que ouvis.",
+          "Porque ao que tem, ser-lhe-á dado; e, ao que não tem, até o que tem lhe será tirado."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-3-20__a-candeia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8f3a7cd06c78c54c9ca23048893fb94feb4077ff1e421dc76444d74002076f79",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-04.md"
+    },
+    {
+      "p": {
+        "key": "40-3-25",
+        "book": "Marcos",
+        "chapter": 4,
+        "start": 26,
+        "end": 29,
+        "title": "A Semente que Cresce",
+        "identificacao": "Marcos 4:26–29 — A Semente que Cresce",
+        "version": "acf",
+        "verses": [
+          "E dizia: O reino de Deus é assim como se um homem lançasse semente à terra.",
+          "E dormisse, e se levantasse de noite ou de dia, e a semente brotasse e crescesse, não sabendo ele como.",
+          "Porque a terra por si mesma frutifica, primeiro a erva, depois a espiga, por último o grão cheio na espiga.",
+          "E, quando já o fruto se mostra, mete-se-lhe logo a foice, porque está chegada a ceifa."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-3-25__a-semente-que-cresce/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "15ae9222eaed330ae26b9572caa724608fd090925730436e4d2206ef70699401",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-04.md"
+    },
+    {
+      "p": {
+        "key": "40-3-29",
+        "book": "Marcos",
+        "chapter": 4,
+        "start": 30,
+        "end": 34,
+        "title": "O Grão de Mostarda",
+        "identificacao": "Marcos 4:30–34 — O Grão de Mostarda",
+        "version": "acf",
+        "verses": [
+          "E dizia: A que assemelhare-mos o reino de Deus? ou com que parábola o representaremos?",
+          "É como um grão de mostarda, que, quando se semeia na terra, é a menor de todas as sementes que há na terra;",
+          "Mas, tendo sido semeado, cresce; e faz-se a maior de todas as hortaliças, e cria grandes ramos, de tal maneira que as aves do céu podem aninhar-se debaixo da sua sombra.",
+          "E com muitas parábolas tais lhes dirigia a palavra, segundo o que podiam compreender.",
+          "E sem parábolas nunca lhes falava; porém, tudo declarava em particular aos seus discípulos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-3-29__o-grao-de-mostarda/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7373e6a4054e171165aa2544f76e067712c0aaf39c552211af0f1e8847a7097d",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-04.md"
+    },
+    {
+      "p": {
+        "key": "40-3-34",
+        "book": "Marcos",
+        "chapter": 4,
+        "start": 35,
+        "end": 41,
+        "title": "Jesus Acalma a Tempestade",
+        "identificacao": "Marcos 4:35–41 — Jesus Acalma a Tempestade",
+        "version": "acf",
+        "verses": [
+          "E, naquele dia, sendo já tarde, disse-lhes: Passemos para o outro lado.",
+          "E eles, deixando a multidão, o levaram consigo, assim como estava, no barco; e havia também com ele outros barquinhos.",
+          "E levantou-se grande temporal de vento, e subiam as ondas por cima do barco, de maneira que já se enchia.",
+          "E ele estava na popa, dormindo sobre uma almofada, e despertaram-no, dizendo-lhe: Mestre, não se te dá que pereçamos?",
+          "E ele, despertando, repreendeu o vento, e disse ao mar: Cala-te, aquieta-te. E o vento se aquietou, e houve grande bonança.",
+          "E disse-lhes: Por que sois tão tímidos? Ainda não tendes fé?",
+          "E sentiram um grande temor, e diziam uns aos outros: Mas quem é este, que até o vento e o mar lhe obedecem?"
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-3-34__jesus-acalma-a-tempestade/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3bb1a68bb51160280dfdb00c2d5626e39d043cfdaed36715a2b6b9c375f2246c",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-04.md"
+    },
+    {
+      "p": {
+        "key": "40-4-0",
+        "book": "Marcos",
+        "chapter": 5,
+        "start": 1,
+        "end": 20,
+        "title": "O Endemoninhado Geraseno",
+        "identificacao": "Marcos 5:1–20 — O Endemoninhado Geraseno",
+        "version": "acf",
+        "verses": [
+          "E chegaram ao outro lado do mar, à província dos gadarenos.",
+          "E, saindo ele do barco, lhe saiu logo ao seu encontro, dos sepulcros, um homem com espírito imundo;",
+          "O qual tinha a sua morada nos sepulcros, e nem ainda com cadeias o podia alguém prender;",
+          "Porque, tendo sido muitas vezes preso com grilhões e cadeias, as cadeias foram por ele feitas em pedaços, e os grilhões em migalhas, e ninguém o podia amansar.",
+          "E andava sempre, de dia e de noite, clamando pelos montes, e pelos sepulcros, e ferindo-se com pedras.",
+          "E, quando viu Jesus ao longe, correu e adorou-o.",
+          "E, clamando com grande voz, disse: Que tenho eu contigo, Jesus, Filho do Deus Altíssimo? conjuro-te por Deus que não me atormentes.",
+          "(Porque lhe dizia: Sai deste homem, espírito imundo.)",
+          "E perguntou-lhe: Qual é o teu nome? E lhe respondeu, dizendo: Legião é o meu nome, porque somos muitos.",
+          "E rogava-lhe muito que os não enviasse para fora daquela província.",
+          "E andava ali pastando no monte uma grande manada de porcos.",
+          "E todos aqueles demônios lhe rogaram, dizendo: Manda-nos para aqueles porcos, para que entremos neles.",
+          "E Jesus logo lho permitiu. E, saindo aqueles espíritos imundos, entraram nos porcos; e a manada se precipitou por um despenhadeiro no mar (eram quase dois mil), e afogaram-se no mar.",
+          "E os que apascentavam os porcos fugiram, e o anunciaram na cidade e nos campos; e saíram muitos a ver o que era aquilo que tinha acontecido.",
+          "E foram ter com Jesus, e viram o endemoninhado, o que tivera a legião, assentado, vestido e em perfeito juízo, e temeram.",
+          "E os que aquilo tinham visto contaram-lhes o que acontecera ao endemoninhado, e acerca dos porcos.",
+          "E começaram a rogar-lhe que saísse dos seus termos.",
+          "E, entrando ele no barco, rogava-lhe o que fora endemoninhado que o deixasse estar com ele.",
+          "Jesus, porém, não lho permitiu, mas disse-lhe: Vai para tua casa, para os teus, e anuncia-lhes quão grandes coisas o Senhor te fez, e como teve misericórdia de ti.",
+          "E ele foi, e começou a anunciar em Decápolis quão grandes coisas Jesus lhe fizera; e todos se maravilharam."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-4-0__a-cura-geraseno-sucessor/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8d1f81e4dd72c07a006a27c2e7d356874baacb45e7e6737ad38ef2b73b561e4e",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-05.md"
+    },
+    {
+      "p": {
+        "key": "40-4-20",
+        "book": "Marcos",
+        "chapter": 5,
+        "start": 21,
+        "end": 43,
+        "title": "A Filha de Jairo e a Mulher com Hemorragia",
+        "identificacao": "Marcos 5:21–43 — A Filha de Jairo e a Mulher com Hemorragia",
+        "version": "acf",
+        "verses": [
+          "E, passando Jesus outra vez num barco para o outro lado, ajuntou-se a ele uma grande multidão; e ele estava junto do mar.",
+          "E eis que chegou um dos principais da sinagoga, por nome Jairo, e, vendo-o, prostrou-se aos seus pés,",
+          "E rogava-lhe muito, dizendo: Minha filha está à morte; rogo-te que venhas e lhe imponhas as mãos, para que sare, e viva.",
+          "E foi com ele, e seguia-o uma grande multidão, que o apertava.",
+          "E certa mulher que, havia doze anos, tinha um fluxo de sangue,",
+          "E que havia padecido muito com muitos médicos, e despendido tudo quanto tinha, nada lhe aproveitando isso, antes indo a pior;",
+          "Ouvindo falar de Jesus, veio por detrás, entre a multidão, e tocou na sua veste.",
+          "Porque dizia: Se tão-somente tocar nas suas vestes, sararei.",
+          "E logo se lhe secou a fonte do seu sangue; e sentiu no seu corpo estar já curada daquele mal.",
+          "E logo Jesus, conhecendo que a virtude de si mesmo saíra, voltou-se para a multidão, e disse: Quem tocou nas minhas vestes?",
+          "E disseram-lhe os seus discípulos: Vês que a multidão te aperta, e dizes: Quem me tocou?",
+          "E ele olhava em redor, para ver a que isto fizera.",
+          "Então a mulher, que sabia o que lhe tinha acontecido, temendo e tremendo, aproximou-se, e prostrou-se diante dele, e disse-lhe toda a verdade.",
+          "E ele lhe disse: Filha, a tua fé te salvou; vai em paz, e sê curada deste teu mal.",
+          "Estando ele ainda falando, chegaram alguns do principal da sinagoga, a quem disseram: A tuafilha está morta; para que enfadas mais o Mestre?",
+          "E Jesus, tendo ouvido estas palavras, disse ao principal da sinagoga: Não temas, crê somente.",
+          "E não permitiu que alguém o seguisse, a não ser Pedro, Tiago, e João, irmão de Tiago.",
+          "E, tendo chegado à casa do principal da sinagoga, viu o alvoroço, e os que choravam muito e pranteavam.",
+          "E, entrando, disse-lhes: Por que vos alvoroçais e chorais? A menina não está morta, mas dorme.",
+          "E riam-se dele; porém ele, tendo-os feito sair, tomou consigo o pai e a mãe da menina, e os que com ele estavam, e entrou onde a menina estava deitada.",
+          "E, tomando a mão da menina, disse-lhe: Talita cumi; que, traduzido, é: Menina, a ti te digo, levanta-te.",
+          "E logo a menina se levantou, e andava, pois já tinha doze anos; e assombraram-se com grande espanto.",
+          "E mandou-lhes expressamente que ninguém o soubesse; e disse que lhe dessem de comer."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-4-20__a-filha-de-jairo-e-a-mulher-com-hemorragia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4d318377158656229fb67cb6f930e25bf46cfeb30cd48f433f3a322bbc09282f",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-05.md"
+    },
+    {
+      "p": {
+        "key": "40-5-0",
+        "book": "Marcos",
+        "chapter": 6,
+        "start": 1,
+        "end": 6,
+        "title": "Jesus Rejeitado em Nazaré",
+        "identificacao": "Marcos 6:1–6 — Jesus Rejeitado em Nazaré",
+        "version": "acf",
+        "verses": [
+          "E, partindo dali, chegou à sua pátria, e os seus discípulos o seguiram.",
+          "E, chegando o sábado, começou a ensinar na sinagoga; e muitos, ouvindo-o, se admiravam, dizendo: De onde lhe vêm estas coisas? e que sabedoria é esta que lhe foi dada? e como se fazem tais maravilhas por suas mãos?",
+          "Não é este o carpinteiro, filho de Maria, e irmão de Tiago, e de José, e de Judas e de Simão? e não estão aqui conosco suas irmãs? E escandalizavam-se nele.",
+          "E Jesus lhes dizia: Não há profeta sem honra senão na suapátria, entre os seus parentes, e na sua casa.",
+          "E não podia fazer ali nenhuma obra maravilhosa; somente curou alguns poucos enfermos, impondo-lhes as mãos.",
+          "E estava admirado da incredulidade deles. E percorreu as aldeias vizinhas, ensinando."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-5-0__jesus-rejeitado-em-nazare/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "5b265270a23d56b0ec4b75b2cbecc0ce9588d7b4392540af93b840378ec75c2a",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-06.md"
+    },
+    {
+      "p": {
+        "key": "40-5-6",
+        "book": "Marcos",
+        "chapter": 6,
+        "start": 7,
+        "end": 13,
+        "title": "O Envio dos Doze",
+        "identificacao": "Marcos 6:7–13 — O Envio dos Doze",
+        "version": "acf",
+        "verses": [
+          "Chamou a si os doze, e começou a enviá-los a dois e dois, e deu-lhes poder sobre os espíritos imundos;",
+          "E ordenou-lhes que nada tomassem para o caminho, senão somente um bordão; nem alforje, nem pão, nem dinheiro no cinto;",
+          "Mas que calçassem alparcas, e que não vestissem duas túnicas.",
+          "E dizia-lhes: Na casa em que entrardes, ficai nela até partirdes dali.",
+          "E tantos quantos vos não receberem, nem vos ouvirem, saindo dali, sacudi o pó que estiver debaixo dos vossos pés, em testemunho contra eles. Em verdade vos digo que haverá mais tolerância no dia de juízo para Sodoma e Gomorra, do que para os daquela cidade.",
+          "E, saindo eles, pregavam que se arrependessem.",
+          "E expulsavam muitos demônios, e ungiam muitos enfermos com óleo, e os curavam."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-5-6__o-envio-dos-doze/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "04b8d4b5dc8e1440618975e825b931e33b6e2333865fd682104d1c4a5bab2743",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-06.md"
+    },
+    {
+      "p": {
+        "key": "40-5-13",
+        "book": "Marcos",
+        "chapter": 6,
+        "start": 14,
+        "end": 29,
+        "title": "A Morte de João Batista",
+        "identificacao": "Marcos 6:14–29 — A Morte de João Batista",
+        "version": "acf",
+        "verses": [
+          "E ouviu isto o rei Herodes (porque o nome de Jesus se tornara notório), e disse: João, o que batizava, ressuscitou dentre os mortos, e por isso estas maravilhas operam nele.",
+          "Outros diziam: É Elias. E diziam outros: É um profeta, ou como um dos profetas.",
+          "Herodes, porém, ouvindo isto, disse: Este é João, que mandei degolar; ressuscitou dentre os mortos.",
+          "Porquanto o mesmo Herodes mandara prender a João, e encerrá-lo maniatado no cárcere, por causa de Herodias, mulher de Filipe, seu irmão, porquanto tinha casado com ela.",
+          "Pois João dizia a Herodes: Não te é lícito possuir a mulher de teu irmão.",
+          "E Herodias o espiava, e queria matá-lo, mas não podia.",
+          "Porque Herodes temia a João, sabendo que era homem justo e santo; e guardava-o com segurança, e fazia muitas coisas, atendendo-o, e de boa mente o ouvia.",
+          "E, chegando uma ocasião favorável em que Herodes, no dia dos seus anos, dava uma ceia aos grandes, e tribunos, e príncipes da Galiléia,",
+          "Entrou a filha da mesma Herodias, e dançou, e agradou a Herodes e aos que estavam com ele à mesa. Disse então o rei à menina: Pede-me o que quiseres, e eu to darei.",
+          "E jurou-lhe, dizendo: Tudo o que me pedires te darei, até metade do meu reino.",
+          "E, saindo ela, perguntou a sua mãe: Que pedirei? E ela disse: A cabeça de João o Batista.",
+          "E, entrando logo, apressadamente, pediu ao rei, dizendo: Quero que imediatamente me dês num prato a cabeça de João o Batista.",
+          "E o rei entristeceu-se muito; todavia, por causa do juramento e dos que estavam com ele à mesa, não lha quis negar.",
+          "E, enviando logo o rei o executor, mandou que lhe trouxessem ali a cabeça de João. E ele foi, e degolou-o na prisão;",
+          "E trouxe a cabeça num prato, e deu-a à menina, e a menina a deu a sua mãe.",
+          "E os seus discípulos, tendo ouvido isto, foram, tomaram o seu corpo, e o puseram num sepulcro."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-5-13__a-morte-de-joao-batista/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "35aab2f4f8cafb146b4a5239879af82ff17e1f038ef0d7adf5f5d2ad12958766",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-06.md"
+    },
+    {
+      "p": {
+        "key": "40-5-29",
+        "book": "Marcos",
+        "chapter": 6,
+        "start": 30,
+        "end": 44,
+        "title": "A Alimentação dos Cinco Mil",
+        "identificacao": "Marcos 6:30–44 — A Alimentação dos Cinco Mil",
+        "version": "acf",
+        "verses": [
+          "E os apóstolos ajuntaram-se a Jesus, e contaram-lhe tudo, tanto o que tinham feito como o que tinham ensinado.",
+          "E ele disse-lhes: Vinde vós, aqui à parte, a um lugar deserto, e repousai um pouco. Porque havia muitos que iam e vinham, e não tinham tempo para comer.",
+          "E foram sós num barco para um lugar deserto.",
+          "E a multidão viu-os partir, e muitos o conheceram; e correram para lá, a pé, de todas as cidades, e ali chegaram primeiro do que eles, e aproximavam-se dele.",
+          "E Jesus, saindo, viu uma grande multidão, e teve compaixão deles, porque eram como ovelhas que não têm pastor; e começou a ensinar-lhes muitas coisas.",
+          "E, como o dia fosse já muito adiantado, os seus discípulos se aproximaram dele, e lhe disseram: O lugar é deserto, e o dia está já muito adiantado.",
+          "Despede-os, para que vão aos lugares e aldeias circunvizinhas, e comprem pão para si; porque não têm que comer.",
+          "Ele, porém, respondendo, lhes disse: Dai-lhes vós de comer. E eles disseram-lhe: Iremos nós, e compraremos duzentos dinheiros de pão para lhes darmos de comer?",
+          "E ele disse-lhes: Quantos pães tendes? Ide ver. E, sabendo-o eles, disseram: Cinco pães e dois peixes.",
+          "E ordenou-lhes que fizessem assentar a todos, em ranchos, sobre a erva verde.",
+          "E assentaram-se repartidos de cem em cem, e de cinqüenta em cinqüenta.",
+          "E, tomando ele os cinco pães e os dois peixes, levantou os olhos ao céu, abençoou e partiu os pães, e deu-os aos seus discípulos para que os pusessem diante deles. E repartiu os dois peixes por todos.",
+          "E todos comeram, e ficaram fartos;",
+          "E levantaram doze alcofas cheias de pedaços de pão e de peixe.",
+          "E os que comeram os pães eram quase cinco mil homens."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-5-29__a-alimentacao-dos-cinco-mil/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6220c8de2b539b6d14943127af6ea68c8769165d9cb1ba1490e16b95e6a09e27",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-06.md"
+    },
+    {
+      "p": {
+        "key": "40-5-44",
+        "book": "Marcos",
+        "chapter": 6,
+        "start": 45,
+        "end": 52,
+        "title": "Jesus Anda sobre o Mar",
+        "identificacao": "Marcos 6:45–52 — Jesus Anda sobre o Mar",
+        "version": "acf",
+        "verses": [
+          "E logo obrigou os seus discípulos a subir para o barco, e passar adiante, para o outro lado, a Betsaida, enquanto ele despedia a multidão.",
+          "E, tendo-os despedido, foi ao monte a orar.",
+          "E, sobrevindo a tarde, estava o barco no meio do mar e ele, sozinho, em terra.",
+          "E vendo que se fatigavam a remar, porque o vento lhes era contrário, perto da quarta vigília da noite aproximou-se deles, andando sobre o mar, e queria passar-lhes adiante.",
+          "Mas, quando eles o viram andar sobre o mar, cuidaram que era um fantasma, e deram grandes gritos.",
+          "Porque todos o viam, e perturbaram-se; mas logo falou com eles, e disse-lhes: Tende bom ânimo; sou eu, não temais.",
+          "E subiu para o barco, para estar com eles, e o vento se aquietou; e entre si ficaram muito assombrados e maravilhados;",
+          "Pois não tinham compreendido o milagre dos pães; antes o seu coração estava endurecido."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-5-44__jesus-anda-sobre-o-mar/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "861e04bcabf35b8798a58be38316a81e2288e0f39412ad598f68b53f138cdfb1",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-06.md"
+    },
+    {
+      "p": {
+        "key": "40-5-52",
+        "book": "Marcos",
+        "chapter": 6,
+        "start": 53,
+        "end": 56,
+        "title": "Curas em Genesaré",
+        "identificacao": "Marcos 6:53–56 — Curas em Genesaré",
+        "version": "acf",
+        "verses": [
+          "E, quando já estavam no outro lado, dirigiram-se à terra de Genesaré, e ali atracaram.",
+          "E, saindo eles do barco, logo o conheceram;",
+          "E, correndo toda a terra em redor, começaram a trazer em leitos, aonde quer que sabiam que ele estava, os que se achavam enfermos.",
+          "E, onde quer que entrava, ou em cidade, ou aldeias, ou no campo, apresentavam os enfermos nas praças, e rogavam-lhe que os deixasse tocar ao menos na orla da sua roupa; e todos os que lhe tocavam saravam."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-5-52__curas-em-genesare/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a92b61d27db86da4750f382a092c364448ab4523517863b4f206a2955c16e5d9",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-06.md"
+    },
+    {
+      "p": {
+        "key": "40-6-0",
+        "book": "Marcos",
+        "chapter": 7,
+        "start": 1,
+        "end": 23,
+        "title": "A Tradição dos Anciãos",
+        "identificacao": "Marcos 7:1–23 — A Tradição dos Anciãos",
+        "version": "acf",
+        "verses": [
+          "E ajuntaram-se a ele os fariseus, e alguns dos escribas que tinham vindo de Jerusalém.",
+          "E, vendo que alguns dos seus discípulos comiam pão com as mãos impuras, isto é, por lavar, os repreendiam.",
+          "Porque os fariseus, e todos os judeus, conservando a tradição dos antigos, não comem sem lavar as mãos muitas vezes;",
+          "E, quando voltam do mercado, se não se lavarem, não comem. E muitas outras coisas há que receberam para observar, como lavar os copos, e os jarros, e os vasos de metal e as camas.",
+          "Depois perguntaram-lhe os fariseus e os escribas: Por que não andam os teus discípulos conforme a tradição dos antigos, mas comem o pão com as mãos por lavar?",
+          "E ele, respondendo, disse-lhes: Bem profetizou Isaías acerca de vós, hipócritas, como está escrito:Este povo honra-me com os lábios,Mas o seu coração está longe de mim;",
+          "Em vão, porém, me honram,Ensinando doutrinas que são mandamentos de homens.",
+          "Porque, deixando o mandamento de Deus, retendes a tradição dos homens; como o lavar dos jarros e dos copos; e fazeis muitas outras coisas semelhantes a estas.",
+          "E dizia-lhes: Bem invalidais o mandamento de Deus para guardardes a vossa tradição.",
+          "Porque Moisés disse: Honra a teu pai e a tua mãe; e quem maldisser, ou o pai ou a mãe, certamente morrerá.",
+          "Vós, porém, dizeis: Se um homem disser ao pai ou à mãe: Aquilo que poderias aproveitar de mim é Corbã, isto é, oferta ao Senhor;",
+          "Nada mais lhe deixais fazer por seu pai ou por sua mãe,",
+          "Invalidando assim a palavra de Deus pela vossa tradição, que vós ordenastes. E muitas coisas fazeis semelhantes a estas.",
+          "E, chamando outra vez a multidão, disse-lhes: Ouvi-me vós, todos, e compreendei.",
+          "Nada há, fora do homem, que, entrando nele, o possa contaminar; mas o que sai dele isso é que contamina o homem.",
+          "Se alguém tem ouvidos para ouvir, ouça.",
+          "Depois, quando deixou a multidão, e entrou em casa, os seus discípulos o interrogavam acerca desta parábola.",
+          "E ele disse-lhes: Assim também vós estais sem entendimento? Não compreendeis que tudo o que de fora entra no homem não o pode contaminar,",
+          "Porque não entra no seu coração, mas no ventre, e é lançado fora, ficando puras todas as comidas?",
+          "E dizia: O que sai do homem isso contamina o homem.",
+          "Porque do interior do coração dos homens saem os maus pensamentos, os adultérios, as fornicações, os homicídios,",
+          "Os furtos, a avareza, as maldades, o engano, a dissolução, a inveja, a blasfêmia, a soberba, a loucura.",
+          "Todos estes males procedem de dentro e contaminam o homem."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-6-0__a-tradicao-dos-anciaos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ff46ca95ab818e9ca13855db778618b6e4906249627c9cf2a6340fc75c2e92a4",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-07.md"
+    },
+    {
+      "p": {
+        "key": "40-6-23",
+        "book": "Marcos",
+        "chapter": 7,
+        "start": 24,
+        "end": 30,
+        "title": "A Fé da Mulher Siro-Fenícia",
+        "identificacao": "Marcos 7:24–30 — A Fé da Mulher Siro-Fenícia",
+        "version": "acf",
+        "verses": [
+          "E, levantando-se dali, foi para os termos de Tiro e de Sidom. E, entrando numa casa, não queria que alguém o soubesse, mas não pôde esconder-se;",
+          "Porque uma mulher, cuja filha tinha um espírito imundo, ouvindo falar dele, foi e lançou-se aos seus pés.",
+          "E esta mulher era grega, siro-fenícia de nação, e rogava-lhe que expulsasse de sua filha o demônio.",
+          "Mas Jesus disse-lhe: Deixa primeiro saciar os filhos; porque não convém tomar o pão dos filhos e lançá-lo aos cachorrinhos.",
+          "Ela, porém, respondeu, e disse-lhe: Sim, Senhor; mas também os cachorrinhos comem, debaixo da mesa, as migalhas dos filhos.",
+          "Então ele disse-lhe: Por essa palavra, vai; o demônio já saiu de tua filha.",
+          "E, indo ela para sua casa, achou a filha deitada sobre a cama, e que o demônio já tinha saído."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-6-23__a-fe-da-mulher-siro-fenicia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "056df6385402df3ed63db9e5671e09b9bcc3709e09a14a958c84b01333a59937",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-07.md"
+    },
+    {
+      "p": {
+        "key": "40-6-30",
+        "book": "Marcos",
+        "chapter": 7,
+        "start": 31,
+        "end": 37,
+        "title": "A Cura de um Surdo e Gago",
+        "identificacao": "Marcos 7:31–37 — A Cura de um Surdo e Gago",
+        "version": "acf",
+        "verses": [
+          "E ele, tornando a sair dos termos de Tiro e de Sidom, foi até ao mar da Galiléia, pelos confins de Decápolis.",
+          "E trouxeram-lhe um surdo, que falava dificilmente; e rogaram-lhe que pusesse a mão sobre ele.",
+          "E, tirando-o à parte, de entre a multidão, pôs-lhe os dedos nos ouvidos; e, cuspindo, tocou-lhe na língua.",
+          "E, levantando os olhos ao céu, suspirou, e disse: Efatá; isto é, Abre-te.",
+          "E logo se abriram os seus ouvidos, e a prisão da língua se desfez, e falava perfeitamente.",
+          "E ordenou-lhes que a ninguém o dissessem; mas, quanto mais lhos proibia, tanto mais o divulgavam.",
+          "E, admirando-se sobremaneira, diziam: Tudo faz bem; faz ouvir os surdos e falar os mudos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-6-30__a-cura-de-um-surdo-e-gago/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ab3dc0e7d637b2182d5fc416bc81ea3dfd9b1a46692599f521c5187d8825d248",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-07.md"
+    },
+    {
+      "p": {
+        "key": "40-7-0",
+        "book": "Marcos",
+        "chapter": 8,
+        "start": 1,
+        "end": 10,
+        "title": "A Alimentação dos Quatro Mil",
+        "identificacao": "Marcos 8:1–10 — A Alimentação dos Quatro Mil",
+        "version": "acf",
+        "verses": [
+          "Naqueles dias, havendo uma grande multidão, e não tendo o que comer, Jesus chamou a si os seus discípulos, e disse-lhes:",
+          "Tenho compaixão da multidão, porque há já três dias que estão comigo, e não têm o que comer.",
+          "E, se os deixar ir em jejum, para suas casas, desfalecerão no caminho, porque alguns deles vieram de longe.",
+          "E os seus discípulos responderam-lhe: De onde poderá alguém satisfazê-los de pão aqui no deserto?",
+          "E perguntou-lhes: Quantos pães tendes? E disseram-lhe: Sete.",
+          "E ordenou à multidão que se assentasse no chão. E, tomando os sete pães, e tendo dado graças, partiu-os, e deu-os aos seus discípulos, para que os pusessem diante deles, e puseram-nos diante da multidão.",
+          "Tinham também alguns peixinhos; e, tendo dado graças, ordenou que também lhos pusessem diante.",
+          "E comeram, e saciaram-se; e dos pedaços que sobejaram levantaram sete cestos.",
+          "E os que comeram eram quase quatro mil; e despediu-os.",
+          "E, entrando logo no barco, com os seus discípulos, foi para as partes de Dalmanuta."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-7-0__a-alimentacao-dos-quatro-mil/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "2fdcfffaaf27d20c41b06c85ad3186f9936dad61a58e5965abf2701632bd0c83",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "40-7-10",
+        "book": "Marcos",
+        "chapter": 8,
+        "start": 11,
+        "end": 13,
+        "title": "O Pedido de um Sinal",
+        "identificacao": "Marcos 8:11–13 — O Pedido de um Sinal",
+        "version": "acf",
+        "verses": [
+          "E saíram os fariseus, e começaram a disputar com ele, pedindolhe, para o tentarem, um sinal do céu.",
+          "E, suspirando profundamente em seu espírito, disse: Por que pede esta geração um sinal? Em verdade vos digo que a esta geração não se dará sinal algum.",
+          "E, deixando-os, tornou a entrar no barco, e foi para o outro lado."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-7-10__o-pedido-de-um-sinal/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "22ffe353866ecf75acb88efe672c14afeb1964ceb52726ff57c4855883c15e19",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "40-7-13",
+        "book": "Marcos",
+        "chapter": 8,
+        "start": 14,
+        "end": 21,
+        "title": "O Fermento dos Fariseus",
+        "identificacao": "Marcos 8:14–21 — O Fermento dos Fariseus",
+        "version": "acf",
+        "verses": [
+          "E eles se esqueceram de levar pão e, no barco, não tinham consigo senão um pão.",
+          "E ordenou-lhes, dizendo: Olhai, guardai-vos do fermento dos fariseus e do fermento de Herodes.",
+          "E arrazoavam entre si, dizendo: É porque não temos pão.",
+          "E Jesus, conhecendo isto, disse-lhes: Para que arrazoais, que não tendes pão? não considerastes, nem compreendestes ainda? tendes ainda o vosso coração endurecido?",
+          "Tendo olhos, não vedes? e tendo ouvidos, não ouvis? e não vos lembrais,",
+          "Quando parti os cinco pães entre os cinco mil, quantas alcofas cheias de pedaços levantastes? Disseram-lhe: Doze.",
+          "E, quando parti os sete entre os quatro mil, quantos cestos cheios de pedaços levantastes? E disseram-lhe: Sete.",
+          "E ele lhes disse: Como não entendeis ainda?"
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-7-13__o-fermento-dos-fariseus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4e185bab3670c36b24f9a3ff9dfa0fbd21452cf6f0b329a5e1472981591d04a4",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "40-7-21",
+        "book": "Marcos",
+        "chapter": 8,
+        "start": 22,
+        "end": 26,
+        "title": "A Cura de um Cego em Betsaida",
+        "identificacao": "Marcos 8:22–26 — A Cura de um Cego em Betsaida",
+        "version": "acf",
+        "verses": [
+          "E chegou a Betsaida; e trouxeram-lhe um cego, e rogaram-lhe que o tocasse.",
+          "E, tomando o cego pela mão, levou-o para fora da aldeia; e, cuspindo-lhe nos olhos, e impondo-lhe as mãos, perguntou-lhe se via alguma coisa.",
+          "E, levantando ele os olhos, disse: Vejo os homens; pois os vejo como árvores que andam.",
+          "Depois disto, tornou a pôr-lhe as mãos sobre os olhos, e o fez olhar para cima: e ele ficou restaurado, e viu a todos claramente.",
+          "E mandou-o para sua casa, dizendo: Nem entres na aldeia, nem o digas a ninguém na aldeia."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-7-21__a-cura-de-um-cego-em-betsaida/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "dda235dd043edd238501380d6a51f7b4a42d9bf7c1590682970957b7084d33b7",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "40-7-26",
+        "book": "Marcos",
+        "chapter": 8,
+        "start": 27,
+        "end": 30,
+        "title": "A Confissão de Pedro",
+        "identificacao": "Marcos 8:27–30 — A Confissão de Pedro",
+        "version": "acf",
+        "verses": [
+          "E saiu Jesus, e os seus discípulos, para as aldeias de Cesaréia de Filipe; e no caminho perguntou aos seus discípulos, dizendo: Quem dizem os homens que eu sou?",
+          "E eles responderam: João o Batista; e outros: Elias; mas outros: Um dos profetas.",
+          "E ele lhes disse: Mas vós, quem dizeis que eu sou? E, respondendo Pedro, lhe disse: Tu és o Cristo.",
+          "E admoestou-os, para que a ninguém dissessem aquilo dele."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-7-26__a-confissao-de-pedro/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "46cb1964607b9d5be669a98e2af131b22086f3be4b42a17a0135f7ed0c2cd458",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "40-7-30",
+        "book": "Marcos",
+        "chapter": 8,
+        "start": 31,
+        "end": 33,
+        "title": "Jesus Anuncia Sua Morte",
+        "identificacao": "Marcos 8:31–33 — Jesus Anuncia Sua Morte",
+        "version": "acf",
+        "verses": [
+          "E começou a ensinar-lhes que importava que o Filho do homem padecesse muito, e que fosse rejeitado pelos anciãos e príncipes dos sacerdotes, e pelos escribas, e que fosse morto, mas que depois de três dias ressuscitaria.",
+          "E dizia abertamente estas palavras. E Pedro o tomou à parte, e começou a repreendê-lo.",
+          "Mas ele, virando-se, e olhando para os seus discípulos, repreendeu a Pedro, dizendo: Retira-te de diante de mim, Satanás; porque não compreendes as coisas que são de Deus, mas as que são dos homens."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-7-30__jesus-anuncia-sua-morte/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a530f329a547970fc673b3fbe3276023c255dfd2e465ac675d30ee7bc9809830",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "40-7-33",
+        "book": "Marcos",
+        "chapter": 8,
+        "start": 34,
+        "end": 38,
+        "title": "O Custo de Seguir Jesus",
+        "identificacao": "Marcos 8:34–38 — O Custo de Seguir Jesus",
+        "version": "acf",
+        "verses": [
+          "E chamando a si a multidão, com os seus discípulos, disse-lhes: Se alguém quiser vir após mim, negue-se a si mesmo, e tome a sua cruz, e siga-me.",
+          "Porque qualquer que quiser salvar a sua vida, perdê-la-á, mas, qualquer que perder a sua vida por amor de mim e do evangelho, esse a salvará.",
+          "Pois, que aproveitaria ao homem ganhar todo o mundo e perder a sua alma?",
+          "Ou, que daria o homem pelo resgate da sua alma?",
+          "Porquanto, qualquer que, entre esta geração adúltera e pecadora, se envergonhar de mim e das minhas palavras, também o Filho do homem se envergonhará dele, quando vier na glória de seu Pai, com os santos anjos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-7-33__o-custo-de-seguir-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "878db288502a5959f3e33b7cc36f27031392578cb0d97cc996caa63346c08436",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "40-8-1",
+        "book": "Marcos",
+        "chapter": 9,
+        "start": 2,
+        "end": 13,
+        "title": "A Transfiguração",
+        "identificacao": "Marcos 9:2–13 — A Transfiguração",
+        "version": "acf",
+        "verses": [
+          "E seis dias depois Jesus tomou consigo a Pedro, a Tiago, e a João, e os levou sós, em particular, a um alto monte; e transfigurou-se diante deles;",
+          "E as suas vestes tornaram- se resplandecentes, extremamente brancas como a neve, tais como nenhum lavadeiro sobre a terra as poderia branquear.",
+          "E apareceu-lhes Elias, com Moisés, e falavam com Jesus.",
+          "E Pedro, tomando a palavra, disse a Jesus: Mestre, é bom que estejamos aqui; e façamos três cabanas, uma para ti, outra para Moisés, e outra para Elias.",
+          "Pois não sabia o que dizia, porque estavam assombrados.",
+          "E desceu uma nuvem que os cobriu com a sua sombra, e saiu da nuvem uma voz que dizia: Este é o meu filho amado; a ele ouvi.",
+          "E, tendo olhado em redor, ninguém mais viram, senão só Jesus com eles.",
+          "E, descendo eles do monte, ordenou-lhes que a ninguém contassem o que tinham visto, até que o Filho do homem ressuscitasse dentre os mortos.",
+          "E eles retiveram o caso entre si, perguntando uns aos outros que seria aquilo, ressuscitar dentre os mortos.",
+          "E interrogaram-no, dizendo: Por que dizem os escribas que é necessário que Elias venha primeiro?",
+          "E, respondendo ele, disse-lhes: Em verdade Elias virá primeiro, e todas as coisas restaurará; e, como está escrito do Filho do homem, que ele deva padecer muito e ser aviltado.",
+          "Digo-vos, porém, que Elias já veio, e fizeram-lhe tudo o que quiseram, como dele está escrito."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-8-1__a-transfiguracao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e919966288da3f5a0fb74481fefd61565dc4854440b37e9455bf319bbaab5de6",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "40-8-13",
+        "book": "Marcos",
+        "chapter": 9,
+        "start": 14,
+        "end": 29,
+        "title": "A Cura de um Menino Endemoninhado",
+        "identificacao": "Marcos 9:14–29 — A Cura de um Menino Endemoninhado",
+        "version": "acf",
+        "verses": [
+          "E, quando se aproximou dos discípulos, viu ao redor deles grande multidão, e alguns escribas que disputavam com eles.",
+          "E logo toda a multidão, vendo-o, ficou espantada e, correndo para ele, o saudaram.",
+          "E perguntou aos escribas: Que é que discutis com eles?",
+          "E um da multidão, respondendo, disse: Mestre, trouxe-te o meu filho, que tem um espírito mudo;",
+          "E este, onde quer que o apanhe, despedaça-o, e ele espuma, e range os dentes, e vai definhando; e eu disse aos teus discípulos que o expulsassem, e não puderam.",
+          "E ele, respondendo-lhes, disse: Ó geração incrédula! até quando estarei convosco? até quando vos sofrerei ainda? Trazei-mo.",
+          "E trouxeram-lho; e quando ele o viu, logo o espírito o agitou com violência, e, caindo o endemoninhado por terra, revolvia-se, escumando.",
+          "E perguntou ao pai dele: Quanto tempo há que lhe sucede isto? E ele disse-lhe: Desde a infância.",
+          "E muitas vezes o tem lançado no fogo, e na água, para o destruir; mas, se tu podes fazer alguma coisa, tem compaixão de nós, e ajuda-nos.",
+          "E Jesus disse-lhe: Se tu podes crer, tudo é possível ao que crê.",
+          "E logo o pai do menino, clamando, com lágrimas, disse: Eu creio, Senhor! ajuda a minha incredulidade.",
+          "E Jesus, vendo que a multidão concorria, repreendeu o espírito imundo, dizendo-lhe: Espírito mudo e surdo, eu te ordeno: Sai dele, e não entres mais nele.",
+          "E ele, clamando, e agitando-o com violência, saiu; e ficou o menino como morto, de tal maneira que muitos diziam que estava morto.",
+          "Mas Jesus, tomando-o pela mão, o ergueu, e ele se levantou.",
+          "E, quando entrou em casa, os seus discípulos lhe perguntaram à parte: Por que o não pudemos nós expulsar?",
+          "E disse-lhes: Esta casta não pode sair com coisa alguma, a não ser com oração e jejum."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-8-13__a-cura-de-um-menino-endemoninhado/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0e6b5c9cbca7ded3b1dbfb1510ba87bbbf7a63a1ea787b460b92a4c91c9f1d8a",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "40-8-29",
+        "book": "Marcos",
+        "chapter": 9,
+        "start": 30,
+        "end": 32,
+        "title": "Segundo Anúncio da Paixão",
+        "identificacao": "Marcos 9:30–32 — Segundo Anúncio da Paixão",
+        "version": "acf",
+        "verses": [
+          "E, tendo partido dali, caminharam pela Galiléia, e não queria que alguém o soubesse;",
+          "Porque ensinava os seus discípulos, e lhes dizia: O Filho do homem será entregue nas mãos dos homens, e matá-lo-ão; e, morto ele, ressuscitará ao terceiro dia.",
+          "Mas eles não entendiam esta palavra, e receavam interrogá-lo."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-8-29__segundo-anuncio-da-paixao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a2c07bb5cfd249f97f1be21e0e0071f7773e105cccd9cc956f5049b2ea346d9d",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "40-8-32",
+        "book": "Marcos",
+        "chapter": 9,
+        "start": 33,
+        "end": 37,
+        "title": "Quem É o Maior?",
+        "identificacao": "Marcos 9:33–37 — Quem É o Maior?",
+        "version": "acf",
+        "verses": [
+          "E chegou a Cafarnaum e, entrando em casa, perguntou-lhes: Que estáveis vós discutindo pelo caminho?",
+          "Mas eles calaram-se; porque pelo caminho tinham disputado entre si qual era o maior.",
+          "E ele, assentando-se, chamou os doze, e disse-lhes: Se alguém quiser ser o primeiro, será o derradeiro de todos e o servo de todos.",
+          "E, lançando mão de um menino, pô-lo no meio deles e, tomando-o nos seus braços, disse-lhes:",
+          "Qualquer que receber um destes meninos em meu nome, a mim me recebe; e qualquer que a mim me receber, recebe, não a mim, mas ao que me enviou."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-8-32__quem-e-o-maior/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b1e35b222f39291ad2b118435fc7d8974b4c066831af1b5ea3d118ac9f200b8e",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "40-8-37",
+        "book": "Marcos",
+        "chapter": 9,
+        "start": 38,
+        "end": 41,
+        "title": "Quem Não É contra Nós É por Nós",
+        "identificacao": "Marcos 9:38–41 — Quem Não É contra Nós É por Nós",
+        "version": "acf",
+        "verses": [
+          "E João lhe respondeu, dizendo: Mestre, vimos um que em teu nome expulsava demônios, o qual não nos segue; e nós lho proibimos, porque não nos segue.",
+          "Jesus, porém, disse: Não lho proibais; porque ninguém há que faça milagre em meu nome e possa logo falar mal de mim.",
+          "Porque quem não é contra nós, é por nós.",
+          "Porquanto, qualquer que vos der a beber um copo de água em meu nome, porque sois discípulos de Cristo, em verdade vos digo que não perderá o seu galardão."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-8-37__quem-nao-e-contra-nos-e-por-nos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8682340eecb9d37b3f4755fd7063126584dad8d0581d71572638dcbc8117c1a1",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "40-8-41",
+        "book": "Marcos",
+        "chapter": 9,
+        "start": 42,
+        "end": 50,
+        "title": "Ocasiões de Pecado",
+        "identificacao": "Marcos 9:42–50 — Ocasiões de Pecado",
+        "version": "acf",
+        "verses": [
+          "E qualquer que escandalizar um destes pequeninos que crêem em mim, melhor lhe fora que lhe pusessem ao pescoço uma mó de atafona, e que fosse lançado no mar.",
+          "E, se a tua mão te escandalizar, corta-a; melhor é para ti entrares na vida aleijado do que, tendo duas mãos, ires para o inferno, para o fogo que nunca se apaga,",
+          "Onde o seu bicho não morre, e o fogo nunca se apaga.",
+          "E, se o teu pé te escandalizar, corta-o; melhor é para ti entrares coxo na vida do que, tendo dois pés, seres lançado no inferno, no fogo que nunca se apaga,",
+          "Onde o seu bicho não morre, e o fogo nunca se apaga.",
+          "E, se o teu olho te escandalizar, lança-o fora; melhor é para ti entrares no reino de Deus com um só olho do que, tendo dois olhos, seres lançado no fogo do inferno,",
+          "Onde o seu bicho não morre, e o fogo nunca se apaga.",
+          "Porque cada um será salgado com fogo, e cada sacrifício será salgado com sal.",
+          "Bom é o sal; mas, se o sal se tornar insípido, com que o temperareis? Tende sal em vós mesmos, e paz uns com os outros."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-8-41__ocasioes-de-pecado/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ace413fd5c9b9d10cd524b3d73a47536c4ae9a78b4afbd9fa63368e3ab863da6",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "40-9-0",
+        "book": "Marcos",
+        "chapter": 10,
+        "start": 1,
+        "end": 12,
+        "title": "O Ensino sobre o Divórcio",
+        "identificacao": "Marcos 10:1–12 — O Ensino sobre o Divórcio",
+        "version": "acf",
+        "verses": [
+          "E, levantando-se dali, foi para os termos da Judéia, além do Jordão, e a multidão se reuniu em torno dele; e tornou a ensiná-los, como tinha por costume.",
+          "E, aproximando-se dele os fariseus, perguntaram-lhe, tentando-o: É lícito ao homem repudiar sua mulher?",
+          "Mas ele, respondendo, disse-lhes: Que vos mandou Moisés?",
+          "E eles disseram: Moisés permitiu escrever carta de divórcio e repudiar.",
+          "E Jesus, respondendo, disse-lhes: Pela dureza dos vossos corações vos deixou ele escrito esse mandamento;",
+          "Porém, desde o princípio da criação, Deus os fez macho e fêmea.",
+          "Por isso deixará o homem a seu pai e a sua mãe, e unir-se-á a sua mulher,",
+          "E serão os dois uma só carne; e assim já não serão dois, mas uma só carne.",
+          "Portanto, o que Deus ajuntou não o separe o homem.",
+          "E em casa tornaram os discípulos a interrogá-lo acerca disto mesmo.",
+          "E ele lhes disse: Qualquer que deixar a sua mulher e casar com outra, adultera contra ela.",
+          "E, se a mulher deixar a seu marido, e casar com outro, adultera."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-9-0__o-ensino-sobre-o-divorcio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ea49736a01b337d201afd64d5d407e0f7a4316704b73eef4bcbbd305200077c1",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-10.md"
+    },
+    {
+      "p": {
+        "key": "40-9-12",
+        "book": "Marcos",
+        "chapter": 10,
+        "start": 13,
+        "end": 16,
+        "title": "Jesus e as Crianças",
+        "identificacao": "Marcos 10:13–16 — Jesus e as Crianças",
+        "version": "acf",
+        "verses": [
+          "E traziam-lhe meninos para que lhes tocasse, mas os discípulos repreendiam aos que lhos traziam.",
+          "Jesus, porém, vendo isto, indignou-se, e disse-lhes: Deixai vir os meninos a mim, e não os impeçais; porque dos tais é o reino de Deus.",
+          "Em verdade vos digo que qualquer que não receber o reino de Deus como menino, de maneira nenhuma entrará nele.",
+          "E, tomando-os nos seus braços, e impondo-lhes as mãos, os abençoou."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-9-12__jesus-e-as-criancas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4693b3fbc274ea9c62bb5868fb1cf7dd4ae5355cd07c662ea87b21f1ea90782c",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-10.md"
+    },
+    {
+      "p": {
+        "key": "40-9-16",
+        "book": "Marcos",
+        "chapter": 10,
+        "start": 17,
+        "end": 31,
+        "title": "O Jovem Rico",
+        "identificacao": "Marcos 10:17–31 — O Jovem Rico",
+        "version": "acf",
+        "verses": [
+          "E, pondo-se a caminho, correu para ele um homem, o qual se ajoelhou diante dele, e lhe perguntou: Bom Mestre, que farei para herdar a vida eterna?",
+          "E Jesus lhe disse: Por que me chamas bom? Ninguém há bom senão um, que é Deus.",
+          "Tu sabes os mandamentos: Não adulterarás; não matarás; não furtarás; não dirás falso testemunho; não defraudarás alguém; honra a teu pai e a tua mãe.",
+          "Ele, porém, respondendo, lhe disse: Mestre, tudo isso guardei desde a minha mocidade.",
+          "E Jesus, olhando para ele, o amou e lhe disse: Falta-te uma coisa: vai, vende tudo quanto tens, e dá-o aos pobres, e terás um tesouro no céu; e vem, toma a cruz, e segue-me.",
+          "Mas ele, pesaroso desta palavra, retirou-se triste; porque possuía muitas propriedades.",
+          "Então Jesus, olhando em redor, disse aos seus discípulos: Quão dificilmente entrarão no reino de Deus os que têm riquezas!",
+          "E os discípulos se admiraram destas suas palavras; mas Jesus, tornando a falar, disse-lhes: Filhos, quão difícil é, para os que confiam nas riquezas, entrar no reino de Deus!",
+          "É mais fácil passar um camelo pelo fundo de uma agulha, do que entrar um rico no reino de Deus.",
+          "E eles se admiravam ainda mais, dizendo entre si: Quem poderá, pois, salvar-se?",
+          "Jesus, porém, olhando para eles, disse: Para os homens é impossível, mas não para Deus, porque para Deus todas as coisas são possíveis.",
+          "E Pedro começou a dizer-lhe: Eis que nós tudo deixamos, e te seguimos.",
+          "E Jesus, respondendo, disse: Em verdade vos digo que ninguém há, que tenha deixado casa, ou irmãos, ou irmãs, ou pai, ou mãe, ou mulher, ou filhos, ou campos, por amor de mim e do evangelho,",
+          "Que não receba cem vezes tanto, já neste tempo, em casas, e irmãos, e irmãs, e mães, e filhos, e campos, com perseguições; e no século futuro a vida eterna.",
+          "Porém muitos primeiros serão derradeiros, e muitos derradeiros serão primeiros."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-9-16__o-jovem-rico/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "674f6480c25314189d838e26277b001b2be3cbeba32c196a4efeee9ee7e0b1ca",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-10.md"
+    },
+    {
+      "p": {
+        "key": "40-9-31",
+        "book": "Marcos",
+        "chapter": 10,
+        "start": 32,
+        "end": 34,
+        "title": "Terceiro Anúncio da Paixão",
+        "identificacao": "Marcos 10:32–34 — Terceiro Anúncio da Paixão",
+        "version": "acf",
+        "verses": [
+          "E iam no caminho, subindo para Jerusalém; e Jesus ia adiante deles. E eles maravilhavam-se, e seguiam-no atemorizados.  E, tornando a tomar consigo os doze, começou a dizer-lhes as coisas que lhe deviam sobrevir,",
+          "Dizendo: Eis que nós subimos a Jerusalém, e o Filho do homem será entregue aos príncipes dos sacerdotes, e aos escribas, e o condenarão à morte, e o entregarão aos gentios.",
+          "E o escarnecerão, e açoitarão, e cuspirão nele, e o matarão; e, ao terceiro dia, ressuscitará."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-9-31__terceiro-anuncio-da-paixao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d4b6020133d885af06075ff0eaa87dce62d77821e09858b3a26ee0d63421c0aa",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-10.md"
+    },
+    {
+      "p": {
+        "key": "40-9-34",
+        "book": "Marcos",
+        "chapter": 10,
+        "start": 35,
+        "end": 45,
+        "title": "O Pedido de Tiago e João",
+        "identificacao": "Marcos 10:35–45 — O Pedido de Tiago e João",
+        "version": "acf",
+        "verses": [
+          "E aproximaram-se dele Tiago e João, filhos de Zebedeu, dizendo: Mestre, queremos que nos faças o que te pedirmos.",
+          "E ele lhes disse: Que quereis que vos faça?",
+          "E eles lhe disseram: Concede-nos que na tua glória nos assentemos, um à tua direita, e outro à tua esquerda.",
+          "Mas Jesus lhes disse: Não sabeis o que pedis; podeis vós beber o cálice que eu bebo, e ser batizados com o batismo com que eu sou batizado?",
+          "E eles lhe disseram: Podemos. Jesus, porém, disse-lhes: Em verdade, vós bebereis o cálice que eu beber, e sereis batizados com o batismo com que eu sou batizado;",
+          "Mas, o assentar-se à minha direita, ou à minha esquerda, não me pertence a mim concedê-lo, mas isso é para aqueles a quem está reservado.",
+          "E os dez, tendo ouvido isto, começaram a indignar-se contra Tiago e João.",
+          "Mas Jesus, chamando-os a si, disse-lhes: Sabeis que os que julgam ser príncipes dos gentios, deles se assenhoreiam, e os seus grandes usam de autoridade sobre eles;",
+          "Mas entre vós não será assim; antes, qualquer que entre vós quiser ser grande, será vosso serviçal;",
+          "E qualquer que dentre vós quiser ser o primeiro, será servo de todos.",
+          "Porque o Filho do homem também não veio para ser servido, mas para servir e dar a sua vida em resgate de muitos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-9-34__o-pedido-de-tiago-e-joao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8960e7ab40fcbe4a4bd209da75fefb8557280ce47604ef83e1b5238e8789629b",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-10.md"
+    },
+    {
+      "p": {
+        "key": "40-9-45",
+        "book": "Marcos",
+        "chapter": 10,
+        "start": 46,
+        "end": 52,
+        "title": "A Cura do Cego Bartimeu",
+        "identificacao": "Marcos 10:46–52 — A Cura do Cego Bartimeu",
+        "version": "acf",
+        "verses": [
+          "E depois, foram para Jericó. E, saindo ele de Jericó com seus discípulos e uma grande multidão, Bartimeu, o cego, filho de Timeu, estava assentado junto do caminho, mendigando.",
+          "E, ouvindo que era Jesus de Nazaré, começou a clamar, e a dizer: Jesus, filho de Davi, tem misericórdia de mim.",
+          "E muitos o repreendiam, para que se calasse; mas ele clamava cada vez mais: Filho de Davi! tem misericórdia de mim.",
+          "E Jesus, parando, disse que o chamassem; e chamaram o cego, dizendo-lhe: Tem bom ânimo; levanta-te, que ele te chama.",
+          "E ele, lançando de si a sua capa, levantou-se, e foi ter com Jesus.",
+          "E Jesus, falando, disse-lhe: Que queres que te faça? E o cego lhe disse: Mestre, que eu tenha vista.",
+          "E Jesus lhe disse: Vai, a tua fé te salvou. E logo viu, e seguiu a Jesus pelo caminho."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-9-45__a-cura-do-cego-bartimeu/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1ae33a92954a10eb81d3b6ff17a7c920a050ca4bb39af926f5c24def7d0b1629",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-10.md"
+    },
+    {
+      "p": {
+        "key": "40-10-0",
+        "book": "Marcos",
+        "chapter": 11,
+        "start": 1,
+        "end": 11,
+        "title": "A Entrada em Jerusalém",
+        "identificacao": "Marcos 11:1–11 — A Entrada em Jerusalém",
+        "version": "acf",
+        "verses": [
+          "E, logo que se aproximaram de Jerusalém, de Betfagé e de Betânia, junto do Monte das Oliveiras, enviou dois dos seus discípulos,",
+          "E disse-lhes: Ide à aldeia que está defronte de vós; e, logo que ali entrardes, encontrareis preso um jumentinho, sobre o qual ainda não montou homem algum; soltai-o, e trazei-mo.",
+          "E, se alguém vos disser: Por que fazeis isso? dizei-lhe que o Senhor precisa dele, e logo o deixará trazer para aqui.",
+          "E foram, e encontraram o jumentinho preso fora da porta, entre dois caminhos, e o soltaram.",
+          "E alguns dos que ali estavam lhes disseram: Que fazeis, soltando o jumentinho?",
+          "Eles, porém, disseram-lhes como Jesus lhes tinha mandado; e deixaram-nos ir.",
+          "E levaram o jumentinho a Jesus, e lançaram sobre ele as suas vestes, e assentou-se sobre ele.",
+          "E muitos estendiam as suas vestes pelo caminho, e outros cortavam ramos das árvores, e os espalhavam pelo caminho.",
+          "E aqueles que iam adiante, e os que seguiam, clamavam, dizendo: Hosana, bendito o que vem em nome do Senhor;",
+          "Bendito o reino do nosso pai Davi, que vem em nome do Senhor. Hosana nas alturas.",
+          "E Jesus entrou em Jerusalém, no templo, e, tendo visto tudo em redor, como fosse já tarde, saiu para Betânia com os doze."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-10-0__a-entrada-em-jerusalem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "14b0d7c9753034b1d1cdee6acbf0f5a49daf5293e60de17caf88044dfe6f3349",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-11.md"
+    },
+    {
+      "p": {
+        "key": "40-10-11",
+        "book": "Marcos",
+        "chapter": 11,
+        "start": 12,
+        "end": 26,
+        "title": "A Figueira e a Purificação do Templo",
+        "identificacao": "Marcos 11:12–26 — A Figueira e a Purificação do Templo",
+        "version": "acf",
+        "verses": [
+          "E, no dia seguinte, quando saíram de Betânia, teve fome.",
+          "E, vendo de longe uma figueira que tinha folhas, foi ver se nela acharia alguma coisa; e, chegando a ela, não achou senão folhas, porque não era tempo de figos.",
+          "E Jesus, falando, disse à figueira: Nunca mais coma alguém fruto de ti. E os seus discípulos ouviram isto.",
+          "E vieram a Jerusalém; e Jesus, entrando no templo, começou a expulsar os que vendiam e compravam no templo; e derrubou as mesas dos cambiadores e as cadeiras dos que vendiam pombas.",
+          "E não consentia que alguém levasse algum vaso pelo templo.",
+          "E os ensinava, dizendo: Não está escrito: A minha casa será chamada, por todas as nações, casa de oração? Mas vós a tendes feito covil de ladrões.",
+          "E os escribas e príncipes dos sacerdotes, tendo ouvido isto, buscavam ocasião para o matar; pois eles o temiam, porque toda a multidão estava admirada acerca da sua doutrina.",
+          "E, sendo já tarde, saiu para fora da cidade.",
+          "E eles, passando pela manhã, viram que a figueira se tinha secado desde as raízes.",
+          "E Pedro, lembrando-se, disse-lhe: Mestre, eis que a figueira, que tu amaldiçoaste, se secou.",
+          "E Jesus, respondendo, disse-lhes: Tende fé em Deus;",
+          "Porque em verdade vos digo que qualquer que disser a este monte: Ergue-te e lança-te no mar, e não duvidar em seu coração, mas crer que se fará aquilo que diz, tudo o que disser lhe será feito.",
+          "Por isso vos digo que todas as coisas que pedirdes, orando, crede receber, e tê-las-eis.",
+          "E, quando estiverdes orando, perdoai, se tendes alguma coisa contra alguém, para que vosso Pai, que está nos céus, vos perdoe as vossas ofensas.",
+          "Mas, se vós não perdoardes, também vosso Pai, que está nos céus, vos não perdoará as vossas ofensas."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-10-11__a-figueira-e-a-purificacao-do-templo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b1dd4bd4aa821d79223340e2a28296cdae0d155a770a7d8d2b03ab3c0bf5709a",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-11.md"
+    },
+    {
+      "p": {
+        "key": "40-10-26",
+        "book": "Marcos",
+        "chapter": 11,
+        "start": 27,
+        "end": 33,
+        "title": "A Autoridade de Jesus Questionada",
+        "identificacao": "Marcos 11:27–33 — A Autoridade de Jesus Questionada",
+        "version": "acf",
+        "verses": [
+          "E tornaram a Jerusalém, e, andando ele pelo templo, os principais dos sacerdotes, e os escribas, e os anciãos, se aproximaram dele.",
+          "E lhe disseram: Com que autoridade fazes tu estas coisas? ou quem te deu tal autoridade para fazer estas coisas?",
+          "Mas Jesus, respondendo, disse-lhes: Também eu vos perguntarei uma coisa, e respondei-me; e então vos direi com que autoridade faço estas coisas:",
+          "O batismo de João era do céu ou dos homens? respondei-me.",
+          "E eles arrazoavam entre si, dizendo: Se dissermos: Do céu, ele nos dirá: Então por que o não crestes?",
+          "Se, porém, dissermos: Dos homens, tememos o povo. Porque todos sustentavam que João verdadeiramente era profeta.",
+          "E, respondendo, disseram a Jesus: Não sabemos. E Jesus lhes replicou: Também eu vos não direi com que autoridade faço estas coisas."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-10-26__a-autoridade-de-jesus-questionada/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f449ccca04e5380474c0b7c9908e65de0ab1e9d3e81bb8c2cc96214938eb52d0",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-11.md"
+    }
+  ],
+  "bookComplete": false
+}

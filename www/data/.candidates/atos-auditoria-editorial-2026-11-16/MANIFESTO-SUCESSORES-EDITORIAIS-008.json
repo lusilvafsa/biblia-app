@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "group": "008",
+  "status": "aprovado_editorialmente_pendente_de_incorporacao_oficial",
+  "officialFile": "www/data/verseCommentaryExtra.js",
+  "officialSha256Before": "cf75ad647448e6011f452c5e2714ed69bfb7b546a692ab9cf799fabc71905942",
+  "officialSha256After": "cf75ad647448e6011f452c5e2714ed69bfb7b546a692ab9cf799fabc71905942",
+  "officialFileModified": "false",
+  "historicalCandidatesPreserved": "true",
+  "decisions": [
+    {
+      "reference": "Atos 19:38",
+      "key": "43-18-37",
+      "decision": "approved_keep_original",
+      "originalPath": "atos19/lote-004.mjs",
+      "originalSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82",
+      "successorPath": null
+    },
+    {
+      "reference": "Atos 19:39",
+      "key": "43-18-38",
+      "decision": "approved_create_successor",
+      "originalPath": "atos19/lote-004.mjs",
+      "originalSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82",
+      "successorPath": "atos19/lote-004-v3.mjs"
+    },
+    {
+      "reference": "Atos 19:40",
+      "key": "43-18-39",
+      "decision": "approved_create_successor",
+      "originalPath": "atos19/lote-004.mjs",
+      "originalSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82",
+      "successorPath": "atos19/lote-004-v3.mjs"
+    },
+    {
+      "reference": "Atos 20:32",
+      "key": "43-19-31",
+      "decision": "approved_create_successor",
+      "originalPath": "atos20/auditoria-corrigida-20-32-v1.mjs",
+      "originalSha256": "af86cd0b2c469977ddd5174832d5c7ded8002d1c744eb39dced1b39844b600df",
+      "successorPath": "atos20/auditoria-corrigida-20-32-v2.mjs"
+    },
+    {
+      "reference": "Atos 21:10",
+      "key": "43-20-9",
+      "decision": "approved_keep_original",
+      "originalPath": "atos21/lote-002.mjs",
+      "originalSha256": "deda827114bdaabed7a07394da7c6b08f1e5a49179be350679bbeab1902008e1",
+      "successorPath": null
+    }
+  ],
+  "successors": [
+    {
+      "path": "atos19/lote-004-v3.mjs",
+      "sha256": "57652cb0bff7bae889dd7ba2bd621c7f6814642e1bb7f354f14b709c45c40d14",
+      "keys": [
+        "43-18-38",
+        "43-18-39"
+      ],
+      "refs": [
+        "Atos 19:39",
+        "Atos 19:40"
+      ],
+      "syntax": "node --check OK",
+      "import": "OK",
+      "exactApprovedFields": "OK"
+    },
+    {
+      "path": "atos20/auditoria-corrigida-20-32-v2.mjs",
+      "sha256": "313dcf2335d7c6b730f8b5f51148811275e2b3b8fba54431e9be8086df743408",
+      "keys": [
+        "43-19-31"
+      ],
+      "refs": [
+        "Atos 20:32"
+      ],
+      "syntax": "node --check OK",
+      "import": "OK",
+      "exactApprovedFields": "OK"
+    }
+  ],
+  "priorAtos19Lote004V2": {
+    "path": "atos19/lote-004-v2.mjs",
+    "sha256": "b5bb9e385b3a9e4510093010d5058bec9bb33cdf82179002b8173e58a1bcc1bd"
+  },
+  "controlDocuments": [
+    {
+      "path": "REGISTRO-SUCESSAO-EDITORIAL-008.md",
+      "sha256": "f86b5139c9a87a46cb5cf8eab61c435482982df08171fba32a42d4cf2eb3414c"
+    }
+  ],
+  "validation": {
+    "originalHashes": "5/5 match manifesto and expected values",
+    "destinations": "all free before creation",
+    "successorModules": "2/2 syntax/import/key/ref/fields validated",
+    "officialHashUnchanged": true,
+    "oldLote004V2Preserved": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "book": "Atos",
+  "batch": 23,
+  "range": "Atos 7:28–37",
+  "evaluatedCumulative": 230,
+  "total": 1007,
+  "classificationCumulative": {
+    "A": 116,
+    "B": 95,
+    "C": 8,
+    "D": 11
+  },
+  "candidatesCumulative": 105,
+  "humanReview": [
+    "Atos 1:18",
+    "Atos 1:25",
+    "Atos 2:20",
+    "Atos 2:38",
+    "Atos 3:19",
+    "Atos 3:26",
+    "Atos 5:31",
+    "Atos 5:32",
+    "Atos 5:39",
+    "Atos 7:14",
+    "Atos 7:16"
+  ],
+  "next": "Atos 7:38–47",
+  "officialHashAtStart": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "complete": false
+}

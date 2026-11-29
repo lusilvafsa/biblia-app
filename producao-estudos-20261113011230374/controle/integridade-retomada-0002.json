@@ -1,0 +1,15 @@
+{
+  "checked": 2727,
+  "missing": [],
+  "unauthorizedDivergences": [],
+  "authorizedConcurrentChanges": [
+    {
+      "path": "www/data/verseCommentaryExtra.js",
+      "initial": "532aa8017093930f09b0ba85fedeb1d3bca3d51f26c3b4568e6290508a9f3266",
+      "observed": "57c1c4fcffef713cd17ffe4d293754bafeedb9b99b37fd4ca870ddcda158aa47"
+    }
+  ],
+  "officialTitleStudiesSHA256": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+  "officialVerseCommentarySHA256": "57c1c4fcffef713cd17ffe4d293754bafeedb9b99b37fd4ca870ddcda158aa47",
+  "leviticusManifestPolicy": "Original vazio preservado; manifesto adicional verificado mantido; nenhuma restauração ou sobrescrita."
+}

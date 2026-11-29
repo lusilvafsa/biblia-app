@@ -1,0 +1,16 @@
+{
+  "clarification": "Alterações concorrentes legítimas de Atos 5:31–33, aprovadas pelo usuário; não realizadas pela produção por título.",
+  "authorizedHashes": [
+    "532aa8017093930f09b0ba85fedeb1d3bca3d51f26c3b4568e6290508a9f3266",
+    "36e09f7ea2db3c6fbf24fd46af10fda49b9c435afafa0c7d34c44612b041ea7f",
+    "ee1e03fe565bb8ca6292087b66b620a04a0ce8263d4541c822637ed24a178804",
+    "57c1c4fcffef713cd17ffe4d293754bafeedb9b99b37fd4ca870ddcda158aa47"
+  ],
+  "observed": "57c1c4fcffef713cd17ffe4d293754bafeedb9b99b37fd4ca870ddcda158aa47",
+  "leviticus": "Preservar manifesto original vazio e manter adicional verificado.",
+  "resume": {
+    "book": "1 Reis",
+    "key": "10-0-0"
+  },
+  "policy": "Somente arquivos novos; nenhuma incorporação ou alteração oficial."
+}

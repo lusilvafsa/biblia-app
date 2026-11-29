@@ -1,0 +1,206 @@
+{
+  "batch": "0051",
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles",
+  "filesVerified": 28,
+  "records": [
+    {
+      "name": "HASHES-LOTE-0051.sha256",
+      "source": "controle/HASHES-LOTE-0051.sha256",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/HASHES-LOTE-0051.sha256",
+      "sha256": "c9d297b93e4de1054dcd37a4b703e894d4f9d24e535d98fddcd190936eb25356",
+      "matched": true
+    },
+    {
+      "name": "LOTE-0051.md",
+      "source": "controle/LOTE-0051.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/LOTE-0051.md",
+      "sha256": "054812235ba3b6606f0947c139fe5d6a62505a534a7bf52fb1d5d126ec3831b0",
+      "matched": true
+    },
+    {
+      "name": "PACOTE-LOTE-0051.sha256",
+      "source": "controle/PACOTE-LOTE-0051.sha256",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/PACOTE-LOTE-0051.sha256",
+      "sha256": "110d609759012c7ec205cf2a98ced8f6f04ee6fe5d08543d1088112b6b44e508",
+      "matched": true
+    },
+    {
+      "name": "PROGRESSO-ETAPA-0051.json",
+      "source": "controle/PROGRESSO-ETAPA-0051.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/PROGRESSO-ETAPA-0051.json",
+      "sha256": "2585a34c2006254fd9f1fd93bc246158ecd90d7b1831a7c75a0a6e60b2220b38",
+      "matched": true
+    },
+    {
+      "name": "PROGRESSO-ETAPA-0051.md",
+      "source": "controle/PROGRESSO-ETAPA-0051.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/PROGRESSO-ETAPA-0051.md",
+      "sha256": "cb2d707e01b5f42f0b09d8f3bc21ca16a3ade4ad0a1f8dfd17471e7dab87ecc5",
+      "matched": true
+    },
+    {
+      "name": "RETOMADA-0050-v9.json",
+      "source": "controle/RETOMADA-0050-v9.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/RETOMADA-0050-v9.json",
+      "sha256": "e5e9b1feaba244c1de3a65d6b653114b26374b663407b49ad020603bb9928d5f",
+      "matched": true
+    },
+    {
+      "name": "RETOMADA-0051.json",
+      "source": "controle/RETOMADA-0051.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/RETOMADA-0051.json",
+      "sha256": "57b7a4944e85fb6888b015d9d90ab91f648e2498546d069e9c217bc9ee08c671",
+      "matched": true
+    },
+    {
+      "name": "atos-lote0051-01.json",
+      "source": "controle/atos-lote0051-01.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/atos-lote0051-01.json",
+      "sha256": "78001d5e55ae2bdd250e05f9854b3c97bc5a3f559f8f836f1525bf920d2ed751",
+      "matched": true
+    },
+    {
+      "name": "atos-lote0051-02-v2.json",
+      "source": "controle/atos-lote0051-02-v2.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/atos-lote0051-02-v2.json",
+      "sha256": "3e7243ba844798a5fdbf36a68e9e03599a69ed60295a336a54e7ccb6a8eab8e9",
+      "matched": true
+    },
+    {
+      "name": "atos-lote0051-02.json",
+      "source": "controle/atos-lote0051-02.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/atos-lote0051-02.json",
+      "sha256": "dafa2ac6353115c8fe830275e568c2d23b54cc43ad5d9c3e7e47865b9b1b173e",
+      "matched": true
+    },
+    {
+      "name": "atos-lote0051-03.json",
+      "source": "controle/atos-lote0051-03.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/atos-lote0051-03.json",
+      "sha256": "0da904aac331a180656339c37b98cbeef0386214b42cb0341b99085858c1169f",
+      "matched": true
+    },
+    {
+      "name": "atos-lote0051-04-v2.json",
+      "source": "controle/atos-lote0051-04-v2.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/atos-lote0051-04-v2.json",
+      "sha256": "1d861025c43faf51ba63d4320cc52206e3ed3357b22354d1f7b8a5a274169c41",
+      "matched": true
+    },
+    {
+      "name": "atos-lote0051-04-v3.json",
+      "source": "controle/atos-lote0051-04-v3.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/atos-lote0051-04-v3.json",
+      "sha256": "bb312b9ee22f8b9125d8391e2e3910ac26cfcd13e0128a4b3c4928102ec7caf3",
+      "matched": true
+    },
+    {
+      "name": "atos-lote0051-04-v4.json",
+      "source": "controle/atos-lote0051-04-v4.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/atos-lote0051-04-v4.json",
+      "sha256": "a2af299cae84e2c41858b35120216992fe8c00f2280960970a6e2212bb3148c9",
+      "matched": true
+    },
+    {
+      "name": "atos-lote0051-04.json",
+      "source": "controle/atos-lote0051-04.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/atos-lote0051-04.json",
+      "sha256": "d437ec687ec2df70597b525467d0a914c38965c4fbcddf681a31257555fdd736",
+      "matched": true
+    },
+    {
+      "name": "auditoria-lote-0051-0001.json",
+      "source": "controle/auditoria-lote-0051-0001.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/auditoria-lote-0051-0001.json",
+      "sha256": "ed3010f7ce8cad27b3e7d9fb8002bf88ff9681f488e4b43fdbe5adc01a8ac459",
+      "matched": true
+    },
+    {
+      "name": "comprovante-entrega-lote0051.json",
+      "source": "controle/comprovante-entrega-lote0051.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/comprovante-entrega-lote0051.json",
+      "sha256": "0d720c5e4244c7f30a2fbf07586711355743f8d708b6bf49fe45056c2474a528",
+      "matched": true
+    },
+    {
+      "name": "hashes-markdown-lote-0051.sha256",
+      "source": "atos/markdown-lote-0051/hashes-markdown-lote-0051.sha256",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/hashes-markdown-lote-0051.sha256",
+      "sha256": "9a3d21d6707dcd382f7156cfda8fdfa169c023cfafb5d3af7a4be542bb98514b",
+      "matched": true
+    },
+    {
+      "name": "indice-lote-0051.json",
+      "source": "atos/markdown-lote-0051/indice-lote-0051.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/indice-lote-0051.json",
+      "sha256": "18eaaef968183f83648be391a70bef9b5c95a5a7bb1b76aa426dff7d428a203e",
+      "matched": true
+    },
+    {
+      "name": "ocorrencia-lote0051-entrada-0001.json",
+      "source": "controle/ocorrencia-lote0051-entrada-0001.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/ocorrencia-lote0051-entrada-0001.json",
+      "sha256": "59c574c341aab43ae1c6444655fc8a743f74d3a20c6aebcd64d01ab9485b9289",
+      "matched": true
+    },
+    {
+      "name": "ocorrencia-lote0051-entrada-0002.json",
+      "source": "controle/ocorrencia-lote0051-entrada-0002.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/ocorrencia-lote0051-entrada-0002.json",
+      "sha256": "808c24daa682bdff382d7974dbf83899c9938c2ac1ddf44b3dc003d2bbd07e1a",
+      "matched": true
+    },
+    {
+      "name": "ocorrencia-lote0051-entrada-0003.json",
+      "source": "controle/ocorrencia-lote0051-entrada-0003.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/ocorrencia-lote0051-entrada-0003.json",
+      "sha256": "53fadcd01d883913bf5a9c19d9bd45dfdaa3e6bcc8ce4062925b05d15400d4c9",
+      "matched": true
+    },
+    {
+      "name": "ocorrencia-lote0051-fonte-0001.json",
+      "source": "controle/ocorrencia-lote0051-fonte-0001.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/ocorrencia-lote0051-fonte-0001.json",
+      "sha256": "a7fc835eb679b159c0c1077368d47687d4d70e872c427a704fc5ceaf46ec2002",
+      "matched": true
+    },
+    {
+      "name": "progresso-1650.json",
+      "source": "controle/progresso-1650.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/progresso-1650.json",
+      "sha256": "4c07b6b1d5cad63abf2d64168065bb4e88f96cce7d88367d495d3faa2916ccc1",
+      "matched": true
+    },
+    {
+      "name": "reader.js",
+      "source": "../www/js/features/bible/reader.js",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/reader.js",
+      "sha256": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa",
+      "matched": true
+    },
+    {
+      "name": "relatorio-lote-0051.md",
+      "source": "atos/markdown-lote-0051/relatorio-lote-0051.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/relatorio-lote-0051.md",
+      "sha256": "33f77b334e36175e7dd445bc7b6bf9bb2683746afafd861283a056213274687f",
+      "matched": true
+    },
+    {
+      "name": "titleStudies.js",
+      "source": "../www/data/titleStudies.js",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/titleStudies.js",
+      "sha256": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+      "matched": true
+    },
+    {
+      "name": "verseCommentaryExtra.js",
+      "source": "../www/data/verseCommentaryExtra.js",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles/verseCommentaryExtra.js",
+      "sha256": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+      "matched": true
+    }
+  ],
+  "sha256Verified": true,
+  "mainPackage": "controle/PACOTE-LOTE-0051.sha256",
+  "mainPackageSHA256": "110d609759012c7ec205cf2a98ced8f6f04ee6fe5d08543d1088112b6b44e508"
+}

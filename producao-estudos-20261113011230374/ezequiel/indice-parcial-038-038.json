@@ -1,0 +1,67 @@
+{
+  "book": "Ezequiel",
+  "bookIndex": 25,
+  "first": 38,
+  "last": 38,
+  "expected": 62,
+  "producedSoFar": 48,
+  "exported": 1,
+  "pending": 14,
+  "editorialPending": 1,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/ezequiel/markdown-parcial-038-038",
+  "slug": "ezequiel",
+  "manifestName": "hashes-parcial-038-038.sha256",
+  "manifestSHA256": "c6c8bedb76e90523eecd86c92296aa477fe1cde197103625822629dde652923e",
+  "files": {
+    "ezequiel-capitulo-38.md": "b589a73fc8554026bc00c02c1dbbfeaebb0d220957ffff6dc19ad8b63c524756",
+    "relatorio-parcial-038-038.md": "ed9cc922208d6f282bf90e7608be75e362192525ee78586251907a560241ab4c"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "25-37-0",
+        "book": "Ezequiel",
+        "chapter": 38,
+        "start": 1,
+        "end": 23,
+        "title": "Profecia contra Gogue",
+        "identificacao": "Ezequiel 38:1–23 — Profecia contra Gogue",
+        "version": "acf",
+        "verses": [
+          "Veio a mim a palavra do SENHOR, dizendo:",
+          "Filho do homem, dirige o teu rosto contra Gogue, terra de Magogue, príncipe e chefe de Meseque, e Tubal, e profetiza contra ele.",
+          "E dize: Assim diz o Senhor DEUS: Eis que eu sou contra ti, ó Gogue, príncipe e chefe de Meseque e de Tubal;",
+          "E te farei voltar, e porei anzóis nos teus queixos, e te levarei a ti, com todo o teu exército, cavalos e cavaleiros, todos vestidos com primor, grande multidão, com escudo e rodela, manejando todos a espada;",
+          "Persas, etíopes, e os de Pute com eles, todos com escudo e capacete;",
+          "Gômer e todas as suas tropas; a casa de Togarma, do extremo norte, e todas as suas tropas, muitos povos contigo.",
+          "Prepara-te, e dispõe-te, tu e todas as multidões do teu povo que se reuniram a ti, e serve-lhes tu de guarda.",
+          "Depois de muitos dias serás visitado. No fim dos anos virás à terra que se recuperou da espada, e que foi congregada dentre muitos povos, junto aos montes de Israel, que sempre se faziam desertos; mas aquela terra foi tirada dentre as nações, e todas elas habitarão seguramente.",
+          "Então subirás, virás como uma tempestade, far-te-ás como uma nuvem para cobrir a terra, tu e todas as tuas tropas, e muitos povos contigo.",
+          "Assim diz o Senhor DEUS: E acontecerá naquele dia que subirão palavras no teu coração, e maquinarás um mau desígnio,",
+          "E dirás: Subirei contra a terra das aldeias não muradas; virei contra os que estão em repouso, que habitam seguros; todos eles habitam sem muro, e não têm ferrolhos nem portas;",
+          "A fim de tomar o despojo, e para arrebatar a presa, e tornar a tua mão contra as terras desertas que agora se acham habitadas, e contra o povo que se congregou dentre as nações, o qual adquiriu gado e bens, e habita no meio da terra.",
+          "Sebá e Dedã, e os mercadores de Társis, e todos os seus leõezinhos te dirão: Vens tu para tomar o despojo? Ajuntaste a tua multidão para arrebatar a tua presa? Para levar a prata e o ouro, para tomar o gado e os bens, para saquear o grande despojo?",
+          "Portanto, profetiza, ó filho do homem, e dize a Gogue: Assim diz o Senhor DEUS: Porventura não o saberás naquele dia, quando o meu povo Israel habitar em segurança?",
+          "Virás, pois, do teu lugar, do extremo norte, tu e muitos povos contigo, montados todos a cavalo, grande ajuntamento, e exército poderoso,",
+          "E subirás contra o meu povo Israel, como uma nuvem, para cobrir a terra. Nos últimos dias sucederá que hei de trazer-te contra a minha terra, para que os gentios me conheçam a mim, quando eu me houver santificado em ti, ó Gogue, diante dos seus olhos.",
+          "Assim diz o Senhor DEUS: Não és tu aquele de quem eu disse nos dias antigos, por intermédio dos meus servos, os profetas de Israel, os quais naqueles dias profetizaram largos anos, que te traria contra eles?",
+          "Sucederá, porém, naquele dia, no dia em que vier Gogue contra a terra de Israel, diz o Senhor DEUS, que a minha indignação subirá à minha face.",
+          "Porque disse no meu zelo, no fogo do meu furor, que, certamente, naquele dia haverá grande tremor sobre a terra de Israel;",
+          "De tal modo que tremerão diante da minha face os peixes do mar, e as aves do céu, e os animais do campo, e todos os répteis que se arrastam sobre a terra, e todos os homens que estão sobre a face da terra; e os montes serão deitados abaixo, e os precipícios se desfarão, e todos os muros desabarão por terra.",
+          "Porque chamarei contra ele a espada sobre todos os meus montes, diz o Senhor DEUS; a espada de cada um se voltará contra seu irmão.",
+          "E contenderei com ele por meio da peste e do sangue; e uma chuva inundante, e grandes pedras de saraiva, fogo, e enxofre farei chover sobre ele, e sobre as suas tropas, e sobre os muitos povos que estiverem com ele.",
+          "Assim eu me engrandecerei e me santificarei, e me darei a conhecer aos olhos de muitas nações; e saberão que eu sou o Senhor."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/ezequiel/estudos/25-37-0__profecia-contra-gogue/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "be8064eed2348b4f1a5311c37381a1515a21a1639359c3fe5df3fcd961319685",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "ezequiel-capitulo-38.md"
+    }
+  ],
+  "bookComplete": false
+}

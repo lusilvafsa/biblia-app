@@ -1,0 +1,15 @@
+{
+  "manifest": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/integridade-execucao-20261113T201116515224Z.json",
+  "preexistingFilesChecked": 18036,
+  "changes": [
+    {
+      "path": "/data/data/com.termux/files/home/biblia-app/www/data/verseCommentaryExtra.js",
+      "before": "6eb5ba4ac5f7fe2a3b0b36e583a2e0613b585e0fa829102d0afe244264c4edc1",
+      "after": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+      "status": "divergente"
+    }
+  ],
+  "backupChanges": [],
+  "allPreviousBackupsIdentical": true,
+  "policy": "Nenhuma restauração ou sobrescrita. Divergências concorrentes são preservadas e devem ser classificadas separadamente; arquivos novos de produção não fazem parte do manifesto inicial."
+}

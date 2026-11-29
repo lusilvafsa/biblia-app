@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "group": "009",
+  "status": "aprovado_editorialmente_pendente_de_incorporacao_oficial",
+  "officialFile": "www/data/verseCommentaryExtra.js",
+  "officialSha256Before": "cf75ad647448e6011f452c5e2714ed69bfb7b546a692ab9cf799fabc71905942",
+  "officialSha256After": "cf75ad647448e6011f452c5e2714ed69bfb7b546a692ab9cf799fabc71905942",
+  "officialFileModified": false,
+  "historicalCandidatesPreserved": true,
+  "decisions": [
+    {
+      "reference": "Atos 21:29",
+      "key": "43-20-28",
+      "originalPath": "atos21/lote-004.mjs",
+      "originalSha256": "1c35f0909df007474cd4aa5a35fe09dd68ff67f19affab316208c6198616d485",
+      "decision": "approved_keep_original",
+      "successorPath": null,
+      "successorSha256": null,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 21:38",
+      "key": "43-20-37",
+      "originalPath": "atos21/lote-006.mjs",
+      "originalSha256": "f804891526522614e856785a25641f85a7ca4d9d40123429c80a824249ae0f21",
+      "decision": "approved_keep_original",
+      "successorPath": null,
+      "successorSha256": null,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 25:18",
+      "key": "43-24-17",
+      "originalPath": "atos25/lote-002.mjs",
+      "originalSha256": "c9924ab59b861c9acaad09606d78b6a53cdfd38708c41201938c5fbed156e998",
+      "decision": "approved_keep_original",
+      "successorPath": null,
+      "successorSha256": null,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 27:11",
+      "key": "43-26-10",
+      "originalPath": "atos27/lote-002.mjs",
+      "originalSha256": "e9783451a0f7deff68090edc2f138653fed0b21d1f46b7b8e9a59b8b193aa536",
+      "decision": "approved_keep_original",
+      "successorPath": null,
+      "successorSha256": null,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 27:18",
+      "key": "43-26-17",
+      "originalPath": "atos27/lote-002.mjs",
+      "originalSha256": "e9783451a0f7deff68090edc2f138653fed0b21d1f46b7b8e9a59b8b193aa536",
+      "decision": "approved_create_successor",
+      "successorPath": "atos27/lote-002-v2.mjs",
+      "successorSha256": "01415e20322baea63b46d0911345327e34d886e2b11bdd430d390d82626219a3",
+      "officialIncorporation": false
+    }
+  ],
+  "validation": {
+    "canonicalOriginalHashes": "5/5 conferidos contra v114",
+    "successorSyntax": "node --input-type=module --check OK",
+    "successorImport": "OK",
+    "onlyContextAndApplicationChanged": "true",
+    "officialHashUnchanged": "true"
+  }
+}

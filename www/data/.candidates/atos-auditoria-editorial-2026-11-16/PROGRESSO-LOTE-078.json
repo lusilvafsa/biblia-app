@@ -1,0 +1,30 @@
+{
+  "book": "Atos",
+  "batch": 78,
+  "range": "Atos 22:12–21",
+  "evaluatedCumulative": 780,
+  "total": 1007,
+  "classificationCumulative": {
+    "A": 138,
+    "B": 571,
+    "C": 38,
+    "D": 33
+  },
+  "candidatesCumulative": 599,
+  "legacyDifference": 10,
+  "next": "Atos 22:22–31",
+  "officialHashAtStart": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "officialHashAfter": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "complete": false,
+  "candidateFiles": [
+    "atos22/lote-003.mjs"
+  ],
+  "lastBatchClassification": {
+    "A": 0,
+    "B": 10,
+    "C": 0,
+    "D": 0
+  },
+  "lastBatchCandidates": 10,
+  "editorialApproval": "pendente de revisão humana"
+}

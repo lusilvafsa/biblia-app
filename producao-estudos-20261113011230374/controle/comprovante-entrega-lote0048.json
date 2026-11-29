@@ -1,0 +1,16 @@
+{
+  "batch": "0048",
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "destinations": [
+    "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0048",
+    "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0048"
+  ],
+  "filesCopiedAndVerified": 14,
+  "overwrite": false,
+  "manifestSHA256": "302907905858fc00916859c7005d0c1ad40fe07f9d1bca445c994321989cd392",
+  "markdownManifests": {
+    "lucas": "0c06e2314019241ad0b10f6f054391e0e705fd1f0cef48938d31405f808842dc",
+    "joao": "21fabec3ab17d55d884980f963dc8f0b4c8793582f278d05123308ce0aae24e0"
+  },
+  "hashesVerified": true
+}

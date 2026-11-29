@@ -1,0 +1,33 @@
+{
+  "id": "lote0047-entrada-invalida-01",
+  "sourceInput": "controle/lucas-lote0047-03.json",
+  "sourceSHA256": "80d4ed384897334a51f8102d185b759f254fdb6a3d539f9da60f841cd4251d43",
+  "rows": 24,
+  "duplicateKeys": [
+    "41-14-0"
+  ],
+  "keysAbsentFromInventory": [
+    "41-14-14",
+    "41-14-24",
+    "41-14-6"
+  ],
+  "processed": false,
+  "candidatesGeneratedFromThisInput": 0,
+  "resolutionInput": "controle/lucas-lote0047-03-v2.json",
+  "resolutionSHA256": "e5dfd47e1788835829ae4deedeff11d02091d9b3d8216713960dba3c031baa37",
+  "resolutionRows": 10,
+  "resolutionKeys": [
+    "41-12-9",
+    "41-12-17",
+    "41-12-21",
+    "41-12-30",
+    "41-13-0",
+    "41-13-6",
+    "41-13-14",
+    "41-13-24",
+    "41-14-0",
+    "41-14-7"
+  ],
+  "validation": "preflight accepted the four selected successor inputs as 40 unique consecutive inventory keys; candidates from selected input all validate with ACF",
+  "originalPreserved": true
+}

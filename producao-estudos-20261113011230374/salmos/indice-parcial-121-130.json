@@ -1,0 +1,300 @@
+{
+  "book": "Salmos",
+  "bookIndex": 18,
+  "first": 121,
+  "last": 130,
+  "expected": 150,
+  "producedSoFar": 130,
+  "exported": 10,
+  "pending": 20,
+  "editorialPending": 10,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/salmos/markdown-parcial-121-130",
+  "slug": "salmos",
+  "manifestName": "hashes-parcial-121-130.sha256",
+  "manifestSHA256": "5f10b9ac27ce3df6532b76fe8a3e71248c476ca11ad1bbc253418bf74cad55a1",
+  "files": {
+    "salmos-capitulo-121.md": "eaa5acc5ddb2678bfe96e0dd3fbc26e31f2fedbc14c4edced3a75414730bb504",
+    "salmos-capitulo-122.md": "9060f1f14aed408078b8e2891aa5f86b3a934f7fcae66f5844cac78a2b7e4175",
+    "salmos-capitulo-123.md": "c6cec6e2a74c6ecfbda7fc0dbc0c3f0428c4be712c8583b33218792032a597e9",
+    "salmos-capitulo-124.md": "e5971ee1c0701e38b1deca2507bcdd3b8576272310ca084fd1cbd70427bcfcd8",
+    "salmos-capitulo-125.md": "0059ae18be76f8658e344587ba47b909251556352399863ed4d1f0276c2eeee0",
+    "salmos-capitulo-126.md": "c5c2f7115a448d42d5312ee94eaf72694996466acbfc81d8a24a9d7933c0c522",
+    "salmos-capitulo-127.md": "45f9ec131b2c66041b475af1c1741dab038b2ebaf22f8e2296a37fdf5acf4a38",
+    "salmos-capitulo-128.md": "ee601385c7cf7ebc726220a128352b113cff91a8861404b5f4a97333caa845d8",
+    "salmos-capitulo-129.md": "c6aa8c9a64662723ec74fd0378822f36d22ba8c78f67514cdda02bda7f1bb7f4",
+    "salmos-capitulo-130.md": "3c79bb2ee8035d1f7a8ba3650d23b823afea941ca6787c583e9c8b08d4e88d73",
+    "relatorio-parcial-121-130.md": "eb6d2d49b750b33a7b325a159822a4cd91e512d68b39d4849d3c57eb476331db"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "18-120-0",
+        "book": "Salmos",
+        "chapter": 121,
+        "start": 1,
+        "end": 8,
+        "title": "O Senhor É Quem Te Guarda",
+        "identificacao": "Salmos 121:1–8 — O Senhor É Quem Te Guarda",
+        "version": "acf",
+        "verses": [
+          "Levantarei os meus olhos para os montes, de onde vem o meu socorro.",
+          "O meu socorro vem do Senhor que fez o céu e a terra.",
+          "Não deixará vacilar o teu pé; aquele que te guarda não tosquenejará.",
+          "Eis que não tosquenejará nem dormirá o guarda de Israel.",
+          "O Senhor é quem te guarda; o Senhor é a tua sombra à tua direita.",
+          "O sol não te molestará de dia nem a lua de noite.",
+          "O Senhor te guardará de todo o mal; guardará a tua alma.",
+          "O Senhor guardará a tua entrada e a tua saída, desde agora e para sempre."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/salmos/estudos/18-120-0__o-senhor-e-quem-te-guarda/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4cdb90592a26100f61e696045f3de7ae598de8209ff88cb83a682218ab820886",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "salmos-capitulo-121.md"
+    },
+    {
+      "p": {
+        "key": "18-121-0",
+        "book": "Salmos",
+        "chapter": 122,
+        "start": 1,
+        "end": 9,
+        "title": "Alegria ao Subir a Jerusalém",
+        "identificacao": "Salmos 122:1–9 — Alegria ao Subir a Jerusalém",
+        "version": "acf",
+        "verses": [
+          "Alegrei-me quando me disseram: Vamos á casa do SENHOR.",
+          "Os nossos pés estão dentro das tuas portas, ó Jerusalém.",
+          "Jerusalém está edificada como uma cidade que é compacta.",
+          "Onde sobem as tribos, as tribos do Senhor, até ao testemunho de Israel, para darem graças ao nome do Senhor.",
+          "Pois ali estão os tronos do juízo, os tronos da casa de Davi.",
+          "Orai pela paz de Jerusalém; prosperarão aqueles que te amam.",
+          "Haja paz dentro de teus muros, e prosperidade dentro dos teus palácios.",
+          "Por causa dos meus irmãos e amigos, direi: Paz esteja em ti.",
+          "Por causa da casa do Senhor nosso Deus, buscarei o teu bem."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/salmos/estudos/18-121-0__alegria-ao-subir-a-jerusalem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a7217b1ffc765877c8b4d54e2890d2b740bc1373a19da3e32147da64fcc68d25",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "salmos-capitulo-122.md"
+    },
+    {
+      "p": {
+        "key": "18-122-0",
+        "book": "Salmos",
+        "chapter": 123,
+        "start": 1,
+        "end": 4,
+        "title": "Os Nossos Olhos Estão no Senhor",
+        "identificacao": "Salmos 123:1–4 — Os Nossos Olhos Estão no Senhor",
+        "version": "acf",
+        "verses": [
+          "A ti levanto os meus olhos, ó tu que habitas nos céus.",
+          "Assim como os olhos dos servos atentam para as mãos dos seus senhores, e os olhos da serva para as mãos de sua senhora, assim os nossos olhos atentam para o SENHOR nosso Deus, até que tenha piedade de nós.",
+          "Tem piedade de nós, ó Senhor, tem piedade de nós, pois estamos assaz fartos de desprezo.",
+          "A nossa alma está extremamente farta da zombaria daqueles que estão à sua vontade e do desprezo dos soberbos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/salmos/estudos/18-122-0__os-nossos-olhos-estao-no-senhor/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7efc7374396f24ef074ba185cfc5f867fbacdef6a8f140a6b6179b75c1a1346c",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "salmos-capitulo-123.md"
+    },
+    {
+      "p": {
+        "key": "18-123-0",
+        "book": "Salmos",
+        "chapter": 124,
+        "start": 1,
+        "end": 8,
+        "title": "Se Não Fosse o Senhor",
+        "identificacao": "Salmos 124:1–8 — Se Não Fosse o Senhor",
+        "version": "acf",
+        "verses": [
+          "Se não fora o Senhor, que esteve ao nosso lado, ora diga Israel;",
+          "Se não fora o Senhor, que esteve ao nosso lado, quando os homens se levantaram contra nós,",
+          "Eles então nos teriam engolido vivos, quando a sua ira se acendeu contra nós.",
+          "Então as águas teriam transbordado sobre nós, e a corrente teria passado sobre a nossa alma;",
+          "Então as águas altivas teriam passado sobre a nossa alma;",
+          "Bendito seja o Senhor, que não nos deu por presa aos seus dentes.",
+          "A nossa alma escapou, como um pássaro do laço dos passarinheiros; o laço quebrou-se, e nós escapamos.",
+          "O nosso socorro está no nome do Senhor, que fez o céu e a terra."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/salmos/estudos/18-123-0__se-nao-fosse-o-senhor/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f53d46f275ae35666b8e2346fbffe821ffa11a193916e1c36785838c39c6f9b1",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "salmos-capitulo-124.md"
+    },
+    {
+      "p": {
+        "key": "18-124-0",
+        "book": "Salmos",
+        "chapter": 125,
+        "start": 1,
+        "end": 5,
+        "title": "Como o Monte Sião",
+        "identificacao": "Salmos 125:1–5 — Como o Monte Sião",
+        "version": "acf",
+        "verses": [
+          "Os que confiam no SENHOR serão como o monte de Sião, que não se abala, mas permanece para sempre.",
+          "Assim como estão os montes à roda de Jerusalém, assim o Senhor está em volta do seu povo desde agora e para sempre.",
+          "Porque o cetro da impiedade não permanecerá sobre a sorte dos justos, para que o justo não estenda as suas mãos para a iniqüidade.",
+          "Faze bem, ó Senhor, aos bons e aos que são retos de coração.",
+          "Quanto àqueles que se desviam para os seus caminhos tortuosos, levá-los-á o SENHOR com os que praticam a maldade; paz haverá sobre Israel."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/salmos/estudos/18-124-0__como-o-monte-siao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "95a60df1fd82fcf5329122caa4665dbedc20774fdcb4b2da92d044a1b62d0b08",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "salmos-capitulo-125.md"
+    },
+    {
+      "p": {
+        "key": "18-125-0",
+        "book": "Salmos",
+        "chapter": 126,
+        "start": 1,
+        "end": 6,
+        "title": "Semear com Lágrimas, Colher com Alegria",
+        "identificacao": "Salmos 126:1–6 — Semear com Lágrimas, Colher com Alegria",
+        "version": "acf",
+        "verses": [
+          "Quando o SENHOR trouxe do cativeiro os que voltaram a Sião, estávamos como os que sonham.",
+          "Então a nossa boca se encheu de riso e a nossa língua de cântico; então se dizia entre os gentios: Grandes coisas fez o Senhor a estes.",
+          "Grandes coisas fez o Senhor por nós, pelas quais estamos alegres.",
+          "Traze-nos outra vez, ó Senhor, do cativeiro, como as correntes das águas no sul.",
+          "Os que semeiam em lágrimas segarão com alegria.",
+          "Aquele que leva a preciosa semente, andando e chorando, voltará, sem dúvida, com alegria, trazendo consigo os seus molhos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/salmos/estudos/18-125-0__semear-com-lagrimas-colher-com-alegria/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0a24c1e5d29b204f6052ca732cb8c42a89ae222a9d2f5d2ff1e14a1f7d19688c",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "salmos-capitulo-126.md"
+    },
+    {
+      "p": {
+        "key": "18-126-0",
+        "book": "Salmos",
+        "chapter": 127,
+        "start": 1,
+        "end": 5,
+        "title": "Se o Senhor Não Edificar a Casa",
+        "identificacao": "Salmos 127:1–5 — Se o Senhor Não Edificar a Casa",
+        "version": "acf",
+        "verses": [
+          "Se o SENHOR não edificar a casa, em vão trabalham os que a edificam; se o SENHOR não guardar a cidade, em vão vigia a sentinela.",
+          "Inútil vos será levantar de madrugada, repousar tarde, comer o pão de dores, pois assim dá ele aos seus amados o sono.",
+          "Eis que os filhos são herança do Senhor, e o fruto do ventre o seu galardão.",
+          "Como flechas na mão de um homem poderoso, assim são os filhos da mocidade.",
+          "Bem-aventurado o homem que enche deles a sua aljava; não serão confundidos, mas falarão com os seus inimigos à porta."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/salmos/estudos/18-126-0__se-o-senhor-nao-edificar-a-casa/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "15bfc85af6588c871d5207f72674c8dcbb4ac7f6a939a81b7117831c983d7424",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "salmos-capitulo-127.md"
+    },
+    {
+      "p": {
+        "key": "18-127-0",
+        "book": "Salmos",
+        "chapter": 128,
+        "start": 1,
+        "end": 6,
+        "title": "A Bênção do Temor do Senhor",
+        "identificacao": "Salmos 128:1–6 — A Bênção do Temor do Senhor",
+        "version": "acf",
+        "verses": [
+          "Bem-aventurado aquele que teme ao SENHOR e anda nos seus caminhos.",
+          "Pois comerás do trabalho das tuas mãos; feliz serás, e te irá bem.",
+          "A tua mulher será como a videira frutífera aos lados da tua casa; os teus filhos como plantas de oliveira à roda da tua mesa.",
+          "Eis que assim será abençoado o homem que teme ao Senhor.",
+          "O Senhor te abençoará desde Sião, e tu verás o bem de Jerusalém em todos os dias da tua vida.",
+          "E verás os filhos de teus filhos, e a paz sobre Israel."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/salmos/estudos/18-127-0__a-bencao-do-temor-do-senhor/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6437f0ef07d9f5e147937bf3737e2985040d0eae2a96ac11381307fdd2fa713f",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "salmos-capitulo-128.md"
+    },
+    {
+      "p": {
+        "key": "18-128-0",
+        "book": "Salmos",
+        "chapter": 129,
+        "start": 1,
+        "end": 8,
+        "title": "Muitas Vezes Me Afligiram",
+        "identificacao": "Salmos 129:1–8 — Muitas Vezes Me Afligiram",
+        "version": "acf",
+        "verses": [
+          "Muitas vezes me angustiaram desde a minha mocidade, diga agora Israel;",
+          "Muitas vezes me angustiaram desde a minha mocidade; todavia não prevaleceram contra mim.",
+          "Os lavradores araram sobre as minhas costas; compridos fizeram os seus sulcos.",
+          "O Senhor é justo; cortou as cordas dos ímpios.",
+          "Sejam confundidos, e voltem para trás todos os que odeiam a Sião.",
+          "Sejam como a erva dos telhados que se seca antes que a arranquem.",
+          "Com a qual o segador não enche a sua mão, nem o que ata os feixes enche o seu braço.",
+          "Nem tampouco os que passam dizem: A bênção do Senhor seja sobre vós; nós vos abençoamos em nome do Senhor."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/salmos/estudos/18-128-0__muitas-vezes-me-afligiram/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f4180177a6bfc6556c314714692812192598c85eeb0a0ef993fb4d836c37c498",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "salmos-capitulo-129.md"
+    },
+    {
+      "p": {
+        "key": "18-129-0",
+        "book": "Salmos",
+        "chapter": 130,
+        "start": 1,
+        "end": 8,
+        "title": "Das Profundezas Clamo a Ti",
+        "identificacao": "Salmos 130:1–8 — Das Profundezas Clamo a Ti",
+        "version": "acf",
+        "verses": [
+          "Das profundezas a ti clamo, ó SENHOR.",
+          "Senhor, escuta a minha voz; sejam os teus ouvidos atentos à voz das minhas súplicas.",
+          "Se tu, Senhor, observares as iniqüidades, Senhor, quem subsistirá?",
+          "Mas contigo está o perdão, para que sejas temido.",
+          "Aguardo ao Senhor; a minha alma o aguarda, e espero na sua palavra.",
+          "A minha alma anseia pelo Senhor, mais do que os guardas pela manhã, mais do que aqueles que guardam pela manhã.",
+          "Espere Israel no Senhor, porque no Senhor há misericórdia, e nele há abundante redenção.",
+          "E ele remirá a Israel de todas as suas iniqüidades."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/salmos/estudos/18-129-0__das-profundezas-clamo-a-ti/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "34848c2570e0d60bc826469bae13965d7a426addc03f8a67e5255c7a1e86b269",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "salmos-capitulo-130.md"
+    }
+  ],
+  "bookComplete": false
+}

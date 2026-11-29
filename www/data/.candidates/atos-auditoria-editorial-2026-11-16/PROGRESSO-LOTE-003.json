@@ -1,0 +1,23 @@
+{
+  "book": "Atos",
+  "batch": 3,
+  "range": "Atos 1:21–26; 2:1–4",
+  "evaluatedCumulative": 30,
+  "total": 1007,
+  "classificationCumulative": {
+    "A": 10,
+    "B": 17,
+    "C": 1,
+    "D": 2
+  },
+  "candidatesCumulative": 20,
+  "humanReview": [
+    "Atos 1:18",
+    "Atos 1:25"
+  ],
+  "next": "Atos 2:5–14",
+  "officialHashAtStart": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "complete": false,
+  "approval": "pending",
+  "correction": "A ACF Atos 1 termina no v. 26; referências 1:27–28 inexistentes."
+}

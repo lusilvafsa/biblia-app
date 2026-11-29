@@ -1,0 +1,32 @@
+{
+  "id": "ocorrencia-lote0060-operacao-0001",
+  "type": "falha-de-validacao-de-entrada-recuperada",
+  "failedInput": "Oséias 1:10–2:1",
+  "originalError": "Referência não suportada: Oséias 1:10–2:1. O parser rejeita referências que atravessem capítulos.",
+  "cause": "Referência composta cruza o limite entre os capítulos 1 e 2.",
+  "resolution": "No argumento temporário do estudo 59-1-3, a citação foi separada em Oséias 1:10 e Oséias 2:1. A chamada inicial falhou na pré-validação antes de criar qualquer candidato; o grupo foi então validado com 10/10 estudos e avisos=0.",
+  "previousCandidatesOverwritten": false,
+  "officialFilesTouched": false,
+  "groups": [
+    {
+      "input": "lote0060-rows-01.json",
+      "count": 10,
+      "result": "10/10 VALIDADO avisos=0"
+    },
+    {
+      "input": "lote0060-rows-02.json",
+      "count": 10,
+      "result": "10/10 VALIDADO avisos=0"
+    },
+    {
+      "input": "lote0060-rows-03.json",
+      "count": 10,
+      "result": "10/10 VALIDADO avisos=0"
+    },
+    {
+      "input": "lote0060-rows-04.json",
+      "count": 10,
+      "result": "10/10 VALIDADO avisos=0"
+    }
+  ]
+}

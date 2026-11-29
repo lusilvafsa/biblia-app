@@ -1,0 +1,1 @@
+Produção Lote 0051: 40 novos estudos; total 1.650/2.016; 366 restantes. Atos tem 52/78; capítulos 5–16 completos e 17 parcial (3/4). Validações ACF, estrutura, referências e sintaxe: 40/40, sem erros ou avisos; aprovação editorial pendente. Próximo: Atos 17:22–34, chave 43-16-21.

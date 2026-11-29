@@ -1,0 +1,22 @@
+{
+  "id": "sucessao-editorial-003",
+  "type": "correcao-de-sucessor-editorial",
+  "status": "aprovado_editorialmente_pendente_de_incorporacao_oficial",
+  "createdAt": "2026-11-17",
+  "basedOnManifest": "MANIFESTO-SUCESSORES-EDITORIAIS-002.json",
+  "officialFileModified": false,
+  "historicalCandidatesPreserved": true,
+  "records": [
+    {
+      "reference": "Atos 9:35",
+      "key": "43-8-34",
+      "previousSuccessor": "atos9/auditoria-complementar-9-32-43-v2.mjs",
+      "previousSuccessorSha256": "fbf040a554a07f0b54aad89a9dcdb62a4701e4c344d9dd806f9fbeda41e489d5",
+      "successorCandidatePath": "atos9/auditoria-complementar-9-32-43-v3.mjs",
+      "successorModuleSha256": "d058f1897c1ed00481be622bba54c03e36e36ce0eeec6e6ae86448e9004379cf",
+      "correction": "Substituição de “muitos se voltam” por “todos se converteram”, preservando a abrangência expressa na ACF.",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    }
+  ]
+}

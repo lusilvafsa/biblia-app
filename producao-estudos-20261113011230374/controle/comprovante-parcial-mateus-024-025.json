@@ -1,0 +1,15 @@
+{
+  "book": "Mateus",
+  "range": "024-025",
+  "studies": 10,
+  "markdownFiles": 3,
+  "files": {
+    "mateus-capitulo-24.md": "720f5a0b1a6c06f6f9935b072b4eef98825b2eaa1a797050e79ea341689b38dc",
+    "mateus-capitulo-25.md": "1077973df2714be4cbb296b67bf49540966f5b780feeac8cdf76282418baedf8",
+    "relatorio-parcial-024-025.md": "2dc18debc4391075e9a00a6fad43c8f8a87b6de2bad52832925efb40c38bcfc5",
+    "hashes-parcial-024-025.sha256": "52cf0b044a2b95bddf9c7802ddeae0251953f1bb1f17bed28d200866a07b6382"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus",
+  "hashesVerified": true,
+  "bookComplete": false
+}

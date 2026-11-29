@@ -1,0 +1,269 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 56,
+      "expected": 56
+    },
+    {
+      "book": "Deuteronômio",
+      "produced": 65,
+      "expected": 65
+    },
+    {
+      "book": "Josué",
+      "produced": 34,
+      "expected": 34
+    },
+    {
+      "book": "Juízes",
+      "produced": 32,
+      "expected": 32
+    },
+    {
+      "book": "Rute",
+      "produced": 6,
+      "expected": 6
+    },
+    {
+      "book": "1 Samuel",
+      "produced": 38,
+      "expected": 38
+    },
+    {
+      "book": "2 Samuel",
+      "produced": 33,
+      "expected": 33
+    },
+    {
+      "book": "1 Reis",
+      "produced": 47,
+      "expected": 47
+    },
+    {
+      "book": "2 Reis",
+      "produced": 51,
+      "expected": 51
+    },
+    {
+      "book": "1 Crônicas",
+      "produced": 38,
+      "expected": 38
+    },
+    {
+      "book": "2 Crônicas",
+      "produced": 47,
+      "expected": 47
+    },
+    {
+      "book": "Esdras",
+      "produced": 15,
+      "expected": 15
+    },
+    {
+      "book": "Neemias",
+      "produced": 21,
+      "expected": 21
+    },
+    {
+      "book": "Ester",
+      "produced": 14,
+      "expected": 14
+    },
+    {
+      "book": "Jó",
+      "produced": 37,
+      "expected": 37
+    },
+    {
+      "book": "Salmos",
+      "produced": 150,
+      "expected": 150
+    },
+    {
+      "book": "Provérbios",
+      "produced": 22,
+      "expected": 22
+    },
+    {
+      "book": "Eclesiastes",
+      "produced": 16,
+      "expected": 16
+    },
+    {
+      "book": "Cânticos",
+      "produced": 13,
+      "expected": 13
+    },
+    {
+      "book": "Isaías",
+      "produced": 88,
+      "expected": 88
+    },
+    {
+      "book": "Jeremias",
+      "produced": 64,
+      "expected": 64
+    },
+    {
+      "book": "Lamentações de Jeremias",
+      "produced": 7,
+      "expected": 7
+    },
+    {
+      "book": "Ezequiel",
+      "produced": 62,
+      "expected": 62
+    },
+    {
+      "book": "Daniel",
+      "produced": 13,
+      "expected": 13
+    },
+    {
+      "book": "Oséias",
+      "produced": 14,
+      "expected": 14
+    },
+    {
+      "book": "Joel",
+      "produced": 6,
+      "expected": 6
+    },
+    {
+      "book": "Amós",
+      "produced": 11,
+      "expected": 11
+    },
+    {
+      "book": "Obadias",
+      "produced": 3,
+      "expected": 3
+    },
+    {
+      "book": "Jonas",
+      "produced": 4,
+      "expected": 4
+    },
+    {
+      "book": "Miquéias",
+      "produced": 7,
+      "expected": 7
+    },
+    {
+      "book": "Naum",
+      "produced": 3,
+      "expected": 3
+    },
+    {
+      "book": "Habacuque",
+      "produced": 6,
+      "expected": 6
+    },
+    {
+      "book": "Sofonias",
+      "produced": 4,
+      "expected": 4
+    },
+    {
+      "book": "Ageu",
+      "produced": 4,
+      "expected": 4
+    },
+    {
+      "book": "Zacarias",
+      "produced": 17,
+      "expected": 17
+    },
+    {
+      "book": "Malaquias",
+      "produced": 10,
+      "expected": 10
+    },
+    {
+      "book": "Mateus",
+      "produced": 136,
+      "expected": 136
+    },
+    {
+      "book": "Marcos",
+      "produced": 87,
+      "expected": 87
+    },
+    {
+      "book": "Lucas",
+      "produced": 124,
+      "expected": 124
+    },
+    {
+      "book": "João",
+      "produced": 72,
+      "expected": 72
+    },
+    {
+      "book": "Atos",
+      "produced": 78,
+      "expected": 78
+    },
+    {
+      "book": "Romanos",
+      "produced": 38,
+      "expected": 38
+    },
+    {
+      "book": "1 Coríntios",
+      "produced": 33,
+      "expected": 33
+    },
+    {
+      "book": "2 Coríntios",
+      "produced": 26,
+      "expected": 26
+    },
+    {
+      "book": "Gálatas",
+      "produced": 16,
+      "expected": 16
+    },
+    {
+      "book": "Efésios",
+      "produced": 15,
+      "expected": 15
+    },
+    {
+      "book": "Filipenses",
+      "produced": 14,
+      "expected": 14
+    },
+    {
+      "book": "Colossenses",
+      "produced": 12,
+      "expected": 12
+    },
+    {
+      "book": "1 Tessalonicenses",
+      "produced": 1,
+      "expected": 9
+    }
+  ],
+  "produced": 1831,
+  "validated": 1831,
+  "pending": 185,
+  "next": {
+    "book": "1 Tessalonicenses",
+    "key": "51-0-1",
+    "identificacao": "1 Tessalonicenses 1:2–10 — A Fé dos Tessalonicenses"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

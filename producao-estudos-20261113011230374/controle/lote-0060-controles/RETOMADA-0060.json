@@ -1,0 +1,1092 @@
+{
+  "timestampUTC": "2026-11-15T23:47:35.078Z",
+  "scope": "Todos os títulos de Êxodo a Apocalipse, em ordem canônica; autorização de continuidade mantida.",
+  "collectionComplete": false,
+  "completedProductionBooks": 60,
+  "deliveredFullBookStudies": 1820,
+  "currentBook": "1 João",
+  "currentBookExpected": 14,
+  "currentBookProduced": 11,
+  "currentBookPending": 3,
+  "currentBookChapterMarkdownDelivered": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "producedTotal": 1961,
+  "structurallyValidatedTotal": 1961,
+  "pendingToProduce": 55,
+  "pendingEditorial": 1961,
+  "chapterMarkdownDelivered": 1161,
+  "next": {
+    "book": "1 João",
+    "key": "61-4-0",
+    "identificacao": "1 João 5:1–5 — A Vitória da Fé"
+  },
+  "technicalRoot": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374",
+  "temporaryRoot": "/data/data/com.termux/files/usr/tmp/title-studies-lbMoqx",
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "fullAudit": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/auditoria-retomada-20261113T221840418678Z.json",
+  "partialAudit": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/auditoria-parciais-20261113T221846482929Z.json",
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "preexistingFilesChecked": 19522,
+  "sourcePending": [
+    "João 10:36 contém inicial « anômala; João 12:39 contém grafia entào. Texto local preservado e documentado.",
+    "Lote 0052: anomalias ACF em Atos 20:9, 28:26–27 e Romanos 3:4, 10, 11, 13; 4:7. Texto preservado e documentado em ocorrencia-lote0052-fonte-0001.json.",
+    "Lote 0054: anomalia ACF em 1 Coríntios 2:9 preservada e documentada.",
+    "Lote 0055: anomalias ACF identificadas nos capítulos entregues, registradas em controle/lote-0055-controles/ocorrencia-lote0055-fonte-0001.json.",
+    "Lote 0056: anomalias tipográficas ACF em 2 Coríntios 9:9 e Efésios 4:8–9, preservadas e registradas em controle/lote-0056-controles/ocorrencia-lote0056-fonte-0001.json.",
+    "Lote 0056: anomalias ACF em 2 Coríntios 9:9 e Efésios 4:8–9 registradas em ocorrencia-lote0056-fonte-0001.json; duas falhas operacionais recuperadas registradas em ocorrencia-lote0056-operacao-0001.json.",
+    "Lote 0057: nenhuma nova anomalia tipográfica/encoding detectada nos intervalos ACF deste lote.",
+    "Retomada 0056-v3 trazia metadado de Efésios 32/12/20, divergente do inventário 15/12/3; preservada e corrigida por ocorrência 0057.",
+    "Lote 0059: junções de pontuação/espaçamento na transcrição ACF em Hebreus 1:6, 1:9; 2:6, 2:8, 2:12; 4:3, 4:5; 8:10; 10:16, e grafia «nào» em Tiago 2:16; fonte preservada em ocorrência-lote0059-fonte-0001.json.",
+    "Lote 0060: anomalias de pontuação/espaçamento e grafia observadas em 1 Pedro 1:24–25; 2:5–7,9; 2 Pedro 2:13 e 3:2; 1 João 4:11; registradas em ocorrencia-lote0060-fonte-0001.json."
+  ],
+  "concurrentAtos": "Atos 5:38–39 confirmados pelo usuário como alterações paralelas autorizadas. Arquivo e backups preservados. Qualquer diferença nova permanece separadamente documentada, sem restauração.",
+  "leviticusManifest": "Original vazio preservado; manifesto adicional verificado mantido.",
+  "resumePolicy": "Continuar exatamente em next, sem repetir candidatos ou sobrescrever arquivos. Concluir e conferir todos os Markdown do livro antes de marcar entrega integral; seguir até Apocalipse.",
+  "executed": "Gerador e validador originais ACF por candidato; comparação integral dos quatro registros protegidos; sintaxe ES Module; correspondência dos campos Markdown; hashes de candidatos, cópias temporárias e Downloads.",
+  "restrictions": "Somente arquivos novos de produção e controle. Sem edição de originais, incorporação, Git, publicação, build ou APK.",
+  "stage": "lote-0060",
+  "progressSource": "controle/PROGRESSO-ETAPA-0052-v3.json",
+  "officialChangesSinceResume0003": [
+    {
+      "file": "www/data/verseCommentaryExtra.js",
+      "previous": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+      "current": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2"
+    }
+  ],
+  "integrityThisStage": "40 estudos inéditos em quatro grupos de 10; todos validados sem erros/avisos; 15 Markdown completos conferidos em Downloads; revisão editorial pendente.",
+  "editorialApproval": "pendente para todos os estudos novos",
+  "executionIntegrityManifest": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/integridade-execucao-20261113T212213193960Z.json",
+  "executionIntegrityAudit": null,
+  "preexistingBackupsChecked": 166,
+  "allPreviousBackupsIdentical": true,
+  "officialTitleStudiesUnchanged": true,
+  "newStudiesThisExecution": 40,
+  "newChapterMarkdownThisExecution": 15,
+  "technicalErrorsThisExecution": 0,
+  "technicalWarningsThisExecution": 0,
+  "concurrentEvidence": [
+    "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/esclarecimento-atos5-38a39-0001.json",
+    "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/divergencias-concorrentes-atos5-40a42-0001.json",
+    "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/divergencias-concorrentes-atos6-1a2-0001.json"
+  ],
+  "currentBookComplete": false,
+  "currentBookChaptersCompleted": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "currentBookRemainingChapters": [
+    5
+  ],
+  "technicalAuditLimitations": "A auditoria estrutural não equivale a aprovação editorial; todos os novos estudos aguardam revisão humana.",
+  "generalReport": "controle/LOTE-0052-v3.md",
+  "generalReportDownloads": "/storage/emulated/0/Download/estudos-titulos-biblia/relatorio-geral-retomada-0005.md",
+  "deliveryHashManifest": "controle/HASHES-LOTE-0051.sha256",
+  "officialChangesSinceResume0006": [
+    {
+      "file": "www/data/verseCommentaryExtra.js",
+      "before": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+      "after": "efe8ead80bd238e3e016416a25d21f55f82a31524647e6719b4cbfb1ae9326f0",
+      "classification": "concorrência documentada; preservada; não escrita pela produção"
+    }
+  ],
+  "generalReportSHA256": "9ed8e718c691492790d3e24d87e8d5b6af6dd6de936cf033913bd08484377ec4",
+  "deliveryHashManifestSHA256": "c9d297b93e4de1054dcd37a4b703e894d4f9d24e535d98fddcd190936eb25356",
+  "deliveryHashManifestMarkdownCount": 900,
+  "authorizedConcurrentHashUpdates": [
+    {
+      "file": "www/data/verseCommentaryExtra.js",
+      "previousHash": "bd0d186bd236bff196f6908a791c3ae89a0d6c53c351a8e716f83b1d6e356d29",
+      "authorizedCurrentHash": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+      "cause": "Incorporação autorizada de Atos 6:8 no fluxo editorial paralelo.",
+      "backupEvidence": "Backup de Atos 6:9 informado como criado e conferido pelo usuário; arquivo oficial preservado."
+    }
+  ],
+  "metadataCorrection": {
+    "supersedes": "RETOMADA-0058.json",
+    "field": "deliveredFullBookStudies",
+    "previousValue": 1749,
+    "correctValue": 1746,
+    "reason": "A soma das produções integrais dos três livros concluídos nesta etapa é 8+18+11=37; o valor inicial somou 40 estudos do lote, incluindo 3 estudos parciais de Tito. O total geral 1881, restante 135 e contagem legada downloadFilesVerified=37 permanecem inalterados."
+  },
+  "exportOccurrence": "ocorrencia-lote-malaquias-exportacao-0001.json",
+  "pendingChapterMarkdown": {
+    "book": "Malaquias",
+    "chapter": 1,
+    "keyAlreadyProduced": "38-0-0",
+    "keyStillPending": "38-0-5",
+    "resolution": "Exportar a passagem completa após produzir 38-0-5, sem sobrescrever ou remover o diretório vazio criado pela tentativa."
+  },
+  "newCompleteChapterMarkdownThisExecution": 15,
+  "newPartialChapterMarkdownThisExecution": 0,
+  "verifiedPreexistingChapterMarkdownThisExecution": 2,
+  "currentBookPartialChapterMarkdownDelivered": [
+    1
+  ],
+  "partialDelivery": {
+    "book": "Malaquias",
+    "chapter": 1,
+    "key": "38-0-0",
+    "file": "malaquias-capitulo-01-parcial-lote-0037.md",
+    "sha256": "541c6745c308b83b9bfbcdb200b1ef9a6ba8e042afa5224f737fd2d6735cdbe5",
+    "nextTitleSameChapter": "38-0-5",
+    "completeChapter": false
+  },
+  "validationErrorsThisExecution": 0,
+  "prevalidationOccurrencesThisExecution": 0,
+  "deliveryHashManifestFileCount": 81,
+  "chapterMarkdownCountReconciliation": {
+    "previousRecorded": 988,
+    "chapterMarkdownThisBatch": 10,
+    "observedAfterDelivery": 998
+  },
+  "malaquiasDelivery": {
+    "receipt": "producao-estudos-20261113011230374/controle/entrega-malaquias-0001.json",
+    "studies": 10,
+    "chapters": 4,
+    "manifestSHA256": "ad7d8a5fe813d573b47c39fbe878bd57d0008ea029b19376d492748f8d5b6546",
+    "hashesVerified": true
+  },
+  "mateusPartialDelivery": {
+    "receipt": "producao-estudos-20261113011230374/controle/comprovante-parcial-mateus-001-007.json",
+    "studies": 30,
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "manifestSHA256": "182b72db55b0a39540f5c40f6e425e83e6482613675894892f0964027add2a2d",
+    "hashesVerified": true
+  },
+  "occurrence": "ocorrencia-lote-0040-referencia-0001.json",
+  "metadataCorrectionsThisExecution": 1,
+  "mateusDelivery008014": {
+    "receipt": "comprovante-parcial-mateus-008-014.json",
+    "studies": 38,
+    "chapterMarkdown": 7,
+    "manifestSHA256": "6a113e9c3c8d68ba86a8bdec8576e7a5e95b868e185f78c263c29477cb167782",
+    "hashesVerified": true
+  },
+  "mateusPartialChapter15": {
+    "receipt": "comprovante-parcial-mateus-015-015.json",
+    "studies": 3,
+    "chapterMarkdown": 1,
+    "chapterTitlesExpected": 4,
+    "nextTitle": "Mateus 15:32–39 — A Alimentação dos Quatro Mil",
+    "nextKey": "39-14-31",
+    "manifestSHA256": "e3aab09e1a9b85ed0d62dd11d1be0f680778e8cd4a8260778e5e1da8428a6b8e",
+    "hashesVerified": true,
+    "correctedIndex": "mateus/indice-parcial-015-015-v3.json"
+  },
+  "occurrences": [
+    "controle/ocorrencia-lote0053-entrada-0001.json",
+    "controle/ocorrencia-lote0053-fonte-0001.json",
+    "controle/lote-0054-controles/ocorrencia-lote0054-entrada-0001.json",
+    "controle/lote-0054-controles/ocorrencia-lote0054-fonte-0001.json",
+    "controle/lote-0054-controles/ocorrencia-lote0054-entrada-0002.json",
+    "controle/lote-0055-controles/ocorrencia-lote0055-fonte-0001.json",
+    "controle/lote-0056-controles/ocorrencia-lote0056-fonte-0001.json",
+    "controle/lote-0056-controles/ocorrencia-lote0056-operacao-0001.json",
+    "controle/lote-0056-controles/ocorrencia-lote0056-operacao-0002.json"
+  ],
+  "deliveryFilesThisExecution": 7,
+  "mateusDelivery015023": {
+    "receipt": "comprovante-parcial-mateus-015-023.json",
+    "studies": 38,
+    "chapterMarkdown": 9,
+    "manifestSHA256": "dd9aba41bb30e526b8ddaae575c8b23ceb04e8f4749ac553e2ee7fa164fb06fc",
+    "hashesVerified": true
+  },
+  "mateusPartialChapter24": {
+    "receipt": "comprovante-parcial-mateus-024-024.json",
+    "studies": 5,
+    "chapterMarkdown": 1,
+    "chapterTitlesExpected": 7,
+    "chapterTitlesPending": 2,
+    "nextTitle": "Mateus 24:36–44 — Vigiai",
+    "nextKey": "39-23-35",
+    "manifestSHA256": "140b88776b573e873fdc787a2949b8b9f917ce635b5f2221ae1fbb5f31b0f3c1",
+    "hashesVerified": true,
+    "correctedIndex": "mateus/indice-parcial-024-024-v2.json"
+  },
+  "productionOccurrence": "producao-estudos-20261113011230374/controle/ocorrencia-lote-0044-entrada-0001.json",
+  "productionCorrectionCandidates": [
+    {
+      "key": "39-25-46",
+      "path": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-46-prisao/titleStudies.v2.candidate.mjs",
+      "sha256": "09bec97977b286164d218a484e1ed5ad178ac449e43dacd295e65f86ddc3dd23"
+    },
+    {
+      "key": "39-25-56",
+      "path": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-56-julgamento-sumo-sacerdote/titleStudies.v2.candidate.mjs",
+      "sha256": "a100da9a328da92906b980dd42979f11356e086cd330a6cd9b5798d31028501d"
+    },
+    {
+      "key": "39-25-68",
+      "path": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-68-pedro-nega/titleStudies.v2.candidate.mjs",
+      "sha256": "888630cfc44a2c35217400e04ba2746fad9286a57cc5f4af0025d51239ce6d8d"
+    }
+  ],
+  "batchDeliveryReceipts": [
+    {
+      "path": "producao-estudos-20261113011230374/controle/comprovante-parcial-mateus-024-025.json",
+      "manifestSHA256": "52cf0b044a2b95bddf9c7802ddeae0251953f1bb1f17bed28d200866a07b6382",
+      "filesVerified": true
+    },
+    {
+      "path": "producao-estudos-20261113011230374/controle/comprovante-parcial-mateus-027-028.json",
+      "manifestSHA256": "623eec486d2129018fbd25f657f036eeb51ebbb693c103180e269bec129e0398",
+      "filesVerified": true
+    },
+    {
+      "path": "producao-estudos-20261113011230374/controle/comprovante-parcial-mateus-026-026.json",
+      "manifestSHA256": "d681a2330c95b1ad069a79bb63b5bd368adfd42dac9f941d784c4ba89b4197ba",
+      "filesVerified": true
+    },
+    {
+      "path": "producao-estudos-20261113011230374/controle/comprovante-parcial-marcos-001-002.json",
+      "manifestSHA256": "8494142829cbc12b9474736704987bdc2c618dfc1dcf52b5dfca5979dd084186",
+      "filesVerified": true
+    },
+    {
+      "path": "producao-estudos-20261113011230374/controle/comprovante-parcial-marcos-003-003.json",
+      "manifestSHA256": "c2e95e1109e87e8dd840553b04cccbf970a04963c72a570f09cfdf1957e05cd3",
+      "filesVerified": true
+    }
+  ],
+  "chapterMarkdownDownloads": [
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-09.md",
+      "sha256": "e5980c7be03d067c99969b1bb5e573982a563eaaec1db939d1217265ae54d96a"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-10.md",
+      "sha256": "7bb225a72590bdccfe5030e0a5bc24c8ae76bba3fce1707d2f7a684f242a1d0d"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-11.md",
+      "sha256": "b221b3e631b0360ae4bb6626ece1d90045119bd5b337ea7aff05e42bd7cba6cf"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-12.md",
+      "sha256": "38b5aecbcbeff0829a526e62856a2e57c50c464ed592ceff20daac89c43ce75f"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-13.md",
+      "sha256": "8dba8650f6e0c905dbca1cc16fd46e38c0f2e8d943e5f85266a9b638b9b72270"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-14.md",
+      "sha256": "3c93e86b37467acd54896ca1027855414fa3824fcf6dcaa0551880ad7e433f25"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-15.md",
+      "sha256": "83365c97ac58b7c01635a7277a00eeb04df609a81b1d19f087957044761e2dba"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-16.md",
+      "sha256": "2b50e8b7d1456f5b3fe75a1a0a569311ffcc001cef52598c8209deedb7633845"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-17.md",
+      "sha256": "d4e809a298e1542e426d45ba7d571c947092a9ddc1ea44a61890ff6bae6ea33e"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-18-parcial.md",
+      "sha256": "802053602beb43ac76f11e90fa153cab879f14ffacf40c4f4a441e73e0d8a4b0"
+    }
+  ],
+  "officialIntegrityConfirmed": true,
+  "correctionCandidates": [
+    {
+      "key": "40-4-0",
+      "path": "producao-estudos-20261113011230374/marcos/estudos/40-4-0__a-cura-geraseno-sucessor/titleStudies.v1.candidate.mjs",
+      "sha256": "8d1f81e4dd72c07a006a27c2e7d356874baacb45e7e6737ad38ef2b73b561e4e"
+    }
+  ],
+  "batchDeliveryReceipt": "producao-estudos-20261113011230374/controle/comprovante-parcial-marcos-003-011.json",
+  "batchDeliveryManifestSHA256": "56081056903c3821a655847206b005c719e6dada206ac2b729c7a3732b3cf1d1",
+  "previousRecordsPreserved": true,
+  "completeBooksThisExecution": [
+    "Efésios",
+    "Filipenses",
+    "Colossenses",
+    "1 Tessalonicenses"
+  ],
+  "completeChaptersThisExecution": {
+    "Efésios": [
+      6
+    ],
+    "Filipenses": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Colossenses": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "1 Tessalonicenses": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "partialChaptersThisExecution": {
+    "2 Tessalonicenses": [
+      1
+    ]
+  },
+  "downloadedMarkdownVerified": 18,
+  "correctionCandidatesThisExecution": [],
+  "batchInputs": [
+    "controle/atos-lote0051-01.json",
+    "controle/atos-lote0051-02-v2.json",
+    "controle/atos-lote0051-03.json",
+    "controle/atos-lote0051-04-v4.json"
+  ],
+  "validationAudit": {
+    "keys": 40,
+    "uniqueKeys": 40,
+    "failures": [],
+    "ACF": "validated with project generator/validator and repeated strict audit"
+  },
+  "downloadsDeliveries": {
+    "joao": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050",
+    "atos": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050"
+  },
+  "deliveryReceiptsThisExecution": [
+    "controle/entrega-marcos-0001.json",
+    "controle/comprovante-parcial-lucas-001-001.json",
+    "controle/comprovante-parcial-lucas-002-002.json"
+  ],
+  "downloadVerifiedFileCount": 24,
+  "chapterMarkdownVerifiedCount": 18,
+  "supportingReportAndManifestVerifiedCount": 6,
+  "downloadedDeliveryFilesVerified": 24,
+  "previousResume": "controle/lote-0059-controles/RETOMADA-0059-v2.json",
+  "previousResumeSHA256": "e5e9b1feaba244c1de3a65d6b653114b26374b663407b49ad020603bb9928d5f",
+  "chapterMarkdownSourceManifest": "lucas/markdown-lote-0046/hashes-markdown-lote-0046.sha256",
+  "chapterMarkdownSourceManifestSHA256": "2f049cec3f222913809417aed91e4cd0ab1106dc13f6da9a848cbd34f50dbba8",
+  "chapterMarkdownSourceManifestEntries": 9,
+  "downloadedChapterMarkdownVerified": 10,
+  "downloadedSupportingFilesVerified": 3,
+  "downloadedFilesVerified": 16,
+  "authorizedAtos6ChangesPreserved": true,
+  "noOfficialModification": true,
+  "candidateKeysThisExecution": [
+    "42-12-35",
+    "42-13-0",
+    "42-13-14",
+    "42-13-26",
+    "42-14-0",
+    "42-14-17",
+    "42-15-0",
+    "42-15-4",
+    "42-15-15",
+    "42-15-24",
+    "42-16-0",
+    "42-16-5",
+    "42-16-19",
+    "42-17-0",
+    "42-17-11",
+    "42-17-27",
+    "42-18-0",
+    "42-18-16",
+    "42-18-27",
+    "42-18-37",
+    "42-19-0",
+    "42-19-10",
+    "42-19-18",
+    "42-19-23",
+    "42-19-29",
+    "42-20-0",
+    "42-20-14",
+    "42-20-23",
+    "43-0-0",
+    "43-0-8",
+    "43-0-11",
+    "43-1-0",
+    "43-1-13",
+    "43-1-36",
+    "43-1-41",
+    "43-2-0",
+    "43-2-10",
+    "43-3-0",
+    "43-3-22",
+    "43-3-31"
+  ],
+  "candidateAudit": {
+    "count": 40,
+    "unique": 40,
+    "validated": 40,
+    "errors": 0,
+    "warnings": 0,
+    "gaps": [],
+    "duplicates": [],
+    "candidatesWithoutMarkdown": []
+  },
+  "deliveryReceipt": "controle/COMPROVANTE-ENTREGA-LOTE0053-v3.json",
+  "occurrenceRecord": "controle/ocorrencia-lote0046-recuperacao-0001.json",
+  "auditFile": "controle/auditoria-lote-0051-0001.json",
+  "exportDirectory": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047",
+  "previousCandidatesIncludedInCompleteChapter9": [
+    {
+      "key": "41-8-0",
+      "sha256": "f23038637e46855e192cc268cec43df415197cf0af8d0fe644772bce02a764ed"
+    },
+    {
+      "key": "41-8-6",
+      "sha256": "23d1ce90c6fcb602577570b6b5296661ea711b327a0c216b066f8363f678805b"
+    },
+    {
+      "key": "41-8-9",
+      "sha256": "de2cd761abd2acca363349839ec9205ae67d1f5461ecbd03e70c0fcdfc2b286b"
+    },
+    {
+      "key": "41-8-17",
+      "sha256": "c9a4a710e255e709f65645e5edc00aeff84ef7156fa087c2f47cc3c35a0d5171"
+    },
+    {
+      "key": "41-8-27",
+      "sha256": "16de2af13331eb665ef4062952e494213cc118f7d73515d9d64d2a61b488e130"
+    }
+  ],
+  "inheritedProgress0046StaleManifestHash": "16017e23a616ef444b6e8f511dac1fd75f2780908f79d461037f51151136aa83",
+  "canonical0046ManifestHash": "e6680594b29c90aac5712d7d2c68db6be6d4ff6da2cf3ea7b471efa9c98795e0",
+  "malformedInputPreserved": "controle/lucas-lote0047-03.json",
+  "correctedSuccessorInput": "controle/lucas-lote0047-03-v2.json",
+  "supersedes": "controle/lote-0057-controles/RETOMADA-0057-v2.json",
+  "manifestVerification": "sha256sum -c conferido após cópia",
+  "manifestOccurrence": "controle/ocorrencia-lote0047-manifesto-0001.json",
+  "officialHashesRechecked": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "officialFilesUnmodified": true,
+  "validatedStudiesThisExecution": 40,
+  "currentBookPartialMarkdownDelivered": [
+    13
+  ],
+  "newFullChapterMarkdownThisExecution": 12,
+  "deliveryManifestEntries": 326,
+  "deliveryManifestVerification": "326/326 entries OK via sha256sum -c",
+  "newCandidates": [
+    {
+      "key": "42-0-28",
+      "book": "João",
+      "identificacao": "João 1:29–34 — O Cordeiro de Deus"
+    },
+    {
+      "key": "42-0-34",
+      "book": "João",
+      "identificacao": "João 1:35–42 — Os Primeiros Discípulos"
+    },
+    {
+      "key": "42-0-42",
+      "book": "João",
+      "identificacao": "João 1:43–51 — Filipe e Natanael"
+    },
+    {
+      "key": "42-1-0",
+      "book": "João",
+      "identificacao": "João 2:1–12 — As Bodas de Caná"
+    },
+    {
+      "key": "42-1-12",
+      "book": "João",
+      "identificacao": "João 2:13–25 — Jesus Purifica o Templo"
+    },
+    {
+      "key": "42-2-0",
+      "book": "João",
+      "identificacao": "João 3:1–21 — Jesus e Nicodemos"
+    },
+    {
+      "key": "42-2-21",
+      "book": "João",
+      "identificacao": "João 3:22–36 — O Último Testemunho de João Batista"
+    },
+    {
+      "key": "42-3-0",
+      "book": "João",
+      "identificacao": "João 4:1–42 — A Mulher Samaritana"
+    },
+    {
+      "key": "42-3-42",
+      "book": "João",
+      "identificacao": "João 4:43–54 — O Segundo Sinal em Caná"
+    },
+    {
+      "key": "42-4-0",
+      "book": "João",
+      "identificacao": "João 5:1–18 — A Cura no Tanque de Betesda"
+    },
+    {
+      "key": "42-4-18",
+      "book": "João",
+      "identificacao": "João 5:19–30 — A Autoridade do Filho"
+    },
+    {
+      "key": "42-4-30",
+      "book": "João",
+      "identificacao": "João 5:31–47 — Os Testemunhos sobre Jesus"
+    },
+    {
+      "key": "42-5-0",
+      "book": "João",
+      "identificacao": "João 6:1–15 — A Multiplicação dos Pães"
+    },
+    {
+      "key": "42-5-15",
+      "book": "João",
+      "identificacao": "João 6:16–21 — Jesus Anda sobre as Águas"
+    },
+    {
+      "key": "42-5-21",
+      "book": "João",
+      "identificacao": "João 6:22–59 — O Pão da Vida"
+    },
+    {
+      "key": "42-5-59",
+      "book": "João",
+      "identificacao": "João 6:60–71 — Muitos Discípulos se Afastam"
+    },
+    {
+      "key": "42-6-0",
+      "book": "João",
+      "identificacao": "João 7:1–9 — Jesus e Seus Irmãos"
+    },
+    {
+      "key": "42-6-9",
+      "book": "João",
+      "identificacao": "João 7:10–36 — Jesus na Festa dos Tabernáculos"
+    },
+    {
+      "key": "42-6-36",
+      "book": "João",
+      "identificacao": "João 7:37–39 — Rios de Água Viva"
+    },
+    {
+      "key": "42-6-39",
+      "book": "João",
+      "identificacao": "João 7:40–53 — Divisão entre o Povo"
+    },
+    {
+      "key": "42-7-0",
+      "book": "João",
+      "identificacao": "João 8:1–11 — A Mulher Apanhada em Adultério"
+    },
+    {
+      "key": "42-7-11",
+      "book": "João",
+      "identificacao": "João 8:12–30 — Jesus, a Luz do Mundo"
+    },
+    {
+      "key": "42-7-30",
+      "book": "João",
+      "identificacao": "João 8:31–47 — A Verdade Liberta"
+    },
+    {
+      "key": "42-7-47",
+      "book": "João",
+      "identificacao": "João 8:48–59 — Jesus e Abraão"
+    },
+    {
+      "key": "42-8-0",
+      "book": "João",
+      "identificacao": "João 9:1–12 — A Cura do Cego de Nascença"
+    },
+    {
+      "key": "42-8-12",
+      "book": "João",
+      "identificacao": "João 9:13–34 — Os Fariseus Investigam a Cura"
+    },
+    {
+      "key": "42-8-34",
+      "book": "João",
+      "identificacao": "João 9:35–41 — Cegueira Física e Espiritual"
+    },
+    {
+      "key": "42-9-0",
+      "book": "João",
+      "identificacao": "João 10:1–21 — O Bom Pastor"
+    },
+    {
+      "key": "42-9-21",
+      "book": "João",
+      "identificacao": "João 10:22–42 — Jesus na Festa da Dedicação"
+    },
+    {
+      "key": "42-10-0",
+      "book": "João",
+      "identificacao": "João 11:1–16 — A Morte de Lázaro"
+    },
+    {
+      "key": "42-10-16",
+      "book": "João",
+      "identificacao": "João 11:17–37 — Jesus, a Ressurreição e a Vida"
+    },
+    {
+      "key": "42-10-37",
+      "book": "João",
+      "identificacao": "João 11:38–44 — Lázaro Ressuscita"
+    },
+    {
+      "key": "42-10-44",
+      "book": "João",
+      "identificacao": "João 11:45–57 — O Plano contra Jesus"
+    },
+    {
+      "key": "42-11-0",
+      "book": "João",
+      "identificacao": "João 12:1–11 — Maria Unge Jesus em Betânia"
+    },
+    {
+      "key": "42-11-11",
+      "book": "João",
+      "identificacao": "João 12:12–19 — A Entrada em Jerusalém"
+    },
+    {
+      "key": "42-11-19",
+      "book": "João",
+      "identificacao": "João 12:20–36 — Alguns Gregos Procuram Jesus"
+    },
+    {
+      "key": "42-11-36",
+      "book": "João",
+      "identificacao": "João 12:37–50 — A Incredulidade do Povo"
+    },
+    {
+      "key": "42-12-0",
+      "book": "João",
+      "identificacao": "João 13:1–20 — Jesus Lava os Pés dos Discípulos"
+    },
+    {
+      "key": "42-12-20",
+      "book": "João",
+      "identificacao": "João 13:21–30 — O Anúncio da Traição"
+    },
+    {
+      "key": "42-12-30",
+      "book": "João",
+      "identificacao": "João 13:31–35 — O Novo Mandamento"
+    }
+  ],
+  "deliveries": {
+    "joao": "joao/markdown-lote-0049",
+    "downloads": "joao/lote-0049",
+    "downloadFilesVerified": 16
+  },
+  "downloadsControlCopy": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0051-controles",
+  "sourceOccurrences": [
+    "controle/ocorrencia-lote0051-entrada-0001.json",
+    "controle/ocorrencia-lote0051-entrada-0002.json",
+    "controle/ocorrencia-lote0051-entrada-0003.json",
+    "controle/ocorrencia-lote0051-fonte-0001.json",
+    "controle/lote-0056-controles/ocorrencia-lote0056-fonte-0001.json",
+    "controle/lote-0056-controles/ocorrencia-lote0056-operacao-0002.json",
+    "controle/lote-0057-controles/ocorrencia-lote0057-fonte-0001.json",
+    "controle/lote-0057-controles/ocorrencia-lote0057-operacao-0003.json"
+  ],
+  "downloadFilesVerified": 37,
+  "deliveryHashManifestEntries": 333,
+  "reportSHA256": "c55ca022d6111c4ef835ea7aae50c2d5d1560ad5f60f3446af05a60db89fd9a4",
+  "auditSHA256": "54f03894516ed626819caa1e27fcf28495420f907435a1b8402bc79d83e81994",
+  "markdownSources": {
+    "joao": "joao/markdown-lote-0050-v3",
+    "atos": "atos/markdown-lote-0050-v3"
+  },
+  "newMarkdownCount": 13,
+  "deliveryFilesCount": 16,
+  "mainManifestSHA256": "c9d297b93e4de1054dcd37a4b703e894d4f9d24e535d98fddcd190936eb25356",
+  "controlCopyOccurrence": "controle/ocorrencia-lote0050-controles-0001.json",
+  "controlCopySupersessionOccurrence": "controle/ocorrencia-lote0050-controles-0002.json",
+  "controlCopySupersededResume": "controle/RETOMADA-0050-v2.json",
+  "finalControlReceipt": "controle/comprovante-controles-lote0050-v3.json",
+  "controlCopyComplete": true,
+  "controlCopyVerification": "Entrega de Markdown: 19/19 arquivos pareados e hash iguais; controles: 30/30 conferidos pelo manifesto sucessor.",
+  "controlManifest": "controle/HASHES-CONTROLES-LOTE-0053-v5.sha256",
+  "controlManifestSHA256": "6f456a0a667f290f12d3a2bf3bc19d202efe9f22ecd79db4b0e90b04bea9745f",
+  "controlManifestEntries": 36,
+  "controlManifestVerification": "36/36 itens OK via sha256sum -c no destino Downloads",
+  "progressFile": "controle/PROGRESSO-ETAPA-0053-v3.json",
+  "progressSHA256": "b723e0af9aca1ce5fdd06f4f2bbde659ca357d37220355e48c4dcdfc270cdcda",
+  "currentResume": "controle/RETOMADA-0053-v5.json",
+  "markdownSource": "atos/markdown-lote-0051",
+  "downloadsDelivery": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0051",
+  "officialFilesModified": false,
+  "countReconciliation": {
+    "userPromptClaim": {
+      "produced": 1610,
+      "pending": 406
+    },
+    "authoritativeResume": {
+      "produced": 1650,
+      "pending": 366
+    },
+    "progressFile": "controle/progresso-1650.json",
+    "inventoryTitles": 2016,
+    "decision": "Usado o total 1.650 do registro de retomada e do progresso verificados; nenhuma entrega anterior foi recontada ou repetida."
+  },
+  "markdownSourceFolders": [
+    "atos/markdown-lote-0052",
+    "romanos/markdown-lote-0052"
+  ],
+  "officialHashesVerifiedAfterProduction": true,
+  "deliveryStatus": "conferido-em-Downloads",
+  "delivery": {
+    "filesCopied": 69,
+    "chapterBundles": 24,
+    "controlFiles": 45,
+    "manifestChecks": {
+      "actsMarkdownEntries": 14,
+      "romansMarkdownEntries": 8,
+      "controls": 43,
+      "main": 413,
+      "package": 417
+    },
+    "manifestHashes": {
+      "mainV2": "ba391af42cbf8c1b1a8f80fab9d7c14603aacf5a68a46e8605be0d08131f4835",
+      "packageV2": "40ba58d5387e6657a3256cf620afbca383cbeaf3c5f10d92a0d6a4ea67eaea5a",
+      "controlsV3": "8da844fe7ded9592410889f2952e020d14b2e92210d2b0243bc6da1327ba2e8e"
+    }
+  },
+  "downloadDeliveryVerified": true,
+  "sourceOccurrence": "controle/ocorrencia-lote0052-fonte-0001.json",
+  "markdownFilesThisExecution": [
+    "efesios/markdown-lote-0057/efesios-capitulo-06.md",
+    "filipenses/markdown-lote-0057/filipenses-capitulo-01.md",
+    "filipenses/markdown-lote-0057/filipenses-capitulo-02.md",
+    "filipenses/markdown-lote-0057/filipenses-capitulo-03.md",
+    "filipenses/markdown-lote-0057/filipenses-capitulo-04.md",
+    "colossenses/markdown-lote-0057/colossenses-capitulo-01.md",
+    "colossenses/markdown-lote-0057/colossenses-capitulo-02.md",
+    "colossenses/markdown-lote-0057/colossenses-capitulo-03.md",
+    "colossenses/markdown-lote-0057/colossenses-capitulo-04.md",
+    "1-tessalonicenses/markdown-lote-0057/1-tessalonicenses-capitulo-01.md",
+    "1-tessalonicenses/markdown-lote-0057/1-tessalonicenses-capitulo-02.md",
+    "1-tessalonicenses/markdown-lote-0057/1-tessalonicenses-capitulo-03.md",
+    "1-tessalonicenses/markdown-lote-0057/1-tessalonicenses-capitulo-04.md",
+    "1-tessalonicenses/markdown-lote-0057/1-tessalonicenses-capitulo-05.md",
+    "2-tessalonicenses/markdown-lote-0057/2-tessalonicenses-capitulo-01-parcial.md"
+  ],
+  "newCandidateKeys": [
+    "44-6-0",
+    "44-6-6",
+    "44-7-0",
+    "44-7-17",
+    "44-7-30",
+    "44-8-0",
+    "44-8-5",
+    "44-9-0",
+    "44-10-0",
+    "44-10-10",
+    "44-10-32",
+    "44-11-0",
+    "44-11-2",
+    "44-11-8",
+    "44-12-0",
+    "44-12-7",
+    "44-12-10",
+    "44-13-0",
+    "44-14-0",
+    "44-14-13",
+    "44-14-21",
+    "44-15-0",
+    "44-15-16",
+    "44-15-24"
+  ],
+  "mainManifest": "controle/HASHES-LOTE-0053-v5.sha256",
+  "packageManifest": "controle/PACOTE-LOTE-0053-v5.sha256",
+  "corrects": "LOTE-0053.md e RETOMADA-0053.json: Romanos 7–16 completos, com 10 Markdown.",
+  "report": "controle/LOTE-0053-v5.md",
+  "supersedesResume": "controle/RETOMADA-0053.json",
+  "supersedesReport": "controle/lote-0056-controles/LOTE-0056.md",
+  "correctionOccurrence": "controle/ocorrencia-lote0053-controle-0001.json",
+  "downloadMarkdownDirectory": "/storage/emulated/0/Download/estudos-titulos-biblia/romanos/lote-0053",
+  "downloadControlsDirectory": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0053-controles",
+  "downloadManifestMarkdownEntries": 10,
+  "downloadManifestControlEntries": 26,
+  "additionalDownloadedManifestsVerified": 3,
+  "downloadMarkdownFilesOnDisk": 11,
+  "downloadControlFilesOnDisk": 27,
+  "downloadControlManifest": "controle/HASHES-DOWNLOADS-CONTROLES-LOTE-0053-v4.sha256",
+  "downloadsVerified": {
+    "manifestEntries": 28,
+    "chapterMarkdown": 15,
+    "bookMarkdownManifests": 4,
+    "controls": 9,
+    "legacyDownloadFilesVerifiedPreserved": 37
+  },
+  "sourceResume": "controle/lote-0054-controles/RETOMADA-0054-v2.json",
+  "legacyCountDivergencePreserved": true,
+  "successorOf": "RETOMADA-0059.json",
+  "latestAuditOccurrence": "controle/lote-0054-controles/ocorrencia-lote0054-entrada-0002.json",
+  "technicalPreexportFailuresThisExecution": 2,
+  "technicalPreexportFailuresResolved": true,
+  "previousBookDeliveredComplete": {
+    "book": "1 Coríntios",
+    "studies": 33,
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ]
+  },
+  "previousStagePrevalidationOccurrences": 4,
+  "sourceOccurrenceSuccessor": "controle/lote-0056-controles/ocorrencia-lote0056-fonte-0001.json",
+  "operationalOccurrence": "controle/lote-0058-controles/ocorrencia-lote0058-operacao-0002.json",
+  "completeChapterMarkdownThisExecution": 14,
+  "partialChapterMarkdownThisExecution": 1,
+  "bookMarkdownManifests": [
+    {
+      "book": "Efésios",
+      "path": "efesios/markdown-lote-0057/SHA256-MARKDOWN-EFESIOS-LOTE-0057.sha256",
+      "entries": 1,
+      "sha256": "86a122fc66701c0dea8bfc38c46b4c93edc046c9536571136ee7255a9669964f"
+    },
+    {
+      "book": "Filipenses",
+      "path": "filipenses/markdown-lote-0057/SHA256-MARKDOWN-FILIPENSES-LOTE-0057.sha256",
+      "entries": 4,
+      "sha256": "7139171dd9a5bed64a298377a15c34aa5ad1eb802456f9377b3636bf0d2be534"
+    },
+    {
+      "book": "Colossenses",
+      "path": "colossenses/markdown-lote-0057/SHA256-MARKDOWN-COLOSSENSES-LOTE-0057.sha256",
+      "entries": 4,
+      "sha256": "0c9eb1495c7a7369a1184f53570ee936ee5b1f203907f3b46137d4c45bcf5ef6"
+    },
+    {
+      "book": "1 Tessalonicenses",
+      "path": "1-tessalonicenses/markdown-lote-0057/SHA256-MARKDOWN-1-TESSALONICENSES-LOTE-0057.sha256",
+      "entries": 5,
+      "sha256": "9e40fc8eeb42e4601870cef00f28b618213e3c700b124c14c8f125c70636b822"
+    },
+    {
+      "book": "2 Tessalonicenses",
+      "path": "2-tessalonicenses/markdown-lote-0057/SHA256-MARKDOWN-2-TESSALONICENSES-LOTE-0057.sha256",
+      "entries": 1,
+      "sha256": "499b6529406c479d4195d0d4ebc39f416aaa5a973a8274d542ed73f18dbc620c"
+    }
+  ],
+  "legacyDownloadFilesVerifiedPreserved": true,
+  "operationalErrorsThisExecution": 4,
+  "operationalErrorsResolved": true,
+  "sourceManifestSuccessor": "controle/lote-0056-controles/HASHES-LOTE-0056-v2.sha256",
+  "sourceManifestSHA256": "784a913322acbd773f35749d42e8b1ad991062adab8034fd00af532b02c8d2ab",
+  "candidateManifestSHA256": "000fe8bbaa1d53a07798cfd651a6b6be32af1f7078e9610a0143b5ed3fe29b01",
+  "actualDownloadsFilesVerified": 38,
+  "legacyDownloadCountNote": "Valor herdado 37 preservado sem auditoria/correção; conferência real desta entrega registrada separadamente.",
+  "markdownDeliveryFiles": [
+    {
+      "source": "producao-estudos-20261113011230374/2-corintios/markdown-lote-0056/2-corintios-capitulo-08.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/2-corintios/lote-0056/2-corintios-capitulo-08.md",
+      "sha256": "11effd1e96a5627fdbf06660ab20b8a5192bc3dce751a916acf453a5ade25956"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/2-corintios/markdown-lote-0056/2-corintios-capitulo-09.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/2-corintios/lote-0056/2-corintios-capitulo-09.md",
+      "sha256": "e74e93bd58d895e4c07d331eab85cf26c234adf2d2a18ca6ec8d26fccd4a19b2"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/2-corintios/markdown-lote-0056/2-corintios-capitulo-10.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/2-corintios/lote-0056/2-corintios-capitulo-10.md",
+      "sha256": "50d994640db24178b29b762615053056232895e08b70474b8b912e5790dcb4e0"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/2-corintios/markdown-lote-0056/2-corintios-capitulo-11.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/2-corintios/lote-0056/2-corintios-capitulo-11.md",
+      "sha256": "400b360d366991d0e30ccb9e5e402a9766429e3f0146e9ec572476097e89458e"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/2-corintios/markdown-lote-0056/2-corintios-capitulo-12.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/2-corintios/lote-0056/2-corintios-capitulo-12.md",
+      "sha256": "bb278ff5d562d6737bd717f78b660d458f26e62f808246907a7d38de0d580524"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/2-corintios/markdown-lote-0056/2-corintios-capitulo-13.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/2-corintios/lote-0056/2-corintios-capitulo-13.md",
+      "sha256": "9d4252fcd02d420b6a30391aa6e9a98d159710915fd29c32b8155b798f58ab46"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/galatas/markdown-lote-0056/galatas-capitulo-01.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/galatas/lote-0056/galatas-capitulo-01.md",
+      "sha256": "f350d5d061fdf561dce564456c278e8714aa1f01e52032004fad9520d1977dd2"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/galatas/markdown-lote-0056/galatas-capitulo-02.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/galatas/lote-0056/galatas-capitulo-02.md",
+      "sha256": "f99c3713867e387ae9418953ce9c2ff5a735be233b6992cb69ad708fc7a8c760"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/galatas/markdown-lote-0056/galatas-capitulo-03.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/galatas/lote-0056/galatas-capitulo-03.md",
+      "sha256": "a910482025e113a247fd8d252b344c0201a7b25783b0bba59b848e84303c32ad"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/galatas/markdown-lote-0056/galatas-capitulo-04.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/galatas/lote-0056/galatas-capitulo-04.md",
+      "sha256": "f94e4f995b98c7c038949824a9ba9c048e929cda137c1e6a0330b61bd0f6324b"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/galatas/markdown-lote-0056/galatas-capitulo-05.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/galatas/lote-0056/galatas-capitulo-05.md",
+      "sha256": "63eafc7ed50cdb4ad7b4b947e6b44f4d1fa6284d689b8b251d8c5e699002c213"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/galatas/markdown-lote-0056/galatas-capitulo-06.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/galatas/lote-0056/galatas-capitulo-06.md",
+      "sha256": "06e0eb754080ca07f2e441d9d28b08087e26f161bfb1f65257eb72d561a99af0"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/efesios/markdown-lote-0056/efesios-capitulo-01.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/efesios/lote-0056/efesios-capitulo-01.md",
+      "sha256": "00f85019a51d00ae86885b4c779711c95b4dd56c0be5cda8ef34d1e3a53d8025"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/efesios/markdown-lote-0056/efesios-capitulo-02.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/efesios/lote-0056/efesios-capitulo-02.md",
+      "sha256": "16727cc666ab9edd224f168c21af0639397dd9a60c8b8eef81c32953f03a83f4"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/efesios/markdown-lote-0056/efesios-capitulo-03.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/efesios/lote-0056/efesios-capitulo-03.md",
+      "sha256": "77b139d418547baa9f830fa13c8fb0570423851dc6e7134246f2b65ba6f8441b"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/efesios/markdown-lote-0056/efesios-capitulo-04.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/efesios/lote-0056/efesios-capitulo-04.md",
+      "sha256": "36a31adccdc0e73254cfe434841359b4cedc68ad92a10b754f2b740bfcdeb7c3"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/efesios/markdown-lote-0056/efesios-capitulo-05.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/efesios/lote-0056/efesios-capitulo-05.md",
+      "sha256": "26e31aa1e46697afcafe11cde65f962fb58cbb1935c97833fb30055d2467f59d"
+    },
+    {
+      "source": "producao-estudos-20261113011230374/efesios/markdown-lote-0056/efesios-capitulo-06-parcial.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/efesios/lote-0056/efesios-capitulo-06-parcial.md",
+      "sha256": "846a359fa6c8ad63dab84d7fbe4635e15aa0ff38136847a077e2e4ad261a7649"
+    }
+  ],
+  "downloadPackageManifest": "PACOTE-LOTE-0056.sha256",
+  "downloadControlsManifest": "lote-0056-controles/HASHES-CONTROLES-LOTE-0056.sha256",
+  "candidateManifestEntries": 320,
+  "sourceManifestEntries": 24,
+  "downloadFilesVerifiedLegacy": 37,
+  "operationalOccurrences": [
+    "controle/lote-0056-controles/ocorrencia-lote0056-operacao-0001.json",
+    "controle/lote-0056-controles/ocorrencia-lote0056-operacao-0002.json",
+    "controle/lote-0057-controles/ocorrencia-lote0057-operacao-0001.json",
+    "controle/lote-0057-controles/ocorrencia-lote0057-operacao-0002.json",
+    "controle/lote-0057-controles/ocorrencia-lote0057-operacao-0003.json"
+  ],
+  "downloadFilesCreated": 39,
+  "legacyDownloadFilesVerified": 37,
+  "downloadCountExplanation": "37 preservado como metadado legado; 38 arquivos de entrega foram conferidos por hashes nos manifestos. O manifesto de controles não inclui a si mesmo.",
+  "downloadPackageManifestSHA256": "78cea97104366499b7f394eae0b10417b8976701ab544dab6df7a886f61e34d7",
+  "downloadControlsManifestSuccessor": "lote-0056-controles/HASHES-CONTROLES-LOTE-0056-v2.sha256",
+  "sourceResumeSHA256": "e9d5aba15a676180982812c4ab21956a286dfefa675c3c4f05169bd442c5539a",
+  "metadataOccurrence": "controle/lote-0057-controles/ocorrencia-lote0057-metadados-0001.json",
+  "actualMarkdownFilesDelivered": 15,
+  "actualMarkdownFilesVerified": 15,
+  "candidateManifest": "controle/lote-0057-controles/HASHES-CANDIDATOS-LOTE-0057.sha256",
+  "sourceManifest": "controle/lote-0057-controles/HASHES-LOTE-0057.sha256",
+  "downloadManifestPackageSHA256": "974c869f9bf8fc26a9d75e6abfd0e5eabada07691db6c9b517cb1bc576af3172",
+  "correctedPriorBookMetadata": "ocorrencia-lote0057-metadados-0001.json",
+  "packageManifestSHA256": "974c869f9bf8fc26a9d75e6abfd0e5eabada07691db6c9b517cb1bc576af3172",
+  "packageManifestEntries": 28,
+  "controlsManifestSuccessor": "lote-0057-controles/HASHES-CONTROLES-LOTE-0057-v3.sha256",
+  "actualMarkdownFilesVerifiedThisExecution": 15,
+  "downloadManifest": "lote-0060-controles/HASHES-ENTREGAS-LOTE-0060.sha256",
+  "currentBatch": {
+    "report": "controle/lote-0060-controles/LOTE-0060.md",
+    "index": "controle/lote-0060-controles/INDICE-LOTE-0060.json",
+    "progress": "controle/lote-0060-controles/PROGRESSO-ETAPA-0060.json",
+    "candidateManifest": "controle/lote-0060-controles/HASHES-CANDIDATOS-LOTE-0060.sha256",
+    "sourceManifest": "controle/lote-0060-controles/HASHES-MARKDOWN-FONTE-LOTE-0060.sha256",
+    "sourceOccurrence": "controle/lote-0060-controles/ocorrencia-lote0060-fonte-0001.json",
+    "operationOccurrence": "controle/lote-0060-controles/ocorrencia-lote0060-operacao-0001.json",
+    "markdown": [
+      "tiago/markdown-lote-0060/tiago-capitulo-03.md",
+      "tiago/markdown-lote-0060/tiago-capitulo-04.md",
+      "tiago/markdown-lote-0060/tiago-capitulo-05.md",
+      "1-pedro/markdown-lote-0060/1-pedro-capitulo-01.md",
+      "1-pedro/markdown-lote-0060/1-pedro-capitulo-02.md",
+      "1-pedro/markdown-lote-0060/1-pedro-capitulo-03.md",
+      "1-pedro/markdown-lote-0060/1-pedro-capitulo-04.md",
+      "1-pedro/markdown-lote-0060/1-pedro-capitulo-05.md",
+      "2-pedro/markdown-lote-0060/2-pedro-capitulo-01.md",
+      "2-pedro/markdown-lote-0060/2-pedro-capitulo-02.md",
+      "2-pedro/markdown-lote-0060/2-pedro-capitulo-03.md",
+      "1-joao/markdown-lote-0060/1-joao-capitulo-01.md",
+      "1-joao/markdown-lote-0060/1-joao-capitulo-02.md",
+      "1-joao/markdown-lote-0060/1-joao-capitulo-03.md",
+      "1-joao/markdown-lote-0060/1-joao-capitulo-04.md"
+    ],
+    "bookMarkdownManifests": [
+      "tiago/markdown-lote-0060/HASHES-MARKDOWN-tiago-LOTE-0060.sha256",
+      "1-pedro/markdown-lote-0060/HASHES-MARKDOWN-1-pedro-LOTE-0060.sha256",
+      "2-pedro/markdown-lote-0060/HASHES-MARKDOWN-2-pedro-LOTE-0060.sha256",
+      "1-joao/markdown-lote-0060/HASHES-MARKDOWN-1-joao-LOTE-0060.sha256"
+    ]
+  },
+  "batchPreviousResume": "controle/lote-0058-controles/RETOMADA-0058-v3.json",
+  "intermediateProgressSnapshots": [
+    {
+      "path": "progresso-1891.json",
+      "produced": 1891,
+      "sha256": "e4ce0b45597c6d0952541a0cba3b577e3d37afa3e1d57406b4eaccca03c5585c"
+    },
+    {
+      "path": "progresso-1901.json",
+      "produced": 1901,
+      "sha256": "f27a505b1e3f4ed4acc028b65db908a9baa032066131f8abbadc6fe464038981"
+    },
+    {
+      "path": "progresso-1911.json",
+      "produced": 1911,
+      "sha256": "585a22943b794e23a9fe35d6741f279f6ababc2e39dbef4cd7134c949c7e0f36"
+    },
+    {
+      "path": "progresso-1921.json",
+      "produced": 1921,
+      "sha256": "5365a0d406192a75330af02301c63e56e87d0a8317f38e845b970c1b5ba7e21b"
+    }
+  ],
+  "supplementalProgressManifest": "HASHES-PROGRESSO-LOTE-0059.sha256"
+}

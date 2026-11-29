@@ -1,0 +1,76 @@
+{
+  "group": "006",
+  "status": "aprovado_editorialmente_pendente_de_incorporacao_oficial",
+  "officialFile": "www/data/verseCommentaryExtra.js",
+  "officialFileSha256AtCreation": "cf75ad647448e6011f452c5e2714ed69bfb7b546a692ab9cf799fabc71905942",
+  "officialFileModified": false,
+  "historicalCandidatesPreserved": true,
+  "references": [
+    {
+      "reference": "Atos 18:7",
+      "key": "43-17-6",
+      "originalPath": "atos18/lote-001-v2.mjs",
+      "originalSha256": "50746050b3a6510fd18230d7b64054ce4d4328cd7963b61b495e07191daa47a9",
+      "successorPath": "atos18/lote-001-v3.mjs"
+    },
+    {
+      "reference": "Atos 18:17",
+      "key": "43-17-16",
+      "originalPath": "atos18/lote-002.mjs",
+      "originalSha256": "94a51366ddd81dad070c1744bfc2e40f36a253ce0035f5dace8cb1aad3df92f3",
+      "successorPath": "atos18/lote-002-v2.mjs"
+    },
+    {
+      "reference": "Atos 19:30",
+      "key": "43-18-29",
+      "originalPath": "atos19/lote-003.mjs",
+      "originalSha256": "bc51674174384048332fe22b9fc013bacd1868b70d0170229f1a01981354acab",
+      "successorPath": "atos19/lote-003-v2.mjs"
+    },
+    {
+      "reference": "Atos 19:36",
+      "key": "43-18-35",
+      "originalPath": "atos19/lote-004.mjs",
+      "originalSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82",
+      "successorPath": "atos19/lote-004-v2.mjs"
+    },
+    {
+      "reference": "Atos 19:37",
+      "key": "43-18-36",
+      "originalPath": "atos19/lote-004.mjs",
+      "originalSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82",
+      "successorPath": "atos19/lote-004-v2.mjs"
+    }
+  ],
+  "successors": [
+    {
+      "path": "atos18/lote-001-v3.mjs",
+      "keys": [
+        "43-17-6"
+      ],
+      "sha256": "b367fa160778d00eff02bee76a23b6f7dca4f267087f79ed77360efa547636ed"
+    },
+    {
+      "path": "atos18/lote-002-v2.mjs",
+      "keys": [
+        "43-17-16"
+      ],
+      "sha256": "4c61020648a6e4fd8fd7c996de6013f908a312cad9c4ab9a7173c7019f88f820"
+    },
+    {
+      "path": "atos19/lote-003-v2.mjs",
+      "keys": [
+        "43-18-29"
+      ],
+      "sha256": "a6de93d2ef966c787ef7dcf0274398980b1479c097f20338bbd0dbbdd3217c7b"
+    },
+    {
+      "path": "atos19/lote-004-v2.mjs",
+      "keys": [
+        "43-18-35",
+        "43-18-36"
+      ],
+      "sha256": "b5bb9e385b3a9e4510093010d5058bec9bb33cdf82179002b8173e58a1bcc1bd"
+    }
+  ]
+}

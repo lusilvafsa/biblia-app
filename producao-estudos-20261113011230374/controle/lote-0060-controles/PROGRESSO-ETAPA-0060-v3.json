@@ -1,0 +1,63 @@
+{
+  "batch": "0060",
+  "producedThisExecution": 40,
+  "producedTotal": 1961,
+  "totalExpected": 2016,
+  "pending": 55,
+  "completedProductionBooks": 60,
+  "booksCompletedThisExecution": [
+    "Tiago",
+    "1 Pedro",
+    "2 Pedro"
+  ],
+  "currentBook": {
+    "name": "1 João",
+    "produced": 11,
+    "expected": 14,
+    "pending": 3,
+    "chapterMarkdownDelivered": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "chapterMarkdownCompleteThisExecution": 15,
+  "partialMarkdownThisExecution": 0,
+  "validated": 40,
+  "errors": 0,
+  "warnings": 0,
+  "editorialReview": "pendente",
+  "legacyDownloadFilesVerified": 37,
+  "next": {
+    "book": "1 João",
+    "key": "61-4-0",
+    "identificacao": "1 João 5:1–5 — A Vitória da Fé"
+  },
+  "deliveries": {
+    "studiesProduced": 40,
+    "total": 1961,
+    "pending": 55,
+    "candidatesValidated": 40,
+    "candidateManifestChecks": "40/40",
+    "markdownSources": 15,
+    "markdownCopies": "15/15 byte-identical",
+    "bookMarkdownManifests": "4/4 verified",
+    "sourceMarkdownManifestChecks": "19/19",
+    "intermediateProgressSnapshots": "4/4",
+    "legacyDownloadFilesVerified": 37,
+    "legacyValuePreserved": true,
+    "operationalOccurrences": [
+      "ocorrencia-lote0060-operacao-0001.json",
+      "ocorrencia-lote0060-operacao-0002.json",
+      "ocorrencia-lote0060-operacao-0003.json",
+      "ocorrencia-lote0060-operacao-0004.json"
+    ],
+    "editorialReview": "pending"
+  },
+  "operationalOccurrences": [
+    "ocorrencia-lote0060-operacao-0001.json",
+    "ocorrencia-lote0060-operacao-0002.json",
+    "ocorrencia-lote0060-operacao-0003.json"
+  ]
+}

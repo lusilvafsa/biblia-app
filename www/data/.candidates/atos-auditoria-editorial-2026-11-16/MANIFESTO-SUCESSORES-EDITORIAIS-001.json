@@ -1,0 +1,55 @@
+{
+  "id": "sucessao-editorial-001",
+  "type": "revisao-editorial",
+  "status": "aprovado_editorialmente_pendente_de_incorporacao_oficial",
+  "createdAt": "2026-11-17",
+  "basedOnManifest": "reconciliacao-candidatos-v114/MANIFESTO-CANDIDATOS-ATIVOS-v114.json",
+  "officialFileModified": false,
+  "historicalCandidatesPreserved": true,
+  "records": [
+    {
+      "reference": "Atos 5:33",
+      "key": "43-4-32",
+      "originalClass": "C",
+      "originalCandidatePath": "atos5/lote-004.mjs",
+      "originalModuleSha256": "451c68a30a70d99ce0be4e5f919d89b39c32368b1a2af7d5c4ecf0cbe3671ad4",
+      "successorCandidatePath": "atos5/lote-004-v2.mjs",
+      "successorModuleSha256": "97f9ae249d636bebdff0cf7a452f3d14126d5ba734296a3cc7c8ee1ffc654fd8",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 5:34",
+      "key": "43-4-33",
+      "originalClass": "C",
+      "originalCandidatePath": "atos5/lote-004.mjs",
+      "originalModuleSha256": "451c68a30a70d99ce0be4e5f919d89b39c32368b1a2af7d5c4ecf0cbe3671ad4",
+      "successorCandidatePath": "atos5/lote-004-v2.mjs",
+      "successorModuleSha256": "97f9ae249d636bebdff0cf7a452f3d14126d5ba734296a3cc7c8ee1ffc654fd8",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 5:40",
+      "key": "43-4-39",
+      "originalClass": "C",
+      "originalCandidatePath": "atos5/lote-005.mjs",
+      "originalModuleSha256": "b2ea11b0d396b40dc61fb2e6c8d3dc695f1efa193b6583d229a9cba1b08873eb",
+      "successorCandidatePath": "atos5/lote-005-v2.mjs",
+      "successorModuleSha256": "f22582fdd218689b0c411bccea508f5b4bf72ae5fb05908e2a33f28a9c231522",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 7:53",
+      "key": "43-6-52",
+      "originalClass": "C",
+      "originalCandidatePath": "atos7/lote-006.mjs",
+      "originalModuleSha256": "c0d13090c03dff8fda45bf9c6c5ed81c03bd1987ca6b12831efb6dac2a113966",
+      "successorCandidatePath": "atos7/lote-006-v2.mjs",
+      "successorModuleSha256": "a8e8512ac35bf5898fc2cb63a34ef81416aedc77e0b509e37f12ee73adb2f6c9",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    }
+  ]
+}

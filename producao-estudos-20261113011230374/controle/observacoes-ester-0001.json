@@ -1,0 +1,14 @@
+{
+  "book": "Ester",
+  "observations": [
+    {
+      "passage": "Ester 9:9",
+      "issue": "O texto ACF local termina a lista de nomes com um caractere isolado “ú”. Preservado no texto-base, sem interpretação ou correção do dado oficial."
+    },
+    {
+      "passage": "Ester 8:9",
+      "issue": "O dado local apresenta “Úndia”; o estudo descreve a extensão do decreto sem reproduzir a grafia como nova afirmação geográfica."
+    }
+  ],
+  "policy": "Observações da fonte distintas de erros do validador; revisão editorial pendente."
+}

@@ -1,0 +1,29 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 45,
+      "expected": 56
+    }
+  ],
+  "produced": 166,
+  "validated": 166,
+  "pending": 1850,
+  "next": {
+    "book": "Números",
+    "key": "3-27-0",
+    "identificacao": "Números 28:1–31 — As Ofertas Diárias e nas Festas"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

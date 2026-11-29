@@ -1,0 +1,42 @@
+{
+  "version": "v115",
+  "auditScope": "Atos 1:1–28:31",
+  "totalVerses": 1007,
+  "uniqueReferencesEvaluated": 1007,
+  "classCounts": {
+    "A": 288,
+    "B": 640,
+    "C": 43,
+    "D": 36
+  },
+  "percentages": {
+    "A": "28.60%",
+    "B": "63.56%",
+    "C": "4.27%",
+    "D": "3.57%"
+  },
+  "activeBCandidates": 683,
+  "candidateBreakdown": {
+    "B": 640,
+    "C": 43
+  },
+  "missingActiveBCandidates": [],
+  "staleNonBCARecords": [
+    "Atos 1:24",
+    "Atos 1:26"
+  ],
+  "duplicateCandidateReferences": 12,
+  "malformedHistoricalModuleRecords": 5,
+  "undefinedEmptyExports": 2,
+  "legacyAggregateClassCounts": {
+    "A": 281,
+    "B": 627,
+    "C": 41,
+    "D": 36
+  },
+  "legacyCandidateLedger": 658,
+  "officialSha256": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "editorialApproval": "pending human review",
+  "canonicalInventory": "MANIFESTO-CANDIDATOS-ATIVOS-v114.json",
+  "candidateModuleHashManifest": "SHA256-MODULOS-CANDIDATOS-ATIVOS-v114.sha256"
+}

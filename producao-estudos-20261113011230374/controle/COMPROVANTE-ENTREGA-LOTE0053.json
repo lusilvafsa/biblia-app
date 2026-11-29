@@ -1,0 +1,30 @@
+{
+  "id": "COMPROVANTE-ENTREGA-LOTE0053",
+  "batch": "0053",
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "deliveries": [
+    {
+      "directory": "romanos/lote-0053",
+      "files": 11,
+      "contents": "10 Markdown + manifesto hashes-markdown",
+      "verification": "sha256sum -c HASHES-MARKDOWN-LOTE-0053.sha256: 10/10 OK"
+    },
+    {
+      "directory": "lote-0053-controles",
+      "files": 11,
+      "verification": "sha256sum -c HASHES-DOWNLOADS-CONTROLES-LOTE-0053.sha256: 7/7 OK; três manifestos (principal, controles, pacote) conferidos individualmente por SHA-256"
+    }
+  ],
+  "sourceManifest": {
+    "file": "romanos/markdown-lote-0053/HASHES-MARKDOWN-LOTE-0053.sha256",
+    "sha256": "6ba47b44d67211e8e143023c5a3fec30eeb889acf1c4097bdc48b97c65f462a5",
+    "entries": 10
+  },
+  "controlsDownloadManifest": {
+    "file": "controle/HASHES-DOWNLOADS-CONTROLES-LOTE-0053.sha256",
+    "sha256": "ef02fe95207e203e0d6cc25462ac166736773bd0a96f7f1c3280d61f1c61ef96",
+    "entries": 7
+  },
+  "copiedWithoutOverwrite": true,
+  "status": "conferido"
+}

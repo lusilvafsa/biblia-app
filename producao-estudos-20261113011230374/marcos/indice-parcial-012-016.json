@@ -1,0 +1,888 @@
+{
+  "book": "Marcos",
+  "bookIndex": 40,
+  "first": 12,
+  "last": 16,
+  "expected": 87,
+  "producedSoFar": 87,
+  "exported": 32,
+  "pending": 0,
+  "editorialPending": 32,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/markdown-parcial-012-016",
+  "slug": "marcos",
+  "manifestName": "hashes-parcial-012-016.sha256",
+  "manifestSHA256": "e91c54a7b24033210bffddff967ec317e3b2af55deabb6a09a8f204c02294996",
+  "files": {
+    "marcos-capitulo-12.md": "ec74a92a1ed9e69c6855e1efbda766493e6022b959c91cf238ee7c063cbe61f7",
+    "marcos-capitulo-13.md": "c70a0a8f5c319fbdb99a6875527c101f8ca0ab7c69373386268e4e5b825e7614",
+    "marcos-capitulo-14.md": "61eb8d1994bee6b12d52a6d77a7c9a5198b6e3e86ebbd5968b57862c3ae44983",
+    "marcos-capitulo-15.md": "48dbcd6ccb337ad285105c787952b2c5b43eacfe1b1574572914fe000cc25ee4",
+    "marcos-capitulo-16.md": "e7f089e4eb6310158c85aeaa0b9206fc3e6dd8f1cf56de8ddfb4c12bac44508f",
+    "relatorio-parcial-012-016.md": "14e3cd4a16438ff4d20ea49bca08936eea59a961884d34416ec713b1d30ce22b"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "40-11-0",
+        "book": "Marcos",
+        "chapter": 12,
+        "start": 1,
+        "end": 12,
+        "title": "Os Lavradores Maus",
+        "identificacao": "Marcos 12:1–12 — Os Lavradores Maus",
+        "version": "acf",
+        "verses": [
+          "E começou a falar-lhes por parábolas: Um homem plantou uma vinha, e cercou-a de um valado, e fundou nela um lagar, e edificou uma torre, e arrendou-a a uns lavradores, e partiu para fora da terra.",
+          "E, chegado o tempo, mandou um servo aos lavradores para que recebesse, dos lavradores, do fruto da vinha.",
+          "Mas estes, apoderando-se dele, o feriram e o mandaram embora vazio.",
+          "E tornou a enviar-lhes outro servo; e eles, apedrejando-o, o feriram na cabeça, e o mandaram embora, tendo-o afrontado.",
+          "E tornou a enviar-lhes outro, e a este mataram; e a outros muitos, dos quais a uns feriram e a outros mataram.",
+          "Tendo ele, pois, ainda um seu filho amado, enviou-o também a estes por derradeiro, dizendo: Ao menos terão respeito ao meu filho.",
+          "Mas aqueles lavradores disseram entre si: Este é o herdeiro; vamos, matemo-lo, e a herança será nossa.",
+          "E, pegando dele, o mataram, e o lançaram fora da vinha.",
+          "Que fará, pois, o senhor da vinha? Virá, e destruirá os lavradores, e dará a vinha a outros.",
+          "Ainda não lestes esta Escritura:A pedra, que os edificadores rejeitaram,Esta foi posta por cabeça de esquina;",
+          "Isto foi feito pelo Senhor E é coisa maravilhosa aos nossos olhos?",
+          "E buscavam prendê-lo, mas temiam a multidão; porque entendiam que contra eles dizia esta parábola; e, deixando-o, foram-se."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-11-0__os-lavradores-maus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c59fabed5715c9dc3a0f747478428958b77f714dcabac21e7467609a3144cf49",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "40-11-12",
+        "book": "Marcos",
+        "chapter": 12,
+        "start": 13,
+        "end": 17,
+        "title": "O Imposto a César",
+        "identificacao": "Marcos 12:13–17 — O Imposto a César",
+        "version": "acf",
+        "verses": [
+          "E enviaram-lhe alguns dos fariseus e dos herodianos, para que o apanhassem nalguma palavra.",
+          "E, chegando eles, disseram-lhe: Mestre, sabemos que és homem de verdade, e de ninguém se te dá, porque não olhas à aparência dos homens, antes com verdade ensinas o caminho de Deus; é lícito dar o tributo a César, ou não? Daremos, ou não daremos?",
+          "Então ele, conhecendo a sua hipocrisia, disse-lhes: Por que me tentais? Trazei-me uma moeda, para que a veja.",
+          "E eles lha trouxeram. E disse-lhes: De quem é esta imagem e inscrição? E eles lhe disseram: De César.",
+          "E Jesus, respondendo, disse-lhes: Dai pois a César o que é de César, e a Deus o que é de Deus. E maravilharam-se dele."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-11-12__o-imposto-a-cesar/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f7665e4cd6ffd8d61a77da6e6c237c58a506c858bad5aa88cec40cac18e0d7af",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "40-11-17",
+        "book": "Marcos",
+        "chapter": 12,
+        "start": 18,
+        "end": 27,
+        "title": "A Pergunta sobre a Ressurreição",
+        "identificacao": "Marcos 12:18–27 — A Pergunta sobre a Ressurreição",
+        "version": "acf",
+        "verses": [
+          "Então os saduceus, que dizem que não há ressurreição, aproximaram-se dele, e perguntaram-lhe, dizendo:",
+          "Mestre, Moisés nos escreveu que, se morresse o irmão de alguém, e deixasse a mulher e não deixasse filhos, seu irmão tomasse a mulher dele, e suscitasse descendência a seu irmão.",
+          "Ora, havia sete irmãos, e o primeiro tomou a mulher, e morreu sem deixar descendência;",
+          "E o segundo também a tomou e morreu, e nem este deixou descendência; e o terceiro da mesma maneira.",
+          "E tomaram-na os sete, sem, contudo, terem deixado descendência. Finalmente, depois de todos, morreu também a mulher.",
+          "Na ressurreição, pois, quando ressuscitarem, de qual destes será a mulher? porque os sete a tiveram por mulher.",
+          "E Jesus, respondendo, disse-lhes: Porventura não errais vós em razão de não saberdes as Escrituras nem o poder de Deus?",
+          "Porquanto, quando ressuscitarem dentre os mortos, nem casarão, nem se darão em casamento, mas serão como os anjos que estão nos céus.",
+          "E, acerca dos mortos que houverem de ressuscitar, não tendes lido no livro de Moisés como Deus lhe falou na sarça, dizendo: Eu sou o Deus de Abraão, e o Deus de Isaque, e o Deus de Jacó?",
+          "Ora, Deus não é de mortos, mas sim, é Deus de vivos. Por isso vós errais muito."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-11-17__a-pergunta-sobre-a-ressurreicao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0cd4e6a86ef15e2ed3c8f7b673c6e442f3a5ddb06083ef23f06ef5682788b807",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "40-11-27",
+        "book": "Marcos",
+        "chapter": 12,
+        "start": 28,
+        "end": 34,
+        "title": "O Maior Mandamento",
+        "identificacao": "Marcos 12:28–34 — O Maior Mandamento",
+        "version": "acf",
+        "verses": [
+          "Aproximou-se dele um dos escribas que os tinha ouvido disputar, e sabendo que lhes tinha respondido bem, perguntou-lhe: Qual é o primeiro de todos os mandamentos?",
+          "E Jesus respondeu-lhe: O primeiro de todos os mandamentos é: Ouve, Israel, o Senhor nosso Deus é o único Senhor.",
+          "Amarás, pois, ao Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu entendimento, e de todas as tuas forças; este é o primeiro mandamento.",
+          "E o segundo, semelhante a este, é: Amarás o teu próximo como a ti mesmo. Não há outro mandamento maior do que estes.",
+          "E o escriba lhe disse: Muito bem, Mestre, e com verdade disseste que há um só Deus, e que não há outro além dele;",
+          "E que amá-lo de todo o coração, e de todo o entendimento, e de toda a alma, e de todas as forças, e amar o próximo como a si mesmo, é mais do que todos os holocaustos e sacrifícios.",
+          "E Jesus, vendo que havia respondido sabiamente, disse-lhe: Não estás longe do reino de Deus. E já ninguém ousava perguntar-lhe mais nada."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-11-27__o-maior-mandamento/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "44abad280f8c132f7d86c0ee2e300061a5d3ea2a6fd23728abbf948be23bf4d1",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "40-11-34",
+        "book": "Marcos",
+        "chapter": 12,
+        "start": 35,
+        "end": 37,
+        "title": "De Quem É Filho o Cristo?",
+        "identificacao": "Marcos 12:35–37 — De Quem É Filho o Cristo?",
+        "version": "acf",
+        "verses": [
+          "E, falando Jesus, dizia, ensinando no templo: Como dizem os escribas que o Cristo é filho de Davi?",
+          "O próprio Davi disse pelo Espírito Santo:O Senhor disse ao meu Senhor:Assenta-te à minha direita Até que eu ponha os teus inimigos por escabelo dos teus pés.",
+          "Pois, se Davi mesmo lhe chama Senhor, como é logo seu filho? E a grande multidão o ouvia de boa vontade."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-11-34__de-quem-e-filho-o-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "81e93d9a8bf41d2dab5641f0112d24896ff94f34e3e4810d6e68fb98d50c2ece",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "40-11-37",
+        "book": "Marcos",
+        "chapter": 12,
+        "start": 38,
+        "end": 40,
+        "title": "Cuidado com os Escribas",
+        "identificacao": "Marcos 12:38–40 — Cuidado com os Escribas",
+        "version": "acf",
+        "verses": [
+          "E, ensinando-os, dizia-lhes: Guardai-vos dos escribas, que gostam de andar com vestes compridas, e das saudações nas praças,",
+          "E das primeiras cadeiras nas sinagogas, e dos primeiros assentos nas ceias;",
+          "Que devoram as casas das viúvas, e isso com pretexto de largas orações. Estes receberão mais grave condenação."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-11-37__cuidado-com-os-escribas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "421f3733a38dfdd3e8f4161b1f075acbf02effe740b99a9da8154cbb027bdb23",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "40-11-40",
+        "book": "Marcos",
+        "chapter": 12,
+        "start": 41,
+        "end": 44,
+        "title": "A Oferta da Viúva",
+        "identificacao": "Marcos 12:41–44 — A Oferta da Viúva",
+        "version": "acf",
+        "verses": [
+          "E, estando Jesus assentado defronte da arca do tesouro, observava a maneira como a multidão lançava o dinheiro na arca do tesouro; e muitos ricos deitavam muito.",
+          "Vindo, porém, uma pobre viúva, deitou duas pequenas moedas, que valiam meio centavo.",
+          "E, chamando os seus discípulos, disse-lhes: Em verdade vos digo que esta pobre viúva deitou mais do que todos os que deitaram na arca do tesouro;",
+          "Porque todos ali deitaram do que lhes sobejava, mas esta, da sua pobreza, deitou tudo o que tinha, todo o seu sustento."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-11-40__a-oferta-da-viuva/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "40392d839b0317b5fe74a09ccc7ae95b7de44f9569b9635deb5b09f339ebb2b7",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "40-12-0",
+        "book": "Marcos",
+        "chapter": 13,
+        "start": 1,
+        "end": 4,
+        "title": "A Destruição do Templo Anunciada",
+        "identificacao": "Marcos 13:1–4 — A Destruição do Templo Anunciada",
+        "version": "acf",
+        "verses": [
+          "E, saindo ele do templo, disse-lhe um dos seus discípulos: Mestre, olha que pedras, e que edifícios!",
+          "E, respondendo Jesus, disse-lhe: Vês estes grandes edifícios? Não ficará pedra sobre pedra que não seja derrubada.",
+          "E, assentando-se ele no Monte das Oliveiras, defronte do templo, Pedro, e Tiago, e João e André lhe perguntaram em particular:",
+          "Dize-nos, quando serão essas coisas, e que sinal haverá quando todas elas estiverem para se cumprir."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-12-0__a-destruicao-do-templo-anunciada/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "74b6018a0e03f41b24cf8a2fa470221c8baa52fc9c780d89d72248af781d4cc7",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-13.md"
+    },
+    {
+      "p": {
+        "key": "40-12-4",
+        "book": "Marcos",
+        "chapter": 13,
+        "start": 5,
+        "end": 13,
+        "title": "Sinais do Fim",
+        "identificacao": "Marcos 13:5–13 — Sinais do Fim",
+        "version": "acf",
+        "verses": [
+          "E Jesus, respondendo-lhes, começou a dizer: Olhai que ninguém vos engane;",
+          "Porque muitos virão em meu nome, dizendo: Eu sou o Cristo; e enganarão a muitos.",
+          "E, quando ouvirdes de guerras e de rumores de guerras, não vos perturbeis; porque assim deve acontecer; mas ainda não será o fim.",
+          "Porque se levantará nação contra nação, e reino contra reino, e haverá terremotos em diversos lugares, e haverá fomes e tribulações. Estas coisas sào os princípios das dores.",
+          "Mas olhai por vós mesmos, porque vos entregarão aos concílios e às sinagogas; e sereis açoitados, e sereis apresentados perante presidentes e reis, por amor de mim, para lhes servir de testemunho.",
+          "Mas importa que o evangelho seja primeiramente pregado entre todas as nações.",
+          "Quando, pois, vos conduzirem e vos entregarem, não estejais solícitos de antemão pelo que haveis de dizer, nem premediteis; mas, o que vos for dado naquela hora, isso falai, porque não sois vós os que falais, mas o Espírito Santo.",
+          "E o irmão entregará à morte o irmão, e o pai ao filho; e levantar-se-ão os filhos contra os pais, e os farão morrer.",
+          "E sereis odiados por todos por amor do meu nome; mas quem perseverar até ao fim, esse será salvo."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-12-4__sinais-do-fim/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "623b0c49d70e169ef6d0f2bb3ded786738c97fd0dbff698069474b46a0cc96a9",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-13.md"
+    },
+    {
+      "p": {
+        "key": "40-12-13",
+        "book": "Marcos",
+        "chapter": 13,
+        "start": 14,
+        "end": 23,
+        "title": "A Grande Tribulação",
+        "identificacao": "Marcos 13:14–23 — A Grande Tribulação",
+        "version": "acf",
+        "verses": [
+          "Ora, quando vós virdes a abominação do assolamento, que foi predita por Daniel o profeta, estar onde não deve estar (quem lê, entenda), então os que estiverem na Judéia fujam para os montes.",
+          "E o que estiver sobre o telhado não desça para casa, nem entre a tomar coisa alguma de sua casa;",
+          "E o que estiver no campo não volte atrás, para tomar as suas vestes.",
+          "Mas ai das grávidas, e das que criarem naqueles dias!",
+          "Orai, pois, para que a vossa fuga não suceda no inverno.",
+          "Porque naqueles dias haverá uma aflição tal, qual nunca houve desde o princípio da criação, que Deus criou, até agora, nem jamais haverá.",
+          "E, se o Senhor não abreviasse aqueles dias, nenhuma carne se salvaria; mas, por causa dos eleitosque escolheu, abreviou aqueles dias.",
+          "E então, se alguém vos disser: Eis aqui o Cristo; ou: Ei-lo ali; não acrediteis.",
+          "Porque se levantarão falsos cristos, e falsos profetas, e farão sinais e prodígios, para enganarem, se for possível, até os escolhidos.",
+          "Mas vós vede; eis que de antemão vos tenho dito tudo."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-12-13__a-grande-tribulacao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8d9729d0861340c05391c15df5407b69eeaa3d60746b49e1a39cd66eca29d2bf",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-13.md"
+    },
+    {
+      "p": {
+        "key": "40-12-23",
+        "book": "Marcos",
+        "chapter": 13,
+        "start": 24,
+        "end": 27,
+        "title": "A Vinda do Filho do Homem",
+        "identificacao": "Marcos 13:24–27 — A Vinda do Filho do Homem",
+        "version": "acf",
+        "verses": [
+          "Ora, naqueles dias, depois daquela aflição, o sol se escurecerá, e a lua não dará a sua luz.",
+          "E as estrelas cairão do céu, e as forças que estão nos céus serão abaladas.",
+          "E então verão vir o Filho do homem nas nuvens, com grande poder e glória.",
+          "E ele enviará os seus anjos, e ajuntará os seus escolhidos, desde os quatro ventos, da extremidade da terra até a extremidade do céu."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-12-23__a-vinda-do-filho-do-homem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "dbd59fcd481af7760dc9b7e11bba56cac924284d28e7c24fc442b6d888f25b26",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-13.md"
+    },
+    {
+      "p": {
+        "key": "40-12-27",
+        "book": "Marcos",
+        "chapter": 13,
+        "start": 28,
+        "end": 31,
+        "title": "A Lição da Figueira",
+        "identificacao": "Marcos 13:28–31 — A Lição da Figueira",
+        "version": "acf",
+        "verses": [
+          "Aprendei, pois, a parábola da figueira: Quando já o seu ramo se torna tenro, e brota folhas, bem sabeis que já está próximo o verão.",
+          "Assim também vós, quando virdes sucederem estas coisas, sabei que já está perto, às portas.",
+          "Na verdade vos digo que não passará esta geração, sem que todas estas coisas aconteçam.",
+          "Passará o céu e a terra, mas as minhas palavras não passarão."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-12-27__a-licao-da-figueira/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7d0f40dd2e19c6ce445ba8ff360738587213664395178cbf44748d44b0532c0a",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-13.md"
+    },
+    {
+      "p": {
+        "key": "40-12-31",
+        "book": "Marcos",
+        "chapter": 13,
+        "start": 32,
+        "end": 37,
+        "title": "Vigiai",
+        "identificacao": "Marcos 13:32–37 — Vigiai",
+        "version": "acf",
+        "verses": [
+          "Mas daquele dia e hora ninguém sabe, nem os anjos que estão no céu, nem o Filho, senão o Pai.",
+          "Olhai, vigiai e orai; porque não sabeis quando chegará o tempo.",
+          "É como se um homem, partindo para fora da terra, deixasse a sua casa, e desse autoridade aos seus servos, e a cada um a sua obra, e mandasse ao porteiro que vigiasse.",
+          "Vigiai, pois, porque não sabeis quando virá o senhor da casa; se à tarde, se à meia-noite, se ao cantar do galo, se pela manhã,",
+          "Para que, vindo de improviso, não vos ache dormindo.",
+          "E as coisas que vos digo, digo-as a todos: Vigiai."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-12-31__vigiai/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1d30a366cf1e086828b27f128f056372f8bb03f9ff2f2bc8f0f4c3f4f3ce000a",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-13.md"
+    },
+    {
+      "p": {
+        "key": "40-13-0",
+        "book": "Marcos",
+        "chapter": 14,
+        "start": 1,
+        "end": 2,
+        "title": "A Conspiração contra Jesus",
+        "identificacao": "Marcos 14:1–2 — A Conspiração contra Jesus",
+        "version": "acf",
+        "verses": [
+          "E dali a dois dias era a páscoa, e a festa dos pães ázimos; e os principais dos sacerdotes e os escribas buscavam como o prenderiam com dolo, e o matariam.",
+          "Mas eles diziam: Não na festa, para que porventura não se faça alvoroço entre o povo."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-13-0__a-conspiracao-contra-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4eddc3de14cf0a3204da6de30697719436a9441d3b6ecb0433fb5edea847d159",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-14.md"
+    },
+    {
+      "p": {
+        "key": "40-13-2",
+        "book": "Marcos",
+        "chapter": 14,
+        "start": 3,
+        "end": 9,
+        "title": "A Unção em Betânia",
+        "identificacao": "Marcos 14:3–9 — A Unção em Betânia",
+        "version": "acf",
+        "verses": [
+          "E, estando ele em betânia, assentado à mesa, em casa de Simão, o leproso, veio uma mulher, que trazia um vaso de alabastro, com ungüento de nardo puro, de muito preço, e quebrando o vaso, lho derramou sobre a cabeça.",
+          "E alguns houve que em si mesmos se indignaram, e disseram: Para que se fez este desperdício de ungüento?",
+          "Porque podia vender-se por mais de trezentos dinheiros, e dá-lo aos pobres. E bramavam contra ela.",
+          "Jesus, porém, disse: Deixai-a, por que a molestais? Ela fez-me boa obra.",
+          "Porque sempre tendes os pobres convosco, e podeis fazer-lhes bem, quando quiserdes; mas a mim nem sempre me tendes.",
+          "Esta fez o que podia; antecipou-se a ungir o meu corpo para a sepultura.",
+          "Em verdade vos digo que, em todas as partes do mundo onde este evangelho for pregado, também o que ela fez será contado para sua memória."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-13-2__a-uncao-em-betania/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ce54ebaf51864d98ca730ee0115c9312b100cc3c572cc7d02c1344f74fc7c1fc",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-14.md"
+    },
+    {
+      "p": {
+        "key": "40-13-9",
+        "book": "Marcos",
+        "chapter": 14,
+        "start": 10,
+        "end": 11,
+        "title": "Judas Combina a Traição",
+        "identificacao": "Marcos 14:10–11 — Judas Combina a Traição",
+        "version": "acf",
+        "verses": [
+          "E Judas Iscariotes, um dos doze, foi ter com os principais dos sacerdotes para lho entregar.",
+          "E eles, ouvindo-o, folgaram, e prometeram dar-lhe dinheiro; e buscava como o entregaria em ocasião oportuna."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-13-9__judas-combina-a-traicao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "705f1bb5857e20e74c99e1ed5f053604b2ec2affb5e4aee6d335c87846df21ac",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-14.md"
+    },
+    {
+      "p": {
+        "key": "40-13-11",
+        "book": "Marcos",
+        "chapter": 14,
+        "start": 12,
+        "end": 26,
+        "title": "A Última Ceia",
+        "identificacao": "Marcos 14:12–26 — A Última Ceia",
+        "version": "acf",
+        "verses": [
+          "E, no primeiro dia dos pães ázimos, quando sacrificavam a páscoa, disseram-lhe os discípulos: Aonde queres que vamos fazer os preparativos para comer a páscoa?",
+          "E enviou dois dos seus discípulos, e disse-lhes: Ide à cidade, e um homem, que leva um cântaro de água, vos encontrará; segui-o.",
+          "E, onde quer que entrar, dizei ao senhor da casa: O Mestre diz: Onde está o aposento em que hei de comer a páscoa com os meus discípulos?",
+          "E ele vos mostrará um grande cenáculo mobilado e preparado; preparai-a ali.",
+          "E, saindo os seus discípulos, foram à cidade, e acharam como lhes tinha dito, e prepararam a páscoa.",
+          "E, chegada a tarde, foi com os doze.",
+          "E, quando estavam assentados a comer, disse Jesus: Em verdade vos digo que um de vós, que comigo come, há de trair-me.",
+          "E eles começaram a entristecer-se e a dizer-lhe um após outro: Sou eu? E outro disse: Sou eu?",
+          "Mas ele, respondendo, disse-lhes: É um dos doze, que põe comigo a mão no prato.",
+          "Na verdade o Filho do homem vai, como dele está escrito, mas ai daquele homem por quem o Filho do homem é traído! Bom seria para o tal homem não haver nascido.",
+          "E, comendo eles, tomou Jesus pão e, abençoando-o, o partiu e deu-lho, e disse: Tomai, comei, isto é o meu corpo.",
+          "E, tomando o cálice, e dando graças, deu-lho; e todos beberam dele.",
+          "E disse-lhes: Isto é o meu sangue, o sangue do novo testamento, que por muitos é derramado.",
+          "Em verdade vos digo que não beberei mais do fruto da vide, até àquele dia em que o beber, novo, no reino de Deus.",
+          "E, tendo cantado o hino, saíram para o Monte das Oliveiras."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-13-11__a-ultima-ceia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "70f393a86d1d254035d7da0d40b798788d7aebc47f3123f2c966fa5964670ff5",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-14.md"
+    },
+    {
+      "p": {
+        "key": "40-13-26",
+        "book": "Marcos",
+        "chapter": 14,
+        "start": 27,
+        "end": 31,
+        "title": "Jesus Prediz a Negação de Pedro",
+        "identificacao": "Marcos 14:27–31 — Jesus Prediz a Negação de Pedro",
+        "version": "acf",
+        "verses": [
+          "E disse-lhes Jesus: Todos vós esta noite vos escandalizareis em mim; porque está escrito: Ferirei o pastor, e as ovelhas se dispersarão.",
+          "Mas, depois que eu houver ressuscitado, irei adiante de vós para a Galiléia.",
+          "E disse-lhe Pedro: Ainda que todos se escandalizem, nunca, porém, eu.",
+          "E disse-lhe Jesus: Em verdade te digo que hoje, nesta noite, antes que o galo cante duas vezes, três vezes me negarás.",
+          "Mas ele disse com mais veemência: Ainda que me seja necessário morrer contigo, de modo nenhum te negarei. E da mesma maneira diziam todos também."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-13-26__jesus-prediz-a-negacao-de-pedro/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7a3205f8ab5521580dd752250c4728c7afee92f6a800db57abf5e5db950cb5f2",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-14.md"
+    },
+    {
+      "p": {
+        "key": "40-13-31",
+        "book": "Marcos",
+        "chapter": 14,
+        "start": 32,
+        "end": 42,
+        "title": "Getsêmani",
+        "identificacao": "Marcos 14:32–42 — Getsêmani",
+        "version": "acf",
+        "verses": [
+          "E foram a um lugar chamado Getsêmani, e disse aos seus discípulos: Assentai-vos aqui, enquanto eu oro.",
+          "E tomou consigo a Pedro, e a Tiago, e a João, e começou a ter pavor, e a angustiar-se.",
+          "E disse-lhes: A minha alma está profundamente triste até a morte; ficai aqui, e vigiai.",
+          "E, tendo ido um pouco mais adiante, prostrou-se em terra; e orou para que, se fosse possível, passasse dele aquela hora.",
+          "E disse: Aba, Pai, todas as coisas te são possíveis; afasta de mim este cálice; não seja, porém, o que eu quero, mas o que tu queres.",
+          "E, chegando, achou-os dormindo; e disse a Pedro: Simão, dormes? não podes vigiar uma hora?",
+          "Vigiai e orai, para que não entreis em tentação; o espírito, na verdade, está pronto, mas a carne é fraca.",
+          "E foi outra vez e orou, dizendo as mesmas palavras.",
+          "E, voltando, achou-os outra vez dormindo, porque os seus olhos estavam pesados, e não sabiam o que responder-lhe.",
+          "E voltou terceira vez, e disse-lhes: Dormi agora, e descansai. Basta; é chegada a hora.  Eis que o Filho do homem vai ser entregue nas mãos dos pecadores.",
+          "Levantai-vos, vamos; eis que está perto o que me trai."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-13-31__getsemani/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7e200e7aec7dbb0566fafaf15ed07551b0a6247a5b9d47bf02b6338f76c55d8d",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-14.md"
+    },
+    {
+      "p": {
+        "key": "40-13-42",
+        "book": "Marcos",
+        "chapter": 14,
+        "start": 43,
+        "end": 52,
+        "title": "A Prisão de Jesus",
+        "identificacao": "Marcos 14:43–52 — A Prisão de Jesus",
+        "version": "acf",
+        "verses": [
+          "E logo, falando ele ainda, veio Judas, que era um dos doze, da parte dos principais dos sacerdotes, e dos escribas e dos anciãos, e com ele uma grande multidão com espadas e varapaus.",
+          "Ora, o que o traía, tinha-lhes dado um sinal, dizendo: Aquele que eu beijar, esse é; prendei-o, e levai-o com segurança.",
+          "E, logo que chegou, aproximou-se dele, e disse-lhe: Rabi, Rabi. E beijou-o.",
+          "E lançaram-lhe as mãos, e o prenderam.",
+          "E um dos que ali estavam presentes, puxando da espada, feriu o servo do sumo sacerdote, e cortou-lhe uma orelha.",
+          "E, respondendo Jesus, disse-lhes: Saístes com espadas e varapaus a prender-me, como a um salteador?",
+          "Todos os dias estava convosco ensinando no templo, e não me prendestes; mas isto é para que as Escrituras se cumpram.",
+          "Então, deixando-o, todos fugiram.",
+          "E um certo jovem o seguia, envolto em um lençol sobre o corpo nu. E lançaram-lhe a mão.",
+          "Mas ele, largando o lençol, fugiu nu. Jesus perante o Sinédrio. Negação de Pedro"
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-13-42__a-prisao-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "069194380bfb316810c13673b6cdf59e5690f67389e26751160ab61f1cc3333c",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-14.md"
+    },
+    {
+      "p": {
+        "key": "40-13-52",
+        "book": "Marcos",
+        "chapter": 14,
+        "start": 53,
+        "end": 65,
+        "title": "Jesus Diante do Sinédrio",
+        "identificacao": "Marcos 14:53–65 — Jesus Diante do Sinédrio",
+        "version": "acf",
+        "verses": [
+          "E levaram Jesus ao sumo sacerdote, e ajuntaram-se todos os principais dos sacerdotes, e os anciãos e os escribas.",
+          "E Pedro o seguiu de longe até dentro do pátio do sumo sacerdote, e estava assentado com os servidores, aquentando-se ao lume.",
+          "E os principais dos sacerdotes e todo o concílio buscavam algum testemunho contra Jesus, para o matar, e não o achavam.",
+          "Porque muitos testificavam falsamente contra ele, mas os testemunhos não eram coerentes.",
+          "E, levantando-se alguns, testificaram falsamente contra ele, dizendo:",
+          "Nós ouvimos-lhe dizer: Eu derrubarei este templo, construído por mãos de homens, e em três dias edificarei outro, não feito por mãos de homens.",
+          "E nem assim o seu testemunho era coerente.",
+          "E, levantando-se o sumo sacerdote no Sinédrio, perguntou a Jesus, dizendo: Nada respondes? Que testificam estes contra ti?",
+          "Mas ele calou-se, e nada respondeu. O sumo sacerdote lhe tornou a perguntar, e disse-lhe: És tu o Cristo, Filho do Deus Bendito?",
+          "E Jesus disse-lhe: Eu o sou, e vereis o Filho do homem assentado à direita do poder de Deus, e vindo sobre as nuvens do céu.",
+          "E o sumo sacerdote, rasgando as suas vestes, disse: Para que necessitamos de mais testemunhas?",
+          "Vós ouvistes a blasfêmia; que vos parece? E todos o consideraram culpado de morte.",
+          "E alguns começaram a cuspir nele, e a cobrir-lhe o rosto, e a dar-lhe punhadas, e a dizer-lhe: Profetiza. E os servidores davam-lhe bofetadas."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-13-52__jesus-diante-do-sinedrio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f3f395e9a0ca77e0fb8b6053b5e78bb50bb48bc6bfc49197912826dc4845e11d",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-14.md"
+    },
+    {
+      "p": {
+        "key": "40-13-65",
+        "book": "Marcos",
+        "chapter": 14,
+        "start": 66,
+        "end": 72,
+        "title": "Pedro Nega Jesus",
+        "identificacao": "Marcos 14:66–72 — Pedro Nega Jesus",
+        "version": "acf",
+        "verses": [
+          "E, estando Pedro embaixo, noátrio, chegou uma das criadas do sumo sacerdote;",
+          "E, vendo a Pedro, que se estava aquentando, olhou para ele, e disse: Tu também estavas com Jesus, o Nazareno.",
+          "Mas ele negou-o, dizendo: Não o conheço, nem sei o que dizes. E saiu fora ao alpendre, e o galo cantou.",
+          "E a criada, vendo-o outra vez, começou a dizer aos que ali estavam: Este é um dos tais.",
+          "Mas ele o negou outra vez. E pouco depois os que ali estavam disseram outra vez a Pedro: Verdadeiramente tu és um deles, porque és também galileu, e tua fala é semelhante.",
+          "E ele começou a praguejar, e a jurar: Não conheço esse homem de quem falais.",
+          "E o galo cantou segunda vez. E Pedro lembrou-se da palavra que Jesus lhe tinha dito: Antes que o galo cante duas vezes, três vezes me negarás.  E, retirando-se dali, chorou."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-13-65__pedro-nega-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "713c7768efaea0c084ce289aaeeac5e3690cfb31d248dd826d58daa47b406575",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-14.md"
+    },
+    {
+      "p": {
+        "key": "40-14-0",
+        "book": "Marcos",
+        "chapter": 15,
+        "start": 1,
+        "end": 15,
+        "title": "Jesus Diante de Pilatos",
+        "identificacao": "Marcos 15:1–15 — Jesus Diante de Pilatos",
+        "version": "acf",
+        "verses": [
+          "E, logo ao amanhecer, os principais dos sacerdotes, com os anciãos, e os escribas, e todo o Sinédrio, tiveram conselho; e, ligando Jesus, o levaram e entregaram a Pilatos.",
+          "E Pilatos lhe perguntou: Tu és o Rei dos Judeus? E ele, respondendo, disse-lhe: Tu o dizes.",
+          "E os principais dos sacerdotes o acusavam de muitas coisas; porém ele nada respondia.",
+          "E Pilatos o interrogou outra vez, dizendo: Nada respondes? Vê quantas coisas testificam contra ti.",
+          "Mas Jesus nada mais respondeu, de maneira que Pilatos se maravilhava.",
+          "Ora, no dia da festa costumava soltar-lhes um preso qualquer que eles pedissem.",
+          "E havia um chamado Barrabás, que, preso com outros amotinado- res, tinha num motim cometido uma morte.",
+          "E a multidão, dando gritos, começou a pedir que fizesse como sempre lhes tinha feito.",
+          "E Pilatos lhes respondeu, dizendo: Quereis que vos solte o Rei dos Judeus?",
+          "Porque ele bem sabia que por inveja os principais dos sacerdotes o tinham entregado.",
+          "Mas os principais dos sacerdotes incitaram a multidão para que fosse solto antes Barrabás.",
+          "E Pilatos, respondendo, lhes disse outra vez: Que quereis, pois, que faça daquele a quem chamais Rei dos Judeus?",
+          "E eles tornaram a clamar: Crucifica-o.",
+          "Mas Pilatos lhes disse: Mas que mal fez? E eles cada vez clamavam mais: Crucifica-o.",
+          "Então Pilatos, querendo satisfazer a multidão, soltou-lhe Barrabás e, açoitado Jesus, o entregou para ser crucificado."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-14-0__jesus-diante-de-pilatos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "145309aa63a2cc104eaea4027ab4c0cd1e5bc0ff80f7142c51c23626dab83248",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-15.md"
+    },
+    {
+      "p": {
+        "key": "40-14-15",
+        "book": "Marcos",
+        "chapter": 15,
+        "start": 16,
+        "end": 20,
+        "title": "Os Soldados Zombam de Jesus",
+        "identificacao": "Marcos 15:16–20 — Os Soldados Zombam de Jesus",
+        "version": "acf",
+        "verses": [
+          "E os soldados o levaram dentro à sala, que é a da audiência, e convocaram toda a coorte.",
+          "E vestiram-no de púrpura, e tecendo uma coroa de espinhos, lha puseram na cabeça.",
+          "E começaram a saudá-lo, dizendo: Salve, Rei dos Judeus!",
+          "E feriram-no na cabeça com uma cana, e cuspiram nele e, postos de joelhos, o adoraram.",
+          "E, havendo-o escarnecido, despiram-lhe a púrpura, e o vestiram com as suas próprias vestes; e o levaram para fora a fim de o crucificarem."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-14-15__os-soldados-zombam-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "12c9c0d6191302a8acd3df045337400ad826e80fc2d0a648cf1a7be6850e1266",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-15.md"
+    },
+    {
+      "p": {
+        "key": "40-14-20",
+        "book": "Marcos",
+        "chapter": 15,
+        "start": 21,
+        "end": 32,
+        "title": "A Crucificação",
+        "identificacao": "Marcos 15:21–32 — A Crucificação",
+        "version": "acf",
+        "verses": [
+          "E constrangeram um certo Simão, cireneu, pai de Alexandre e de Rufo, que por ali passava, vindo do campo, a que levasse a cruz.",
+          "E levaram-no ao lugar doGólgota, que se traduz por lugar da Caveira.",
+          "E deram-lhe a beber vinho com mirra, mas ele não o tomou.",
+          "E, havendo-o crucificado, repartiram as suas vestes, lançando sobre elas sortes, para saber o que cada um levaria.",
+          "E era a hora terceira, e o crucificaram.",
+          "E por cima dele estava escrita a sua acusação: O REI DOS JUDEUS.",
+          "E crucificaram com ele dois salteadores, um à sua direita, e outro à esquerda.",
+          "E cumprindo-se a escritura que diz: E com os malfeitores foi contado.",
+          "E os que passavam blasfemavam dele, meneando as suas cabeças, e dizendo: Ah! tu que derrubas o templo, e em três dias o edificas,",
+          "Salva-te a ti mesmo, e desce da cruz.",
+          "E da mesma maneira também os principais dos sacerdotes, com os escribas, diziam uns para os outros, zombando: Salvou os outros, e não pode salvar-se a si mesmo.",
+          "O Cristo, o Rei de Israel, desça agora da cruz, para que o vejamos e acreditemos. Também os que com ele foram crucificados o injuriavam."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-14-20__a-crucificacao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b4f088120ace90cc02bd0fd2adf40580da61c5cb36e13b8bdbb679f7c18686fa",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-15.md"
+    },
+    {
+      "p": {
+        "key": "40-14-32",
+        "book": "Marcos",
+        "chapter": 15,
+        "start": 33,
+        "end": 41,
+        "title": "A Morte de Jesus",
+        "identificacao": "Marcos 15:33–41 — A Morte de Jesus",
+        "version": "acf",
+        "verses": [
+          "E, chegada a hora sexta, houve trevas sobre toda a terra até a hora nona.",
+          "E, à hora nona, Jesus exclamou com grande voz, dizendo: Eloí, Eloí, lamá sabactâni? que, traduzido, é: Deus meu, Deus meu, por que me desamparaste?",
+          "E alguns dos que ali estavam, ouvindo isto, diziam: Eis que chama por Elias.",
+          "E um deles correu a embeber uma esponja em vinagre e, pondo-a numa cana, deu-lho a beber, dizendo: Deixai, vejamos se virá Elias tirá-lo.",
+          "E Jesus, dando um grande brado, expirou.",
+          "E o véu do templo se rasgou em dois, de alto a baixo.",
+          "E o centurião, que estava defronte dele, vendo que assim clamando expirara, disse: Verdadeiramente este homem era o Filho de Deus.",
+          "E também ali estavam algumas mulheres, olhando de longe, entre as quais também Maria Madalena, e Maria, mãe de Tiago, o menor, e de José, e Salomé;",
+          "As quais também o seguiam, e o serviam, quando estava na Galiléia; e muitas outras, que tinham subido com ele a Jerusalém."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-14-32__a-morte-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b5267f094b289a26e17c38bb4e02d91ecc153f6a5cd4271014cf274ea93e0d2a",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-15.md"
+    },
+    {
+      "p": {
+        "key": "40-14-41",
+        "book": "Marcos",
+        "chapter": 15,
+        "start": 42,
+        "end": 47,
+        "title": "O Sepultamento",
+        "identificacao": "Marcos 15:42–47 — O Sepultamento",
+        "version": "acf",
+        "verses": [
+          "E, chegada a tarde, porquanto era o dia da preparação, isto é, a véspera do sábado,",
+          "Chegou José de Arimatéia, senador honrado, que também esperava o reino de Deus, e ousadamente foi a Pilatos, e pediu o corpo de Jesus.",
+          "E Pilatos se maravilhou de que já estivesse morto. E, chamando o centurião, perguntou-lhe se já havia muito que tinha morrido.",
+          "E, tendo-se certificado pelo centurião, deu o corpo a José;",
+          "O qual comprara um lençol fino, e, tirando-o da cruz, o envolveu nele, e o depositou num sepulcro lavrado numa rocha; e revolveu uma pedra para a porta do sepulcro.",
+          "E Maria Madalena e Maria, mãe de José, observavam onde o punham."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-14-41__o-sepultamento/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "41dada27bdf3e3202d6c16c28799a63e3be6dd83a9af69d2ef7daefe6e8f2c70",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-15.md"
+    },
+    {
+      "p": {
+        "key": "40-15-0",
+        "book": "Marcos",
+        "chapter": 16,
+        "start": 1,
+        "end": 8,
+        "title": "A Ressurreição",
+        "identificacao": "Marcos 16:1–8 — A Ressurreição",
+        "version": "acf",
+        "verses": [
+          "E, passado o sábado, Maria Madalena, e Maria, mãe de Tiago, e Salomé, compraram aromas para irem ungi-lo.",
+          "E, no primeiro dia da semana, foram ao sepulcro, de manhã cedo, ao nascer do sol.",
+          "E diziam umas às outras: Quemnos revolverá a pedra da porta do sepulcro?",
+          "E, olhando, viram que já a pedra estava revolvida; e era ela muito grande.",
+          "E, entrando no sepulcro, viram um jovem assentado à direita, vestido de uma roupa comprida, branca; e ficaram espantadas.",
+          "Ele, porém, disse-lhes: Não vos assusteis; buscais a Jesus Nazareno, que foi crucificado; já ressuscitou, não está aqui; eis aqui o lugar onde o puseram.",
+          "Mas ide, dizei a seus discípulos, e a Pedro, que ele vai adiante de vós para a Galiléia; ali o vereis, como ele vos disse.",
+          "E, saindo elas apressadamente, fugiram do sepulcro, porque estavam possuídas de temor e assombro; e nada diziam a ninguém porque temiam."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-15-0__a-ressurreicao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d86ca9fa98ff0e84a0474986c1cb0f06296a4af8644eefa0c37b307be18bdf16",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-16.md"
+    },
+    {
+      "p": {
+        "key": "40-15-8",
+        "book": "Marcos",
+        "chapter": 16,
+        "start": 9,
+        "end": 13,
+        "title": "Jesus Aparece a Maria Madalena",
+        "identificacao": "Marcos 16:9–13 — Jesus Aparece a Maria Madalena",
+        "version": "acf",
+        "verses": [
+          "E Jesus, tendo ressuscitado na manhã do primeiro dia da semana, apareceu primeiramente a Maria Madalena, da qual tinha expulsado sete demônios.",
+          "E, partindo ela, anunciou-o àqueles que tinham estado com ele, os quais estavam tristes, e chorando.",
+          "E, ouvindo eles que vivia, e que tinha sido visto por ela, não o creram.",
+          "E depois manifestou-se de outra forma a dois deles, que iam de caminho para o campo.",
+          "E, indo estes, anunciaram-no aos outros, mas nem ainda estes creram."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-15-8__jesus-aparece-a-maria-madalena/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "fc27f485aac33a2263c8c5e742a0949f18a1f75b7369eac5eef3639455a2e1fd",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-16.md"
+    },
+    {
+      "p": {
+        "key": "40-15-13",
+        "book": "Marcos",
+        "chapter": 16,
+        "start": 14,
+        "end": 14,
+        "title": "Jesus Aparece aos Onze",
+        "identificacao": "Marcos 16:14 — Jesus Aparece aos Onze",
+        "version": "acf",
+        "verses": [
+          "Finalmente apareceu aos onze, estando eles assentados juntamente, e lançou-lhes em rosto a sua incredulidade e dureza de coração, por não haverem crido nos que o tinham visto já ressuscitado."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-15-13__jesus-aparece-aos-onze/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b8ac04922182cb76725f23be9641343ba72f1c72deb29f9574759a9dfc7cacf1",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-16.md"
+    },
+    {
+      "p": {
+        "key": "40-15-14",
+        "book": "Marcos",
+        "chapter": 16,
+        "start": 15,
+        "end": 18,
+        "title": "A Grande Comissão",
+        "identificacao": "Marcos 16:15–18 — A Grande Comissão",
+        "version": "acf",
+        "verses": [
+          "E disse-lhes: Ide por todo omundo, pregai o evangelho a toda criatura.",
+          "Quem crer e for batizado será salvo; mas quem não crer será condenado.",
+          "E estes sinais seguirão aos que crerem: Em meu nome expulsarão os demônios; falarão novas línguas;",
+          "Pegarão nas serpentes; e, se beberem alguma coisa mortífera, não lhes fará dano algum; e porãoas mãos sobre os enfermos, e os curarão."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-15-14__a-grande-comissao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8f33056777caeca034ff53b2d1ba490954578ffb27c3cb77ad2d68aa9305e5a2",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-16.md"
+    },
+    {
+      "p": {
+        "key": "40-15-18",
+        "book": "Marcos",
+        "chapter": 16,
+        "start": 19,
+        "end": 20,
+        "title": "A Ascensão de Jesus",
+        "identificacao": "Marcos 16:19–20 — A Ascensão de Jesus",
+        "version": "acf",
+        "verses": [
+          "Ora, o Senhor, depois de lhes ter falado, foi recebido no céu, e assentou-se à direita de Deus.",
+          "E eles, tendo partido, pregaram por todas as partes, cooperando com eles o Senhor, e confirmando a palavra com os sinais que se seguiram. Amém."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-15-18__a-ascensao-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ff2e548e62f19218e6a9f525c871d1a5d2f2f9a265019339c8cabb4299d6bc96",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-16.md"
+    }
+  ],
+  "bookComplete": false
+}

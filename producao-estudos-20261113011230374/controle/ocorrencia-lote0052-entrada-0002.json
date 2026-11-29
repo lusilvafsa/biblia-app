@@ -1,0 +1,18 @@
+{
+  "id": "lote0052-entrada-0002",
+  "date": "2026-11-14",
+  "type": "estrutura-de-referencias-malformada-antes-da-geracao",
+  "finding": "A segunda entrada do lote continha seis campos de referências serializados como texto em vez de array. A pré-validação interrompeu a execução antes da geração.",
+  "sourceInput": "controle/atos-romanos-lote0052-02.json",
+  "successorInput": "controle/atos-romanos-lote0052-02-v2.json",
+  "affectedKeys": [
+    "43-21-21",
+    "43-22-0",
+    "43-22-11",
+    "43-23-0",
+    "43-24-0",
+    "43-24-12"
+  ],
+  "candidatesGeneratedFromSource": 0,
+  "sourceInputPreserved": true
+}

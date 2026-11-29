@@ -40,15 +40,19 @@ export function showChapterExplanation({ bookName, chapterNumber, bookIndex, cha
   overlayEl = document.createElement('div');
   overlayEl.className = 'verse-explain-overlay';
   overlayEl.innerHTML = `
-    <div class="verse-explain-panel" role="dialog" aria-modal="true" aria-label="Estudo de ${ref}">
+    <div class="verse-explain-panel" role="dialog" aria-modal="true" aria-label="Estudo de">
       <div class="verse-explain-handle"></div>
       <button class="verse-explain-close" id="btnCloseChapterExplain" aria-label="Fechar">${icons.close}</button>
-      <div class="verse-explain-ref">✨ Estudo de ${ref}</div>
+      <div class="verse-explain-ref"></div>
       <div id="chapterExplainResult"><p>Consultando o Assistente Bíblico...</p></div>
     </div>
   `;
 
-  document.body.appendChild(overlayEl);
+  overlayEl.querySelector('.verse-explain-panel')
+     .setAttribute('aria-label', `Estudo de ${ref}`);
+   overlayEl.querySelector('.verse-explain-ref').textContent = `✨ Estudo de ${ref}`;
+
+   document.body.appendChild(overlayEl);
 
   overlayEl.addEventListener('click', (e) => {
     if (e.target === overlayEl) removePanel();

@@ -1,0 +1,111 @@
+# Juízes — Capítulo 18
+
+**Número de estudos:** 1
+
+**Base editorial:** ACF. **Situação:** auditoria editorial pendente. Nenhum conteúdo foi incorporado ao aplicativo.
+
+## A Tribo de Dã Conquista Laís
+
+**Chave:** `6-17-0`  
+**Intervalo:** Juízes 18:1–31
+
+### Texto-base ACF
+
+**1** Naqueles dias não havia rei em Israel; e nos mesmos dias a tribo dos danitas buscava para si herança para habitar; porquanto até àquele dia entre as tribos de Israel não lhe havia caído por sorte sua herança.
+
+**2** E enviaram os filhos de Dã, da sua tribo, cinco homens dentre eles, homens valorosos, de Zorá e de Estaol, a espiar e reconhecer a terra, e lhes disseram: Ide, reconhecei a terra. E chegaram à montanha de Efraim, até à casa de Mica, e passaram ali a noite.
+
+**3** E quando eles estavam junto da casa de Mica, reconheceram a voz do moço, do levita; e dirigindo-se para lá, lhe disseram: Quem te trouxe aqui? Que fazes aqui? E que é que tens aqui?
+
+**4** E ele lhes disse: Assim e assim me tem feito Mica; pois me tem contratado, e eu lhe sirvo de sacerdote.
+
+**5** Então lhe disseram: Consulta a Deus, para que possamos saber se prosperará o caminho que seguimos.
+
+**6** E disse-lhes o sacerdote: Ide em paz; o caminho que seguis está perante o Senhor.
+
+**7** Então foram-se aqueles cinco homens, e chegaram a Laís; e viram que o povo que havia no meio dela estava seguro, conforme ao costume dos sidônios, quieto e confiado; nem havia autoridade alguma do reino que por qualquer coisa envergonhasse a alguém naquela terra; também estavam longe dos sidônios, e não tinham relação com ninguém.
+
+**8** Então voltaram a seus irmãos, a Zorá e a Estaol, os quais lhes disseram: Que dizeis vós?
+
+**9** E eles disseram: Levantai-vos, e subamos contra eles; porque examinamos a terra, e eis que é muitíssimo boa. E vós estareis aqui tranqüilos? Não sejais preguiçosos em irdes para entrar a possuir esta terra.
+
+**10** Quando lá chegardes, vereis um povo confiado, e a terra é larga de extensão; porque Deus vo-la entregou nas mãos; lugar em que não há falta de coisa alguma que há na terra.
+
+**11** Então partiram dali, da tribo dos danitas, de Zorá e de Estaol, seiscentos homens munidos de armas de guerra.
+
+**12** E subiram, e acamparam-se em Quiriate-Jearim, em Judá; então chamaram a este lugar Maané-Dã, até ao dia de hoje; eis que está por detrás de Quiriate-Jearim.
+
+**13** E dali passaram à montanha de Efraim; e chegaram até a casa de Mica.
+
+**14** Então responderam os cinco homens, que foram espiar a terra de Laís, e disseram a seus irmãos: Sabeis vós também que naquelas casas há um éfode, e terafins, e uma imagem de escultura e uma de fundição? Vede, pois, agora o que haveis de fazer.
+
+**15** Então se dirigiram para lá, e chegaram à casa do moço, o levita, em casa de Mica, e o saudaram.
+
+**16** E os seiscentos homens, que eram dos filhos de Dã, munidos com suas armas de guerra, ficaram à entrada da porta.
+
+**17** Porém subindo os cinco homens, que foram espiar a terra, entraram ali, e tomaram a imagem de escultura, o éfode, e os terafins, e a imagem de fundição, ficando o sacerdote em pé à entrada da porta, com os seiscentos homens que estavam munidos com as armas de guerra.
+
+**18** Entrando eles, pois, em casa de Mica, e tomando a imagem de escultura, e o éfode, e os terafins, e a imagem de fundição, disse-lhes o sacerdote: Que estais fazendo?
+
+**19** E eles lhe disseram: Cala-te, põe a mão na boca, e vem conosco, e sê-nos por pai e sacerdote. É melhor ser sacerdote da casa de um só homem, do que ser sacerdote de uma tribo e de uma família em Israel?
+
+**20** Então alegrou-se o coração do sacerdote, e tomou o éfode, e os terafins, e a imagem de escultura; e entrou no meio do povo.
+
+**21** Assim viraram, e partiram; e os meninos, e o gado, e a bagagem puseram diante de si.
+
+**22** E, estando já longe da casa de Mica, os homens que estavam nas casas junto à casa de Mica, reuniram-se, e alcançaram os filhos de Dã.
+
+**23** E clamaram após os filhos de Dã, os quais viraram os seus rostos, e disseram a Mica: Que tens, que tanta gente convocaste?
+
+**24** Então ele disse: Os meus deuses, que eu fiz, me tomastes, juntamente com o sacerdote, e partistes; que mais me resta agora? Como, pois, me dizeis: Que é que tens?
+
+**25** Porém os filhos de Dã lhe disseram: Não nos faças ouvir a tua voz, para que porventura homens de ânimo mau não se lancem sobre vós, e tu percas a tua vida, e a vida dos da tua casa.
+
+**26** Assim seguiram o seu caminho os filhos de Dã; e Mica, vendo que eram mais fortes do que ele, virou-se, e voltou à sua casa.
+
+**27** Eles, pois, tomaram o que Mica tinha feito, e o sacerdote que tivera, e chegaram a Laís, a um povo quieto e confiado, e os feriram ao fio da espada, e queimaram a cidade a fogo.
+
+**28** E ninguém houve que os livrasse, porquanto estavam longe de Sidom, e não tinham relações com ninguém, e a cidade estava no vale que está junto de Bete-Reobe; depois reedificaram a cidade e habitaram nela.
+
+**29** E chamaram-lhe Dã, conforme ao nome de Dã, seu pai, que nascera a Israel; era, porém, antes o nome desta cidade Laís.
+
+**30** E os filhos de Dã levantaram para si aquela imagem de escultura; e Jônatas, filho de Gérson, o filho de Manassés, ele e seus filhos foram sacerdotes da tribo dos danitas, até ao dia do cativeiro da terra.
+
+**31** Assim, pois, estabeleceram para si a imagem de escultura, que fizera Mica, por todos os dias em que a casa de Deus esteve em Siló.
+
+### identificacao
+
+Juízes 18:1–31 — A Tribo de Dã Conquista Laís
+
+### explicacao
+
+Homens de Dã procuram território e encontram o levita de Mica, de quem recebem uma palavra favorável à jornada. Essa resposta não é apresentada como consulta autenticada pelo próprio Senhor. Os exploradores veem Laís como cidade tranquila e isolada e mobilizam seiscentos homens para tomá-la.
+
+No caminho, roubam os objetos religiosos de Mica e oferecem ao levita uma posição de maior alcance. Ele se alegra e os acompanha, revelando um serviço orientado por promoção e conveniência. Mica protesta, mas recua diante da ameaça de violência; seus deuses feitos e tomados mostram a fragilidade de sua segurança.
+
+Os danitas destroem Laís, matam seus habitantes, reconstroem a cidade e a chamam Dã. Ali estabelecem a imagem e um sacerdócio duradouro enquanto a casa de Deus está em Siló. A ACF identifica Jônatas como descendente de Manassés; o estudo acompanha a redação sem resolver variantes não tratadas no bloco. A tomada territorial é inseparável da expansão de um culto desordenado.
+
+### contexto
+
+A história amplia a iniciativa doméstica de Mica para uma tribo. Josué 19:47 registra resumidamente a mudança territorial; Juízes acrescenta os meios violentos e o problema cultual que impedem idealizá-la.
+
+### aplicacao
+
+Uma palavra favorável e um resultado vantajoso não comprovam aprovação divina. O interesse de ampliar influência pode corromper o serviço religioso e torná-lo cúmplice de abuso. A aplicação pede avaliar meios e lealdades, sem tratar povos vulneráveis ou comunidades atuais como alvos de conquista espiritual.
+
+### conceitos
+
+Laís: cidade atacada e renomeada Dã. Promoção interessada: troca de função motivada por maior prestígio. Culto desordenado: prática mantida à margem da orientação da aliança. Isolamento: condição dos habitantes que contribui para sua vulnerabilidade.
+
+### referencias
+
+- **Josué 19:47–48** — A notícia resumida sobre a nova cidade recebe aqui um desenvolvimento crítico.
+
+- **Juízes 17:12–13** — A confiança de Mica num sacerdote contratado prepara a expansão do mesmo problema.
+
+**Validação:** 0 erros; 0 avisos. Sintaxe ES Module conferida.  
+**Candidato:** `/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/juizes/estudos/6-17-0__a-tribo-de-da-conquista-lais/titleStudies.v1.candidate.mjs`  
+**SHA-256:** `c94153fa996186c667a57f2e29bc8e84920a7ee767429ed0e4fcff76e498c512`
+
+---
+

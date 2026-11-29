@@ -1,0 +1,87 @@
+# 2 Reis — Capítulo 7
+
+**Número de estudos:** 1
+
+**Base editorial:** ACF. **Situação:** auditoria editorial pendente. Nenhum conteúdo foi incorporado ao aplicativo.
+
+## O Fim do Cerco
+
+**Chave:** `11-6-0`  
+**Intervalo:** 2 Reis 7:1–20
+
+### Texto-base ACF
+
+**1** Então disse Eliseu: Ouvi a palavra do SENHOR; assim diz o SENHOR: Amanhã, quase a este tempo, haverá uma medida de farinha por um siclo, e duas medidas de cevada por um siclo, à porta de Samaria.
+
+**2** Porém um senhor, em cuja mão o rei se encostava, respondeu ao homem de Deus e disse: Eis que ainda que o SENHOR fizesse janelas no céu, poder-se-ia fazer isso? E ele disse: Eis que o verás com os teus olhos, porém disso não comerás.
+
+**3** E quatro homens leprosos estavam à entrada da porta, os quais disseram uns aos outros: Para que estaremos nós aqui até morrermos?
+
+**4** Se dissermos: Entremos na cidade, há fome na cidade, e morreremos aí; e se ficarmos aqui, também morreremos. Vamos nós, pois, agora, e passemos para o arraial dos sírios; se nos deixarem viver, viveremos, e se nos matarem, tão-somente morreremos.
+
+**5** E levantaram-se ao crepúsculo, para irem ao arraial dos sírios; e, chegando à entrada do arraial dos sírios, eis que não havia ali ninguém.
+
+**6** Porque o Senhor fizera ouvir no arraial dos sírios ruído de carros e ruído de cavalos, como o ruído de um grande exército; de maneira que disseram uns aos outros: Eis que o rei de Israel alugou contra nós os reis dos heteus e os reis dos egípcios, para virem contra nós.
+
+**7** Por isso se levantaram, e fugiram no crepúsculo, e deixaram as suas tendas, os seus cavalos, os seus jumentos e o arraial como estava; e fugiram para salvarem a sua vida.
+
+**8** Chegando, pois, estes leprosos à entrada do arraial, entraram numa tenda, e comeram, beberam e tomaram dali prata, ouro e roupas, e foram e os esconderam; então voltaram, e entraram em outra tenda, e dali também tomaram alguma coisa e a esconderam.
+
+**9** Então disseram uns para os outros: Não fazemos bem; este dia é dia de boas novas, e nos calamos; se esperarmos até à luz da manhã, algum mal nos sobrevirá; por isso agora vamos, e o anunciaremos à casa do rei.
+
+**10** Vieram, pois, e bradaram aos porteiros da cidade, e lhes anunciaram, dizendo: Fomos ao arraial dos sírios e eis que lá não havia ninguém, nem voz de homem, porém só cavalos atados, jumentos atados, e as tendas como estavam.
+
+**11** E chamaram os porteiros, e o anunciaram dentro da casa do rei.
+
+**12** E o rei se levantou de noite, e disse a seus servos: Agora vos farei saber o que é que os sírios nos fizeram; bem sabem eles que esfaimados estamos, pelo que saíram do arraial, a esconder-se pelo campo, dizendo: Quando saírem da cidade, então os tomaremos vivos, e entraremos na cidade.
+
+**13** Então um dos seus servos respondeu e disse: Tomem-se, pois, cinco dos cavalos que restam aqui dentro (eis que são como toda a multidão dos israelitas que ficaram aqui; e eis que são como toda a multidão dos israelitas que já pereceram) e enviemo-los, e vejamos.
+
+**14** Tomaram, pois, dois cavalos de carro; e o rei os enviou com mensageiros após o exército dos sírios, dizendo: Ide, e vede.
+
+**15** E foram após eles até ao Jordão, e eis que todo o caminho estava cheio de roupas e de aviamentos que os sírios, apressando-se, lançaram fora; e voltaram os mensageiros e o anunciaram ao rei.
+
+**16** Então saiu o povo, e saqueou o arraial dos sírios; e havia uma medida de farinha por um siclo, e duas medidas de cevada por um siclo, conforme a palavra do Senhor.
+
+**17** E pusera o rei à porta o senhor em cuja mão se encostava; e o povo o atropelou na porta, e morreu, como falara o homem de Deus, o que falou quando o rei descera a ele.
+
+**18** Porque assim sucedeu como o homem de Deus falara ao rei dizendo: Amanhã, quase a este tempo, haverá duas medidas de cevada por um siclo, e uma medida de farinha por um siclo, à porta de Samaria.
+
+**19** E aquele senhor respondeu ao homem de Deus, e disse: Eis que ainda que o SENHOR fizesse janelas no céu poderia isso suceder? E ele disse: Eis que o verás com os teus olhos, porém dali não comerás.
+
+**20** E assim lhe sucedeu, porque o povo o atropelou à porta, e morreu.
+
+### identificacao
+
+2 Reis 7:1–20 — O Fim do Cerco
+
+### explicacao
+
+Eliseu anuncia que no dia seguinte o alimento estará disponível a preços muito menores. Um oficial rejeita a possibilidade, e o profeta responde que ele verá o resultado sem participar dele. A mudança começa longe da corte: quatro homens leprosos encontram o acampamento sírio abandonado porque o Senhor fizera os soldados ouvir o ruído de um grande exército.
+
+Depois de comer e esconder bens, os quatro reconhecem que não é correto guardar silêncio sobre as boas novas. Anunciam o ocorrido, mas o rei suspeita de emboscada. Uma investigação confirma a fuga, permitindo que o povo alcance as provisões. A abundância corresponde à palavra do Senhor. O oficial colocado na porta é atropelado e morre, conforme a advertência recebida. O relato liga esse desfecho a um anúncio específico, sem ensinar que toda dúvida resulte em morte. A salvação da cidade vem por uma ação divina não percebida pelo palácio e por mensageiros que estavam à margem dela.
+
+### contexto
+
+O capítulo responde ao desespero e à ameaça contra Eliseu no final de 2 Reis 6. A fome do cerco é revertida sem uma vitória militar produzida pelo rei de Israel.
+
+### aplicacao
+
+Receber alívio traz responsabilidade de compartilhar notícias e recursos com quem ainda sofre. A passagem também valoriza a verificação do testemunho sem fazer da prudência um pretexto para rejeitar de antemão tudo o que contradiz nossas expectativas.
+
+### conceitos
+
+Boas novas: notícia de provisão e do fim da ameaça imediata. Testemunho: comunicação do que os quatro homens encontraram. Cumprimento: correspondência entre a palavra de Eliseu e o resultado observado.
+
+### referencias
+
+- **2 Reis 6:24–33** — A fome e o desespero anteriores esclarecem a dimensão do livramento.
+
+- **Provérbios 25:25** — A imagem de boas notícias como água fresca se relaciona ao anúncio que alcança a cidade.
+
+**Validação:** 0 erros; 0 avisos. Sintaxe ES Module conferida.  
+**Candidato:** `/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/2-reis/estudos/11-6-0__o-fim-do-cerco/titleStudies.v1.candidate.mjs`  
+**SHA-256:** `9875822a2aee5390c6c0dc8494771072cadce4b75cb834f0386866ae08637d3f`
+
+---
+

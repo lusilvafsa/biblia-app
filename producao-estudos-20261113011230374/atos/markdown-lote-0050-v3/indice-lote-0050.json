@@ -1,0 +1,152 @@
+{
+  "batch": "0050",
+  "book": "Atos",
+  "chapterMarkdown": 4,
+  "studies": [
+    {
+      "key": "43-0-0",
+      "title": "A Promessa do Espírito Santo",
+      "identificacao": "Atos 1:1–8 — A Promessa do Espírito Santo",
+      "interval": "Atos 1:1–8",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/atos/estudos/43-0-0__a-promessa-do-espirito-santo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "71fdbc56bed260adbebffc39e183340fd898d641180aafb8a2b14507e7d3d471",
+      "markdown": "atos-capitulo-01.md",
+      "markdownSHA256": "910bec1324db0609e8f290d0edd9ba29e6630cc40b774a452e3f19a044e9205e"
+    },
+    {
+      "key": "43-0-8",
+      "title": "A Ascensão de Jesus",
+      "identificacao": "Atos 1:9–11 — A Ascensão de Jesus",
+      "interval": "Atos 1:9–11",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/atos/estudos/43-0-8__a-ascensao-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "200d144c4f5c90d8232a7572a73341ebc4f5302933945128f565adadc7af9bb6",
+      "markdown": "atos-capitulo-01.md",
+      "markdownSHA256": "910bec1324db0609e8f290d0edd9ba29e6630cc40b774a452e3f19a044e9205e"
+    },
+    {
+      "key": "43-0-11",
+      "title": "Matias Substitui Judas",
+      "identificacao": "Atos 1:12–26 — Matias Substitui Judas",
+      "interval": "Atos 1:12–26",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/atos/estudos/43-0-11__matias-substitui-judas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "584216fb884646898fd3504d53c22444485fe23e35c39204e0a79d0a1c9400a6",
+      "markdown": "atos-capitulo-01.md",
+      "markdownSHA256": "910bec1324db0609e8f290d0edd9ba29e6630cc40b774a452e3f19a044e9205e"
+    },
+    {
+      "key": "43-1-0",
+      "title": "A Vinda do Espírito Santo",
+      "identificacao": "Atos 2:1–13 — A Vinda do Espírito Santo",
+      "interval": "Atos 2:1–13",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/atos/estudos/43-1-0__a-vinda-do-espirito-santo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e29abcae481d0e93b9ab85c678981bb5e8a5a5b3bab1590944fe1151b966cbb1",
+      "markdown": "atos-capitulo-02.md",
+      "markdownSHA256": "acedcffe9b82cea9d5a4ec29602eb86a0b5e9c66b2dfdb59d4f05f44e344cb3c"
+    },
+    {
+      "key": "43-1-13",
+      "title": "O Sermão de Pedro",
+      "identificacao": "Atos 2:14–36 — O Sermão de Pedro",
+      "interval": "Atos 2:14–36",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/atos/estudos/43-1-13__o-sermao-de-pedro/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "39d8201d406214304355fc428eebc8f1575c83867fa30822d9a58d3f49a280f7",
+      "markdown": "atos-capitulo-02.md",
+      "markdownSHA256": "acedcffe9b82cea9d5a4ec29602eb86a0b5e9c66b2dfdb59d4f05f44e344cb3c"
+    },
+    {
+      "key": "43-1-36",
+      "title": "Três Mil Se Convertem",
+      "identificacao": "Atos 2:37–41 — Três Mil Se Convertem",
+      "interval": "Atos 2:37–41",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/atos/estudos/43-1-36__tres-mil-se-convertem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "9689ae4a68d31a038c2c3342ed3e80d085ca55920046694c7d7d486fefc9bcff",
+      "markdown": "atos-capitulo-02.md",
+      "markdownSHA256": "acedcffe9b82cea9d5a4ec29602eb86a0b5e9c66b2dfdb59d4f05f44e344cb3c"
+    },
+    {
+      "key": "43-1-41",
+      "title": "A Comunhão dos Primeiros Cristãos",
+      "identificacao": "Atos 2:42–47 — A Comunhão dos Primeiros Cristãos",
+      "interval": "Atos 2:42–47",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/atos/estudos/43-1-41__a-comunhao-dos-primeiros-cristaos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4e1cdf9e488ce3d25ef126a96e060e28b40872c1294cfc26d464c9ce2c0f24c9",
+      "markdown": "atos-capitulo-02.md",
+      "markdownSHA256": "acedcffe9b82cea9d5a4ec29602eb86a0b5e9c66b2dfdb59d4f05f44e344cb3c"
+    },
+    {
+      "key": "43-2-0",
+      "title": "A Cura de um Coxo",
+      "identificacao": "Atos 3:1–10 — A Cura de um Coxo",
+      "interval": "Atos 3:1–10",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/atos/estudos/43-2-0__a-cura-de-um-coxo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "9a9991353bcb013c8f3964ee1f0289e226eea4d14ac4150d629ae93dca644567",
+      "markdown": "atos-capitulo-03.md",
+      "markdownSHA256": "00980cbb0f4c6e3358d0129293266d6efd93ac64d0e2f218f11960a28b67c6cf"
+    },
+    {
+      "key": "43-2-10",
+      "title": "Pedro Prega no Pórtico de Salomão",
+      "identificacao": "Atos 3:11–26 — Pedro Prega no Pórtico de Salomão",
+      "interval": "Atos 3:11–26",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/atos/estudos/43-2-10__pedro-prega-no-portico-de-salomao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "18d30a8a063ed980f8f290e2bb34bea9a29e9d7137fbc86af940340e8d781357",
+      "markdown": "atos-capitulo-03.md",
+      "markdownSHA256": "00980cbb0f4c6e3358d0129293266d6efd93ac64d0e2f218f11960a28b67c6cf"
+    },
+    {
+      "key": "43-3-0",
+      "title": "Pedro e João Diante do Sinédrio",
+      "identificacao": "Atos 4:1–22 — Pedro e João Diante do Sinédrio",
+      "interval": "Atos 4:1–22",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/atos/estudos/43-3-0__pedro-e-joao-diante-do-sinedrio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "29b346f74ec4ae7b601ffd29d95c2024671472efe34e9af329d053655d675a8c",
+      "markdown": "atos-capitulo-04.md",
+      "markdownSHA256": "df728542acfa52e312dd961c2f90b2b7043c0b7f1189c97d23973a10be96ea7a"
+    },
+    {
+      "key": "43-3-22",
+      "title": "A Oração da Igreja",
+      "identificacao": "Atos 4:23–31 — A Oração da Igreja",
+      "interval": "Atos 4:23–31",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/atos/estudos/43-3-22__a-oracao-da-igreja/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "114d7d63188ec7454451aaf5bb7ef80a6ed332cec9a3540043f9441fd453f08b",
+      "markdown": "atos-capitulo-04.md",
+      "markdownSHA256": "df728542acfa52e312dd961c2f90b2b7043c0b7f1189c97d23973a10be96ea7a"
+    },
+    {
+      "key": "43-3-31",
+      "title": "Tudo em Comum",
+      "identificacao": "Atos 4:32–37 — Tudo em Comum",
+      "interval": "Atos 4:32–37",
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/atos/estudos/43-3-31__tudo-em-comum/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "36e37b5e293e19ae6cc88fb8671024b39ed63317f5ff798fbd7bdfb7c7508577",
+      "markdown": "atos-capitulo-04.md",
+      "markdownSHA256": "df728542acfa52e312dd961c2f90b2b7043c0b7f1189c97d23973a10be96ea7a"
+    }
+  ],
+  "completeChapters": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "partialChapters": [],
+  "editorialStatus": "pendente",
+  "newStudiesThisBatch": 12,
+  "newStudyKeys": [
+    "43-0-0",
+    "43-0-8",
+    "43-0-11",
+    "43-1-0",
+    "43-1-13",
+    "43-1-36",
+    "43-1-41",
+    "43-2-0",
+    "43-2-10",
+    "43-3-0",
+    "43-3-22",
+    "43-3-31"
+  ],
+  "preexistingStudiesIncluded": [],
+  "newMarkdownChapters": 4
+}

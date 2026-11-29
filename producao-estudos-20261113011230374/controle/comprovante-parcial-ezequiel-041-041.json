@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "041-041",
+  "studies": 1,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-41.md": "1975d55a356351c1a50e140493da66fb8513fb44aa21a9340a99b32eb60b99bc",
+    "relatorio-parcial-041-041.md": "881b53d8f64b201234b3ced414736c9f9046d55aa73adae98cfbe27fe37ab650",
+    "hashes-parcial-041-041.sha256": "b3abe6a11b8bcaa88047a5c28b815b2f1901a6811c09845f4829c3fb2d1f4e47"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

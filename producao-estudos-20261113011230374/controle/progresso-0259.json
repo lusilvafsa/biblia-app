@@ -1,0 +1,39 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 56,
+      "expected": 56
+    },
+    {
+      "book": "Deuteronômio",
+      "produced": 65,
+      "expected": 65
+    },
+    {
+      "book": "Josué",
+      "produced": 17,
+      "expected": 34
+    }
+  ],
+  "produced": 259,
+  "validated": 259,
+  "pending": 1757,
+  "next": {
+    "book": "Josué",
+    "key": "5-12-0",
+    "identificacao": "Josué 13:1–7 — Terras Ainda por Conquistar"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

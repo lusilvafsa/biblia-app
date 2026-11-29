@@ -2,6 +2,7 @@
 // Não interrompe nenhuma narrativa em andamento — só abre uma camada
 // visual por cima; fechar o painel simplesmente o remove.
 import { icons } from '../../components/icons.js';
+import { toast } from '../../utils/toast.js';
 import { getVerseCommentary } from '../../../data/verseCommentary.js';
 import { openExternalExplanation } from '../../utils/externalExplain.js';
 import { favoritesRepository } from '../../data-access/favoritesRepository.js';
@@ -24,8 +25,8 @@ function removePanel() {
 function sectionHtml(icon, title, text) {
   return `
     <div class="verse-explain-section">
-      <h4>${icon} ${title}</h4>
-      <p>${text}</p>
+      <h4>${escaparHtml(icon)} ${escaparHtml(title)}</h4>
+      <p>${escaparHtml(text ?? '')}</p>
     </div>
   `;
 }
@@ -34,7 +35,9 @@ function escaparHtml(texto) {
   return String(texto)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;');
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
 }
 
 // Formatação simples: parágrafos e **negrito**, sem depender do
@@ -60,23 +63,19 @@ export function showVerseExplanation({ bookIndex, bookName, chapterIndex, verseI
 
   const commentary = getVerseCommentary(bookIndex, chapterIndex, verseIndex);
   const ref = `${bookName} ${chapterIndex + 1}:${verseIndex + 1}`;
+  const refEscapada = escaparHtml(ref);
 
   overlayEl = document.createElement('div');
   overlayEl.className = 'verse-explain-overlay';
 
-  const isFavorite = favoritesRepository.isFavorite(
+  const estadoSalvo = favoritesRepository.getState(
     bookIndex,
     chapterIndex,
     verseIndex
   );
-
-  const savedItem = favoritesRepository.get(
-    bookIndex,
-    chapterIndex,
-    verseIndex
-  );
-
-  const savedNote = savedItem?.note || '';
+  const dadosDisponiveis = estadoSalvo.ok;
+  const isFavorite = dadosDisponiveis && estadoSalvo.item?.favorite === true;
+  let savedNote = dadosDisponiveis ? (estadoSalvo.item?.note || '') : '';
 
   const verseActions = `
     <div class="verse-actions">
@@ -84,12 +83,13 @@ export function showVerseExplanation({ bookIndex, bookName, chapterIndex, verseI
         type="button"
         class="verse-action-btn ${isFavorite ? 'active' : ''}"
         id="btnToggleFavorite"
+        ${dadosDisponiveis ? '' : 'disabled'}
       >
         <span class="verse-action-icon">
           ${isFavorite ? '★' : '☆'}
         </span>
         <span id="favoriteLabel">
-          ${isFavorite ? 'Favoritado' : 'Favoritar'}
+          ${dadosDisponiveis ? (isFavorite ? 'Favoritado' : 'Favoritar') : 'Favorito indisponível'}
         </span>
       </button>
 
@@ -97,6 +97,7 @@ export function showVerseExplanation({ bookIndex, bookName, chapterIndex, verseI
         type="button"
         class="verse-action-btn"
         id="btnVerseNote"
+        ${dadosDisponiveis ? '' : 'disabled'}
       >
         <span class="verse-action-icon">📝</span>
         <span id="noteLabel">
@@ -151,11 +152,11 @@ export function showVerseExplanation({ bookIndex, bookName, chapterIndex, verseI
     `;
 
   overlayEl.innerHTML = `
-    <div class="verse-explain-panel" role="dialog" aria-modal="true" aria-label="Explicação de ${ref}">
+    <div class="verse-explain-panel" role="dialog" aria-modal="true" aria-label="Explicação de ${refEscapada}">
       <div class="verse-explain-handle"></div>
       <button class="verse-explain-close" id="btnCloseExplain" aria-label="Fechar">${icons.close}</button>
-      <div class="verse-explain-ref">📖 ${ref}</div>
-      <blockquote class="verse-explain-text">"${verseText}"</blockquote>
+      <div class="verse-explain-ref">📖 ${refEscapada}</div>
+      <blockquote class="verse-explain-text"></blockquote>
 
       <button type="button" id="btnCompareVersions" class="btn-primary" style="margin-bottom:16px;">📖 Comparar nas 3 versões</button>
       <div id="compareVersionsResult" hidden></div>
@@ -172,6 +173,7 @@ ${HIGHLIGHT_COLORS.map((c) => `<button type="button" class="highlight-dot" data-
     </div>
   `;
 
+  overlayEl.querySelector('.verse-explain-text').textContent = `"${verseText}"`;
   document.body.appendChild(overlayEl);
 
   overlayEl.addEventListener('click', (e) => {
@@ -208,7 +210,7 @@ ${HIGHLIGHT_COLORS.map((c) => `<button type="button" class="highlight-dot" data-
         );
 
         compareResult.innerHTML = textos
-          .map(({ label, texto }) => sectionHtml('📖', label, texto ? escaparHtml(texto) : 'Não disponível nesta versão.'))
+          .map(({ label, texto }) => sectionHtml('📖', label, texto || 'Não disponível nesta versão.'))
           .join('');
       } catch (_e) {
         compareResult.innerHTML = '<p>Não foi possível comparar as versões agora.</p>';
@@ -237,6 +239,10 @@ ${HIGHLIGHT_COLORS.map((c) => `<button type="button" class="highlight-dot" data-
   const favoriteBtn = overlayEl.querySelector('#btnToggleFavorite');
 
   favoriteBtn.addEventListener('click', () => {
+    if (!dadosDisponiveis) {
+      toast.error('Os dados salvos estão temporariamente indisponíveis.');
+      return;
+    }
     const favorite = favoritesRepository.toggleFavorite({
       bookIndex,
       bookName,
@@ -244,6 +250,11 @@ ${HIGHLIGHT_COLORS.map((c) => `<button type="button" class="highlight-dot" data-
       verseIndex,
       verseText
     });
+
+    if (favorite === null) {
+      toast.error('Não foi possível atualizar o favorito. Verifique o armazenamento e tente novamente.');
+      return;
+    }
 
     favoriteBtn.classList.toggle('active', favorite);
 
@@ -264,6 +275,10 @@ ${HIGHLIGHT_COLORS.map((c) => `<button type="button" class="highlight-dot" data-
   const cancelNoteBtn = overlayEl.querySelector('#btnCancelVerseNote');
 
   noteBtn.addEventListener('click', () => {
+    if (!dadosDisponiveis) {
+      toast.error('As anotações estão temporariamente indisponíveis.');
+      return;
+    }
     noteEditor.hidden = false;
     noteInput.focus();
   });
@@ -274,7 +289,11 @@ ${HIGHLIGHT_COLORS.map((c) => `<button type="button" class="highlight-dot" data-
   });
 
   saveNoteBtn.addEventListener('click', () => {
-    favoritesRepository.saveNote(
+    if (!dadosDisponiveis) {
+      toast.error('As anotações estão temporariamente indisponíveis.');
+      return;
+    }
+    const resultado = favoritesRepository.saveNote(
       {
         bookIndex,
         bookName,
@@ -285,7 +304,15 @@ ${HIGHLIGHT_COLORS.map((c) => `<button type="button" class="highlight-dot" data-
       noteInput.value
     );
 
-    const hasNote = noteInput.value.trim().length > 0;
+    if (resultado === null) {
+      toast.error('Não foi possível salvar a anotação. Verifique o armazenamento e tente novamente.');
+      return;
+    }
+
+    savedNote = noteInput.value.trim();
+    noteInput.value = savedNote;
+
+    const hasNote = savedNote.length > 0;
 
     overlayEl.querySelector('#noteLabel').textContent =
       hasNote ? 'Editar anotação' : 'Adicionar anotação';

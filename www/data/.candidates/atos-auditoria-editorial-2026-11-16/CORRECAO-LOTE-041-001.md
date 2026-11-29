@@ -1,0 +1,3 @@
+# Correção sucessora — Lote 041
+
+Foi criado por engano `www/data/.candidates/atos-auditoria-editorial-2026-11-16/atos11/lote-004.mjs`, um módulo ES vazio, para o trecho Atos 11:29–30, cujos dois comentários foram classificados A. O arquivo permanece preservado por integridade histórica, mas não contém registros e **não é um candidato editorial**. O único candidato efetivo do lote é `www/data/.candidates/atos-auditoria-editorial-2026-11-16/atos12/lote-001.mjs`, com os oito registros B de Atos 12:1–8. A contagem do lote permanece: 2 A, 8 B, 0 C, 0 D e 8 candidatos efetivos. Nenhum arquivo oficial foi alterado.

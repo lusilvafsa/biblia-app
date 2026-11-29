@@ -1,0 +1,7 @@
+    +  '0-6-0': {
+    +    ref: 'Gênesis 7:1',
+    +    explicacao: 'Deus chama Noé e sua família para entrar na arca, reconhecendo sua justiça diante daquela geração.',
+    +    contexto: 'A ordem inicia o relato do dilúvio após as instruções para construir a arca no capítulo anterior.',
+    +    aplicacao: 'A narrativa associa a confiança de Noé a uma resposta concreta que envolve também sua família.',
+    +    conceitos: 'A justiça de Noé é descrita em comparação com sua geração; não significa que o texto o apresente como divino ou sem falhas.',
+    +  },

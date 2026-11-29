@@ -1,0 +1,29 @@
+{
+  "batch": 99,
+  "range": "Atos 28:25–31",
+  "evaluatedHistorical": 985,
+  "total": 1007,
+  "classesHistorical": {
+    "A": 281,
+    "B": 627,
+    "C": 41,
+    "D": 36
+  },
+  "candidatesHistorical": 658,
+  "coverageStatus": "INCOMPLETA; intervalos ausentes em sucessores",
+  "missingRanges": [
+    "Atos 9:32–43",
+    "Atos 27:29–38"
+  ],
+  "duplicateRange": "Atos 27:19–28 (lotes 094 e 095)",
+  "nextCorrectiveAudit": "Atos 9:32–43 e Atos 27:29–38",
+  "lastBatch": {
+    "A": 6,
+    "B": 1,
+    "C": 0,
+    "D": 0
+  },
+  "lastBatchCandidates": 1,
+  "officialHashBefore": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "officialHashAfter": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b"
+}

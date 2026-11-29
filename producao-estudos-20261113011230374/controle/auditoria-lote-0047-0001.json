@@ -1,0 +1,179 @@
+{
+  "batch": "0047",
+  "priorResume": "controle/RETOMADA-0046.json",
+  "priorResumeSHA256": "12d6b02f6e65036bdef23137d799ba1b65ad2d648f4fc2115d64e7fdec35e7e4",
+  "priorProgressEvidence": "controle/progresso-1490.json",
+  "priorProgressSHA256": "f8fd8d313f1f59e138b8e23b72f9426f461c2131559079b3fb884a0a559313de",
+  "startingKey": "41-8-36",
+  "lastProducedKey": "41-17-8",
+  "nextKey": "41-17-14",
+  "candidateKeys": [
+    "41-8-36",
+    "41-8-45",
+    "41-8-50",
+    "41-8-56",
+    "41-9-0",
+    "41-9-24",
+    "41-9-37",
+    "41-10-0",
+    "41-10-13",
+    "41-10-28",
+    "41-10-32",
+    "41-10-36",
+    "41-11-0",
+    "41-11-12",
+    "41-11-21",
+    "41-11-34",
+    "41-11-48",
+    "41-11-53",
+    "41-12-0",
+    "41-12-5",
+    "41-12-9",
+    "41-12-17",
+    "41-12-21",
+    "41-12-30",
+    "41-13-0",
+    "41-13-6",
+    "41-13-14",
+    "41-13-24",
+    "41-14-0",
+    "41-14-7",
+    "41-14-10",
+    "41-15-0",
+    "41-15-13",
+    "41-15-18",
+    "41-16-0",
+    "41-16-6",
+    "41-16-10",
+    "41-16-19",
+    "41-17-0",
+    "41-17-8"
+  ],
+  "candidateCount": 40,
+  "candidateValidatedCount": 40,
+  "candidateErrors": 0,
+  "candidateWarnings": 0,
+  "uniqueKeys": 40,
+  "sequenceMatchesInventory": true,
+  "candidateWithoutMarkdown": [],
+  "markdownFiles": [
+    {
+      "name": "lucas-capitulo-09.md",
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047/lucas-capitulo-09.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-09.md",
+      "sha256": "e5980c7be03d067c99969b1bb5e573982a563eaaec1db939d1217265ae54d96a",
+      "identical": true
+    },
+    {
+      "name": "lucas-capitulo-10.md",
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047/lucas-capitulo-10.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-10.md",
+      "sha256": "7bb225a72590bdccfe5030e0a5bc24c8ae76bba3fce1707d2f7a684f242a1d0d",
+      "identical": true
+    },
+    {
+      "name": "lucas-capitulo-11.md",
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047/lucas-capitulo-11.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-11.md",
+      "sha256": "b221b3e631b0360ae4bb6626ece1d90045119bd5b337ea7aff05e42bd7cba6cf",
+      "identical": true
+    },
+    {
+      "name": "lucas-capitulo-12.md",
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047/lucas-capitulo-12.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-12.md",
+      "sha256": "38b5aecbcbeff0829a526e62856a2e57c50c464ed592ceff20daac89c43ce75f",
+      "identical": true
+    },
+    {
+      "name": "lucas-capitulo-13.md",
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047/lucas-capitulo-13.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-13.md",
+      "sha256": "8dba8650f6e0c905dbca1cc16fd46e38c0f2e8d943e5f85266a9b638b9b72270",
+      "identical": true
+    },
+    {
+      "name": "lucas-capitulo-14.md",
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047/lucas-capitulo-14.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-14.md",
+      "sha256": "3c93e86b37467acd54896ca1027855414fa3824fcf6dcaa0551880ad7e433f25",
+      "identical": true
+    },
+    {
+      "name": "lucas-capitulo-15.md",
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047/lucas-capitulo-15.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-15.md",
+      "sha256": "83365c97ac58b7c01635a7277a00eeb04df609a81b1d19f087957044761e2dba",
+      "identical": true
+    },
+    {
+      "name": "lucas-capitulo-16.md",
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047/lucas-capitulo-16.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-16.md",
+      "sha256": "2b50e8b7d1456f5b3fe75a1a0a569311ffcc001cef52598c8209deedb7633845",
+      "identical": true
+    },
+    {
+      "name": "lucas-capitulo-17.md",
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047/lucas-capitulo-17.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-17.md",
+      "sha256": "d4e809a298e1542e426d45ba7d571c947092a9ddc1ea44a61890ff6bae6ea33e",
+      "identical": true
+    },
+    {
+      "name": "lucas-capitulo-18-parcial.md",
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047/lucas-capitulo-18-parcial.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/lucas-capitulo-18-parcial.md",
+      "sha256": "802053602beb43ac76f11e90fa153cab879f14ffacf40c4f4a441e73e0d8a4b0",
+      "identical": true
+    },
+    {
+      "name": "relatorio-lote-0047.md",
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047/relatorio-lote-0047.md",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/relatorio-lote-0047.md",
+      "sha256": "06a7ca20a211f45dca79a787b238ed77ce2a4b1077a809d264a7d966cefcd9fa",
+      "identical": true
+    },
+    {
+      "name": "hashes-markdown-lote-0047.sha256",
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047/hashes-markdown-lote-0047.sha256",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/hashes-markdown-lote-0047.sha256",
+      "sha256": "1f5712042def6615c861359ba0d797ebc0b1128d1696d93a952a916bb917015a",
+      "identical": true
+    },
+    {
+      "name": "indice-lote-0047.json",
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0047/indice-lote-0047.json",
+      "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0047/indice-lote-0047.json",
+      "sha256": "ff3382d43c60c62168be712cb9f18b44c0eba0c7f75cff2a9c12e2a20dbf4b6e",
+      "identical": true
+    }
+  ],
+  "markdownManifestOriginalSHA256": "1f5712042def6615c861359ba0d797ebc0b1128d1696d93a952a916bb917015a",
+  "markdownManifestEntries": 11,
+  "markdownManifestAllEntriesVerified": true,
+  "allDownloadsComparedToSources": true,
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "officialHashesMatchRETOMADA0046": true,
+  "inheritedProgress0046StaleSHA": {
+    "stale": "16017e23a616ef444b6e8f511dac1fd75f2780908f79d461037f51151136aa83",
+    "canonical": "e6680594b29c90aac5712d7d2c68db6be6d4ff6da2cf3ea7b471efa9c98795e0"
+  },
+  "malformedInputNotProcessed": true,
+  "correctedInputUsed": "controle/lucas-lote0047-03-v2.json",
+  "duplicates": [],
+  "gaps": [],
+  "editorialApproval": "pending",
+  "priorBatch0046Reaudit": {
+    "candidates": 40,
+    "valid": 40,
+    "failures": [],
+    "markdownManifestEntries": 9,
+    "markdownOrDownloadFailures": [],
+    "passed": true
+  }
+}

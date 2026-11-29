@@ -1,0 +1,32 @@
+{
+  "id": "ocorrencia-lote0056-fonte-0001",
+  "stage": "0056",
+  "type": "anomalia de transcrição na fonte ACF local",
+  "source": "data.bible-acf.json",
+  "policy": "Texto ACF preservado exatamente na fonte e nos Markdown. Nenhuma correção silenciosa; explicações não reproduzem grafias anômalas quando não necessário.",
+  "occurrences": [
+    {
+      "key": "46-8-0",
+      "passage": "2 Coríntios 9:1–15",
+      "verse": 9,
+      "detail": "Pontuação sem espaçamento após os dois-pontos e ponto e vírgula: «escrito:Espalhou, deu aos pobres;a sua justiça permanece para sempre».",
+      "sourceText": "Conforme está escrito:Espalhou, deu aos pobres;a sua justiça permanece para sempre."
+    },
+    {
+      "key": "48-3-0",
+      "passage": "Efésios 4:1–16",
+      "verse": 8,
+      "detail": "Pontuação sem espaço em «diz:Subindo» e «cativeiro,e»; o texto-fonte foi mantido.",
+      "sourceText": "Por isso diz:Subindo ao alto, levou cativo o cativeiro,e deu dons aos homens."
+    },
+    {
+      "key": "48-3-0",
+      "passage": "Efésios 4:1–16",
+      "verse": 9,
+      "detail": "Caracteres de controle U+0097 aparecem como separadores em «istoele subiuque»; preservados na transcrição ACF.",
+      "sourceText": "Ora, istoele subiuque é, senão que também antes tinha descido às partes mais baixas da terra?"
+    }
+  ],
+  "impact": "As anomalias são tipográficas/encoding na fonte local. O sentido usado nos estudos foi conferido pelo contexto ACF; não foi necessário alterar a redação editorial por causa delas.",
+  "editorialStatus": "pendente"
+}

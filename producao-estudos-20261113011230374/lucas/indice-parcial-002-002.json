@@ -1,0 +1,55 @@
+{
+  "book": "Lucas",
+  "bookIndex": 41,
+  "first": 2,
+  "last": 2,
+  "expected": 124,
+  "producedSoFar": 8,
+  "pending": 116,
+  "exported": 1,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-parcial-002-002",
+  "slug": "lucas",
+  "manifestName": "hashes-parcial-002-002.sha256",
+  "manifestSHA256": "592277fff72f576bad4ad0808a0e90a9eb9e20a02f1aa645ed2909e5f9ba5d49",
+  "files": {
+    "lucas-capitulo-02-parcial.md": "55be803654a1c5ebb39dae0b89274204fb4d1b87468ea4484fd65547fa670392",
+    "relatorio-parcial-002-002.md": "c209aa172f423ffcbdf8bba357f2619c20948ac42bb58aa00a9a8cb41cb597e4"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "41-1-0",
+        "book": "Lucas",
+        "chapter": 2,
+        "start": 1,
+        "end": 7,
+        "title": "O Nascimento de Jesus",
+        "identificacao": "Lucas 2:1–7 — O Nascimento de Jesus",
+        "version": "acf",
+        "verses": [
+          "E aconteceu naqueles dias que saiu um decreto da parte de César Augusto, para que todo o mundo se alistasse",
+          "(Este primeiro alistamento foi feito sendo Quirino presidente da Síria).",
+          "E todos iam alistar-se, cada um à sua própria cidade.",
+          "E subiu também José da Galiléia, da cidade de Nazaré, à Judéia, à cidade de Davi, chamada Belém (porque era da casa e família de Davi),",
+          "A fim de alistar-se com Maria, sua esposa, que estava grávida.",
+          "E aconteceu que, estando eles ali, se cumpriram os dias em que ela havia de dar à luz.",
+          "E deu à luz a seu filho primogênito, e envolveu-o em panos, e deitou-o numa manjedoura, porque não havia lugar para eles na estalagem."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/estudos/41-1-0__o-nascimento-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f9dbf03c77f9e30a13c8c6628259ffe97b26cd631b5a2409852fa72e5892fa81",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "lucas-capitulo-02-parcial.md"
+    }
+  ],
+  "bookComplete": false,
+  "chapterComplete": false,
+  "chapterTitlesExpected": 4,
+  "chapterTitlesExported": 1,
+  "nextTitle": "Lucas 2:8–20",
+  "nextKey": "41-1-7"
+}

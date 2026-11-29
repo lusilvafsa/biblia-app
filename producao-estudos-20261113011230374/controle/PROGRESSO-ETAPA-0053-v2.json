@@ -1,0 +1,35 @@
+{
+  "batch": "0053",
+  "newStudies": 24,
+  "totalProduced": 1714,
+  "totalTitles": 2016,
+  "remaining": 302,
+  "completedBooks": 44,
+  "completedBook": "Romanos",
+  "completedChapters": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "partialChapters": [],
+  "markdownFiles": 10,
+  "downloadFilesVerified": 38,
+  "downloadManifestChecks": {
+    "markdown": 10,
+    "controls": 26
+  },
+  "editorialStatus": "pendente",
+  "next": {
+    "book": "1 Coríntios",
+    "reference": "1 Coríntios 1:1–9",
+    "key": "45-0-0"
+  },
+  "officialFilesModified": false
+}

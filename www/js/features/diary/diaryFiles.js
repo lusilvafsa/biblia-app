@@ -40,6 +40,10 @@ export function escolherJson() {
         resolve(null);
         return;
       }
+      if (arquivo.size > 10 * 1024 * 1024) {
+        resolve('invalido');
+        return;
+      }
       const leitor = new FileReader();
       leitor.onload = () => {
         try {

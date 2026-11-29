@@ -1,0 +1,39 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 56,
+      "expected": 56
+    },
+    {
+      "book": "Deuteronômio",
+      "produced": 65,
+      "expected": 65
+    },
+    {
+      "book": "Josué",
+      "produced": 34,
+      "expected": 34
+    }
+  ],
+  "produced": 276,
+  "validated": 276,
+  "pending": 1740,
+  "next": {
+    "book": "Juízes",
+    "key": "6-0-0",
+    "identificacao": "Juízes 1:1–36 — A Conquista Incompleta"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

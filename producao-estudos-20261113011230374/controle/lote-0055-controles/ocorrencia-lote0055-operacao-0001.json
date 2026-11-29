@@ -1,0 +1,20 @@
+{
+  "id": "ocorrencia-lote0055-operacao-0001",
+  "batch": "0055",
+  "status": "resolvida-sem-gravacao",
+  "failures": [
+    {
+      "description": "Auditoria tentou ler a pasta 2-corintios/estudos antes de sua criação; ENOENT. A inspeção foi ajustada para ignorar diretórios ausentes.",
+      "filesWritten": []
+    },
+    {
+      "description": "Uma consulta de ordenação usou nome de propriedade JavaScript começando por algarismo; erro de sintaxe. A consulta foi corrigida.",
+      "filesWritten": []
+    },
+    {
+      "description": "Uma montagem inicial de exportação usou helpers nulos no verificador de sequência; TypeError antes de criar diretórios ou arquivos.",
+      "filesWritten": []
+    }
+  ],
+  "recovery": "A sequência foi recalculada numericamente a partir dos títulos ACF. A exportação posterior foi validada integralmente; nenhuma ocorrência causou duplicação ou sobrescrita."
+}

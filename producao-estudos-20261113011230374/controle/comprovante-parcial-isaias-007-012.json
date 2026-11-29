@@ -1,0 +1,19 @@
+{
+  "book": "Isaías",
+  "range": "007-012",
+  "studies": 11,
+  "markdownFiles": 7,
+  "files": {
+    "isaias-capitulo-07.md": "769ef96286005f8b2a352e23f86d142a8811344d44f5a002ed510201ee6ce013",
+    "isaias-capitulo-08.md": "093435c380c34b0cd8f98d402f45f405a33ff07b29304cfa01addf8de2b8beed",
+    "isaias-capitulo-09.md": "e3e3b93e9d76bd2d06b375aefbece690991f40c10d70c2e86c68fdc58b96e843",
+    "isaias-capitulo-10.md": "0649c83b9d3a56370b87ccd9780d879763bff05acb5a6d1067ae34b3ce3b6c2a",
+    "isaias-capitulo-11.md": "d771adadea4507603ada9d162dc59162b596eaf7c9183f438abb15c995bc2191",
+    "isaias-capitulo-12.md": "0bc8b86a186aae546b731ca1fc93281b05e1b373a5abd9963d31a5781ecf7772",
+    "relatorio-parcial-007-012.md": "34807e6eb83814235f235567af3d10cf1fc0d1af537f1c6eacaa0698cebed84f",
+    "hashes-parcial-007-012.sha256": "818cb7a4391ac0c863435cefcf2f773f72653a8d1e0dc829dec304db5e829d50"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/isaias",
+  "hashesVerified": true,
+  "bookComplete": false
+}

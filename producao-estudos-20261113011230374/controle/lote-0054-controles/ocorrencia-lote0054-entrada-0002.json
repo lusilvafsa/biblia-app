@@ -1,0 +1,12 @@
+{
+  "id": "ocorrencia-lote0054-entrada-0002",
+  "batch": "0054",
+  "status": "resolvida-sem-gravacao",
+  "details": [
+    "A primeira chamada de exportação falhou na análise do JavaScript por delimitadores de template em texto Markdown. Nenhum comando de gravação foi executado.",
+    "A chamada seguinte interrompeu a pré-checagem porque buscou capítulo/início/fim no objeto editorial; esses metadados estão em passagem.acf.json. Nenhuma gravação ocorreu.",
+    "A chamada corrigida leu os metadados ACF, validou todos os sete candidatos, exportou os arquivos novos e passou as verificações SHA-256."
+  ],
+  "filesCreatedByFailedAttempts": [],
+  "recovery": "Usada nova chamada com a fonte dos metadados corrigida. Os arquivos anteriores não foram substituídos."
+}

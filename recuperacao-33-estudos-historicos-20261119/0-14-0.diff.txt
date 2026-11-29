@@ -1,0 +1,7 @@
+    +  '0-14-0': {
+    +    ref: 'Gênesis 15:1',
+    +    explicacao: 'Deus encoraja Abrão e se apresenta como sua proteção e recompensa, depois da vitória narrada no capítulo anterior.',
+    +    contexto: 'A promessa vem após Abrão recusar os bens do rei de Sodoma e introduz uma conversa sobre seu futuro.',
+    +    aplicacao: 'A confiança pode ser fortalecida pela lembrança de que a segurança última de Abrão está em Deus.',
+    +    conceitos: 'A expressão "grandíssimo galardão" pode ser entendida como Deus sendo a recompensa de Abrão ou como promessa de recompensa dada por Deus.',
+    +  },

@@ -1,0 +1,343 @@
+{
+  "batch": "0052",
+  "sourceResume": "controle/RETOMADA-0051.json",
+  "requestedStart": {
+    "book": "Atos",
+    "key": "43-16-21",
+    "identificacao": "Atos 17:22–34 — O Discurso no Areópago"
+  },
+  "newStudies": 40,
+  "bookCounts": {
+    "Atos": 26,
+    "Romanos": 14
+  },
+  "completeMarkdownFiles": 18,
+  "partialMarkdownFiles": 0,
+  "studies": [
+    {
+      "key": "43-16-21",
+      "identificacao": "Atos 17:22–34 — O Discurso no Areópago",
+      "range": "Atos 17:22–34",
+      "candidate": "atos/estudos/43-16-21__o-discurso-no-areopago/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b088e8d702d6877ed86790c8212acc09127d62004253030327a4d32a264149bf",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-17-0",
+      "identificacao": "Atos 18:1–17 — Paulo em Corinto",
+      "range": "Atos 18:1–17",
+      "candidate": "atos/estudos/43-17-0__paulo-em-corinto/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "16cfe96477ff5cc78426bce167477911693346ec434eab2de028e96724bacee8",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-17-17",
+      "identificacao": "Atos 18:18–23 — Paulo Volta a Antioquia",
+      "range": "Atos 18:18–23",
+      "candidate": "atos/estudos/43-17-17__paulo-volta-a-antioquia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "41aeddae98966d900754d5b0df97fd602a812decf2ad775660fa4e9cb5cd4e6a",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-17-23",
+      "identificacao": "Atos 18:24–28 — Apolo em Éfeso",
+      "range": "Atos 18:24–28",
+      "candidate": "atos/estudos/43-17-23__apolo-em-efeso/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7d66b314a21dabe31108331f5a78ec77df6a8ad246403eb83800f3f7ad25365b",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-18-0",
+      "identificacao": "Atos 19:1–22 — Paulo em Éfeso",
+      "range": "Atos 19:1–22",
+      "candidate": "atos/estudos/43-18-0__paulo-em-efeso/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6c0958b01fcc2367de0bd7c65921b065bdda7221f133879e5e4cb538c6968da4",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-18-22",
+      "identificacao": "Atos 19:23–41 — O Tumulto em Éfeso",
+      "range": "Atos 19:23–41",
+      "candidate": "atos/estudos/43-18-22__o-tumulto-em-efeso/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4e8959ec3a1c8496bff02cd6fb3084a0cd64d32588058ea2e1ae16b840bc2ffd",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-19-0",
+      "identificacao": "Atos 20:1–6 — Paulo na Macedônia e na Grécia",
+      "range": "Atos 20:1–6",
+      "candidate": "atos/estudos/43-19-0__paulo-na-macedonia-e-na-grecia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "092f2a3c6deaa11057e07fd6f8837d3fee56337269d8e55a442b35220399a0e1",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-19-6",
+      "identificacao": "Atos 20:7–16 — Êutico Ressuscitado em Trôade",
+      "range": "Atos 20:7–16",
+      "candidate": "atos/estudos/43-19-6__eutico-ressuscitado-em-troade/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4566fedd88ebcc40ed2adaa1bb46bf49f687855e407684378659c77f1853c4b9",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-19-16",
+      "identificacao": "Atos 20:17–38 — A Despedida dos Anciãos de Éfeso",
+      "range": "Atos 20:17–38",
+      "candidate": "atos/estudos/43-19-16__a-despedida-dos-anciaos-de-efeso/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "695e2448bdde317dc87cff9e5d2c67b5a8e6c6ddd0db4ca9fe7a54db40bee5be",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-20-0",
+      "identificacao": "Atos 21:1–16 — A Viagem a Jerusalém",
+      "range": "Atos 21:1–16",
+      "candidate": "atos/estudos/43-20-0__a-viagem-a-jerusalem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "29e803cb8199dca70cc8caacb262a91e0ab6121f1126c5b9558b138d764f0572",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-20-16",
+      "identificacao": "Atos 21:17–26 — Paulo em Jerusalém",
+      "range": "Atos 21:17–26",
+      "candidate": "atos/estudos/43-20-16__paulo-em-jerusalem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "84a9501da5047e792e3e9e4b39fedf5e6d0e804cd6f4c4f8a7266205120b7bc5",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-20-26",
+      "identificacao": "Atos 21:27–40 — A Prisão de Paulo",
+      "range": "Atos 21:27–40",
+      "candidate": "atos/estudos/43-20-26__a-prisao-de-paulo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "273b54fd76d319901867b9f068429f1a0f2a19a045e0d78ead019b9733e69866",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-21-0",
+      "identificacao": "Atos 22:1–21 — Paulo se Defende Diante do Povo",
+      "range": "Atos 22:1–21",
+      "candidate": "atos/estudos/43-21-0__paulo-se-defende-diante-do-povo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4f435aa13096aa68e78cc07aceb8f27841c195cb955f203ac539cbccfaed435f",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-21-21",
+      "identificacao": "Atos 22:22–30 — Paulo, Cidadão Romano",
+      "range": "Atos 22:22–30",
+      "candidate": "atos/estudos/43-21-21__paulo-cidadao-romano/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4393dec0f58d799e059dba5aa81325064e3038d54b1bdcfcf6db12a7129848d0",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-22-0",
+      "identificacao": "Atos 23:1–11 — Paulo Diante do Sinédrio",
+      "range": "Atos 23:1–11",
+      "candidate": "atos/estudos/43-22-0__paulo-diante-do-sinedrio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6a61866acba81f3e757a4f37fd0c1eb3e1c95cb142fd04d7a2bac24e2fffff3a",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-22-11",
+      "identificacao": "Atos 23:12–35 — A Conspiração contra Paulo",
+      "range": "Atos 23:12–35",
+      "candidate": "atos/estudos/43-22-11__a-conspiracao-contra-paulo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "17099c3326b640e7b74d7916855316c4f7920f3428c0277992fc024e37a5043c",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-23-0",
+      "identificacao": "Atos 24:1–27 — Paulo Diante de Félix",
+      "range": "Atos 24:1–27",
+      "candidate": "atos/estudos/43-23-0__paulo-diante-de-felix/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d64221bf1826fcd9dde862cddae039839c6e86893742e6b44ec7119079afa9d3",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-24-0",
+      "identificacao": "Atos 25:1–12 — Paulo Diante de Festo",
+      "range": "Atos 25:1–12",
+      "candidate": "atos/estudos/43-24-0__paulo-diante-de-festo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1ab8afe5d2ff7f84dce055f8442f568b41ee00a4944d7855b29db4e1d59eb9a7",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-24-12",
+      "identificacao": "Atos 25:13–27 — Festo Consulta o Rei Agripa",
+      "range": "Atos 25:13–27",
+      "candidate": "atos/estudos/43-24-12__festo-consulta-o-rei-agripa/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "486d0eeca4825553acb7e0af586db16e0d11b0e3d661e9d0f4336c01c390f9b3",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-25-0",
+      "identificacao": "Atos 26:1–32 — Paulo Diante de Agripa",
+      "range": "Atos 26:1–32",
+      "candidate": "atos/estudos/43-25-0__paulo-diante-de-agripa/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "62198a540647c9588ad5872a8609be829b0adac6bab8fc327012ffa38a1534d4",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-26-0",
+      "identificacao": "Atos 27:1–12 — A Viagem a Roma",
+      "range": "Atos 27:1–12",
+      "candidate": "atos/estudos/43-26-0__a-viagem-a-roma/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a09b2d6accb1b16a30b3560f6aab482a6c636989f2673a03fb42f0c848949ba7",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-26-12",
+      "identificacao": "Atos 27:13–26 — A Tempestade no Mar",
+      "range": "Atos 27:13–26",
+      "candidate": "atos/estudos/43-26-12__a-tempestade-no-mar/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1e94ee67c422741c4259fb1b9a77dc9cd7abd03c1c4815fe9986b1d7b665a5ca",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-26-26",
+      "identificacao": "Atos 27:27–44 — O Naufrágio",
+      "range": "Atos 27:27–44",
+      "candidate": "atos/estudos/43-26-26__o-naufragio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4e3c43991e634c61856ef5d9fd4593a26ab5bfba1fac8b73f7ce6c1a5fd19412",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-27-0",
+      "identificacao": "Atos 28:1–10 — Paulo na Ilha de Malta",
+      "range": "Atos 28:1–10",
+      "candidate": "atos/estudos/43-27-0__paulo-na-ilha-de-malta/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "94d5c788983f79191231e3dbfe9330c032d5d9547cbd1f579666cef2c6b465f5",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-27-10",
+      "identificacao": "Atos 28:11–16 — A Chegada a Roma",
+      "range": "Atos 28:11–16",
+      "candidate": "atos/estudos/43-27-10__a-chegada-a-roma/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "fdf6a1b1c68fb46b058ae4eb9212d29c63966c492d3bfd57c981b82dc71c21c9",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "43-27-16",
+      "identificacao": "Atos 28:17–31 — Paulo Prega aos Judeus em Roma",
+      "range": "Atos 28:17–31",
+      "candidate": "atos/estudos/43-27-16__paulo-prega-aos-judeus-em-roma/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c50157a1f61a8e82bc10afda81e69738e1a74231644da74c596b285146b9699e",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-0-0",
+      "identificacao": "Romanos 1:1–7 — Saudação",
+      "range": "Romanos 1:1–7",
+      "candidate": "romanos/estudos/44-0-0__saudacao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0b66aa72e97895c676f6249ec6172719703e54f43cae9f2382006150618e21d7",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-0-7",
+      "identificacao": "Romanos 1:8–15 — Paulo Deseja Visitar Roma",
+      "range": "Romanos 1:8–15",
+      "candidate": "romanos/estudos/44-0-7__paulo-deseja-visitar-roma/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "31a8be1ea3f6649d7f69bb8f2adc1020a215626ec74dec3df946cd46322bc89e",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-0-15",
+      "identificacao": "Romanos 1:16–17 — O Evangelho, Poder de Deus",
+      "range": "Romanos 1:16–17",
+      "candidate": "romanos/estudos/44-0-15__o-evangelho-poder-de-deus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "29b2c4ef91b77930960e035253b362c885c003e81530c70cc570fca9351e8d7a",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-0-17",
+      "identificacao": "Romanos 1:18–32 — A Ira de Deus contra a Impiedade",
+      "range": "Romanos 1:18–32",
+      "candidate": "romanos/estudos/44-0-17__a-ira-de-deus-contra-a-impiedade/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "2826cd2ab82c75d2d6085925fe03a18d8f8fcd7ab377fc4e36342b5c9c020579",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-1-0",
+      "identificacao": "Romanos 2:1–16 — O Justo Juízo de Deus",
+      "range": "Romanos 2:1–16",
+      "candidate": "romanos/estudos/44-1-0__o-justo-juizo-de-deus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b18fe96b32b63c445fafbc6e19f6554b298f18369f029d024193b31035283e0f",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-1-16",
+      "identificacao": "Romanos 2:17–29 — Os Judeus e a Lei",
+      "range": "Romanos 2:17–29",
+      "candidate": "romanos/estudos/44-1-16__os-judeus-e-a-lei/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "95180023d0d7d8d1d1b3d51770496216c89aa13743a02c3e011d883294d37ce6",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-2-0",
+      "identificacao": "Romanos 3:1–8 — A Fidelidade de Deus",
+      "range": "Romanos 3:1–8",
+      "candidate": "romanos/estudos/44-2-0__a-fidelidade-de-deus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "459fbbf9cb0c37d5acc8fd8b02e110a29eac7ef7512b3dd39678ae4a295086a8",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-2-8",
+      "identificacao": "Romanos 3:9–20 — Todos São Pecadores",
+      "range": "Romanos 3:9–20",
+      "candidate": "romanos/estudos/44-2-8__todos-sao-pecadores/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "15d34df135db34708a12283a21276b8ff0e4fb4f75144ed197de9ebc8123e24b",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-2-20",
+      "identificacao": "Romanos 3:21–31 — Justificação pela Fé",
+      "range": "Romanos 3:21–31",
+      "candidate": "romanos/estudos/44-2-20__justificacao-pela-fe/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "564990ff34030f676ac2f8a76723b8f29f8ead394b9b7a44c3510a04b58b20d0",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-3-0",
+      "identificacao": "Romanos 4:1–25 — A Fé de Abraão",
+      "range": "Romanos 4:1–25",
+      "candidate": "romanos/estudos/44-3-0__a-fe-de-abraao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "5e16f522b5c43fa3dde55e48b5e8a111d655cc2a7a0b77b3653acc802b058039",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-4-0",
+      "identificacao": "Romanos 5:1–11 — Paz com Deus",
+      "range": "Romanos 5:1–11",
+      "candidate": "romanos/estudos/44-4-0__paz-com-deus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a0f8d1aed8e73b16fac9aaed95817434db546ef3ae5fd05cda30ae2f467a728c",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-4-11",
+      "identificacao": "Romanos 5:12–21 — Adão e Cristo",
+      "range": "Romanos 5:12–21",
+      "candidate": "romanos/estudos/44-4-11__adao-e-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f6ac28c6da9cb1a564f88dcf912a450fee3903b740458e033d7292fa84319811",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-5-0",
+      "identificacao": "Romanos 6:1–14 — Mortos para o Pecado",
+      "range": "Romanos 6:1–14",
+      "candidate": "romanos/estudos/44-5-0__mortos-para-o-pecado/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "532bc9b0b044468e26d356567f7736e60bec462a3372b4b3af9d14c566f1f748",
+      "status": "validado-ACF; revisão editorial pendente"
+    },
+    {
+      "key": "44-5-14",
+      "identificacao": "Romanos 6:15–23 — Escravos da Justiça",
+      "range": "Romanos 6:15–23",
+      "candidate": "romanos/estudos/44-5-14__escravos-da-justica/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7ce5d8a294000893df715fc1f42edd61af9e30ec14e15d721a1ce9169dacbcc8",
+      "status": "validado-ACF; revisão editorial pendente"
+    }
+  ],
+  "next": {
+    "book": "Romanos",
+    "key": "44-6-0",
+    "identificacao": "Romanos 7:1–6 — Livres da Lei"
+  }
+}

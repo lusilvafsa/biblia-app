@@ -1,0 +1,67 @@
+{
+  "batch": "0051",
+  "previousResume": "RETOMADA-0050-v9.json",
+  "producedThisExecution": 40,
+  "producedAccumulated": 1650,
+  "remaining": 366,
+  "completedBooks": 42,
+  "currentBook": "Atos",
+  "currentBookProduced": 52,
+  "currentBookExpected": 78,
+  "currentBookPending": 26,
+  "completeChaptersThisExecution": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "partialChaptersThisExecution": [
+    {
+      "chapter": 17,
+      "produced": 3,
+      "expected": 4,
+      "nextKey": "43-16-21"
+    }
+  ],
+  "markdownFilesThisExecution": 13,
+  "downloadsFilesThisExecution": 16,
+  "validation": {
+    "structural": 40,
+    "acf": 40,
+    "syntax": 40,
+    "errors": 0,
+    "warnings": 0
+  },
+  "editorialApproval": "pendente",
+  "next": {
+    "book": "Atos",
+    "key": "43-16-21",
+    "identificacao": "Atos 17:22–34 — O Discurso no Areópago"
+  },
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "officialFilesUnmodified": true,
+  "manifest": {
+    "path": "controle/HASHES-LOTE-0051.sha256",
+    "entries": 333,
+    "sha256": "c9d297b93e4de1054dcd37a4b703e894d4f9d24e535d98fddcd190936eb25356"
+  },
+  "receipt": "controle/comprovante-entrega-lote0051.json",
+  "occurrences": [
+    "controle/ocorrencia-lote0051-entrada-0001.json",
+    "controle/ocorrencia-lote0051-entrada-0002.json",
+    "controle/ocorrencia-lote0051-entrada-0003.json",
+    "controle/ocorrencia-lote0051-fonte-0001.json"
+  ]
+}

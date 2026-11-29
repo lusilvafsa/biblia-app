@@ -1,0 +1,25 @@
+{
+  "batch": "0054",
+  "producedThisExecution": 7,
+  "validatedThisExecution": 7,
+  "totalProduced": 1721,
+  "totalValidated": 1721,
+  "pending": 295,
+  "completedBooks": 44,
+  "currentBook": "1 Coríntios",
+  "currentBookExpected": 33,
+  "currentBookProduced": 7,
+  "currentBookPending": 26,
+  "chaptersCompletedThisExecution": [
+    1,
+    2,
+    3
+  ],
+  "markdownThisExecution": 3,
+  "editorialStatus": "pendente",
+  "next": {
+    "book": "1 Coríntios",
+    "key": "45-3-0",
+    "identificacao": "1 Coríntios 4:1–13 — Ministros de Cristo"
+  }
+}

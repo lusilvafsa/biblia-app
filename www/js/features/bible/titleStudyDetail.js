@@ -136,7 +136,9 @@ export const titleStudyDetailPage = {
       entry = await getTitleEntry(params.book, params.chapter, params.verse);
     } catch (error) {
       if (!isCurrent()) return;
-      container.innerHTML = `<p class="state-message error">${error.message || 'Não foi possível abrir o estudo.'}</p>`;
+      const mensagem = error?.message || 'Não foi possível abrir o estudo.';
+      const aviso = el('p', { className: 'state-message error' }, mensagem);
+      container.replaceChildren(aviso);
       return;
     }
 

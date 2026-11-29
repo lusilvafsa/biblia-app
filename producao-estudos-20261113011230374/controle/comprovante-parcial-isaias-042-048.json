@@ -1,0 +1,20 @@
+{
+  "book": "Isaías",
+  "range": "042-048",
+  "studies": 10,
+  "markdownFiles": 8,
+  "files": {
+    "isaias-capitulo-42.md": "beb3add13db8e9f54c40e570052af651e77840bb346aaefd7f89145422229978",
+    "isaias-capitulo-43.md": "15626540cf9e03a1ddda78d81aa47b157eb439a4585f9a745564208ef96850fc",
+    "isaias-capitulo-44.md": "0d0cf2623163820049f192ab611e05876c4c464a0f66ce42112fde0d07f3f785",
+    "isaias-capitulo-45.md": "c1de64ba4043b632f036c134159ee718b05eae81c556fca7bade4b196a974df8",
+    "isaias-capitulo-46.md": "516bbe8d04b69bef75013766366659aedcbbff2254f810dc79de4c278bc1ba3d",
+    "isaias-capitulo-47.md": "9f1b13f20cb6103e388fa0526aeefb3bc7f0858c46c197a5c849a7aeae4621af",
+    "isaias-capitulo-48.md": "1b5ee5952c16dec69f27e5eeee57484fe6274afc07e6324d2457e27574aff081",
+    "relatorio-parcial-042-048.md": "fbe910929e6fc93f32f0a624ec44960afdeaaafe0af521f559124f85e2b2a3c4",
+    "hashes-parcial-042-048.sha256": "20bcb71e5c96672adf872ceddf2340127a439e3bc12b613321b794c5fda45c17"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/isaias",
+  "hashesVerified": true,
+  "bookComplete": false
+}

@@ -1,0 +1,21 @@
+{
+  "id": "lote0051-fonte-0001",
+  "date": "2026-11-14",
+  "type": "anomalias-preservadas-na-fonte-acf",
+  "scope": "Atos 5:1–17:21, somente texto local da ACF",
+  "findings": [
+    {
+      "reference": "Atos 13:38",
+      "sourceText": "homens irmàos",
+      "note": "Grafia tipográfica anômala preservada na fonte e no excerto ACF do Markdown; não foi repetida na redação explicativa. Não altera o sentido do anúncio de perdão."
+    },
+    {
+      "reference": "Atos 13:47",
+      "sourceText": "mandou:eu te pus para luz dos gentios,a fim",
+      "note": "Espaçamento ausente após pontuação no texto ACF local; preservado no excerto, mas não reproduzido na explicação. A referência a Isaías é identificável e a anomalia não altera a interpretação."
+    }
+  ],
+  "sourceModified": false,
+  "officialFilesModified": false,
+  "impact": "As anomalias não alteraram o conteúdo interpretativo dos estudos. O texto bíblico de origem foi mantido sem correção silenciosa."
+}

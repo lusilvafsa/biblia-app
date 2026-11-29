@@ -1,0 +1,20 @@
+{
+  "id": "ocorrencia-lote0057-operacao-0002",
+  "stage": "0057",
+  "events": [
+    {
+      "failure": "O primeiro finalizador chamou write() antes de criar os diretórios novos de exportação; ENOENT ao gravar Efésios 6 completo.",
+      "cause": "Pastas de Markdown não foram criadas após a prechecagem de ausência.",
+      "impact": "Nenhum Markdown foi gravado nessa tentativa; os candidatos e logs de sintaxe permaneceram íntegros.",
+      "resolution": "Finalizador sucessor criou apenas as pastas previamente confirmadas ausentes; exportou os arquivos com flag wx e conferiu as cópias."
+    },
+    {
+      "failure": "O finalizador sucessor tentou conferir HASHES-CONTROLES-LOTE-0057.sha256 com cwd na pasta de controles, embora os caminhos do manifesto sejam relativos à raiz Downloads.",
+      "cause": "Diretório de trabalho incorreto para sha256sum -c.",
+      "impact": "A conferência final parou após os arquivos já terem sido entregues; nenhum arquivo foi alterado pela tentativa de leitura.",
+      "resolution": "Reexecutar sha256sum -c a partir da raiz Downloads, validar também manifests técnicos a partir da raiz do projeto e manifestos por livro em suas pastas."
+    }
+  ],
+  "integrity": "Falhas operacionais documentadas; correções limitadas aos novos arquivos de controle, sem sobrescrita de entregas.",
+  "editorialStatus": "pendente"
+}

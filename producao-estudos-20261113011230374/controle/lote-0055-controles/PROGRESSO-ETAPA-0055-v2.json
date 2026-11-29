@@ -1,0 +1,16 @@
+{
+  "batch": "0055",
+  "successorOf": "PROGRESSO-ETAPA-0055.json",
+  "producedThisExecution": 40,
+  "totalProduced": 1761,
+  "pending": 255,
+  "prevalidationOccurrencesThisExecution": 0,
+  "previousStagePrevalidationOccurrences": 4,
+  "operationalReadOnlyFailures": 3,
+  "next": {
+    "book": "2 Coríntios",
+    "key": "46-7-0",
+    "identificacao": "2 Coríntios 8:1–15 — A Generosidade das Igrejas da Macedônia"
+  },
+  "editorialStatus": "pendente"
+}

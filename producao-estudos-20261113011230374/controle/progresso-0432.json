@@ -1,0 +1,64 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 56,
+      "expected": 56
+    },
+    {
+      "book": "Deuteronômio",
+      "produced": 65,
+      "expected": 65
+    },
+    {
+      "book": "Josué",
+      "produced": 34,
+      "expected": 34
+    },
+    {
+      "book": "Juízes",
+      "produced": 32,
+      "expected": 32
+    },
+    {
+      "book": "Rute",
+      "produced": 6,
+      "expected": 6
+    },
+    {
+      "book": "1 Samuel",
+      "produced": 38,
+      "expected": 38
+    },
+    {
+      "book": "2 Samuel",
+      "produced": 33,
+      "expected": 33
+    },
+    {
+      "book": "1 Reis",
+      "produced": 47,
+      "expected": 47
+    }
+  ],
+  "produced": 432,
+  "validated": 432,
+  "pending": 1584,
+  "next": {
+    "book": "2 Reis",
+    "key": "11-0-0",
+    "identificacao": "2 Reis 1:1–18 — Elias e Acazias"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

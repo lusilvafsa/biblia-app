@@ -1,0 +1,26 @@
+{
+  "record": "ajuste de metadados da etapa 0034; registros anteriores preservados",
+  "cause": "O registrar-retomada.v2.py calcula newStudiesThisExecution e newChapterMarkdownThisExecution contra uma linha de base histórica fixa, não contra RETOMADA-0033.",
+  "resume": "RETOMADA-0034.json",
+  "previousProduced": 1090,
+  "currentProduced": 1110,
+  "actualNewStudiesThisBatch": 20,
+  "resumeFieldNewStudiesThisExecution": 158,
+  "actualNewChapterMarkdownDelivered": 17,
+  "resumeFieldNewChapterMarkdownThisExecution": 130,
+  "chaptersByBook": {
+    "Oséias": 14,
+    "Joel": 3
+  },
+  "validationErrors": 0,
+  "validationWarnings": 0,
+  "deliveryReceipts": [
+    "comprovante das entregas em entrega-oseias-0001.json e entrega-joel-0001.json"
+  ],
+  "next": {
+    "book": "Amós",
+    "key": "29-0-0",
+    "identificacao": "Amós 1:1–15 — Juízo sobre as Nações Vizinhas"
+  },
+  "action": "A contagem desta execução foi calculada pela diferença verificável entre RETOMADA-0033 e progresso-1110. Nenhum registro anterior foi sobrescrito."
+}

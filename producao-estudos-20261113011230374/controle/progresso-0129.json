@@ -1,0 +1,29 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 8,
+      "expected": 56
+    }
+  ],
+  "produced": 129,
+  "validated": 129,
+  "pending": 1887,
+  "next": {
+    "book": "Números",
+    "key": "3-6-0",
+    "identificacao": "Números 7:1–89 — As Ofertas dos Chefes das Tribos"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

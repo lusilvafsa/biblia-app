@@ -1,0 +1,21 @@
+{
+  "id": "ocorrencia-lote0049-fonte-0001",
+  "batch": "0049",
+  "timestampUTC": "2026-11-14T19:19:40.558398+00:00",
+  "type": "anomalias_no_texto_acf_local",
+  "source": "inventario-inicial.json / texto ACF usado para João 10:22–42 e João 12:37–50",
+  "findings": [
+    {
+      "reference": "João 10:36",
+      "observedText": "«quele a quem o Pai santificou, e enviou ao mundo",
+      "issue": "O versículo inicia com o caractere « no lugar de uma inicial alfabética esperada; registro literal da fonte local."
+    },
+    {
+      "reference": "João 12:39",
+      "observedText": "Por isso não podiam crer, entào Isaías disse outra vez:",
+      "issue": "A palavra contém acento/forma gráfica anômala no texto local."
+    }
+  ],
+  "action": "Preservar o texto oficial sem alteração. Os estudos não dependem da correção dessas formas; os Markdown reproduzem fielmente a fonte local e esta ocorrência fica disponível para auditoria editorial.",
+  "officialFilesModified": false
+}

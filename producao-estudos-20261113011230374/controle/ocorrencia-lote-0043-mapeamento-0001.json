@@ -1,0 +1,45 @@
+{
+  "stage": "lote-0043",
+  "dateUTC": "2026-11-14T13:56:43.191Z",
+  "inputFailure": {
+    "file": "mateus-marcos-lote01.json",
+    "key": "39-25-40",
+    "cause": "chave inexistente no inventário; processador parou antes de escrever esse item",
+    "preserved": true
+  },
+  "semanticMapping": {
+    "details": "Dois candidatos deste lote foram escritos sob chaves 39-25-46 e 39-25-56 com conteúdo deslocado. Também havia candidato preexistente em 39-25-68 identificado como Pedro, mas com texto do julgamento diante do sumo sacerdote. Todos os arquivos originais permanecem preservados; correções sucessoras com mapeamento ACF foram geradas e validadas em diretório separado.",
+    "supersededPreservedPaths": [
+      "mateus/estudos/39-25-46__prisao-de-jesus",
+      "mateus/estudos/39-25-56__jesus-perante-o-sinedrio",
+      "mateus/estudos/39-25-68__pedro-nega-jesus"
+    ],
+    "correctedSuccessors": [
+      {
+        "key": "39-25-46",
+        "path": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-46-prisao/titleStudies.v2.candidate.mjs",
+        "sha256": "09bec97977b286164d218a484e1ed5ad178ac449e43dacd295e65f86ddc3dd23"
+      },
+      {
+        "key": "39-25-56",
+        "path": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-56-julgamento-sumo-sacerdote/titleStudies.v2.candidate.mjs",
+        "sha256": "a100da9a328da92906b980dd42979f11356e086cd330a6cd9b5798d31028501d"
+      },
+      {
+        "key": "39-25-68",
+        "path": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-68-pedro-nega/titleStudies.v2.candidate.mjs",
+        "sha256": "888630cfc44a2c35217400e04ba2746fad9286a57cc5f4af0025d51239ce6d8d"
+      }
+    ]
+  },
+  "exportFailure": {
+    "book": "Marcos",
+    "chapter": 3,
+    "cause": "exportador integral por intervalo encontrou títulos 40-2-19 e posteriores ainda pendentes; foi preservada a pasta vazia da tentativa e criado Markdown parcial em diretório novo.",
+    "preserved": true
+  },
+  "otherNoWriteFailures": [
+    "Falhas ao montar diretório de correções por ausência de diretório-pai, erro de variável e validação de destino temporário; nenhuma ferramenta ou arquivo existente foi modificado."
+  ],
+  "editorialApproval": "pendente"
+}

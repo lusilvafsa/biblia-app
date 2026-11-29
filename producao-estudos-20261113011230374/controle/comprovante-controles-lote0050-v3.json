@@ -1,0 +1,115 @@
+{
+  "batch": "0050",
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0050-controles",
+  "verifiedFiles": 21,
+  "files": [
+    {
+      "name": "HASHES-LOTE-0050.sha256",
+      "source": "controle/HASHES-LOTE-0050.sha256",
+      "sha256": "cc285dd65c4b12785395b240df75068e77a3d07117742e2f40c5e1e8ba181a26"
+    },
+    {
+      "name": "LOTE-0050.md",
+      "source": "controle/LOTE-0050.md",
+      "sha256": "c55ca022d6111c4ef835ea7aae50c2d5d1560ad5f60f3446af05a60db89fd9a4"
+    },
+    {
+      "name": "PACOTE-LOTE-0050.sha256",
+      "source": "controle/PACOTE-LOTE-0050.sha256",
+      "sha256": "8128e0e3df988f2e7e48e9a7d81dec4413df08f030a74acc9e175f956dc1256e"
+    },
+    {
+      "name": "PROGRESSO-ETAPA-0050.json",
+      "source": "controle/PROGRESSO-ETAPA-0050.json",
+      "sha256": "2be937806f89ec830b9c5d41c9e40737dc8881c5d0590e6530a33523e0a1bba7"
+    },
+    {
+      "name": "PROGRESSO-ETAPA-0050.md",
+      "source": "controle/PROGRESSO-ETAPA-0050.md",
+      "sha256": "c7d0268e1decc901304bff6b49cfa82560453ed633d01bb82bc7fff45891a595"
+    },
+    {
+      "name": "RETOMADA-0050-v2.json",
+      "source": "controle/RETOMADA-0050-v2.json",
+      "sha256": "0260444382c7f5574ecf813f31dc4ff2beaffb4e87dc1da2ac408be25475210a"
+    },
+    {
+      "name": "RETOMADA-0050-v3.json",
+      "source": "controle/RETOMADA-0050-v3.json",
+      "sha256": "2d58a2958a86b752f13cdb475198f3e43804c91c2bbc078a46cbfc936f9c69e8"
+    },
+    {
+      "name": "RETOMADA-0050.json",
+      "source": "controle/RETOMADA-0050.json",
+      "sha256": "3eb95cd713c06c91e7386ad962dd3b5f2eda5a5a0f2e438ead318fc931949516"
+    },
+    {
+      "name": "auditoria-lote-0050-0001.json",
+      "source": "controle/auditoria-lote-0050-0001.json",
+      "sha256": "54f03894516ed626819caa1e27fcf28495420f907435a1b8402bc79d83e81994"
+    },
+    {
+      "name": "comprovante-controles-lote0050-v2.json",
+      "source": "controle/comprovante-controles-lote0050-v2.json",
+      "sha256": "3a7a559906f3b351f9fc6ad7e24652e9ef0c4073e9143edc2e86069bc38f1cd8"
+    },
+    {
+      "name": "comprovante-entrega-lote0050.json",
+      "source": "controle/comprovante-entrega-lote0050.json",
+      "sha256": "26b44cd26947b177d213df865b1e2fb20ef8ce1f88549b5ffafc00e0594b9f36"
+    },
+    {
+      "name": "hashes-atos-lote-0050.sha256",
+      "source": "atos/markdown-lote-0050-v3/hashes-lote-0050.sha256",
+      "sha256": "c0785627115f249b9b5eb22856202f0d5457e99aeba1575251a259646ef80367"
+    },
+    {
+      "name": "joao-atos-lote0050-01.json",
+      "source": "controle/joao-atos-lote0050-01.json",
+      "sha256": "fde111bd7b94538fdc35a762e9eabcf3dd51e9e929db952eaaf03b6c5bd9d25d"
+    },
+    {
+      "name": "joao-atos-lote0050-02.json",
+      "source": "controle/joao-atos-lote0050-02.json",
+      "sha256": "60dc25863fd2dc8f4b05071ecd16f01eb939e358177fcc177a1d4a92a37136f9"
+    },
+    {
+      "name": "joao-atos-lote0050-03.json",
+      "source": "controle/joao-atos-lote0050-03.json",
+      "sha256": "98d6d888c82369bf16572f34008a19b425eb0a0ad10f926e42252b17cb231df3"
+    },
+    {
+      "name": "joao-atos-lote0050-04.json",
+      "source": "controle/joao-atos-lote0050-04.json",
+      "sha256": "33d7e81088dd2190238d9ccf2930e14999e591f5611d62a642fe934d2224e4ad"
+    },
+    {
+      "name": "ocorrencia-lote0050-controles-0001.json",
+      "source": "controle/ocorrencia-lote0050-controles-0001.json",
+      "sha256": "e97a10953000319c3a2f73d53d101096509faf88a555b21d7cd17b6707545fb8"
+    },
+    {
+      "name": "ocorrencia-lote0050-controles-0002.json",
+      "source": "controle/ocorrencia-lote0050-controles-0002.json",
+      "sha256": "44698553271be9c69d2cd1c2a542255031f358ba3e8e0aa586e06165e15fe501"
+    },
+    {
+      "name": "ocorrencia-lote0050-exportacao-0001.json",
+      "source": "controle/ocorrencia-lote0050-exportacao-0001.json",
+      "sha256": "c1213c597e25e91f1d36a1c6ca02365187bb556a495820e20101b64230086a85"
+    },
+    {
+      "name": "ocorrencia-lote0050-fonte-0001.json",
+      "source": "controle/ocorrencia-lote0050-fonte-0001.json",
+      "sha256": "8f0db3ac8e47b4670ff9d6d356cdb29c714d4ac12e517107f70121df1b276683"
+    },
+    {
+      "name": "progresso-1610.json",
+      "source": "controle/progresso-1610.json",
+      "sha256": "2d7f2fa8e6e48fb6126005e8d633dd4733fd9aa7c2d086d1efd9b9413f914b0e"
+    }
+  ],
+  "verification": "SHA-256 fonte/destino conferido para cada arquivo listado",
+  "manifestCopy": "PACOTE-CONTROLES-LOTE-0050.sha256 será gerado e verificado após os controles sucessores",
+  "supersedes": "comprovante-controles-lote0050-v2.json (registro intermediário, não comprobatório)"
+}

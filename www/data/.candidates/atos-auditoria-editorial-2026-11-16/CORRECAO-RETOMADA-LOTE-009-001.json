@@ -1,0 +1,12 @@
+{
+  "control": "PROGRESSO-LOTE-009.json",
+  "preserved": true,
+  "reportedNext": "Atos 3:18–27",
+  "acfChapter3VerseCount": 26,
+  "invalidReference": "Atos 3:27",
+  "correctedSequence": [
+    "Atos 3:18–26",
+    "Atos 4:1"
+  ],
+  "reason": "O capítulo 3 da ACF termina no versículo 26; lote de dez referências inclui Atos 4:1 para manter sequência e tamanho."
+}

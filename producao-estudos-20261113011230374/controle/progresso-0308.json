@@ -1,0 +1,44 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 56,
+      "expected": 56
+    },
+    {
+      "book": "Deuteronômio",
+      "produced": 65,
+      "expected": 65
+    },
+    {
+      "book": "Josué",
+      "produced": 34,
+      "expected": 34
+    },
+    {
+      "book": "Juízes",
+      "produced": 32,
+      "expected": 32
+    }
+  ],
+  "produced": 308,
+  "validated": 308,
+  "pending": 1708,
+  "next": {
+    "book": "Rute",
+    "key": "7-0-0",
+    "identificacao": "Rute 1:1–5 — Noemi e Rute"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

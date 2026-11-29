@@ -1,0 +1,47 @@
+{
+  "version": "v113",
+  "status": "coverage_complete_editorial_pending_candidate_ledger_unreconciled",
+  "totalVerses": 1007,
+  "evaluatedUnique": 1007,
+  "missing": [],
+  "extra": [],
+  "classes": {
+    "A": 288,
+    "B": 640,
+    "C": 43,
+    "D": 36
+  },
+  "complementaryEvaluations": {
+    "A": 15,
+    "B": 6,
+    "C": 1,
+    "D": 0
+  },
+  "complementaryCandidates": 7,
+  "historicalCandidateLedger": 658,
+  "nominalCandidateTotal": 665,
+  "rawUniqueModuleKeys": 685,
+  "activeCandidateCount": "NOT_VERIFIED",
+  "officialSha256BeforeAndAfter": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "previousHistoricalClassTotals": {
+    "A": 281,
+    "B": 627,
+    "C": 41,
+    "D": 36
+  },
+  "duplicateRange": "Atos 27:19–28 (Lotes 094 e 095; 095 excluded)",
+  "preservedExistingD": [
+    "Atos 5:31",
+    "Atos 5:32",
+    "Atos 5:39"
+  ],
+  "existingButMalformedHeading": "Atos 23:30 (Lote 082; B in body)",
+  "editorialApproval": "pending human review",
+  "classPercentages": {
+    "A": "28.60%",
+    "B": "63.56%",
+    "C": "4.27%",
+    "D": "3.57%"
+  },
+  "supersedes": "PROGRESSO-AUDITORIA-ATOS-v112.json"
+}

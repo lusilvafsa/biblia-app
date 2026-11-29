@@ -1,0 +1,53 @@
+{
+  "id": "lote0052-fonte-0001",
+  "date": "2026-11-15",
+  "type": "anomalias-tipograficas-preservadas-na-fonte-acf",
+  "scope": "Atos 17:22–28:31 e Romanos 1:1–6:23",
+  "findings": [
+    {
+      "reference": "Atos 20:9",
+      "sourceTextEscaped": "E\\u009etico",
+      "codePoint": "U+009E",
+      "note": "Caractere de controle/substituição aparece no nome Êutico no texto ACF local. O Markdown preserva o texto-fonte; a explicação usa o nome normalizado para evitar propagar o defeito tipográfico."
+    },
+    {
+      "reference": "Atos 28:26",
+      "sourceText": "Dizendo:Vai a este povo, e dize:De ouvido ouvireis, e de maneira nenhuma entendereis;E, vendo vereis",
+      "note": "Espaços ausentes após dois-pontos e ponto e vírgula na citação de Isaías; preservados no texto ACF do Markdown, sem correção silenciosa."
+    },
+    {
+      "reference": "Atos 28:27",
+      "sourceText": "está endurecido,e com os ouvidos ouviram pesadamente,e fecharam os olhos,para que nunca",
+      "note": "Espaços ausentes após vírgulas na citação; preservados na transcrição ACF."
+    },
+    {
+      "reference": "Romanos 3:4",
+      "sourceText": "está escrito:Para que sejas justificado em tuas palavras,E venças",
+      "note": "Espaços ausentes após pontuação na citação; preservados na transcrição ACF."
+    },
+    {
+      "reference": "Romanos 3:10",
+      "sourceText": "está escrito:Não há um justo",
+      "note": "Espaço ausente depois dos dois-pontos; preservado na transcrição ACF."
+    },
+    {
+      "reference": "Romanos 3:11",
+      "sourceText": "entenda;Não há ninguém",
+      "note": "Espaço ausente depois do ponto e vírgula; preservado na transcrição ACF."
+    },
+    {
+      "reference": "Romanos 3:13",
+      "sourceText": "sepulcro aberto;Com as suas línguas tratam enganosamente;Peçonha",
+      "note": "Espaços ausentes depois dos pontos e vírgulas; preservados na transcrição ACF."
+    },
+    {
+      "reference": "Romanos 4:7",
+      "sourceText": "são perdoadas,E cujos pecados",
+      "note": "Espaço ausente depois da vírgula; preservado na transcrição ACF."
+    }
+  ],
+  "sourceModified": false,
+  "officialFilesModified": false,
+  "markdownSourceMatchesACF": true,
+  "interpretiveImpact": "As explicações não dependem das anomalias e não as propagam; os excertos bíblicos preservam fielmente a fonte local."
+}

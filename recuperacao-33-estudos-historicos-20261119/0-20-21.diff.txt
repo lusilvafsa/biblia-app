@@ -1,0 +1,7 @@
+    +  '0-20-21': {
+    +    ref: 'Gênesis 21:22',
+    +    explicacao: 'Abimeleque e Ficol dizem a Abraão que reconhecem a presença de Deus em tudo o que ele faz.',
+    +    contexto: 'Após o episódio de Sara em Gerar, os líderes procuram estabelecer uma relação estável com Abraão.',
+    +    aplicacao: 'Uma reputação de integridade pode criar condições para acordos, mas deve ser sustentada por atitudes justas.',
+    +    conceitos: 'Ficol é apresentado como comandante do exército de Abimeleque; a fala reconhece a prosperidade de Abraão.',
+    +  },

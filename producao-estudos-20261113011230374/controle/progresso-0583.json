@@ -1,0 +1,84 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 56,
+      "expected": 56
+    },
+    {
+      "book": "Deuteronômio",
+      "produced": 65,
+      "expected": 65
+    },
+    {
+      "book": "Josué",
+      "produced": 34,
+      "expected": 34
+    },
+    {
+      "book": "Juízes",
+      "produced": 32,
+      "expected": 32
+    },
+    {
+      "book": "Rute",
+      "produced": 6,
+      "expected": 6
+    },
+    {
+      "book": "1 Samuel",
+      "produced": 38,
+      "expected": 38
+    },
+    {
+      "book": "2 Samuel",
+      "produced": 33,
+      "expected": 33
+    },
+    {
+      "book": "1 Reis",
+      "produced": 47,
+      "expected": 47
+    },
+    {
+      "book": "2 Reis",
+      "produced": 51,
+      "expected": 51
+    },
+    {
+      "book": "1 Crônicas",
+      "produced": 38,
+      "expected": 38
+    },
+    {
+      "book": "2 Crônicas",
+      "produced": 47,
+      "expected": 47
+    },
+    {
+      "book": "Esdras",
+      "produced": 15,
+      "expected": 15
+    }
+  ],
+  "produced": 583,
+  "validated": 583,
+  "pending": 1433,
+  "next": {
+    "book": "Neemias",
+    "key": "15-0-0",
+    "identificacao": "Neemias 1:1–11 — A Oração de Neemias"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

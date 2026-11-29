@@ -1,0 +1,22 @@
+{
+  "book": "Atos",
+  "batch": 2,
+  "range": "Atos 1:11–20",
+  "evaluatedCumulative": 20,
+  "total": 1007,
+  "classificationCumulative": {
+    "A": 7,
+    "B": 12,
+    "C": 0,
+    "D": 1
+  },
+  "candidatesCumulative": 12,
+  "next": "Atos 1:21–28",
+  "officialHashAtStart": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "complete": false,
+  "humanApproval": "pending",
+  "occurrences": [
+    "ACF Atos 1:13 grafia irmào",
+    "Atos 1:18 revisão humana: relação Atos/Mateus"
+  ]
+}

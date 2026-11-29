@@ -1,0 +1,15 @@
+{
+  "id": "ocorrencia-lote0058-metadados-0001",
+  "type": "correcao-metadados-sucessora",
+  "supersedes": "RETOMADA-0058.json",
+  "field": "deliveredFullBookStudies",
+  "previousValue": 1749,
+  "correctValue": 1746,
+  "calculation": "2 Tessalonicenses 8 + 1 Timóteo 18 + 2 Timóteo 11 = 37 estudos em livros concluídos nesta execução. Tito tem cinco estudos produzidos, mas segue parcial.",
+  "unchanged": {
+    "producedTotal": 1881,
+    "pendingToProduce": 135,
+    "downloadFilesVerified": 37
+  },
+  "historicalFilePreserved": true
+}

@@ -1,0 +1,82 @@
+{
+  "batch": "0048",
+  "newStudies": 40,
+  "validated": 40,
+  "validationErrors": 0,
+  "validationWarnings": 0,
+  "accumulated": 1530,
+  "pendingProduction": 486,
+  "booksCompleted": 41,
+  "currentBook": {
+    "name": "João",
+    "produced": 4,
+    "expected": 72,
+    "pending": 68
+  },
+  "chapters": {
+    "complete": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "partial": [
+      {
+        "book": "João",
+        "chapter": 1,
+        "produced": 4,
+        "expected": 7
+      }
+    ]
+  },
+  "chapterMarkdownFiles": 8,
+  "downloadFilesVerified": 14,
+  "chapterMarkdownDelivered": 1006,
+  "next": {
+    "book": "João",
+    "key": "42-0-28",
+    "identificacao": "João 1:29–34 — O Cordeiro de Deus"
+  },
+  "resume": "RETOMADA-0048-v2.json",
+  "resumeSHA256": "75a503581e9691043155641641e1e3aeb95cf96917a558c448edb2292deec449",
+  "report": "LOTE-0048.md",
+  "reportSHA256": "0a10ff14f517333c04308e7cf5d46afbdd05bf98aadeaf14e37242502ba798cf",
+  "manifest": "HASHES-LOTE-0048.sha256",
+  "manifestSHA256": "302907905858fc00916859c7005d0c1ad40fe07f9d1bca445c994321989cd392",
+  "editorialStatus": "pendente",
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "manifestVerification": "321/321 OK",
+  "currentBookRemainingChapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "currentBookPartialMarkdownDelivered": [
+    1
+  ]
+}

@@ -1,0 +1,7 @@
+    +  '0-12-0': {
+    +    ref: 'Gênesis 13:1',
+    +    explicacao: 'Abrão deixa o Egito e retorna a Canaã com Sarai, Ló e os bens que possuíam.',
+    +    contexto: 'A viagem ocorre depois do episódio com o faraó e conduz Abrão de volta ao lugar onde havia acampado antes.',
+    +    aplicacao: 'Depois de uma decisão difícil, é possível retomar o caminho e lidar com as consequências junto de quem nos acompanha.',
+    +    conceitos: 'O "sul" refere-se ao Negev, região árida de Canaã; "subir" e "descer" também descrevem diferenças de altitude.',
+    +  },

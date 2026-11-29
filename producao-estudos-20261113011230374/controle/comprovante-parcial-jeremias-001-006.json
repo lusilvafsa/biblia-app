@@ -1,0 +1,19 @@
+{
+  "book": "Jeremias",
+  "range": "001-006",
+  "studies": 8,
+  "markdownFiles": 7,
+  "files": {
+    "jeremias-capitulo-01.md": "36927f50a97128f38e4c895b037215a8ce3696f52d588642c4cc4dfd0d5daa9d",
+    "jeremias-capitulo-02.md": "ac32e3ba59505d4eb9fdc21e112ec6c6ef9b9ff222adc592b9afbfb02f12004e",
+    "jeremias-capitulo-03.md": "c552a1c4a47ebdb56c04d94ccfb092d9a5f0e61c9cd6fa364defd3beb6953131",
+    "jeremias-capitulo-04.md": "7b4212f0d99c2a8418ac00bf78c943c785d5cd784e231b02dabe1c23f4eb0998",
+    "jeremias-capitulo-05.md": "eb7ef5eae0896972df01aaf0650c7255ff535f47643ec5162e4796875d44543d",
+    "jeremias-capitulo-06.md": "159673d9a4dbf0fc0315a3d9ab2c30239bd3ccd17146c7fd5ab85ee12342f8d1",
+    "relatorio-parcial-001-006.md": "a5cc46313e4d8bfcd24c11cb6afaf7ad425bf8bb19e9d7ab9b566c1261622b41",
+    "hashes-parcial-001-006.sha256": "eb0370590a236672a7da6ccd815104bb4c145dc0dadf591f6539ec6e7d0e2907"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/jeremias",
+  "hashesVerified": true,
+  "bookComplete": false
+}

@@ -9,8 +9,13 @@ export function openVerseNoteEditor({ bookIndex, bookName, chapterIndex, verseIn
     toast.info('Faça login para usar as anotações.');
     return;
   }
-  const atual = favoritesRepository.get(bookIndex, chapterIndex, verseIndex);
-  const notaSalva = (atual && atual.note) || '';
+  const estadoAtual = favoritesRepository.getState(bookIndex, chapterIndex, verseIndex);
+  if (!estadoAtual.ok) {
+    toast.error(estadoAtual.motivo || 'Não foi possível consultar a anotação.');
+    return;
+  }
+  const atual = estadoAtual.item;
+  const notaSalva = atual?.note || '';
 
   const overlay = document.createElement('div');
   overlay.className = 'verse-explain-overlay';
@@ -40,7 +45,11 @@ export function openVerseNoteEditor({ bookIndex, bookName, chapterIndex, verseIn
       { bookIndex, bookName, chapterIndex, verseIndex, verseText },
       texto
     );
-    if (resultado === null) return; // sem login: o repositório já avisou
+    if (resultado === null) {
+      toast.error('Não foi possível salvar a anotação. Tente novamente.');
+      return;
+    }
+
     toast.success(texto.trim() ? 'Anotação salva!' : 'Anotação excluída');
     fechar();
   }

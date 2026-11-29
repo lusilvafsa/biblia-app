@@ -1,0 +1,10 @@
+{
+  "id": "divergencia-herdada-lote0046-progresso-md",
+  "file": "controle/PROGRESSO-ETAPA-0046.md",
+  "sha256PreservedFile": "c6d75e790f6b9d37de65f2a494fee00b0348014ae6f3035bc0df363929165400",
+  "staleManifestSHA256": "16017e23a616ef444b6e8f511dac1fd75f2780908f79d461037f51151136aa83",
+  "canonicalManifestSHA256": "e6680594b29c90aac5712d7d2c68db6be6d4ff6da2cf3ea7b471efa9c98795e0",
+  "evidence": "RETOMADA-0046.json.deliveryHashManifestSHA256 and HASHES-LOTE-0046-recuperacao-0001.sha256 agree on canonical hash; package/Downloads copies match the preserved progress Markdown byte-for-byte.",
+  "action": "No prior file changed. This occurrence is a successor audit note; future references use the canonical e668... hash.",
+  "historicalRecordsPreserved": true
+}

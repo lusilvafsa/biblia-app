@@ -1,0 +1,13 @@
+{
+  "stage": "lote-0040",
+  "type": "prevalidacao-de-referencia",
+  "originalError": "Error: Referência não suportada: Mateus 5:1–7:29",
+  "cause": "O validador aceita referências dentro de um capítulo e rejeita uma referência que atravessa capítulos.",
+  "action": "A referência no estudo de Mateus 7:24–29 foi trocada por Mateus 7:24–29, que delimita diretamente o trecho estudado.",
+  "candidateWritesBeforeCorrection": 0,
+  "corrected": true,
+  "subsequentBatchStudiesValidated": 40,
+  "validationErrors": 0,
+  "validationWarnings": 0,
+  "date": "2026-11-14"
+}

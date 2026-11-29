@@ -1,0 +1,7 @@
+    +  '0-20-0': {
+    +    ref: 'Gênesis 21:1',
+    +    explicacao: 'Deus cumpre o que havia dito a Sara e age em favor dela, iniciando o cumprimento da promessa do filho.',
+    +    contexto: 'Depois da longa espera e das dificuldades narradas, o nascimento de Isaque é apresentado como cumprimento da palavra divina.',
+    +    aplicacao: 'A narrativa convida à confiança na fidelidade de Deus, sem transformar a espera de Sara numa fórmula para todas as situações.',
+    +    conceitos: '“Visitou” expressa aqui a intervenção favorável de Deus; a promessa anterior é a de que Sara teria um filho.',
+    +  },

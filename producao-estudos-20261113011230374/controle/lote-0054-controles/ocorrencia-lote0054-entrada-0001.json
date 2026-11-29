@@ -1,0 +1,15 @@
+{
+  "id": "ocorrencia-lote0054-entrada-0001",
+  "batch": "0054",
+  "type": "falhas-de-montagem-de-entrada",
+  "status": "resolvidas-sem-repeticao-de-estudos",
+  "details": [
+    "Montagem inicial: erro JavaScript de sintaxe; execução seguinte: ENOENT, pois o JSON não foi criado.",
+    "Tentativa de 41 linhas barrada pela guarda de quantidade (esperava 40), sem escrita.",
+    "Tentativa de 12 linhas: erro de sintaxe e ENOENT.",
+    "Entrada com sete referências em formato de objetos: TypeError porque a ferramenta esperava pares [referência, explicação], antes da criação de candidatos.",
+    "Entrada corrigida para pares; sete candidatos gerados e validados sem avisos."
+  ],
+  "affectedCandidates": [],
+  "priorCandidatesPreserved": true
+}

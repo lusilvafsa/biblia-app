@@ -19,7 +19,11 @@ function corDoGrifo(colorId) {
 }
 
 async function montarLista() {
-  const favoritosItens = favoritesRepository.getAll();
+  const estadoFavoritos = favoritesRepository.getAllState();
+  if (!estadoFavoritos.ok) {
+    throw new Error(estadoFavoritos.motivo);
+  }
+  const favoritosItens = estadoFavoritos.items;
   const grifos = highlightRepository.getAll();
 
   const mapa = new Map();
@@ -93,7 +97,22 @@ export const reviewPage = {
     container.innerHTML = '<div class="state-message">Carregando...</div>';
 
     let filtro = 'todos';
-    const todos = await montarLista();
+    let todos;
+
+    try {
+      todos = await montarLista();
+    } catch (error) {
+      if (!isCurrent()) return;
+      container.innerHTML = `
+        <section class="favorites-page">
+          <div class="favorites-empty">
+            <h3>Revisão temporariamente indisponível</h3>
+            <p>${escapeHtml(error.message || 'Não foi possível carregar os dados salvos.')}</p>
+          </div>
+        </section>
+      `;
+      return;
+    }
 
     if (!isCurrent()) return;
 
@@ -104,17 +123,17 @@ export const reviewPage = {
         ? lista.map((item) => {
             const cor = corDoGrifo(item.highlightColor);
             return `
-              <article class="favorite-card" ${cor ? `style="border-left:4px solid ${cor.hex}"` : ''}>
-                <button type="button" class="favorite-verse" data-book="${item.bookIndex}" data-chapter="${item.chapterIndex}" data-verse="${item.verseIndex}">
+              <article class="favorite-card">
+                <button type="button" class="favorite-verse ${cor ? 'favorite-verse-highlighted' : item.isFavorite && item.note ? 'favorite-verse-favorite-note' : item.isFavorite ? 'favorite-verse-favorite' : item.note ? 'favorite-verse-note' : ''}" ${cor ? `style="--highlight-color:${cor.hex}"` : ''} data-book="${item.bookIndex}" data-chapter="${item.chapterIndex}" data-verse="${item.verseIndex}">
                   <strong>${escapeHtml(item.reference)}</strong>
                   <span>${escapeHtml(item.text)}</span>
                 </button>
                 <div class="favorite-card-tags">
-                  ${item.isFavorite ? '<span class="tag-chip">❤️ Favorito</span>' : ''}
-                  ${item.note ? '<span class="tag-chip">📝 Anotação</span>' : ''}
+                  ${item.isFavorite ? '<span class="tag-chip tag-chip-favorite">❤️ Favorito</span>' : ''}
+                  ${item.note ? '<span class="tag-chip tag-chip-note">📝 Anotação</span>' : ''}
                   ${cor ? `<span class="tag-chip" style="color:${cor.hex}">● ${cor.label}</span>` : ''}
                 </div>
-                ${item.note ? `<div class="favorite-note"><p>${escapeHtml(item.note)}</p></div>` : ''}
+                ${item.note && filtro !== 'favoritos' ? `<div class="favorite-note"><p>${escapeHtml(item.note)}</p></div>` : ''}
               </article>
             `;
           }).join('')
@@ -130,8 +149,7 @@ export const reviewPage = {
         <section class="favorites-page">
           <div class="favorites-header">
             <div>
-              <h2>📚 Meus Marcadores</h2>
-              <p>Favoritos, anotações e grifos num só lugar</p>
+
             </div>
           </div>
 
@@ -161,11 +179,7 @@ export const reviewPage = {
           const chapter = Number(btn.dataset.chapter);
           const verse = Number(btn.dataset.verse);
 
-          navigateTo(`/biblia/${book}/${chapter}`);
-
-          setTimeout(() => {
-            window.dispatchEvent(new CustomEvent('open-verse', { detail: { verseIndex: verse } }));
-          }, 150);
+          navigateTo(`/biblia/${book}/${chapter}/versiculo/${verse}`);
         });
       });
     }

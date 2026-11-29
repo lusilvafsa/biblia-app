@@ -1,0 +1,7 @@
+    +  '0-1-17': {
+    +    ref: 'Gênesis 2:18',
+    +    explicacao: 'Deus declara que a solidão do homem não é boa e decide fazer para ele uma companheira correspondente.',
+    +    contexto: 'A afirmação antecede a apresentação dos animais e da mulher, e estabelece a necessidade de relação humana.',
+    +    aplicacao: 'A vida em comunidade é importante; procure relações de apoio e seja também presença cuidadosa para outras pessoas.',
+    +    conceitos: 'A expressão "ajudadora idônea" descreve alguém que corresponde ao homem e lhe oferece parceria; "ajuda" não significa inferioridade.',
+    +  },

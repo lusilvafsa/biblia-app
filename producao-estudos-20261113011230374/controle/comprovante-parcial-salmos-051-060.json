@@ -1,0 +1,23 @@
+{
+  "book": "Salmos",
+  "range": "051-060",
+  "studies": 10,
+  "markdownFiles": 11,
+  "files": {
+    "salmos-capitulo-51.md": "714a90167152f38a8a45165ea6c0f6c1bac54cbec6b72b7ef6a66abb146de26f",
+    "salmos-capitulo-52.md": "abd5392bc0eb5bd96875279ae991fe22b2de9db3ceeb99ac12a6362848678198",
+    "salmos-capitulo-53.md": "467dc67b2fa1934ba3e7dc6fdff5adcc497210f8b184793ad9c1b09396dff9c9",
+    "salmos-capitulo-54.md": "8d6b43a59b08bdc43d7162976c859e954e11549fe6df4d80060e9fd6f8f1be76",
+    "salmos-capitulo-55.md": "6bea5ceded2a9f5ed8dbf7f1427a6017629a27157b6ae4349b70b7e2ec2c9038",
+    "salmos-capitulo-56.md": "f6041d37c7e3108398af74cf588cc7f007ea6ec538815c6e81e19ab87f70a7bc",
+    "salmos-capitulo-57.md": "b0b771f56f8ed9011e08a40c66d1516339547480cfbb5ac73d49953dbdc29615",
+    "salmos-capitulo-58.md": "681a1a4e74c892b8f085aff0466f73318df0ead442d941923b1628c39f423647",
+    "salmos-capitulo-59.md": "ad05b3eeeab8f7317b7c5a10efb71b436ea41bb5c5232b9ec59c61d293fe4bfa",
+    "salmos-capitulo-60.md": "1ba271a47750ff8960075c17ec9dc3c6168f0d608fb0c401f8f2d25eb347d51e",
+    "relatorio-parcial-051-060.md": "5465e56c9e8e5b77f9e77c44134f9954071a6101a1a5deb3045c91b9e9e00217",
+    "hashes-parcial-051-060.sha256": "8b0320430849dd3c0de65fe18f79a85ebbd9da406791a913f8a7174c9eb140f0"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/salmos",
+  "hashesVerified": true,
+  "bookComplete": false
+}

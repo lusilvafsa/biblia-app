@@ -1,0 +1,19 @@
+{
+  "manifest": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/integridade-execucao-20261113T201116515224Z.json",
+  "preexistingFilesChecked": 18036,
+  "preexistingBackupsChecked": 165,
+  "changes": [
+    {
+      "path": "/data/data/com.termux/files/home/biblia-app/www/data/verseCommentaryExtra.js",
+      "before": "6eb5ba4ac5f7fe2a3b0b36e583a2e0613b585e0fa829102d0afe244264c4edc1",
+      "after": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+      "status": "divergente"
+    }
+  ],
+  "backupChanges": [],
+  "unexplainedChanges": [],
+  "allPreviousBackupsIdentical": true,
+  "concurrentEvidence": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/divergencias-concorrentes-atos5-38a39-0001.json",
+  "officialWrittenByThisProduction": false,
+  "policy": "Todos os arquivos anteriores comparados; nenhum original restaurado ou sobrescrito. A única exceção permitida na classificação desta auditoria é a mudança concorrente de comentários documentada separadamente, não uma autorização para alterá-los."
+}

@@ -1,0 +1,7 @@
+    +  '0-20-7': {
+    +    ref: 'Gênesis 21:8',
+    +    explicacao: 'Isaque cresce e é desmamado; Abraão celebra a ocasião com um grande banquete.',
+    +    contexto: 'O desmame era um marco importante na sobrevivência da criança, e a festa reconhece o crescimento de Isaque.',
+    +    aplicacao: 'Ritos e celebrações podem reunir a família para agradecer por etapas significativas da vida.',
+    +    conceitos: 'O desmame ocorria após a primeira infância, embora o texto não indique a idade exata de Isaque.',
+    +  },

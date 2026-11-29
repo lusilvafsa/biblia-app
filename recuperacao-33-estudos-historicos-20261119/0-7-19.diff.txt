@@ -1,0 +1,7 @@
+    +  '0-7-19': {
+    +    ref: 'Gênesis 8:20',
+    +    explicacao: 'Noé constrói um altar e oferece animais e aves limpos em adoração ao Senhor.',
+    +    contexto: 'A primeira ação de Noé fora da arca é um ato de culto e gratidão após a preservação da família e dos animais.',
+    +    aplicacao: 'Reconhecer a ajuda recebida e expressar gratidão pode marcar o início de uma nova etapa.',
+    +    conceitos: 'Holocausto era uma oferta queimada no altar; a narrativa informa que Noé usa animais limpos, cuja quantidade extra fora indicada antes.',
+    +  },

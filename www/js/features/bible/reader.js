@@ -245,13 +245,19 @@ export const readerPage = {
       const primeiro = indices[0];
       const cores = indices.map((i) => highlightRepository.get(bookIndex, chapterIndex, i));
       const corComum = cores.every((cor) => cor && cor === cores[0]) ? cores[0] : null;
-      let favorito = false;
-      try {
-        favorito = indices.every((i) => favoritesRepository.isFavorite(bookIndex, chapterIndex, i));
-      } catch (e) {
-        favorito = false;
-      }
-      const contexto = { verseIndex: primeiro, verseIndexes: indices, currentColor: corComum, isFavorite: favorito };
+      const estadosFavoritos = indices.map((i) =>
+        favoritesRepository.isFavoriteState(bookIndex, chapterIndex, i)
+      );
+      const favoritoDisponivel = estadosFavoritos.every((estado) => estado.ok);
+      const favorito = favoritoDisponivel &&
+        estadosFavoritos.every((estado) => estado.favorite);
+      const contexto = {
+        verseIndex: primeiro,
+        verseIndexes: indices,
+        currentColor: corComum,
+        isFavorite: favoritoDisponivel ? favorito : null,
+        favoriteStateAvailable: favoritoDisponivel,
+      };
       if (indices.length === 1) {
         contexto.openFullExplanation = () => showVerseExplanation({
           bookIndex,
@@ -1427,10 +1433,11 @@ export const readerPage = {
           <div class="verse-explain-handle"></div>
           <button class="verse-explain-close" aria-label="Fechar">${icons.close}</button>
           <div class="verse-explain-ref">✨ Explicação</div>
-          <blockquote class="verse-explain-text">"${text}"</blockquote>
+          <blockquote class="verse-explain-text"></blockquote>
           <div id="quickAiResult"><p>Consultando o Assistente Bíblico...</p></div>
         </div>
       `;
+      overlay.querySelector('.verse-explain-text').textContent = `"${text}"`;
       document.body.appendChild(overlay);
       overlay.addEventListener('click', (e) => { if (e.target === overlay) overlay.remove(); });
       overlay.querySelector('.verse-explain-close').addEventListener('click', () => overlay.remove());
@@ -1484,12 +1491,14 @@ export const readerPage = {
       }
       wrapper.innerHTML = `
         <div class="ministry-header-card">
-          <div class="ministry-theme-label">📖 ${referencia}</div>
+          <div class="ministry-theme-label"></div>
         </div>
         <div class="verse-card" style="margin-top:16px;">
-          <div class="verse-text">"${text}"</div>
+          <div class="verse-text"></div>
         </div>
       `;
+      wrapper.querySelector('.ministry-theme-label').textContent = `📖 ${referencia}`;
+      wrapper.querySelector('.verse-text').textContent = `"${text}"`;
       document.body.appendChild(wrapper);
 
       if (isNative) {
@@ -1583,11 +1592,18 @@ export const readerPage = {
     function handleFavoriteSelection(context) {
       const lista = indicesDe(context);
       if (!lista.length) return;
-      const todos = lista.every((i) => favoritesRepository.isFavorite(bookIndex, chapterIndex, i));
+      const estados = lista.map((i) =>
+        favoritesRepository.isFavoriteState(bookIndex, chapterIndex, i)
+      );
+      if (estados.some((estado) => !estado.ok)) {
+        toast.error('Não foi possível consultar os favoritos. Tente novamente.');
+        return;
+      }
+      const todos = estados.every((estado) => estado.favorite);
       let mudou = 0;
       let primeira = true;
       for (const i of lista) {
-        const antes = favoritesRepository.isFavorite(bookIndex, chapterIndex, i);
+        const antes = favoritesRepository.isFavoriteState(bookIndex, chapterIndex, i).favorite;
         if (todos ? !antes : antes) continue;
         const depois = favoritesRepository.toggleFavorite({
           bookIndex,
@@ -1596,7 +1612,15 @@ export const readerPage = {
           verseIndex: i,
           verseText: verses[i],
         });
-        if (primeira && depois === antes) return; // sem mudança (por exemplo, sem login)
+        if (depois === null) {
+          const mensagem = mudou > 0
+            ? `${mudou} alteração(ões) concluída(s), mas houve uma falha ao salvar os demais favoritos.`
+            : 'Não foi possível atualizar os favoritos. Tente novamente.';
+          toast.error(mensagem);
+          return;
+        }
+
+        if (primeira && depois === antes) return; // preserva o comportamento de operação sem alteração
         primeira = false;
         if (depois !== antes) mudou++;
       }

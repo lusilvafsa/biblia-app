@@ -1,0 +1,16 @@
+{
+  "key": "55-0-0",
+  "book": "Tito",
+  "chapter": 1,
+  "start": 1,
+  "end": 4,
+  "title": "Saudação",
+  "identificacao": "Tito 1:1–4 — Saudação",
+  "version": "acf",
+  "verses": [
+    "Paulo, servo de Deus, e apóstolo de Jesus Cristo, segundo a fé dos eleitos de Deus, e o conhecimento da verdade, que é segundo a piedade,",
+    "Em esperança da vida eterna, a qual Deus, que não pode mentir, prometeu antes dos tempos dos séculos;",
+    "Mas a seu tempo manifestou a sua palavra pela pregação que me foi confiada segundo o mandamento de Deus, nosso Salvador;",
+    "A Tito, meu verdadeiro filho, segundo a fé comum: Graça, misericórdia, e paz da parte de Deus Pai, e da do Senhor Jesus Cristo, nosso Salvador."
+  ]
+}

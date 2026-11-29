@@ -1,0 +1,24 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 24,
+      "expected": 40
+    }
+  ],
+  "produced": 105,
+  "validated": 105,
+  "pending": 1911,
+  "next": {
+    "book": "Levítico",
+    "key": "2-16-0",
+    "identificacao": "Levítico 17:1–16 — A Santidade do Sangue"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

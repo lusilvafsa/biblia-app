@@ -1,0 +1,16 @@
+{
+  "key": "63-0-0",
+  "book": "3 João",
+  "chapter": 1,
+  "start": 1,
+  "end": 4,
+  "title": "Saudação",
+  "identificacao": "3 João 1:1–4 — Saudação",
+  "version": "acf",
+  "verses": [
+    "O presbítero ao amado Gaio, a quem em verdade eu amo.",
+    "Amado, desejo que te vá bem em todas as coisas, e que tenhas saúde, assim como bem vai a tua alma.",
+    "Porque muito me alegrei quando os irmãos vieram, e testificaram da tua verdade, como tu andas na verdade.",
+    "Não tenho maior gozo do que este, o de ouvir que os meus filhos andam na verdade."
+  ]
+}

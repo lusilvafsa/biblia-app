@@ -1,0 +1,9 @@
+export const VERSE_COMMENTARY_EXTRA = {
+  "43-4-36": {
+    ref: "Atos 5:37",
+    explicacao: "Gamaliel apresenta um segundo exemplo de um movimento liderado por um homem que reuniu muitos seguidores, mas não permaneceu. Ele menciona Judas, o galileu, que surgiu nos dias do alistamento e atraiu uma multidão. Após a morte de Judas, aqueles que o seguiram foram dispersos. O exemplo demonstra que a influência de um líder e a quantidade de seus seguidores não garantem a continuidade de um movimento. O versículo destaca esse desfecho sem apresentar todos os detalhes da revolta.",
+    contexto: "Depois de mencionar Teudas e seus aproximadamente quatrocentos seguidores, Gamaliel cita Judas, o galileu, como outro exemplo de um movimento que surgiu e depois desapareceu. A expressão dias do alistamento aponta para um período de registro populacional. Judas reuniu muitas pessoas, mas, após sua morte, seus seguidores foram dispersos. Gamaliel utiliza esses acontecimentos para defender que o conselho não aja precipitadamente contra os apóstolos. No versículo seguinte, ele aplicará esses exemplos diretamente à situação que estavam julgando.",
+    aplicacao: "O versículo ensina que popularidade e quantidade de seguidores não são provas suficientes de que uma causa é verdadeira ou permanecerá. Uma multidão pode ser atraída pela influência de uma pessoa, mas isso não significa que esteja seguindo um caminho correto ou duradouro. Nossa confiança deve estar fundamentada em Deus e em sua Palavra, e não na popularidade de líderes humanos. A postura de Gamaliel também recorda a importância da prudência: diante de situações complexas, devemos examinar os fatos, evitar julgamentos precipitados e agir com responsabilidade.",
+    conceitos: "Judas, o galileu; Alistamento; Registro populacional; Revolta; Multidão; Liderança humana; Influência popular; Morte do líder; Dispersão dos seguidores; Prudência; Discernimento"
+  }
+};

@@ -1,0 +1,26 @@
+{
+  "batch": "0061",
+  "producedThisExecution": 55,
+  "previousProducedTotal": 1961,
+  "producedTotal": 2016,
+  "totalExpected": 2016,
+  "pendingToProduce": 0,
+  "pendingEditorial": 2016,
+  "completedProductionBooks": 65,
+  "booksCompletedThisExecution": [
+    "1 João",
+    "2 João",
+    "3 João",
+    "Judas",
+    "Apocalipse"
+  ],
+  "chaptersCompleteThisExecution": 26,
+  "partialMarkdownThisExecution": 0,
+  "candidatesValidated": 55,
+  "validationErrors": 0,
+  "validationWarnings": 0,
+  "legacyDownloadFilesVerified": 37,
+  "legacyValuePreserved": true,
+  "editorialStatus": "pendente",
+  "next": null
+}

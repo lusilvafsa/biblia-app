@@ -1,0 +1,20 @@
+{
+  "id": "ocorrencia-lote0047-manifesto-0001",
+  "lote": "0047",
+  "tipo": "formato_manifesto_controle",
+  "timestampUTC": "2026-11-14T18:31:33.571726+00:00",
+  "descricao": "O manifesto HASHES-LOTE-0047.sha256 foi preservado integralmente, mas sha256sum -c não interpreta as linhas porque tinham um rótulo de categoria entre o hash e o caminho. Foi criado HASHES-LOTE-0047-v2.sha256, em formato padrão hash + caminho, com os mesmos itens de integridade e incluindo arquivos oficiais e evidências do lote.",
+  "impacto": "A falha foi de leitura do manifesto v1; não houve alteração ou perda de candidatos, Markdown ou arquivos oficiais.",
+  "resolucao": "Manifesto sucessor v2 verificado integralmente por sha256sum -c; a versão v1 e as cópias já entregues foram preservadas.",
+  "manifestoAnterior": {
+    "arquivo": "controle/HASHES-LOTE-0047.sha256",
+    "sha256": "9a78792fa6294772006d9b4c1a7acaf4bd4f88c2ae84b060dca9107dbdb32fb0",
+    "preservado": true
+  },
+  "manifestoSucessor": {
+    "arquivo": "controle/HASHES-LOTE-0047-v2.sha256",
+    "sha256": "c516dfd1fcb50271ef7180e96369380d62e620d0fed823f5418684880c90950a",
+    "itens": 81,
+    "verificacao": "sha256sum -c: 81/81 OK"
+  }
+}

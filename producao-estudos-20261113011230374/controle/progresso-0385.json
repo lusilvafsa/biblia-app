@@ -1,0 +1,59 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 56,
+      "expected": 56
+    },
+    {
+      "book": "Deuteronômio",
+      "produced": 65,
+      "expected": 65
+    },
+    {
+      "book": "Josué",
+      "produced": 34,
+      "expected": 34
+    },
+    {
+      "book": "Juízes",
+      "produced": 32,
+      "expected": 32
+    },
+    {
+      "book": "Rute",
+      "produced": 6,
+      "expected": 6
+    },
+    {
+      "book": "1 Samuel",
+      "produced": 38,
+      "expected": 38
+    },
+    {
+      "book": "2 Samuel",
+      "produced": 33,
+      "expected": 33
+    }
+  ],
+  "produced": 385,
+  "validated": 385,
+  "pending": 1631,
+  "next": {
+    "book": "1 Reis",
+    "key": "10-0-0",
+    "identificacao": "1 Reis 1:1–27 — Adonias Tenta Tomar o Trono"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

@@ -1,0 +1,9 @@
+{
+  "classification": "Alterações paralelas autorizadas, explicitamente confirmadas pelo usuário nesta retomada",
+  "keys": [
+    "43-4-37",
+    "43-4-38"
+  ],
+  "approvedSHA256": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+  "preserve": "Arquivo e backups preservados; sem restauração ou escrita desta produção."
+}

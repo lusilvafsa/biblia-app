@@ -1,5 +1,6 @@
 import { navigateTo } from '../../router.js';
 import { favoritesRepository } from '../../data-access/favoritesRepository.js';
+import { toast } from '../../utils/toast.js';
 
 function escapeHtml(value) {
   return String(value ?? '')
@@ -12,7 +13,8 @@ function escapeHtml(value) {
 
 export const notesPage = {
   render(container) {
-    const notes = favoritesRepository.getNotes();
+    const estado = favoritesRepository.getNotesState();
+    const notes = estado.ok ? estado.items : [];
 
     container.innerHTML = `
       <section class="favorites-page">
@@ -25,7 +27,14 @@ export const notesPage = {
         </div>
 
         ${
-          notes.length === 0
+          !estado.ok
+            ? `
+              <div class="favorites-empty">
+                <h3>Anotações temporariamente indisponíveis</h3>
+                <p>${escapeHtml(estado.motivo)}</p>
+              </div>
+            `
+            : notes.length === 0
             ? `
               <div class="favorites-empty">
                 <div class="favorites-empty-icon">📝</div>
@@ -91,8 +100,12 @@ export const notesPage = {
     `;
 
     function getItemById(id) {
-      return favoritesRepository.getAll()
-        .find(item => item.id === id);
+      const estado = favoritesRepository.getAllState();
+      if (!estado.ok) {
+        toast.error(estado.motivo);
+        return null;
+      }
+      return estado.items.find(item => item.id === id);
     }
 
     function openNoteEditor(item) {
@@ -105,7 +118,7 @@ export const notesPage = {
 
       if (note === null) return;
 
-      favoritesRepository.saveNote(
+      const resultado = favoritesRepository.saveNote(
         {
           bookIndex: item.bookIndex,
           bookName: item.bookName,
@@ -116,6 +129,12 @@ export const notesPage = {
         note
       );
 
+      if (resultado === null) {
+        toast.error('Não foi possível salvar a anotação.');
+        return;
+      }
+
+      toast.success('Anotação salva!');
       notesPage.render(container);
     }
 
@@ -148,12 +167,18 @@ export const notesPage = {
         const item = getItemById(button.dataset.removeNoteId);
         if (!item) return;
 
-        favoritesRepository.removeNote(
+        const resultado = favoritesRepository.removeNote(
           item.bookIndex,
           item.chapterIndex,
           item.verseIndex
         );
 
+        if (resultado === null) {
+          toast.error('Não foi possível apagar a anotação.');
+          return;
+        }
+
+        if (resultado) toast.success('Anotação apagada.');
         notesPage.render(container);
       });
     });

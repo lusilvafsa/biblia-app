@@ -1,0 +1,52 @@
+{
+  "batch": "0047",
+  "newStudies": 40,
+  "validated": 40,
+  "accumulated": 1490,
+  "pendingProduction": 526,
+  "booksCompleted": 40,
+  "currentBook": {
+    "name": "Lucas",
+    "produced": 88,
+    "expected": 124,
+    "pending": 36
+  },
+  "chapterStatus": {
+    "complete": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "partial": [
+      {
+        "chapter": 18,
+        "produced": 2,
+        "expected": 6
+      }
+    ]
+  },
+  "downloadFilesVerified": 13,
+  "chapterMarkdownDelivered": 998,
+  "next": {
+    "book": "Lucas",
+    "key": "41-17-14",
+    "identificacao": "Lucas 18:15–17 — Jesus e as Crianças"
+  },
+  "resume": "RETOMADA-0047-v2.json",
+  "resumeSHA256": "81e82761c0b9a47cc36ffb7bd651a93c8063a8f224991a0035e4b7ffe1d3cfa0",
+  "reportSHA256": "2fa8a779ef1f84f30653391702dc5ca61581563ce2695a86afea3b1362cc69cf",
+  "manifestSHA256": "c516dfd1fcb50271ef7180e96369380d62e620d0fed823f5418684880c90950a",
+  "editorialStatus": "pendente",
+  "inheritedOccurrence": "ocorrencia-lote0047-herdada-0046-0001.json",
+  "inputOccurrence": "ocorrencia-lote0047-entrada-0001.json",
+  "report": "LOTE-0047-v2.md",
+  "manifest": "HASHES-LOTE-0047-v2.sha256",
+  "manifestVerifiedEntries": 81,
+  "manifestOccurrence": "ocorrencia-lote0047-manifesto-0001.json"
+}

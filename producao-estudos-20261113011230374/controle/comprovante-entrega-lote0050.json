@@ -1,0 +1,104 @@
+{
+  "batch": "0050",
+  "created": "2026-11-14",
+  "books": [
+    {
+      "book": "João",
+      "newStudies": 28,
+      "fullChapterMarkdown": 9,
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050",
+      "manifest": "joao/markdown-lote-0050-v3/hashes-lote-0050.sha256",
+      "manifestSHA256": "b7d8fe9b24a1403c776af9f5e0c6f07c028ce3d89a501fd622d1f4390e467e00",
+      "downloadFiles": [
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/hashes-lote-0050.sha256",
+          "sha256": "b7d8fe9b24a1403c776af9f5e0c6f07c028ce3d89a501fd622d1f4390e467e00"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/indice-lote-0050.json",
+          "sha256": "4ec3d071620f03a18402156a856c21f64348ecbe7bcc31d2dbc5b66a96ba4b69"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-13.md",
+          "sha256": "c7a2b041bea95a25fda3023a183f5237a36caf6e080196359ed49c7b4ad2e8b6"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-14.md",
+          "sha256": "c0110662ab201b709ede18d087abe821d4225e40208d3699b2e5dab9989a2008"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-15.md",
+          "sha256": "4d692a5f0f3029fb7a7059fba8b27ade64b9f47c60ddc980b4accbd12f909658"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-16.md",
+          "sha256": "77a7b07b96a66c18192722a89da50d80dfea146487116de892dcd63b90acaf06"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-17.md",
+          "sha256": "367f7121225036920822808f5d79155426eb40aea971ddbe4cec7f0e4359e06b"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-18.md",
+          "sha256": "74871b01d852454664859a07f728fe2f0f45de6ea5f575c4ca56fb7a0ee2fa9d"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-19.md",
+          "sha256": "6be0bc9bcb8ddc909bfbb56e309a06689d7f3d8e605050358888baa158672900"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-20.md",
+          "sha256": "1811c54891e8c04529e6b5da3d49b1ae63aa43c7134c632c1e85152587b80d09"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/joao-capitulo-21.md",
+          "sha256": "d16d81a8e12bd13e3abeb65031c5c5d2a9886a6328fbc4f8af6169800b34bc06"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/joao/lote-0050/relatorio-lote-0050.md",
+          "sha256": "0f47d5785c3eb1218b3eba48b20ba6d5ee3f33f0dadec0cd1f6d54b867af02dd"
+        }
+      ]
+    },
+    {
+      "book": "Atos",
+      "newStudies": 12,
+      "fullChapterMarkdown": 4,
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050",
+      "manifest": "atos/markdown-lote-0050-v3/hashes-lote-0050.sha256",
+      "manifestSHA256": "c0785627115f249b9b5eb22856202f0d5457e99aeba1575251a259646ef80367",
+      "downloadFiles": [
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/atos-capitulo-01.md",
+          "sha256": "910bec1324db0609e8f290d0edd9ba29e6630cc40b774a452e3f19a044e9205e"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/atos-capitulo-02.md",
+          "sha256": "acedcffe9b82cea9d5a4ec29602eb86a0b5e9c66b2dfdb59d4f05f44e344cb3c"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/atos-capitulo-03.md",
+          "sha256": "00980cbb0f4c6e3358d0129293266d6efd93ac64d0e2f218f11960a28b67c6cf"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/atos-capitulo-04.md",
+          "sha256": "df728542acfa52e312dd961c2f90b2b7043c0b7f1189c97d23973a10be96ea7a"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/hashes-lote-0050.sha256",
+          "sha256": "c0785627115f249b9b5eb22856202f0d5457e99aeba1575251a259646ef80367"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/indice-lote-0050.json",
+          "sha256": "79f9454b175058f31e196971898834f8f9a72a92aa35d0662c9452547885777d"
+        },
+        {
+          "path": "/storage/emulated/0/Download/estudos-titulos-biblia/atos/lote-0050/relatorio-lote-0050.md",
+          "sha256": "5e87fc04b724966a88c6a5d966d827816bb42955bc126caddb2a1d7e15b5b9d7"
+        }
+      ]
+    }
+  ],
+  "filesCopied": 19,
+  "allCopiesSHA256Verified": true
+}

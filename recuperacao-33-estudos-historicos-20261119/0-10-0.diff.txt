@@ -1,0 +1,7 @@
+    +  '0-10-0': {
+    +    ref: 'Gênesis 11:1',
+    +    explicacao: 'A narrativa de Babel começa com a humanidade unida por uma língua comum.',
+    +    contexto: 'O episódio vem depois da lista de povos e línguas de Gênesis 10 e explica literariamente sua dispersão.',
+    +    aplicacao: 'A comunicação comum pode aproximar pessoas, mas o capítulo também pergunta a serviço de quais objetivos essa união é usada.',
+    +    conceitos: 'A unidade linguística funciona como cenário narrativo para a construção da cidade e da torre.',
+    +  },

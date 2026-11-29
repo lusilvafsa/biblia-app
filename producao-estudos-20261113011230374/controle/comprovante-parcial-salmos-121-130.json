@@ -1,0 +1,23 @@
+{
+  "book": "Salmos",
+  "range": "121-130",
+  "studies": 10,
+  "markdownFiles": 11,
+  "files": {
+    "salmos-capitulo-121.md": "eaa5acc5ddb2678bfe96e0dd3fbc26e31f2fedbc14c4edced3a75414730bb504",
+    "salmos-capitulo-122.md": "9060f1f14aed408078b8e2891aa5f86b3a934f7fcae66f5844cac78a2b7e4175",
+    "salmos-capitulo-123.md": "c6cec6e2a74c6ecfbda7fc0dbc0c3f0428c4be712c8583b33218792032a597e9",
+    "salmos-capitulo-124.md": "e5971ee1c0701e38b1deca2507bcdd3b8576272310ca084fd1cbd70427bcfcd8",
+    "salmos-capitulo-125.md": "0059ae18be76f8658e344587ba47b909251556352399863ed4d1f0276c2eeee0",
+    "salmos-capitulo-126.md": "c5c2f7115a448d42d5312ee94eaf72694996466acbfc81d8a24a9d7933c0c522",
+    "salmos-capitulo-127.md": "45f9ec131b2c66041b475af1c1741dab038b2ebaf22f8e2296a37fdf5acf4a38",
+    "salmos-capitulo-128.md": "ee601385c7cf7ebc726220a128352b113cff91a8861404b5f4a97333caa845d8",
+    "salmos-capitulo-129.md": "c6aa8c9a64662723ec74fd0378822f36d22ba8c78f67514cdda02bda7f1bb7f4",
+    "salmos-capitulo-130.md": "3c79bb2ee8035d1f7a8ba3650d23b823afea941ca6787c583e9c8b08d4e88d73",
+    "relatorio-parcial-121-130.md": "eb6d2d49b750b33a7b325a159822a4cd91e512d68b39d4849d3c57eb476331db",
+    "hashes-parcial-121-130.sha256": "5f10b9ac27ce3df6532b76fe8a3e71248c476ca11ad1bbc253418bf74cad55a1"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/salmos",
+  "hashesVerified": true,
+  "bookComplete": false
+}

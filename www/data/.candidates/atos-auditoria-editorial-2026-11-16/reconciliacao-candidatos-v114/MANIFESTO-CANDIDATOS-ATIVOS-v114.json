@@ -1,0 +1,4941 @@
+{
+  "version": "v114",
+  "totalActsReferences": 1007,
+  "classificationCounts": {
+    "A": 288,
+    "B": 640,
+    "C": 43,
+    "D": 36
+  },
+  "activeUniqueBCandidateReferences": 683,
+  "activeCandidates": [
+    {
+      "reference": "Atos 1:2",
+      "key": "43-0-1",
+      "class": "B",
+      "candidatePath": "atos1/lote-001.mjs",
+      "moduleSha256": "9c0df311bf2ec35b319bf8384c4ac9a14c3874a3b5a504bad029100edb7bdce0"
+    },
+    {
+      "reference": "Atos 1:3",
+      "key": "43-0-2",
+      "class": "B",
+      "candidatePath": "atos1/lote-001.mjs",
+      "moduleSha256": "9c0df311bf2ec35b319bf8384c4ac9a14c3874a3b5a504bad029100edb7bdce0"
+    },
+    {
+      "reference": "Atos 1:5",
+      "key": "43-0-4",
+      "class": "B",
+      "candidatePath": "atos1/lote-001.mjs",
+      "moduleSha256": "9c0df311bf2ec35b319bf8384c4ac9a14c3874a3b5a504bad029100edb7bdce0"
+    },
+    {
+      "reference": "Atos 1:6",
+      "key": "43-0-5",
+      "class": "B",
+      "candidatePath": "atos1/lote-001.mjs",
+      "moduleSha256": "9c0df311bf2ec35b319bf8384c4ac9a14c3874a3b5a504bad029100edb7bdce0"
+    },
+    {
+      "reference": "Atos 1:7",
+      "key": "43-0-6",
+      "class": "B",
+      "candidatePath": "atos1/lote-001.mjs",
+      "moduleSha256": "9c0df311bf2ec35b319bf8384c4ac9a14c3874a3b5a504bad029100edb7bdce0"
+    },
+    {
+      "reference": "Atos 1:12",
+      "key": "43-0-11",
+      "class": "B",
+      "candidatePath": "atos1/lote-002.mjs",
+      "moduleSha256": "2d829e73d18c7bf6cf31cffcfda1c7d1f660f194b7c6f8abd4a5ee7a22bb4e28"
+    },
+    {
+      "reference": "Atos 1:13",
+      "key": "43-0-12",
+      "class": "B",
+      "candidatePath": "atos1/lote-002.mjs",
+      "moduleSha256": "2d829e73d18c7bf6cf31cffcfda1c7d1f660f194b7c6f8abd4a5ee7a22bb4e28"
+    },
+    {
+      "reference": "Atos 1:14",
+      "key": "43-0-13",
+      "class": "B",
+      "candidatePath": "atos1/lote-002.mjs",
+      "moduleSha256": "2d829e73d18c7bf6cf31cffcfda1c7d1f660f194b7c6f8abd4a5ee7a22bb4e28"
+    },
+    {
+      "reference": "Atos 1:16",
+      "key": "43-0-15",
+      "class": "B",
+      "candidatePath": "atos1/lote-002.mjs",
+      "moduleSha256": "2d829e73d18c7bf6cf31cffcfda1c7d1f660f194b7c6f8abd4a5ee7a22bb4e28"
+    },
+    {
+      "reference": "Atos 1:17",
+      "key": "43-0-16",
+      "class": "B",
+      "candidatePath": "atos1/lote-002.mjs",
+      "moduleSha256": "2d829e73d18c7bf6cf31cffcfda1c7d1f660f194b7c6f8abd4a5ee7a22bb4e28"
+    },
+    {
+      "reference": "Atos 1:19",
+      "key": "43-0-18",
+      "class": "B",
+      "candidatePath": "atos1/lote-002.mjs",
+      "moduleSha256": "2d829e73d18c7bf6cf31cffcfda1c7d1f660f194b7c6f8abd4a5ee7a22bb4e28"
+    },
+    {
+      "reference": "Atos 1:20",
+      "key": "43-0-19",
+      "class": "B",
+      "candidatePath": "atos1/lote-002.mjs",
+      "moduleSha256": "2d829e73d18c7bf6cf31cffcfda1c7d1f660f194b7c6f8abd4a5ee7a22bb4e28"
+    },
+    {
+      "reference": "Atos 1:21",
+      "key": "43-0-20",
+      "class": "B",
+      "candidatePath": "atos2/lote-001.mjs",
+      "moduleSha256": "e5199888dbb8bb48489ec9ee19945609ccbae0f77b3df037be403a9e15ce1eca"
+    },
+    {
+      "reference": "Atos 1:22",
+      "key": "43-0-21",
+      "class": "B",
+      "candidatePath": "atos2/lote-001.mjs",
+      "moduleSha256": "e5199888dbb8bb48489ec9ee19945609ccbae0f77b3df037be403a9e15ce1eca"
+    },
+    {
+      "reference": "Atos 2:1",
+      "key": "43-1-0",
+      "class": "B",
+      "candidatePath": "atos2/lote-001.mjs",
+      "moduleSha256": "e5199888dbb8bb48489ec9ee19945609ccbae0f77b3df037be403a9e15ce1eca"
+    },
+    {
+      "reference": "Atos 2:2",
+      "key": "43-1-1",
+      "class": "B",
+      "candidatePath": "atos2/lote-001.mjs",
+      "moduleSha256": "e5199888dbb8bb48489ec9ee19945609ccbae0f77b3df037be403a9e15ce1eca"
+    },
+    {
+      "reference": "Atos 2:4",
+      "key": "43-1-3",
+      "class": "B",
+      "candidatePath": "atos2/lote-001.mjs",
+      "moduleSha256": "e5199888dbb8bb48489ec9ee19945609ccbae0f77b3df037be403a9e15ce1eca"
+    },
+    {
+      "reference": "Atos 2:5",
+      "key": "43-1-4",
+      "class": "B",
+      "candidatePath": "atos2/lote-002.mjs",
+      "moduleSha256": "b5300783b0c370938d740f8d397c64f0e84d96b7d4687f6743b946eab2538c45"
+    },
+    {
+      "reference": "Atos 2:6",
+      "key": "43-1-5",
+      "class": "B",
+      "candidatePath": "atos2/lote-002.mjs",
+      "moduleSha256": "b5300783b0c370938d740f8d397c64f0e84d96b7d4687f6743b946eab2538c45"
+    },
+    {
+      "reference": "Atos 2:8",
+      "key": "43-1-7",
+      "class": "B",
+      "candidatePath": "atos2/lote-002.mjs",
+      "moduleSha256": "b5300783b0c370938d740f8d397c64f0e84d96b7d4687f6743b946eab2538c45"
+    },
+    {
+      "reference": "Atos 2:9",
+      "key": "43-1-8",
+      "class": "B",
+      "candidatePath": "atos2/lote-002.mjs",
+      "moduleSha256": "b5300783b0c370938d740f8d397c64f0e84d96b7d4687f6743b946eab2538c45"
+    },
+    {
+      "reference": "Atos 2:10",
+      "key": "43-1-9",
+      "class": "B",
+      "candidatePath": "atos2/lote-002.mjs",
+      "moduleSha256": "b5300783b0c370938d740f8d397c64f0e84d96b7d4687f6743b946eab2538c45"
+    },
+    {
+      "reference": "Atos 2:11",
+      "key": "43-1-10",
+      "class": "B",
+      "candidatePath": "atos2/lote-002.mjs",
+      "moduleSha256": "b5300783b0c370938d740f8d397c64f0e84d96b7d4687f6743b946eab2538c45"
+    },
+    {
+      "reference": "Atos 2:12",
+      "key": "43-1-11",
+      "class": "B",
+      "candidatePath": "atos2/lote-002.mjs",
+      "moduleSha256": "b5300783b0c370938d740f8d397c64f0e84d96b7d4687f6743b946eab2538c45"
+    },
+    {
+      "reference": "Atos 2:13",
+      "key": "43-1-12",
+      "class": "B",
+      "candidatePath": "atos2/lote-002.mjs",
+      "moduleSha256": "b5300783b0c370938d740f8d397c64f0e84d96b7d4687f6743b946eab2538c45"
+    },
+    {
+      "reference": "Atos 2:21",
+      "key": "43-1-20",
+      "class": "B",
+      "candidatePath": "atos2/lote-003.mjs",
+      "moduleSha256": "8ad2f42d9202c2552746509bfbf343057e428f03d11e1df738171dbc8f045f3d"
+    },
+    {
+      "reference": "Atos 2:28",
+      "key": "43-1-27",
+      "class": "B",
+      "candidatePath": "atos2/lote-004.mjs",
+      "moduleSha256": "61ea2e1de58cc5df1e5321f65755aac06a35311c8d494f0c01c104d04870f1c3"
+    },
+    {
+      "reference": "Atos 2:30",
+      "key": "43-1-29",
+      "class": "B",
+      "candidatePath": "atos2/lote-004.mjs",
+      "moduleSha256": "61ea2e1de58cc5df1e5321f65755aac06a35311c8d494f0c01c104d04870f1c3"
+    },
+    {
+      "reference": "Atos 2:39",
+      "key": "43-1-38",
+      "class": "B",
+      "candidatePath": "atos2/lote-005.mjs",
+      "moduleSha256": "15055d480575683ca6149045a420545b3b62a8e3d9730bccb453d352f6d0b43e"
+    },
+    {
+      "reference": "Atos 2:40",
+      "key": "43-1-39",
+      "class": "B",
+      "candidatePath": "atos2/lote-005.mjs",
+      "moduleSha256": "15055d480575683ca6149045a420545b3b62a8e3d9730bccb453d352f6d0b43e"
+    },
+    {
+      "reference": "Atos 2:45",
+      "key": "43-1-44",
+      "class": "B",
+      "candidatePath": "atos3/lote-001.mjs",
+      "moduleSha256": "c93937a5e2ed3c341824807bc90ca5b467fd5fad03b6af387a639ab64df71b93"
+    },
+    {
+      "reference": "Atos 2:47",
+      "key": "43-1-46",
+      "class": "B",
+      "candidatePath": "atos3/lote-001.mjs",
+      "moduleSha256": "c93937a5e2ed3c341824807bc90ca5b467fd5fad03b6af387a639ab64df71b93"
+    },
+    {
+      "reference": "Atos 3:4",
+      "key": "43-2-3",
+      "class": "B",
+      "candidatePath": "atos3/lote-001.mjs",
+      "moduleSha256": "c93937a5e2ed3c341824807bc90ca5b467fd5fad03b6af387a639ab64df71b93"
+    },
+    {
+      "reference": "Atos 3:5",
+      "key": "43-2-4",
+      "class": "B",
+      "candidatePath": "atos3/lote-001.mjs",
+      "moduleSha256": "c93937a5e2ed3c341824807bc90ca5b467fd5fad03b6af387a639ab64df71b93"
+    },
+    {
+      "reference": "Atos 4:3",
+      "key": "43-3-2",
+      "class": "B",
+      "candidatePath": "atos4/lote-001.mjs",
+      "moduleSha256": "96c7e56c8d843f97ea2aca41f4daaf9eabb11251a526cf363490424e4628a7bd"
+    },
+    {
+      "reference": "Atos 4:13",
+      "key": "43-3-12",
+      "class": "B",
+      "candidatePath": "atos4/lote-002.mjs",
+      "moduleSha256": "8937954511f26299e048effaf91f734a2b309a9ee21f936f4717366dc8b0b4b9"
+    },
+    {
+      "reference": "Atos 4:32",
+      "key": "43-3-31",
+      "class": "B",
+      "candidatePath": "atos4/lote-003.mjs",
+      "moduleSha256": "8897f18a1c5ba0622913e3697b909b94ec3fac2d06dfffabd8c3eee7ca854772"
+    },
+    {
+      "reference": "Atos 4:33",
+      "key": "43-3-32",
+      "class": "B",
+      "candidatePath": "atos4/lote-003.mjs",
+      "moduleSha256": "8897f18a1c5ba0622913e3697b909b94ec3fac2d06dfffabd8c3eee7ca854772"
+    },
+    {
+      "reference": "Atos 4:34",
+      "key": "43-3-33",
+      "class": "B",
+      "candidatePath": "atos4/lote-003.mjs",
+      "moduleSha256": "8897f18a1c5ba0622913e3697b909b94ec3fac2d06dfffabd8c3eee7ca854772"
+    },
+    {
+      "reference": "Atos 4:35",
+      "key": "43-3-34",
+      "class": "B",
+      "candidatePath": "atos4/lote-003.mjs",
+      "moduleSha256": "8897f18a1c5ba0622913e3697b909b94ec3fac2d06dfffabd8c3eee7ca854772"
+    },
+    {
+      "reference": "Atos 5:20",
+      "key": "43-4-19",
+      "class": "B",
+      "candidatePath": "atos5/lote-003.mjs",
+      "moduleSha256": "3e05938c0fcb59301fd38a71b6ba710b2ad0915ed84f038c5a7906eb4500e719"
+    },
+    {
+      "reference": "Atos 5:21",
+      "key": "43-4-20",
+      "class": "B",
+      "candidatePath": "atos5/lote-003.mjs",
+      "moduleSha256": "3e05938c0fcb59301fd38a71b6ba710b2ad0915ed84f038c5a7906eb4500e719"
+    },
+    {
+      "reference": "Atos 5:22",
+      "key": "43-4-21",
+      "class": "B",
+      "candidatePath": "atos5/lote-003.mjs",
+      "moduleSha256": "3e05938c0fcb59301fd38a71b6ba710b2ad0915ed84f038c5a7906eb4500e719"
+    },
+    {
+      "reference": "Atos 5:23",
+      "key": "43-4-22",
+      "class": "B",
+      "candidatePath": "atos5/lote-003.mjs",
+      "moduleSha256": "3e05938c0fcb59301fd38a71b6ba710b2ad0915ed84f038c5a7906eb4500e719"
+    },
+    {
+      "reference": "Atos 5:24",
+      "key": "43-4-23",
+      "class": "B",
+      "candidatePath": "atos5/lote-003.mjs",
+      "moduleSha256": "3e05938c0fcb59301fd38a71b6ba710b2ad0915ed84f038c5a7906eb4500e719"
+    },
+    {
+      "reference": "Atos 5:25",
+      "key": "43-4-24",
+      "class": "B",
+      "candidatePath": "atos5/lote-004.mjs",
+      "moduleSha256": "451c68a30a70d99ce0be4e5f919d89b39c32368b1a2af7d5c4ecf0cbe3671ad4"
+    },
+    {
+      "reference": "Atos 5:26",
+      "key": "43-4-25",
+      "class": "B",
+      "candidatePath": "atos5/lote-004.mjs",
+      "moduleSha256": "451c68a30a70d99ce0be4e5f919d89b39c32368b1a2af7d5c4ecf0cbe3671ad4"
+    },
+    {
+      "reference": "Atos 5:27",
+      "key": "43-4-26",
+      "class": "B",
+      "candidatePath": "atos5/lote-004.mjs",
+      "moduleSha256": "451c68a30a70d99ce0be4e5f919d89b39c32368b1a2af7d5c4ecf0cbe3671ad4"
+    },
+    {
+      "reference": "Atos 5:30",
+      "key": "43-4-29",
+      "class": "B",
+      "candidatePath": "atos5/lote-004.mjs",
+      "moduleSha256": "451c68a30a70d99ce0be4e5f919d89b39c32368b1a2af7d5c4ecf0cbe3671ad4"
+    },
+    {
+      "reference": "Atos 5:35",
+      "key": "43-4-34",
+      "class": "B",
+      "candidatePath": "atos5/lote-005.mjs",
+      "moduleSha256": "b2ea11b0d396b40dc61fb2e6c8d3dc695f1efa193b6583d229a9cba1b08873eb"
+    },
+    {
+      "reference": "Atos 5:36",
+      "key": "43-4-35",
+      "class": "B",
+      "candidatePath": "atos5/lote-005.mjs",
+      "moduleSha256": "b2ea11b0d396b40dc61fb2e6c8d3dc695f1efa193b6583d229a9cba1b08873eb"
+    },
+    {
+      "reference": "Atos 5:37",
+      "key": "43-4-36",
+      "class": "B",
+      "candidatePath": "atos5/lote-005.mjs",
+      "moduleSha256": "b2ea11b0d396b40dc61fb2e6c8d3dc695f1efa193b6583d229a9cba1b08873eb"
+    },
+    {
+      "reference": "Atos 5:38",
+      "key": "43-4-37",
+      "class": "B",
+      "candidatePath": "atos5/lote-005.mjs",
+      "moduleSha256": "b2ea11b0d396b40dc61fb2e6c8d3dc695f1efa193b6583d229a9cba1b08873eb"
+    },
+    {
+      "reference": "Atos 5:41",
+      "key": "43-4-40",
+      "class": "B",
+      "candidatePath": "atos5/lote-005.mjs",
+      "moduleSha256": "b2ea11b0d396b40dc61fb2e6c8d3dc695f1efa193b6583d229a9cba1b08873eb"
+    },
+    {
+      "reference": "Atos 5:42",
+      "key": "43-4-41",
+      "class": "B",
+      "candidatePath": "atos5/lote-005.mjs",
+      "moduleSha256": "b2ea11b0d396b40dc61fb2e6c8d3dc695f1efa193b6583d229a9cba1b08873eb"
+    },
+    {
+      "reference": "Atos 6:8",
+      "key": "43-5-7",
+      "class": "B",
+      "candidatePath": "atos6/lote-001.mjs",
+      "moduleSha256": "264543e7fb20e2e50fe7b8cab1e328f8798a04d6e96b66a06ba977c618a4caa9"
+    },
+    {
+      "reference": "Atos 6:12",
+      "key": "43-5-11",
+      "class": "B",
+      "candidatePath": "atos6/lote-001.mjs",
+      "moduleSha256": "264543e7fb20e2e50fe7b8cab1e328f8798a04d6e96b66a06ba977c618a4caa9"
+    },
+    {
+      "reference": "Atos 6:13",
+      "key": "43-5-12",
+      "class": "B",
+      "candidatePath": "atos6/lote-002.mjs",
+      "moduleSha256": "6a2b25f01d54411e51abf181750a684a6f20b66af35d1364daa8e1c514e1dff6"
+    },
+    {
+      "reference": "Atos 6:14",
+      "key": "43-5-13",
+      "class": "B",
+      "candidatePath": "atos6/lote-002.mjs",
+      "moduleSha256": "6a2b25f01d54411e51abf181750a684a6f20b66af35d1364daa8e1c514e1dff6"
+    },
+    {
+      "reference": "Atos 6:15",
+      "key": "43-5-14",
+      "class": "B",
+      "candidatePath": "atos6/lote-002.mjs",
+      "moduleSha256": "6a2b25f01d54411e51abf181750a684a6f20b66af35d1364daa8e1c514e1dff6"
+    },
+    {
+      "reference": "Atos 7:1",
+      "key": "43-6-0",
+      "class": "B",
+      "candidatePath": "atos7/lote-001.mjs",
+      "moduleSha256": "f0cf8435f5028483bffd2b93adf7d233cba2fc8427e3acc8c486603e73e28dcc"
+    },
+    {
+      "reference": "Atos 7:2",
+      "key": "43-6-1",
+      "class": "B",
+      "candidatePath": "atos7/lote-001.mjs",
+      "moduleSha256": "f0cf8435f5028483bffd2b93adf7d233cba2fc8427e3acc8c486603e73e28dcc"
+    },
+    {
+      "reference": "Atos 7:3",
+      "key": "43-6-2",
+      "class": "B",
+      "candidatePath": "atos7/lote-001.mjs",
+      "moduleSha256": "f0cf8435f5028483bffd2b93adf7d233cba2fc8427e3acc8c486603e73e28dcc"
+    },
+    {
+      "reference": "Atos 7:4",
+      "key": "43-6-3",
+      "class": "B",
+      "candidatePath": "atos7/lote-001.mjs",
+      "moduleSha256": "f0cf8435f5028483bffd2b93adf7d233cba2fc8427e3acc8c486603e73e28dcc"
+    },
+    {
+      "reference": "Atos 7:5",
+      "key": "43-6-4",
+      "class": "B",
+      "candidatePath": "atos7/lote-001.mjs",
+      "moduleSha256": "f0cf8435f5028483bffd2b93adf7d233cba2fc8427e3acc8c486603e73e28dcc"
+    },
+    {
+      "reference": "Atos 7:6",
+      "key": "43-6-5",
+      "class": "B",
+      "candidatePath": "atos7/lote-001.mjs",
+      "moduleSha256": "f0cf8435f5028483bffd2b93adf7d233cba2fc8427e3acc8c486603e73e28dcc"
+    },
+    {
+      "reference": "Atos 7:7",
+      "key": "43-6-6",
+      "class": "B",
+      "candidatePath": "atos7/lote-001.mjs",
+      "moduleSha256": "f0cf8435f5028483bffd2b93adf7d233cba2fc8427e3acc8c486603e73e28dcc"
+    },
+    {
+      "reference": "Atos 7:8",
+      "key": "43-6-7",
+      "class": "B",
+      "candidatePath": "atos7/lote-002.mjs",
+      "moduleSha256": "67a17759e779845c0f6cd7a66d47ebf8e3309cf22cbeb2554e2095c8ea7c30f5"
+    },
+    {
+      "reference": "Atos 7:9",
+      "key": "43-6-8",
+      "class": "B",
+      "candidatePath": "atos7/lote-002.mjs",
+      "moduleSha256": "67a17759e779845c0f6cd7a66d47ebf8e3309cf22cbeb2554e2095c8ea7c30f5"
+    },
+    {
+      "reference": "Atos 7:10",
+      "key": "43-6-9",
+      "class": "B",
+      "candidatePath": "atos7/lote-002.mjs",
+      "moduleSha256": "67a17759e779845c0f6cd7a66d47ebf8e3309cf22cbeb2554e2095c8ea7c30f5"
+    },
+    {
+      "reference": "Atos 7:11",
+      "key": "43-6-10",
+      "class": "B",
+      "candidatePath": "atos7/lote-002.mjs",
+      "moduleSha256": "67a17759e779845c0f6cd7a66d47ebf8e3309cf22cbeb2554e2095c8ea7c30f5"
+    },
+    {
+      "reference": "Atos 7:12",
+      "key": "43-6-11",
+      "class": "B",
+      "candidatePath": "atos7/lote-002.mjs",
+      "moduleSha256": "67a17759e779845c0f6cd7a66d47ebf8e3309cf22cbeb2554e2095c8ea7c30f5"
+    },
+    {
+      "reference": "Atos 7:13",
+      "key": "43-6-12",
+      "class": "B",
+      "candidatePath": "atos7/lote-002.mjs",
+      "moduleSha256": "67a17759e779845c0f6cd7a66d47ebf8e3309cf22cbeb2554e2095c8ea7c30f5"
+    },
+    {
+      "reference": "Atos 7:15",
+      "key": "43-6-14",
+      "class": "B",
+      "candidatePath": "atos7/lote-002.mjs",
+      "moduleSha256": "67a17759e779845c0f6cd7a66d47ebf8e3309cf22cbeb2554e2095c8ea7c30f5"
+    },
+    {
+      "reference": "Atos 7:17",
+      "key": "43-6-16",
+      "class": "B",
+      "candidatePath": "atos7/lote-002.mjs",
+      "moduleSha256": "67a17759e779845c0f6cd7a66d47ebf8e3309cf22cbeb2554e2095c8ea7c30f5"
+    },
+    {
+      "reference": "Atos 7:18",
+      "key": "43-6-17",
+      "class": "B",
+      "candidatePath": "atos7/lote-003.mjs",
+      "moduleSha256": "bc091fbfe07621214477e86804fb31a5cd6cd9e9ab1e7c0e788c72f36ed47cd6"
+    },
+    {
+      "reference": "Atos 7:19",
+      "key": "43-6-18",
+      "class": "B",
+      "candidatePath": "atos7/lote-003.mjs",
+      "moduleSha256": "bc091fbfe07621214477e86804fb31a5cd6cd9e9ab1e7c0e788c72f36ed47cd6"
+    },
+    {
+      "reference": "Atos 7:20",
+      "key": "43-6-19",
+      "class": "B",
+      "candidatePath": "atos7/lote-003.mjs",
+      "moduleSha256": "bc091fbfe07621214477e86804fb31a5cd6cd9e9ab1e7c0e788c72f36ed47cd6"
+    },
+    {
+      "reference": "Atos 7:21",
+      "key": "43-6-20",
+      "class": "B",
+      "candidatePath": "atos7/lote-003.mjs",
+      "moduleSha256": "bc091fbfe07621214477e86804fb31a5cd6cd9e9ab1e7c0e788c72f36ed47cd6"
+    },
+    {
+      "reference": "Atos 7:22",
+      "key": "43-6-21",
+      "class": "B",
+      "candidatePath": "atos7/lote-003.mjs",
+      "moduleSha256": "bc091fbfe07621214477e86804fb31a5cd6cd9e9ab1e7c0e788c72f36ed47cd6"
+    },
+    {
+      "reference": "Atos 7:23",
+      "key": "43-6-22",
+      "class": "B",
+      "candidatePath": "atos7/lote-003.mjs",
+      "moduleSha256": "bc091fbfe07621214477e86804fb31a5cd6cd9e9ab1e7c0e788c72f36ed47cd6"
+    },
+    {
+      "reference": "Atos 7:24",
+      "key": "43-6-23",
+      "class": "B",
+      "candidatePath": "atos7/lote-003.mjs",
+      "moduleSha256": "bc091fbfe07621214477e86804fb31a5cd6cd9e9ab1e7c0e788c72f36ed47cd6"
+    },
+    {
+      "reference": "Atos 7:25",
+      "key": "43-6-24",
+      "class": "B",
+      "candidatePath": "atos7/lote-003.mjs",
+      "moduleSha256": "bc091fbfe07621214477e86804fb31a5cd6cd9e9ab1e7c0e788c72f36ed47cd6"
+    },
+    {
+      "reference": "Atos 7:26",
+      "key": "43-6-25",
+      "class": "B",
+      "candidatePath": "atos7/lote-003.mjs",
+      "moduleSha256": "bc091fbfe07621214477e86804fb31a5cd6cd9e9ab1e7c0e788c72f36ed47cd6"
+    },
+    {
+      "reference": "Atos 7:27",
+      "key": "43-6-26",
+      "class": "B",
+      "candidatePath": "atos7/lote-003.mjs",
+      "moduleSha256": "bc091fbfe07621214477e86804fb31a5cd6cd9e9ab1e7c0e788c72f36ed47cd6"
+    },
+    {
+      "reference": "Atos 7:28",
+      "key": "43-6-27",
+      "class": "B",
+      "candidatePath": "atos7/lote-004.mjs",
+      "moduleSha256": "41319e0aef4f8d6e8f17aa68a07edc961ac1fa21da9a78e386641e8bc0c0cb0b"
+    },
+    {
+      "reference": "Atos 7:29",
+      "key": "43-6-28",
+      "class": "B",
+      "candidatePath": "atos7/lote-004.mjs",
+      "moduleSha256": "41319e0aef4f8d6e8f17aa68a07edc961ac1fa21da9a78e386641e8bc0c0cb0b"
+    },
+    {
+      "reference": "Atos 7:30",
+      "key": "43-6-29",
+      "class": "B",
+      "candidatePath": "atos7/lote-004.mjs",
+      "moduleSha256": "41319e0aef4f8d6e8f17aa68a07edc961ac1fa21da9a78e386641e8bc0c0cb0b"
+    },
+    {
+      "reference": "Atos 7:31",
+      "key": "43-6-30",
+      "class": "B",
+      "candidatePath": "atos7/lote-004.mjs",
+      "moduleSha256": "41319e0aef4f8d6e8f17aa68a07edc961ac1fa21da9a78e386641e8bc0c0cb0b"
+    },
+    {
+      "reference": "Atos 7:32",
+      "key": "43-6-31",
+      "class": "B",
+      "candidatePath": "atos7/lote-004.mjs",
+      "moduleSha256": "41319e0aef4f8d6e8f17aa68a07edc961ac1fa21da9a78e386641e8bc0c0cb0b"
+    },
+    {
+      "reference": "Atos 7:33",
+      "key": "43-6-32",
+      "class": "B",
+      "candidatePath": "atos7/lote-004.mjs",
+      "moduleSha256": "41319e0aef4f8d6e8f17aa68a07edc961ac1fa21da9a78e386641e8bc0c0cb0b"
+    },
+    {
+      "reference": "Atos 7:34",
+      "key": "43-6-33",
+      "class": "B",
+      "candidatePath": "atos7/lote-004.mjs",
+      "moduleSha256": "41319e0aef4f8d6e8f17aa68a07edc961ac1fa21da9a78e386641e8bc0c0cb0b"
+    },
+    {
+      "reference": "Atos 7:35",
+      "key": "43-6-34",
+      "class": "B",
+      "candidatePath": "atos7/lote-004.mjs",
+      "moduleSha256": "41319e0aef4f8d6e8f17aa68a07edc961ac1fa21da9a78e386641e8bc0c0cb0b"
+    },
+    {
+      "reference": "Atos 7:36",
+      "key": "43-6-35",
+      "class": "B",
+      "candidatePath": "atos7/lote-004.mjs",
+      "moduleSha256": "41319e0aef4f8d6e8f17aa68a07edc961ac1fa21da9a78e386641e8bc0c0cb0b"
+    },
+    {
+      "reference": "Atos 7:37",
+      "key": "43-6-36",
+      "class": "B",
+      "candidatePath": "atos7/lote-004.mjs",
+      "moduleSha256": "41319e0aef4f8d6e8f17aa68a07edc961ac1fa21da9a78e386641e8bc0c0cb0b"
+    },
+    {
+      "reference": "Atos 7:38",
+      "key": "43-6-37",
+      "class": "B",
+      "candidatePath": "atos7/lote-005-v2.mjs",
+      "moduleSha256": "e64a3edbe452d35aa88a62c12e80060328ae78a9d2f0c858760aa00c4babec21"
+    },
+    {
+      "reference": "Atos 7:39",
+      "key": "43-6-38",
+      "class": "B",
+      "candidatePath": "atos7/lote-005-v2.mjs",
+      "moduleSha256": "e64a3edbe452d35aa88a62c12e80060328ae78a9d2f0c858760aa00c4babec21"
+    },
+    {
+      "reference": "Atos 7:40",
+      "key": "43-6-39",
+      "class": "B",
+      "candidatePath": "atos7/lote-005-v2.mjs",
+      "moduleSha256": "e64a3edbe452d35aa88a62c12e80060328ae78a9d2f0c858760aa00c4babec21"
+    },
+    {
+      "reference": "Atos 7:41",
+      "key": "43-6-40",
+      "class": "B",
+      "candidatePath": "atos7/lote-005-v2.mjs",
+      "moduleSha256": "e64a3edbe452d35aa88a62c12e80060328ae78a9d2f0c858760aa00c4babec21"
+    },
+    {
+      "reference": "Atos 7:42",
+      "key": "43-6-41",
+      "class": "B",
+      "candidatePath": "atos7/lote-005-v2.mjs",
+      "moduleSha256": "e64a3edbe452d35aa88a62c12e80060328ae78a9d2f0c858760aa00c4babec21"
+    },
+    {
+      "reference": "Atos 7:44",
+      "key": "43-6-43",
+      "class": "B",
+      "candidatePath": "atos7/lote-005-v2.mjs",
+      "moduleSha256": "e64a3edbe452d35aa88a62c12e80060328ae78a9d2f0c858760aa00c4babec21"
+    },
+    {
+      "reference": "Atos 7:45",
+      "key": "43-6-44",
+      "class": "B",
+      "candidatePath": "atos7/lote-005-v2.mjs",
+      "moduleSha256": "e64a3edbe452d35aa88a62c12e80060328ae78a9d2f0c858760aa00c4babec21"
+    },
+    {
+      "reference": "Atos 7:46",
+      "key": "43-6-45",
+      "class": "B",
+      "candidatePath": "atos7/lote-005-v2.mjs",
+      "moduleSha256": "e64a3edbe452d35aa88a62c12e80060328ae78a9d2f0c858760aa00c4babec21"
+    },
+    {
+      "reference": "Atos 7:47",
+      "key": "43-6-46",
+      "class": "B",
+      "candidatePath": "atos7/lote-005-v2.mjs",
+      "moduleSha256": "e64a3edbe452d35aa88a62c12e80060328ae78a9d2f0c858760aa00c4babec21"
+    },
+    {
+      "reference": "Atos 7:48",
+      "key": "43-6-47",
+      "class": "B",
+      "candidatePath": "atos7/lote-006.mjs",
+      "moduleSha256": "c0d13090c03dff8fda45bf9c6c5ed81c03bd1987ca6b12831efb6dac2a113966"
+    },
+    {
+      "reference": "Atos 7:49",
+      "key": "43-6-48",
+      "class": "B",
+      "candidatePath": "atos7/lote-006.mjs",
+      "moduleSha256": "c0d13090c03dff8fda45bf9c6c5ed81c03bd1987ca6b12831efb6dac2a113966"
+    },
+    {
+      "reference": "Atos 7:50",
+      "key": "43-6-49",
+      "class": "B",
+      "candidatePath": "atos7/lote-006.mjs",
+      "moduleSha256": "c0d13090c03dff8fda45bf9c6c5ed81c03bd1987ca6b12831efb6dac2a113966"
+    },
+    {
+      "reference": "Atos 7:51",
+      "key": "43-6-50",
+      "class": "B",
+      "candidatePath": "atos7/lote-006.mjs",
+      "moduleSha256": "c0d13090c03dff8fda45bf9c6c5ed81c03bd1987ca6b12831efb6dac2a113966"
+    },
+    {
+      "reference": "Atos 7:52",
+      "key": "43-6-51",
+      "class": "B",
+      "candidatePath": "atos7/lote-006.mjs",
+      "moduleSha256": "c0d13090c03dff8fda45bf9c6c5ed81c03bd1987ca6b12831efb6dac2a113966"
+    },
+    {
+      "reference": "Atos 7:54",
+      "key": "43-6-53",
+      "class": "B",
+      "candidatePath": "atos7/lote-006.mjs",
+      "moduleSha256": "c0d13090c03dff8fda45bf9c6c5ed81c03bd1987ca6b12831efb6dac2a113966"
+    },
+    {
+      "reference": "Atos 7:55",
+      "key": "43-6-54",
+      "class": "B",
+      "candidatePath": "atos7/lote-006.mjs",
+      "moduleSha256": "c0d13090c03dff8fda45bf9c6c5ed81c03bd1987ca6b12831efb6dac2a113966"
+    },
+    {
+      "reference": "Atos 7:56",
+      "key": "43-6-55",
+      "class": "B",
+      "candidatePath": "atos7/lote-006.mjs",
+      "moduleSha256": "c0d13090c03dff8fda45bf9c6c5ed81c03bd1987ca6b12831efb6dac2a113966"
+    },
+    {
+      "reference": "Atos 7:57",
+      "key": "43-6-56",
+      "class": "B",
+      "candidatePath": "atos7/lote-006.mjs",
+      "moduleSha256": "c0d13090c03dff8fda45bf9c6c5ed81c03bd1987ca6b12831efb6dac2a113966"
+    },
+    {
+      "reference": "Atos 7:58",
+      "key": "43-6-57",
+      "class": "B",
+      "candidatePath": "atos7/lote-007.mjs",
+      "moduleSha256": "09f656b2f0a02fd0485b9a32c1a3984ca97329dfb2606e01d357c5fedc2c1ae9"
+    },
+    {
+      "reference": "Atos 7:59",
+      "key": "43-6-58",
+      "class": "B",
+      "candidatePath": "atos7/lote-007.mjs",
+      "moduleSha256": "09f656b2f0a02fd0485b9a32c1a3984ca97329dfb2606e01d357c5fedc2c1ae9"
+    },
+    {
+      "reference": "Atos 8:1",
+      "key": "43-7-0",
+      "class": "B",
+      "candidatePath": "atos8/lote-001.mjs",
+      "moduleSha256": "fa84047640dd5777ab8a5b642d867aeac6df13eaef4e8139a3bdcaad7a1d58ec"
+    },
+    {
+      "reference": "Atos 8:2",
+      "key": "43-7-1",
+      "class": "B",
+      "candidatePath": "atos8/lote-001.mjs",
+      "moduleSha256": "fa84047640dd5777ab8a5b642d867aeac6df13eaef4e8139a3bdcaad7a1d58ec"
+    },
+    {
+      "reference": "Atos 8:3",
+      "key": "43-7-2",
+      "class": "B",
+      "candidatePath": "atos8/lote-001.mjs",
+      "moduleSha256": "fa84047640dd5777ab8a5b642d867aeac6df13eaef4e8139a3bdcaad7a1d58ec"
+    },
+    {
+      "reference": "Atos 8:4",
+      "key": "43-7-3",
+      "class": "B",
+      "candidatePath": "atos8/lote-001.mjs",
+      "moduleSha256": "fa84047640dd5777ab8a5b642d867aeac6df13eaef4e8139a3bdcaad7a1d58ec"
+    },
+    {
+      "reference": "Atos 8:5",
+      "key": "43-7-4",
+      "class": "B",
+      "candidatePath": "atos8/lote-001.mjs",
+      "moduleSha256": "fa84047640dd5777ab8a5b642d867aeac6df13eaef4e8139a3bdcaad7a1d58ec"
+    },
+    {
+      "reference": "Atos 8:6",
+      "key": "43-7-5",
+      "class": "B",
+      "candidatePath": "atos8/lote-001.mjs",
+      "moduleSha256": "fa84047640dd5777ab8a5b642d867aeac6df13eaef4e8139a3bdcaad7a1d58ec"
+    },
+    {
+      "reference": "Atos 8:7",
+      "key": "43-7-6",
+      "class": "B",
+      "candidatePath": "atos8/lote-001.mjs",
+      "moduleSha256": "fa84047640dd5777ab8a5b642d867aeac6df13eaef4e8139a3bdcaad7a1d58ec"
+    },
+    {
+      "reference": "Atos 8:8",
+      "key": "43-7-7",
+      "class": "B",
+      "candidatePath": "atos8/lote-002.mjs",
+      "moduleSha256": "2cbf9c31708a50a693bc7b8a7fa53a62e4002435ab22e43d61c7e1e9beb71e25"
+    },
+    {
+      "reference": "Atos 8:9",
+      "key": "43-7-8",
+      "class": "B",
+      "candidatePath": "atos8/lote-002.mjs",
+      "moduleSha256": "2cbf9c31708a50a693bc7b8a7fa53a62e4002435ab22e43d61c7e1e9beb71e25"
+    },
+    {
+      "reference": "Atos 8:10",
+      "key": "43-7-9",
+      "class": "B",
+      "candidatePath": "atos8/lote-002.mjs",
+      "moduleSha256": "2cbf9c31708a50a693bc7b8a7fa53a62e4002435ab22e43d61c7e1e9beb71e25"
+    },
+    {
+      "reference": "Atos 8:11",
+      "key": "43-7-10",
+      "class": "B",
+      "candidatePath": "atos8/lote-002.mjs",
+      "moduleSha256": "2cbf9c31708a50a693bc7b8a7fa53a62e4002435ab22e43d61c7e1e9beb71e25"
+    },
+    {
+      "reference": "Atos 8:12",
+      "key": "43-7-11",
+      "class": "B",
+      "candidatePath": "atos8/lote-002.mjs",
+      "moduleSha256": "2cbf9c31708a50a693bc7b8a7fa53a62e4002435ab22e43d61c7e1e9beb71e25"
+    },
+    {
+      "reference": "Atos 8:13",
+      "key": "43-7-12",
+      "class": "B",
+      "candidatePath": "atos8/lote-002.mjs",
+      "moduleSha256": "2cbf9c31708a50a693bc7b8a7fa53a62e4002435ab22e43d61c7e1e9beb71e25"
+    },
+    {
+      "reference": "Atos 8:14",
+      "key": "43-7-13",
+      "class": "B",
+      "candidatePath": "atos8/lote-002.mjs",
+      "moduleSha256": "2cbf9c31708a50a693bc7b8a7fa53a62e4002435ab22e43d61c7e1e9beb71e25"
+    },
+    {
+      "reference": "Atos 8:18",
+      "key": "43-7-17",
+      "class": "B",
+      "candidatePath": "atos8/lote-003.mjs",
+      "moduleSha256": "2c929ac6ba87a99718ab9f2f52372bfd08e1031f9ce0b439005ac507cc914a05"
+    },
+    {
+      "reference": "Atos 8:19",
+      "key": "43-7-18",
+      "class": "B",
+      "candidatePath": "atos8/lote-003.mjs",
+      "moduleSha256": "2c929ac6ba87a99718ab9f2f52372bfd08e1031f9ce0b439005ac507cc914a05"
+    },
+    {
+      "reference": "Atos 8:20",
+      "key": "43-7-19",
+      "class": "B",
+      "candidatePath": "atos8/lote-003.mjs",
+      "moduleSha256": "2c929ac6ba87a99718ab9f2f52372bfd08e1031f9ce0b439005ac507cc914a05"
+    },
+    {
+      "reference": "Atos 8:22",
+      "key": "43-7-21",
+      "class": "B",
+      "candidatePath": "atos8/lote-003.mjs",
+      "moduleSha256": "2c929ac6ba87a99718ab9f2f52372bfd08e1031f9ce0b439005ac507cc914a05"
+    },
+    {
+      "reference": "Atos 8:23",
+      "key": "43-7-22",
+      "class": "B",
+      "candidatePath": "atos8/lote-003.mjs",
+      "moduleSha256": "2c929ac6ba87a99718ab9f2f52372bfd08e1031f9ce0b439005ac507cc914a05"
+    },
+    {
+      "reference": "Atos 8:24",
+      "key": "43-7-23",
+      "class": "B",
+      "candidatePath": "atos8/lote-003.mjs",
+      "moduleSha256": "2c929ac6ba87a99718ab9f2f52372bfd08e1031f9ce0b439005ac507cc914a05"
+    },
+    {
+      "reference": "Atos 8:25",
+      "key": "43-7-24",
+      "class": "B",
+      "candidatePath": "atos8/lote-003.mjs",
+      "moduleSha256": "2c929ac6ba87a99718ab9f2f52372bfd08e1031f9ce0b439005ac507cc914a05"
+    },
+    {
+      "reference": "Atos 8:26",
+      "key": "43-7-25",
+      "class": "B",
+      "candidatePath": "atos8/lote-003.mjs",
+      "moduleSha256": "2c929ac6ba87a99718ab9f2f52372bfd08e1031f9ce0b439005ac507cc914a05"
+    },
+    {
+      "reference": "Atos 8:27",
+      "key": "43-7-26",
+      "class": "B",
+      "candidatePath": "atos8/lote-003.mjs",
+      "moduleSha256": "2c929ac6ba87a99718ab9f2f52372bfd08e1031f9ce0b439005ac507cc914a05"
+    },
+    {
+      "reference": "Atos 8:28",
+      "key": "43-7-27",
+      "class": "B",
+      "candidatePath": "atos8/lote-004.mjs",
+      "moduleSha256": "b44fa3cdbb6f046665ed1c40bf76f14112230cd764922e197812e8f2e1b64ab9"
+    },
+    {
+      "reference": "Atos 8:29",
+      "key": "43-7-28",
+      "class": "B",
+      "candidatePath": "atos8/lote-004.mjs",
+      "moduleSha256": "b44fa3cdbb6f046665ed1c40bf76f14112230cd764922e197812e8f2e1b64ab9"
+    },
+    {
+      "reference": "Atos 8:30",
+      "key": "43-7-29",
+      "class": "B",
+      "candidatePath": "atos8/lote-004.mjs",
+      "moduleSha256": "b44fa3cdbb6f046665ed1c40bf76f14112230cd764922e197812e8f2e1b64ab9"
+    },
+    {
+      "reference": "Atos 8:31",
+      "key": "43-7-30",
+      "class": "B",
+      "candidatePath": "atos8/lote-004.mjs",
+      "moduleSha256": "b44fa3cdbb6f046665ed1c40bf76f14112230cd764922e197812e8f2e1b64ab9"
+    },
+    {
+      "reference": "Atos 8:32",
+      "key": "43-7-31",
+      "class": "B",
+      "candidatePath": "atos8/lote-004.mjs",
+      "moduleSha256": "b44fa3cdbb6f046665ed1c40bf76f14112230cd764922e197812e8f2e1b64ab9"
+    },
+    {
+      "reference": "Atos 8:33",
+      "key": "43-7-32",
+      "class": "B",
+      "candidatePath": "atos8/lote-004.mjs",
+      "moduleSha256": "b44fa3cdbb6f046665ed1c40bf76f14112230cd764922e197812e8f2e1b64ab9"
+    },
+    {
+      "reference": "Atos 8:34",
+      "key": "43-7-33",
+      "class": "B",
+      "candidatePath": "atos8/lote-004.mjs",
+      "moduleSha256": "b44fa3cdbb6f046665ed1c40bf76f14112230cd764922e197812e8f2e1b64ab9"
+    },
+    {
+      "reference": "Atos 8:35",
+      "key": "43-7-34",
+      "class": "B",
+      "candidatePath": "atos8/lote-004.mjs",
+      "moduleSha256": "b44fa3cdbb6f046665ed1c40bf76f14112230cd764922e197812e8f2e1b64ab9"
+    },
+    {
+      "reference": "Atos 8:36",
+      "key": "43-7-35",
+      "class": "B",
+      "candidatePath": "atos8/lote-004.mjs",
+      "moduleSha256": "b44fa3cdbb6f046665ed1c40bf76f14112230cd764922e197812e8f2e1b64ab9"
+    },
+    {
+      "reference": "Atos 8:37",
+      "key": "43-7-36",
+      "class": "B",
+      "candidatePath": "atos8/lote-004.mjs",
+      "moduleSha256": "b44fa3cdbb6f046665ed1c40bf76f14112230cd764922e197812e8f2e1b64ab9"
+    },
+    {
+      "reference": "Atos 8:38",
+      "key": "43-7-37",
+      "class": "B",
+      "candidatePath": "atos8/lote-005.mjs",
+      "moduleSha256": "0d9de396ee2f44074addac5b05011e364839c80608d1aa958a39f55701de454e"
+    },
+    {
+      "reference": "Atos 8:39",
+      "key": "43-7-38",
+      "class": "B",
+      "candidatePath": "atos8/lote-005.mjs",
+      "moduleSha256": "0d9de396ee2f44074addac5b05011e364839c80608d1aa958a39f55701de454e"
+    },
+    {
+      "reference": "Atos 8:40",
+      "key": "43-7-39",
+      "class": "B",
+      "candidatePath": "atos8/lote-005.mjs",
+      "moduleSha256": "0d9de396ee2f44074addac5b05011e364839c80608d1aa958a39f55701de454e"
+    },
+    {
+      "reference": "Atos 9:1",
+      "key": "43-8-0",
+      "class": "B",
+      "candidatePath": "atos9/lote-001.mjs",
+      "moduleSha256": "1fab1f8229d8de3dd975b2473c91c6fb49a1aca79163df87993a9b1ccfcedfb2"
+    },
+    {
+      "reference": "Atos 9:2",
+      "key": "43-8-1",
+      "class": "B",
+      "candidatePath": "atos9/lote-001.mjs",
+      "moduleSha256": "1fab1f8229d8de3dd975b2473c91c6fb49a1aca79163df87993a9b1ccfcedfb2"
+    },
+    {
+      "reference": "Atos 9:3",
+      "key": "43-8-2",
+      "class": "B",
+      "candidatePath": "atos9/lote-001.mjs",
+      "moduleSha256": "1fab1f8229d8de3dd975b2473c91c6fb49a1aca79163df87993a9b1ccfcedfb2"
+    },
+    {
+      "reference": "Atos 9:4",
+      "key": "43-8-3",
+      "class": "B",
+      "candidatePath": "atos9/lote-001.mjs",
+      "moduleSha256": "1fab1f8229d8de3dd975b2473c91c6fb49a1aca79163df87993a9b1ccfcedfb2"
+    },
+    {
+      "reference": "Atos 9:5",
+      "key": "43-8-4",
+      "class": "B",
+      "candidatePath": "atos9/lote-001.mjs",
+      "moduleSha256": "1fab1f8229d8de3dd975b2473c91c6fb49a1aca79163df87993a9b1ccfcedfb2"
+    },
+    {
+      "reference": "Atos 9:6",
+      "key": "43-8-5",
+      "class": "B",
+      "candidatePath": "atos9/lote-001.mjs",
+      "moduleSha256": "1fab1f8229d8de3dd975b2473c91c6fb49a1aca79163df87993a9b1ccfcedfb2"
+    },
+    {
+      "reference": "Atos 9:8",
+      "key": "43-8-7",
+      "class": "B",
+      "candidatePath": "atos9/lote-002.mjs",
+      "moduleSha256": "ce7942204ee6a1cf860515fba03ff4e57396e24d83106d6090a54129b83634a9"
+    },
+    {
+      "reference": "Atos 9:9",
+      "key": "43-8-8",
+      "class": "B",
+      "candidatePath": "atos9/lote-002.mjs",
+      "moduleSha256": "ce7942204ee6a1cf860515fba03ff4e57396e24d83106d6090a54129b83634a9"
+    },
+    {
+      "reference": "Atos 9:10",
+      "key": "43-8-9",
+      "class": "B",
+      "candidatePath": "atos9/lote-002.mjs",
+      "moduleSha256": "ce7942204ee6a1cf860515fba03ff4e57396e24d83106d6090a54129b83634a9"
+    },
+    {
+      "reference": "Atos 9:11",
+      "key": "43-8-10",
+      "class": "B",
+      "candidatePath": "atos9/lote-002.mjs",
+      "moduleSha256": "ce7942204ee6a1cf860515fba03ff4e57396e24d83106d6090a54129b83634a9"
+    },
+    {
+      "reference": "Atos 9:12",
+      "key": "43-8-11",
+      "class": "B",
+      "candidatePath": "atos9/lote-002.mjs",
+      "moduleSha256": "ce7942204ee6a1cf860515fba03ff4e57396e24d83106d6090a54129b83634a9"
+    },
+    {
+      "reference": "Atos 9:13",
+      "key": "43-8-12",
+      "class": "B",
+      "candidatePath": "atos9/lote-002.mjs",
+      "moduleSha256": "ce7942204ee6a1cf860515fba03ff4e57396e24d83106d6090a54129b83634a9"
+    },
+    {
+      "reference": "Atos 9:14",
+      "key": "43-8-13",
+      "class": "B",
+      "candidatePath": "atos9/lote-002.mjs",
+      "moduleSha256": "ce7942204ee6a1cf860515fba03ff4e57396e24d83106d6090a54129b83634a9"
+    },
+    {
+      "reference": "Atos 9:15",
+      "key": "43-8-14",
+      "class": "B",
+      "candidatePath": "atos9/lote-002.mjs",
+      "moduleSha256": "ce7942204ee6a1cf860515fba03ff4e57396e24d83106d6090a54129b83634a9"
+    },
+    {
+      "reference": "Atos 9:16",
+      "key": "43-8-15",
+      "class": "B",
+      "candidatePath": "atos9/lote-002.mjs",
+      "moduleSha256": "ce7942204ee6a1cf860515fba03ff4e57396e24d83106d6090a54129b83634a9"
+    },
+    {
+      "reference": "Atos 9:17",
+      "key": "43-8-16",
+      "class": "B",
+      "candidatePath": "atos9/lote-002.mjs",
+      "moduleSha256": "ce7942204ee6a1cf860515fba03ff4e57396e24d83106d6090a54129b83634a9"
+    },
+    {
+      "reference": "Atos 9:18",
+      "key": "43-8-17",
+      "class": "B",
+      "candidatePath": "atos9/lote-003.mjs",
+      "moduleSha256": "5b26b92c2bdcf25b8fe79ea1fe42d999578bb35174f46a982972fd10e42a8648"
+    },
+    {
+      "reference": "Atos 9:19",
+      "key": "43-8-18",
+      "class": "B",
+      "candidatePath": "atos9/lote-003.mjs",
+      "moduleSha256": "5b26b92c2bdcf25b8fe79ea1fe42d999578bb35174f46a982972fd10e42a8648"
+    },
+    {
+      "reference": "Atos 9:20",
+      "key": "43-8-19",
+      "class": "B",
+      "candidatePath": "atos9/lote-003.mjs",
+      "moduleSha256": "5b26b92c2bdcf25b8fe79ea1fe42d999578bb35174f46a982972fd10e42a8648"
+    },
+    {
+      "reference": "Atos 9:21",
+      "key": "43-8-20",
+      "class": "B",
+      "candidatePath": "atos9/lote-003.mjs",
+      "moduleSha256": "5b26b92c2bdcf25b8fe79ea1fe42d999578bb35174f46a982972fd10e42a8648"
+    },
+    {
+      "reference": "Atos 9:22",
+      "key": "43-8-21",
+      "class": "B",
+      "candidatePath": "atos9/lote-003.mjs",
+      "moduleSha256": "5b26b92c2bdcf25b8fe79ea1fe42d999578bb35174f46a982972fd10e42a8648"
+    },
+    {
+      "reference": "Atos 9:26",
+      "key": "43-8-25",
+      "class": "B",
+      "candidatePath": "atos9/lote-003.mjs",
+      "moduleSha256": "5b26b92c2bdcf25b8fe79ea1fe42d999578bb35174f46a982972fd10e42a8648"
+    },
+    {
+      "reference": "Atos 9:27",
+      "key": "43-8-26",
+      "class": "B",
+      "candidatePath": "atos9/lote-003.mjs",
+      "moduleSha256": "5b26b92c2bdcf25b8fe79ea1fe42d999578bb35174f46a982972fd10e42a8648"
+    },
+    {
+      "reference": "Atos 9:28",
+      "key": "43-8-27",
+      "class": "B",
+      "candidatePath": "atos9/lote-004.mjs",
+      "moduleSha256": "a3d1f169bd58a7504d5051ebb4652f362a21923a22af7f40242677cb0a710196"
+    },
+    {
+      "reference": "Atos 9:30",
+      "key": "43-8-29",
+      "class": "B",
+      "candidatePath": "atos9/lote-004.mjs",
+      "moduleSha256": "a3d1f169bd58a7504d5051ebb4652f362a21923a22af7f40242677cb0a710196"
+    },
+    {
+      "reference": "Atos 9:31",
+      "key": "43-8-30",
+      "class": "B",
+      "candidatePath": "atos9/lote-004.mjs",
+      "moduleSha256": "a3d1f169bd58a7504d5051ebb4652f362a21923a22af7f40242677cb0a710196"
+    },
+    {
+      "reference": "Atos 9:32",
+      "key": "43-8-31",
+      "class": "B",
+      "candidatePath": "atos9/auditoria-complementar-9-32-43-v1.mjs",
+      "moduleSha256": "cb2a71bf0ec10aaadd0b18aec7a24ca91bdfd9519b52e25a0572b78458a819ea"
+    },
+    {
+      "reference": "Atos 9:38",
+      "key": "43-8-37",
+      "class": "B",
+      "candidatePath": "atos9/auditoria-complementar-9-32-43-v1.mjs",
+      "moduleSha256": "cb2a71bf0ec10aaadd0b18aec7a24ca91bdfd9519b52e25a0572b78458a819ea"
+    },
+    {
+      "reference": "Atos 9:41",
+      "key": "43-8-40",
+      "class": "B",
+      "candidatePath": "atos9/auditoria-complementar-9-32-43-v1.mjs",
+      "moduleSha256": "cb2a71bf0ec10aaadd0b18aec7a24ca91bdfd9519b52e25a0572b78458a819ea"
+    },
+    {
+      "reference": "Atos 10:1",
+      "key": "43-9-0",
+      "class": "B",
+      "candidatePath": "atos10/lote-001.mjs",
+      "moduleSha256": "d3f3d665ca5842300371b170949110a63b50cdd5da073e90cc2ee892e4b13f13"
+    },
+    {
+      "reference": "Atos 10:2",
+      "key": "43-9-1",
+      "class": "B",
+      "candidatePath": "atos10/lote-001.mjs",
+      "moduleSha256": "d3f3d665ca5842300371b170949110a63b50cdd5da073e90cc2ee892e4b13f13"
+    },
+    {
+      "reference": "Atos 10:3",
+      "key": "43-9-2",
+      "class": "B",
+      "candidatePath": "atos10/lote-001.mjs",
+      "moduleSha256": "d3f3d665ca5842300371b170949110a63b50cdd5da073e90cc2ee892e4b13f13"
+    },
+    {
+      "reference": "Atos 10:4",
+      "key": "43-9-3",
+      "class": "B",
+      "candidatePath": "atos10/lote-001.mjs",
+      "moduleSha256": "d3f3d665ca5842300371b170949110a63b50cdd5da073e90cc2ee892e4b13f13"
+    },
+    {
+      "reference": "Atos 10:5",
+      "key": "43-9-4",
+      "class": "B",
+      "candidatePath": "atos10/lote-001.mjs",
+      "moduleSha256": "d3f3d665ca5842300371b170949110a63b50cdd5da073e90cc2ee892e4b13f13"
+    },
+    {
+      "reference": "Atos 10:6",
+      "key": "43-9-5",
+      "class": "B",
+      "candidatePath": "atos10/lote-001.mjs",
+      "moduleSha256": "d3f3d665ca5842300371b170949110a63b50cdd5da073e90cc2ee892e4b13f13"
+    },
+    {
+      "reference": "Atos 10:7",
+      "key": "43-9-6",
+      "class": "B",
+      "candidatePath": "atos10/lote-002.mjs",
+      "moduleSha256": "8abde470036f39cd348cd9936170ad428950b6ccd70e43256259e8e5dc0ab9e5"
+    },
+    {
+      "reference": "Atos 10:8",
+      "key": "43-9-7",
+      "class": "B",
+      "candidatePath": "atos10/lote-002.mjs",
+      "moduleSha256": "8abde470036f39cd348cd9936170ad428950b6ccd70e43256259e8e5dc0ab9e5"
+    },
+    {
+      "reference": "Atos 10:9",
+      "key": "43-9-8",
+      "class": "B",
+      "candidatePath": "atos10/lote-002.mjs",
+      "moduleSha256": "8abde470036f39cd348cd9936170ad428950b6ccd70e43256259e8e5dc0ab9e5"
+    },
+    {
+      "reference": "Atos 10:10",
+      "key": "43-9-9",
+      "class": "B",
+      "candidatePath": "atos10/lote-002.mjs",
+      "moduleSha256": "8abde470036f39cd348cd9936170ad428950b6ccd70e43256259e8e5dc0ab9e5"
+    },
+    {
+      "reference": "Atos 10:11",
+      "key": "43-9-10",
+      "class": "B",
+      "candidatePath": "atos10/lote-002.mjs",
+      "moduleSha256": "8abde470036f39cd348cd9936170ad428950b6ccd70e43256259e8e5dc0ab9e5"
+    },
+    {
+      "reference": "Atos 10:12",
+      "key": "43-9-11",
+      "class": "B",
+      "candidatePath": "atos10/lote-002.mjs",
+      "moduleSha256": "8abde470036f39cd348cd9936170ad428950b6ccd70e43256259e8e5dc0ab9e5"
+    },
+    {
+      "reference": "Atos 10:13",
+      "key": "43-9-12",
+      "class": "B",
+      "candidatePath": "atos10/lote-002.mjs",
+      "moduleSha256": "8abde470036f39cd348cd9936170ad428950b6ccd70e43256259e8e5dc0ab9e5"
+    },
+    {
+      "reference": "Atos 10:14",
+      "key": "43-9-13",
+      "class": "B",
+      "candidatePath": "atos10/lote-002.mjs",
+      "moduleSha256": "8abde470036f39cd348cd9936170ad428950b6ccd70e43256259e8e5dc0ab9e5"
+    },
+    {
+      "reference": "Atos 10:15",
+      "key": "43-9-14",
+      "class": "B",
+      "candidatePath": "atos10/lote-002.mjs",
+      "moduleSha256": "8abde470036f39cd348cd9936170ad428950b6ccd70e43256259e8e5dc0ab9e5"
+    },
+    {
+      "reference": "Atos 10:16",
+      "key": "43-9-15",
+      "class": "B",
+      "candidatePath": "atos10/lote-002.mjs",
+      "moduleSha256": "8abde470036f39cd348cd9936170ad428950b6ccd70e43256259e8e5dc0ab9e5"
+    },
+    {
+      "reference": "Atos 10:17",
+      "key": "43-9-16",
+      "class": "B",
+      "candidatePath": "atos10/lote-003.mjs",
+      "moduleSha256": "2d129b8faf2163a79fef7fca2f08fb6fe95da8bd56da3248e55c6333147de4fe"
+    },
+    {
+      "reference": "Atos 10:18",
+      "key": "43-9-17",
+      "class": "B",
+      "candidatePath": "atos10/lote-003.mjs",
+      "moduleSha256": "2d129b8faf2163a79fef7fca2f08fb6fe95da8bd56da3248e55c6333147de4fe"
+    },
+    {
+      "reference": "Atos 10:19",
+      "key": "43-9-18",
+      "class": "B",
+      "candidatePath": "atos10/lote-003.mjs",
+      "moduleSha256": "2d129b8faf2163a79fef7fca2f08fb6fe95da8bd56da3248e55c6333147de4fe"
+    },
+    {
+      "reference": "Atos 10:20",
+      "key": "43-9-19",
+      "class": "B",
+      "candidatePath": "atos10/lote-003.mjs",
+      "moduleSha256": "2d129b8faf2163a79fef7fca2f08fb6fe95da8bd56da3248e55c6333147de4fe"
+    },
+    {
+      "reference": "Atos 10:21",
+      "key": "43-9-20",
+      "class": "B",
+      "candidatePath": "atos10/lote-003.mjs",
+      "moduleSha256": "2d129b8faf2163a79fef7fca2f08fb6fe95da8bd56da3248e55c6333147de4fe"
+    },
+    {
+      "reference": "Atos 10:22",
+      "key": "43-9-21",
+      "class": "B",
+      "candidatePath": "atos10/lote-003.mjs",
+      "moduleSha256": "2d129b8faf2163a79fef7fca2f08fb6fe95da8bd56da3248e55c6333147de4fe"
+    },
+    {
+      "reference": "Atos 10:23",
+      "key": "43-9-22",
+      "class": "B",
+      "candidatePath": "atos10/lote-003.mjs",
+      "moduleSha256": "2d129b8faf2163a79fef7fca2f08fb6fe95da8bd56da3248e55c6333147de4fe"
+    },
+    {
+      "reference": "Atos 10:24",
+      "key": "43-9-23",
+      "class": "B",
+      "candidatePath": "atos10/lote-003.mjs",
+      "moduleSha256": "2d129b8faf2163a79fef7fca2f08fb6fe95da8bd56da3248e55c6333147de4fe"
+    },
+    {
+      "reference": "Atos 10:25",
+      "key": "43-9-24",
+      "class": "B",
+      "candidatePath": "atos10/lote-003.mjs",
+      "moduleSha256": "2d129b8faf2163a79fef7fca2f08fb6fe95da8bd56da3248e55c6333147de4fe"
+    },
+    {
+      "reference": "Atos 10:26",
+      "key": "43-9-25",
+      "class": "B",
+      "candidatePath": "atos10/lote-003.mjs",
+      "moduleSha256": "2d129b8faf2163a79fef7fca2f08fb6fe95da8bd56da3248e55c6333147de4fe"
+    },
+    {
+      "reference": "Atos 10:27",
+      "key": "43-9-26",
+      "class": "B",
+      "candidatePath": "atos10/lote-004.mjs",
+      "moduleSha256": "a33ab612ab435f6f80491d6a4e35df2710f7b5d6150a2a61ec64bcaa3d18dfd3"
+    },
+    {
+      "reference": "Atos 10:28",
+      "key": "43-9-27",
+      "class": "B",
+      "candidatePath": "atos10/lote-004.mjs",
+      "moduleSha256": "a33ab612ab435f6f80491d6a4e35df2710f7b5d6150a2a61ec64bcaa3d18dfd3"
+    },
+    {
+      "reference": "Atos 10:29",
+      "key": "43-9-28",
+      "class": "B",
+      "candidatePath": "atos10/lote-004.mjs",
+      "moduleSha256": "a33ab612ab435f6f80491d6a4e35df2710f7b5d6150a2a61ec64bcaa3d18dfd3"
+    },
+    {
+      "reference": "Atos 10:30",
+      "key": "43-9-29",
+      "class": "B",
+      "candidatePath": "atos10/lote-004.mjs",
+      "moduleSha256": "a33ab612ab435f6f80491d6a4e35df2710f7b5d6150a2a61ec64bcaa3d18dfd3"
+    },
+    {
+      "reference": "Atos 10:31",
+      "key": "43-9-30",
+      "class": "B",
+      "candidatePath": "atos10/lote-004.mjs",
+      "moduleSha256": "a33ab612ab435f6f80491d6a4e35df2710f7b5d6150a2a61ec64bcaa3d18dfd3"
+    },
+    {
+      "reference": "Atos 10:32",
+      "key": "43-9-31",
+      "class": "B",
+      "candidatePath": "atos10/lote-004.mjs",
+      "moduleSha256": "a33ab612ab435f6f80491d6a4e35df2710f7b5d6150a2a61ec64bcaa3d18dfd3"
+    },
+    {
+      "reference": "Atos 10:33",
+      "key": "43-9-32",
+      "class": "B",
+      "candidatePath": "atos10/lote-004.mjs",
+      "moduleSha256": "a33ab612ab435f6f80491d6a4e35df2710f7b5d6150a2a61ec64bcaa3d18dfd3"
+    },
+    {
+      "reference": "Atos 10:34",
+      "key": "43-9-33",
+      "class": "B",
+      "candidatePath": "atos10/lote-004.mjs",
+      "moduleSha256": "a33ab612ab435f6f80491d6a4e35df2710f7b5d6150a2a61ec64bcaa3d18dfd3"
+    },
+    {
+      "reference": "Atos 10:36",
+      "key": "43-9-35",
+      "class": "B",
+      "candidatePath": "atos10/lote-004.mjs",
+      "moduleSha256": "a33ab612ab435f6f80491d6a4e35df2710f7b5d6150a2a61ec64bcaa3d18dfd3"
+    },
+    {
+      "reference": "Atos 10:37",
+      "key": "43-9-36",
+      "class": "B",
+      "candidatePath": "atos10/lote-005.mjs",
+      "moduleSha256": "1b51a84b013129c749a83814ee916ab016eaa60bee02cf07944d8fb6b38d6e0b"
+    },
+    {
+      "reference": "Atos 10:38",
+      "key": "43-9-37",
+      "class": "B",
+      "candidatePath": "atos10/lote-005.mjs",
+      "moduleSha256": "1b51a84b013129c749a83814ee916ab016eaa60bee02cf07944d8fb6b38d6e0b"
+    },
+    {
+      "reference": "Atos 10:39",
+      "key": "43-9-38",
+      "class": "B",
+      "candidatePath": "atos10/lote-005.mjs",
+      "moduleSha256": "1b51a84b013129c749a83814ee916ab016eaa60bee02cf07944d8fb6b38d6e0b"
+    },
+    {
+      "reference": "Atos 10:40",
+      "key": "43-9-39",
+      "class": "B",
+      "candidatePath": "atos10/lote-005.mjs",
+      "moduleSha256": "1b51a84b013129c749a83814ee916ab016eaa60bee02cf07944d8fb6b38d6e0b"
+    },
+    {
+      "reference": "Atos 10:41",
+      "key": "43-9-40",
+      "class": "B",
+      "candidatePath": "atos10/lote-005.mjs",
+      "moduleSha256": "1b51a84b013129c749a83814ee916ab016eaa60bee02cf07944d8fb6b38d6e0b"
+    },
+    {
+      "reference": "Atos 10:42",
+      "key": "43-9-41",
+      "class": "B",
+      "candidatePath": "atos10/lote-005.mjs",
+      "moduleSha256": "1b51a84b013129c749a83814ee916ab016eaa60bee02cf07944d8fb6b38d6e0b"
+    },
+    {
+      "reference": "Atos 10:43",
+      "key": "43-9-42",
+      "class": "B",
+      "candidatePath": "atos10/lote-005.mjs",
+      "moduleSha256": "1b51a84b013129c749a83814ee916ab016eaa60bee02cf07944d8fb6b38d6e0b"
+    },
+    {
+      "reference": "Atos 10:44",
+      "key": "43-9-43",
+      "class": "B",
+      "candidatePath": "atos10/lote-005.mjs",
+      "moduleSha256": "1b51a84b013129c749a83814ee916ab016eaa60bee02cf07944d8fb6b38d6e0b"
+    },
+    {
+      "reference": "Atos 10:45",
+      "key": "43-9-44",
+      "class": "B",
+      "candidatePath": "atos10/lote-005.mjs",
+      "moduleSha256": "1b51a84b013129c749a83814ee916ab016eaa60bee02cf07944d8fb6b38d6e0b"
+    },
+    {
+      "reference": "Atos 10:46",
+      "key": "43-9-45",
+      "class": "B",
+      "candidatePath": "atos10/lote-005.mjs",
+      "moduleSha256": "1b51a84b013129c749a83814ee916ab016eaa60bee02cf07944d8fb6b38d6e0b"
+    },
+    {
+      "reference": "Atos 10:47",
+      "key": "43-9-46",
+      "class": "B",
+      "candidatePath": "atos10/lote-006.mjs",
+      "moduleSha256": "59880fb7b5c7b4e28e80f385143dccdff070f822f17fc6f86a39c0904ea14562"
+    },
+    {
+      "reference": "Atos 10:48",
+      "key": "43-9-47",
+      "class": "B",
+      "candidatePath": "atos10/lote-006.mjs",
+      "moduleSha256": "59880fb7b5c7b4e28e80f385143dccdff070f822f17fc6f86a39c0904ea14562"
+    },
+    {
+      "reference": "Atos 11:1",
+      "key": "43-10-0",
+      "class": "B",
+      "candidatePath": "atos11/lote-001.mjs",
+      "moduleSha256": "9847e9077638f52c86d5d91abcc0428b46b3a7b374586dbcf3bffa0fc05fa8e6"
+    },
+    {
+      "reference": "Atos 11:2",
+      "key": "43-10-1",
+      "class": "B",
+      "candidatePath": "atos11/lote-001.mjs",
+      "moduleSha256": "9847e9077638f52c86d5d91abcc0428b46b3a7b374586dbcf3bffa0fc05fa8e6"
+    },
+    {
+      "reference": "Atos 11:3",
+      "key": "43-10-2",
+      "class": "B",
+      "candidatePath": "atos11/lote-001.mjs",
+      "moduleSha256": "9847e9077638f52c86d5d91abcc0428b46b3a7b374586dbcf3bffa0fc05fa8e6"
+    },
+    {
+      "reference": "Atos 11:4",
+      "key": "43-10-3",
+      "class": "B",
+      "candidatePath": "atos11/lote-001.mjs",
+      "moduleSha256": "9847e9077638f52c86d5d91abcc0428b46b3a7b374586dbcf3bffa0fc05fa8e6"
+    },
+    {
+      "reference": "Atos 11:5",
+      "key": "43-10-4",
+      "class": "B",
+      "candidatePath": "atos11/lote-001.mjs",
+      "moduleSha256": "9847e9077638f52c86d5d91abcc0428b46b3a7b374586dbcf3bffa0fc05fa8e6"
+    },
+    {
+      "reference": "Atos 11:6",
+      "key": "43-10-5",
+      "class": "B",
+      "candidatePath": "atos11/lote-001.mjs",
+      "moduleSha256": "9847e9077638f52c86d5d91abcc0428b46b3a7b374586dbcf3bffa0fc05fa8e6"
+    },
+    {
+      "reference": "Atos 11:7",
+      "key": "43-10-6",
+      "class": "B",
+      "candidatePath": "atos11/lote-001.mjs",
+      "moduleSha256": "9847e9077638f52c86d5d91abcc0428b46b3a7b374586dbcf3bffa0fc05fa8e6"
+    },
+    {
+      "reference": "Atos 11:8",
+      "key": "43-10-7",
+      "class": "B",
+      "candidatePath": "atos11/lote-001.mjs",
+      "moduleSha256": "9847e9077638f52c86d5d91abcc0428b46b3a7b374586dbcf3bffa0fc05fa8e6"
+    },
+    {
+      "reference": "Atos 11:9",
+      "key": "43-10-8",
+      "class": "B",
+      "candidatePath": "atos11/lote-002.mjs",
+      "moduleSha256": "d0b74cdfb651d580676d93fbc4ae6ad887216b801ad946a608dcac69758601db"
+    },
+    {
+      "reference": "Atos 11:10",
+      "key": "43-10-9",
+      "class": "B",
+      "candidatePath": "atos11/lote-002.mjs",
+      "moduleSha256": "d0b74cdfb651d580676d93fbc4ae6ad887216b801ad946a608dcac69758601db"
+    },
+    {
+      "reference": "Atos 11:11",
+      "key": "43-10-10",
+      "class": "B",
+      "candidatePath": "atos11/lote-002.mjs",
+      "moduleSha256": "d0b74cdfb651d580676d93fbc4ae6ad887216b801ad946a608dcac69758601db"
+    },
+    {
+      "reference": "Atos 11:12",
+      "key": "43-10-11",
+      "class": "B",
+      "candidatePath": "atos11/lote-002.mjs",
+      "moduleSha256": "d0b74cdfb651d580676d93fbc4ae6ad887216b801ad946a608dcac69758601db"
+    },
+    {
+      "reference": "Atos 11:13",
+      "key": "43-10-12",
+      "class": "B",
+      "candidatePath": "atos11/lote-002.mjs",
+      "moduleSha256": "d0b74cdfb651d580676d93fbc4ae6ad887216b801ad946a608dcac69758601db"
+    },
+    {
+      "reference": "Atos 11:14",
+      "key": "43-10-13",
+      "class": "B",
+      "candidatePath": "atos11/lote-002.mjs",
+      "moduleSha256": "d0b74cdfb651d580676d93fbc4ae6ad887216b801ad946a608dcac69758601db"
+    },
+    {
+      "reference": "Atos 11:15",
+      "key": "43-10-14",
+      "class": "B",
+      "candidatePath": "atos11/lote-002.mjs",
+      "moduleSha256": "d0b74cdfb651d580676d93fbc4ae6ad887216b801ad946a608dcac69758601db"
+    },
+    {
+      "reference": "Atos 11:16",
+      "key": "43-10-15",
+      "class": "B",
+      "candidatePath": "atos11/lote-002.mjs",
+      "moduleSha256": "d0b74cdfb651d580676d93fbc4ae6ad887216b801ad946a608dcac69758601db"
+    },
+    {
+      "reference": "Atos 11:17",
+      "key": "43-10-16",
+      "class": "B",
+      "candidatePath": "atos11/lote-002.mjs",
+      "moduleSha256": "d0b74cdfb651d580676d93fbc4ae6ad887216b801ad946a608dcac69758601db"
+    },
+    {
+      "reference": "Atos 11:18",
+      "key": "43-10-17",
+      "class": "B",
+      "candidatePath": "atos11/lote-002.mjs",
+      "moduleSha256": "d0b74cdfb651d580676d93fbc4ae6ad887216b801ad946a608dcac69758601db"
+    },
+    {
+      "reference": "Atos 11:19",
+      "key": "43-10-18",
+      "class": "B",
+      "candidatePath": "atos11/lote-003.mjs",
+      "moduleSha256": "2a143b3d61a6ae9115a9460df9575ba066125a6685b2a15c7e49a9a8d5a687fb"
+    },
+    {
+      "reference": "Atos 11:21",
+      "key": "43-10-20",
+      "class": "B",
+      "candidatePath": "atos11/lote-003.mjs",
+      "moduleSha256": "2a143b3d61a6ae9115a9460df9575ba066125a6685b2a15c7e49a9a8d5a687fb"
+    },
+    {
+      "reference": "Atos 11:22",
+      "key": "43-10-21",
+      "class": "B",
+      "candidatePath": "atos11/lote-003.mjs",
+      "moduleSha256": "2a143b3d61a6ae9115a9460df9575ba066125a6685b2a15c7e49a9a8d5a687fb"
+    },
+    {
+      "reference": "Atos 11:23",
+      "key": "43-10-22",
+      "class": "B",
+      "candidatePath": "atos11/lote-003.mjs",
+      "moduleSha256": "2a143b3d61a6ae9115a9460df9575ba066125a6685b2a15c7e49a9a8d5a687fb"
+    },
+    {
+      "reference": "Atos 11:24",
+      "key": "43-10-23",
+      "class": "B",
+      "candidatePath": "atos11/lote-003.mjs",
+      "moduleSha256": "2a143b3d61a6ae9115a9460df9575ba066125a6685b2a15c7e49a9a8d5a687fb"
+    },
+    {
+      "reference": "Atos 11:25",
+      "key": "43-10-24",
+      "class": "B",
+      "candidatePath": "atos11/lote-003.mjs",
+      "moduleSha256": "2a143b3d61a6ae9115a9460df9575ba066125a6685b2a15c7e49a9a8d5a687fb"
+    },
+    {
+      "reference": "Atos 11:26",
+      "key": "43-10-25",
+      "class": "B",
+      "candidatePath": "atos11/lote-003.mjs",
+      "moduleSha256": "2a143b3d61a6ae9115a9460df9575ba066125a6685b2a15c7e49a9a8d5a687fb"
+    },
+    {
+      "reference": "Atos 11:27",
+      "key": "43-10-26",
+      "class": "B",
+      "candidatePath": "atos11/lote-003.mjs",
+      "moduleSha256": "2a143b3d61a6ae9115a9460df9575ba066125a6685b2a15c7e49a9a8d5a687fb"
+    },
+    {
+      "reference": "Atos 11:28",
+      "key": "43-10-27",
+      "class": "B",
+      "candidatePath": "atos11/lote-003.mjs",
+      "moduleSha256": "2a143b3d61a6ae9115a9460df9575ba066125a6685b2a15c7e49a9a8d5a687fb"
+    },
+    {
+      "reference": "Atos 12:1",
+      "key": "43-11-0",
+      "class": "B",
+      "candidatePath": "atos12/lote-001.mjs",
+      "moduleSha256": "37c4b3b6b9cd401077ec2c09d1e2d5e013832e1e09a042933b259b28ddb0b906"
+    },
+    {
+      "reference": "Atos 12:2",
+      "key": "43-11-1",
+      "class": "B",
+      "candidatePath": "atos12/lote-001.mjs",
+      "moduleSha256": "37c4b3b6b9cd401077ec2c09d1e2d5e013832e1e09a042933b259b28ddb0b906"
+    },
+    {
+      "reference": "Atos 12:3",
+      "key": "43-11-2",
+      "class": "B",
+      "candidatePath": "atos12/lote-001.mjs",
+      "moduleSha256": "37c4b3b6b9cd401077ec2c09d1e2d5e013832e1e09a042933b259b28ddb0b906"
+    },
+    {
+      "reference": "Atos 12:4",
+      "key": "43-11-3",
+      "class": "B",
+      "candidatePath": "atos12/lote-001.mjs",
+      "moduleSha256": "37c4b3b6b9cd401077ec2c09d1e2d5e013832e1e09a042933b259b28ddb0b906"
+    },
+    {
+      "reference": "Atos 12:5",
+      "key": "43-11-4",
+      "class": "B",
+      "candidatePath": "atos12/lote-001.mjs",
+      "moduleSha256": "37c4b3b6b9cd401077ec2c09d1e2d5e013832e1e09a042933b259b28ddb0b906"
+    },
+    {
+      "reference": "Atos 12:6",
+      "key": "43-11-5",
+      "class": "B",
+      "candidatePath": "atos12/lote-001.mjs",
+      "moduleSha256": "37c4b3b6b9cd401077ec2c09d1e2d5e013832e1e09a042933b259b28ddb0b906"
+    },
+    {
+      "reference": "Atos 12:7",
+      "key": "43-11-6",
+      "class": "B",
+      "candidatePath": "atos12/lote-001.mjs",
+      "moduleSha256": "37c4b3b6b9cd401077ec2c09d1e2d5e013832e1e09a042933b259b28ddb0b906"
+    },
+    {
+      "reference": "Atos 12:8",
+      "key": "43-11-7",
+      "class": "B",
+      "candidatePath": "atos12/lote-001.mjs",
+      "moduleSha256": "37c4b3b6b9cd401077ec2c09d1e2d5e013832e1e09a042933b259b28ddb0b906"
+    },
+    {
+      "reference": "Atos 12:9",
+      "key": "43-11-8",
+      "class": "B",
+      "candidatePath": "atos12/lote-002.mjs",
+      "moduleSha256": "80d265f80a19f89a599bb9f36a03356c07e25e15115467169081aadab8183a8d"
+    },
+    {
+      "reference": "Atos 12:12",
+      "key": "43-11-11",
+      "class": "B",
+      "candidatePath": "atos12/lote-002.mjs",
+      "moduleSha256": "80d265f80a19f89a599bb9f36a03356c07e25e15115467169081aadab8183a8d"
+    },
+    {
+      "reference": "Atos 12:13",
+      "key": "43-11-12",
+      "class": "B",
+      "candidatePath": "atos12/lote-002.mjs",
+      "moduleSha256": "80d265f80a19f89a599bb9f36a03356c07e25e15115467169081aadab8183a8d"
+    },
+    {
+      "reference": "Atos 12:14",
+      "key": "43-11-13",
+      "class": "B",
+      "candidatePath": "atos12/lote-002.mjs",
+      "moduleSha256": "80d265f80a19f89a599bb9f36a03356c07e25e15115467169081aadab8183a8d"
+    },
+    {
+      "reference": "Atos 12:15",
+      "key": "43-11-14",
+      "class": "B",
+      "candidatePath": "atos12/lote-002.mjs",
+      "moduleSha256": "80d265f80a19f89a599bb9f36a03356c07e25e15115467169081aadab8183a8d"
+    },
+    {
+      "reference": "Atos 12:16",
+      "key": "43-11-15",
+      "class": "B",
+      "candidatePath": "atos12/lote-002.mjs",
+      "moduleSha256": "80d265f80a19f89a599bb9f36a03356c07e25e15115467169081aadab8183a8d"
+    },
+    {
+      "reference": "Atos 12:17",
+      "key": "43-11-16",
+      "class": "B",
+      "candidatePath": "atos12/lote-002.mjs",
+      "moduleSha256": "80d265f80a19f89a599bb9f36a03356c07e25e15115467169081aadab8183a8d"
+    },
+    {
+      "reference": "Atos 12:18",
+      "key": "43-11-17",
+      "class": "B",
+      "candidatePath": "atos12/lote-002.mjs",
+      "moduleSha256": "80d265f80a19f89a599bb9f36a03356c07e25e15115467169081aadab8183a8d"
+    },
+    {
+      "reference": "Atos 12:19",
+      "key": "43-11-18",
+      "class": "B",
+      "candidatePath": "atos12/lote-003.mjs",
+      "moduleSha256": "e4c016219818729e99af63dd6f20059bb3aaca615b228acddcbbacdafe1d2916"
+    },
+    {
+      "reference": "Atos 12:21",
+      "key": "43-11-20",
+      "class": "B",
+      "candidatePath": "atos12/lote-003.mjs",
+      "moduleSha256": "e4c016219818729e99af63dd6f20059bb3aaca615b228acddcbbacdafe1d2916"
+    },
+    {
+      "reference": "Atos 12:22",
+      "key": "43-11-21",
+      "class": "B",
+      "candidatePath": "atos12/lote-003.mjs",
+      "moduleSha256": "e4c016219818729e99af63dd6f20059bb3aaca615b228acddcbbacdafe1d2916"
+    },
+    {
+      "reference": "Atos 12:24",
+      "key": "43-11-23",
+      "class": "B",
+      "candidatePath": "atos12/lote-003.mjs",
+      "moduleSha256": "e4c016219818729e99af63dd6f20059bb3aaca615b228acddcbbacdafe1d2916"
+    },
+    {
+      "reference": "Atos 12:25",
+      "key": "43-11-24",
+      "class": "B",
+      "candidatePath": "atos12/lote-003.mjs",
+      "moduleSha256": "e4c016219818729e99af63dd6f20059bb3aaca615b228acddcbbacdafe1d2916"
+    },
+    {
+      "reference": "Atos 13:4",
+      "key": "43-12-3",
+      "class": "B",
+      "candidatePath": "atos13/lote-002.mjs",
+      "moduleSha256": "f2db09087427987d590556793949c919324fed5879300a65c94044b1e5b52abd"
+    },
+    {
+      "reference": "Atos 13:5",
+      "key": "43-12-4",
+      "class": "B",
+      "candidatePath": "atos13/lote-002.mjs",
+      "moduleSha256": "f2db09087427987d590556793949c919324fed5879300a65c94044b1e5b52abd"
+    },
+    {
+      "reference": "Atos 13:6",
+      "key": "43-12-5",
+      "class": "B",
+      "candidatePath": "atos13/lote-002.mjs",
+      "moduleSha256": "f2db09087427987d590556793949c919324fed5879300a65c94044b1e5b52abd"
+    },
+    {
+      "reference": "Atos 13:7",
+      "key": "43-12-6",
+      "class": "B",
+      "candidatePath": "atos13/lote-002.mjs",
+      "moduleSha256": "f2db09087427987d590556793949c919324fed5879300a65c94044b1e5b52abd"
+    },
+    {
+      "reference": "Atos 13:9",
+      "key": "43-12-8",
+      "class": "B",
+      "candidatePath": "atos13/lote-002.mjs",
+      "moduleSha256": "f2db09087427987d590556793949c919324fed5879300a65c94044b1e5b52abd"
+    },
+    {
+      "reference": "Atos 13:11",
+      "key": "43-12-10",
+      "class": "B",
+      "candidatePath": "atos13/lote-002.mjs",
+      "moduleSha256": "f2db09087427987d590556793949c919324fed5879300a65c94044b1e5b52abd"
+    },
+    {
+      "reference": "Atos 13:12",
+      "key": "43-12-11",
+      "class": "B",
+      "candidatePath": "atos13/lote-002.mjs",
+      "moduleSha256": "f2db09087427987d590556793949c919324fed5879300a65c94044b1e5b52abd"
+    },
+    {
+      "reference": "Atos 13:13",
+      "key": "43-12-12",
+      "class": "B",
+      "candidatePath": "atos13/lote-002.mjs",
+      "moduleSha256": "f2db09087427987d590556793949c919324fed5879300a65c94044b1e5b52abd"
+    },
+    {
+      "reference": "Atos 13:14",
+      "key": "43-12-13",
+      "class": "B",
+      "candidatePath": "atos13/lote-003.mjs",
+      "moduleSha256": "69191f9721ce7095f4cf98ffb333fcb5ee0731c9f0d90c9cdccde0a92b356e72"
+    },
+    {
+      "reference": "Atos 13:15",
+      "key": "43-12-14",
+      "class": "B",
+      "candidatePath": "atos13/lote-003.mjs",
+      "moduleSha256": "69191f9721ce7095f4cf98ffb333fcb5ee0731c9f0d90c9cdccde0a92b356e72"
+    },
+    {
+      "reference": "Atos 13:16",
+      "key": "43-12-15",
+      "class": "B",
+      "candidatePath": "atos13/lote-003.mjs",
+      "moduleSha256": "69191f9721ce7095f4cf98ffb333fcb5ee0731c9f0d90c9cdccde0a92b356e72"
+    },
+    {
+      "reference": "Atos 13:17",
+      "key": "43-12-16",
+      "class": "B",
+      "candidatePath": "atos13/lote-003.mjs",
+      "moduleSha256": "69191f9721ce7095f4cf98ffb333fcb5ee0731c9f0d90c9cdccde0a92b356e72"
+    },
+    {
+      "reference": "Atos 13:19",
+      "key": "43-12-18",
+      "class": "B",
+      "candidatePath": "atos13/lote-003.mjs",
+      "moduleSha256": "69191f9721ce7095f4cf98ffb333fcb5ee0731c9f0d90c9cdccde0a92b356e72"
+    },
+    {
+      "reference": "Atos 13:20",
+      "key": "43-12-19",
+      "class": "B",
+      "candidatePath": "atos13/lote-003.mjs",
+      "moduleSha256": "69191f9721ce7095f4cf98ffb333fcb5ee0731c9f0d90c9cdccde0a92b356e72"
+    },
+    {
+      "reference": "Atos 13:21",
+      "key": "43-12-20",
+      "class": "B",
+      "candidatePath": "atos13/lote-003.mjs",
+      "moduleSha256": "69191f9721ce7095f4cf98ffb333fcb5ee0731c9f0d90c9cdccde0a92b356e72"
+    },
+    {
+      "reference": "Atos 13:22",
+      "key": "43-12-21",
+      "class": "B",
+      "candidatePath": "atos13/lote-003.mjs",
+      "moduleSha256": "69191f9721ce7095f4cf98ffb333fcb5ee0731c9f0d90c9cdccde0a92b356e72"
+    },
+    {
+      "reference": "Atos 13:23",
+      "key": "43-12-22",
+      "class": "B",
+      "candidatePath": "atos13/lote-003.mjs",
+      "moduleSha256": "69191f9721ce7095f4cf98ffb333fcb5ee0731c9f0d90c9cdccde0a92b356e72"
+    },
+    {
+      "reference": "Atos 13:24",
+      "key": "43-12-23",
+      "class": "B",
+      "candidatePath": "atos13/lote-004.mjs",
+      "moduleSha256": "405e6e274f05b7b2a322e8ecdf7bd99eb1ee0cfc129aac6ed20e1e2538b1d8c4"
+    },
+    {
+      "reference": "Atos 13:25",
+      "key": "43-12-24",
+      "class": "B",
+      "candidatePath": "atos13/lote-004.mjs",
+      "moduleSha256": "405e6e274f05b7b2a322e8ecdf7bd99eb1ee0cfc129aac6ed20e1e2538b1d8c4"
+    },
+    {
+      "reference": "Atos 13:26",
+      "key": "43-12-25",
+      "class": "B",
+      "candidatePath": "atos13/lote-004.mjs",
+      "moduleSha256": "405e6e274f05b7b2a322e8ecdf7bd99eb1ee0cfc129aac6ed20e1e2538b1d8c4"
+    },
+    {
+      "reference": "Atos 13:27",
+      "key": "43-12-26",
+      "class": "B",
+      "candidatePath": "atos13/lote-004.mjs",
+      "moduleSha256": "405e6e274f05b7b2a322e8ecdf7bd99eb1ee0cfc129aac6ed20e1e2538b1d8c4"
+    },
+    {
+      "reference": "Atos 13:28",
+      "key": "43-12-27",
+      "class": "B",
+      "candidatePath": "atos13/lote-004.mjs",
+      "moduleSha256": "405e6e274f05b7b2a322e8ecdf7bd99eb1ee0cfc129aac6ed20e1e2538b1d8c4"
+    },
+    {
+      "reference": "Atos 13:29",
+      "key": "43-12-28",
+      "class": "B",
+      "candidatePath": "atos13/lote-004.mjs",
+      "moduleSha256": "405e6e274f05b7b2a322e8ecdf7bd99eb1ee0cfc129aac6ed20e1e2538b1d8c4"
+    },
+    {
+      "reference": "Atos 13:30",
+      "key": "43-12-29",
+      "class": "B",
+      "candidatePath": "atos13/lote-004.mjs",
+      "moduleSha256": "405e6e274f05b7b2a322e8ecdf7bd99eb1ee0cfc129aac6ed20e1e2538b1d8c4"
+    },
+    {
+      "reference": "Atos 13:31",
+      "key": "43-12-30",
+      "class": "B",
+      "candidatePath": "atos13/lote-004.mjs",
+      "moduleSha256": "405e6e274f05b7b2a322e8ecdf7bd99eb1ee0cfc129aac6ed20e1e2538b1d8c4"
+    },
+    {
+      "reference": "Atos 13:32",
+      "key": "43-12-31",
+      "class": "B",
+      "candidatePath": "atos13/lote-004.mjs",
+      "moduleSha256": "405e6e274f05b7b2a322e8ecdf7bd99eb1ee0cfc129aac6ed20e1e2538b1d8c4"
+    },
+    {
+      "reference": "Atos 13:33",
+      "key": "43-12-32",
+      "class": "B",
+      "candidatePath": "atos13/lote-004.mjs",
+      "moduleSha256": "405e6e274f05b7b2a322e8ecdf7bd99eb1ee0cfc129aac6ed20e1e2538b1d8c4"
+    },
+    {
+      "reference": "Atos 13:34",
+      "key": "43-12-33",
+      "class": "B",
+      "candidatePath": "atos13/lote-005.mjs",
+      "moduleSha256": "66d604d3679775bddc79f941ab6838c781bb0eb7843e5b14f2532151d0fad71b"
+    },
+    {
+      "reference": "Atos 13:35",
+      "key": "43-12-34",
+      "class": "B",
+      "candidatePath": "atos13/lote-005.mjs",
+      "moduleSha256": "66d604d3679775bddc79f941ab6838c781bb0eb7843e5b14f2532151d0fad71b"
+    },
+    {
+      "reference": "Atos 13:36",
+      "key": "43-12-35",
+      "class": "B",
+      "candidatePath": "atos13/lote-005.mjs",
+      "moduleSha256": "66d604d3679775bddc79f941ab6838c781bb0eb7843e5b14f2532151d0fad71b"
+    },
+    {
+      "reference": "Atos 13:37",
+      "key": "43-12-36",
+      "class": "B",
+      "candidatePath": "atos13/lote-005.mjs",
+      "moduleSha256": "66d604d3679775bddc79f941ab6838c781bb0eb7843e5b14f2532151d0fad71b"
+    },
+    {
+      "reference": "Atos 13:38",
+      "key": "43-12-37",
+      "class": "B",
+      "candidatePath": "atos13/lote-005.mjs",
+      "moduleSha256": "66d604d3679775bddc79f941ab6838c781bb0eb7843e5b14f2532151d0fad71b"
+    },
+    {
+      "reference": "Atos 13:39",
+      "key": "43-12-38",
+      "class": "B",
+      "candidatePath": "atos13/lote-005.mjs",
+      "moduleSha256": "66d604d3679775bddc79f941ab6838c781bb0eb7843e5b14f2532151d0fad71b"
+    },
+    {
+      "reference": "Atos 13:40",
+      "key": "43-12-39",
+      "class": "B",
+      "candidatePath": "atos13/lote-005.mjs",
+      "moduleSha256": "66d604d3679775bddc79f941ab6838c781bb0eb7843e5b14f2532151d0fad71b"
+    },
+    {
+      "reference": "Atos 13:41",
+      "key": "43-12-40",
+      "class": "B",
+      "candidatePath": "atos13/lote-005.mjs",
+      "moduleSha256": "66d604d3679775bddc79f941ab6838c781bb0eb7843e5b14f2532151d0fad71b"
+    },
+    {
+      "reference": "Atos 13:43",
+      "key": "43-12-42",
+      "class": "B",
+      "candidatePath": "atos13/lote-005.mjs",
+      "moduleSha256": "66d604d3679775bddc79f941ab6838c781bb0eb7843e5b14f2532151d0fad71b"
+    },
+    {
+      "reference": "Atos 13:44",
+      "key": "43-12-43",
+      "class": "B",
+      "candidatePath": "atos13/lote-006.mjs",
+      "moduleSha256": "44473ca08abab1700bc9f3d75b7bdf517738758204facaac2788a76692cd2f46"
+    },
+    {
+      "reference": "Atos 13:45",
+      "key": "43-12-44",
+      "class": "B",
+      "candidatePath": "atos13/lote-006.mjs",
+      "moduleSha256": "44473ca08abab1700bc9f3d75b7bdf517738758204facaac2788a76692cd2f46"
+    },
+    {
+      "reference": "Atos 13:46",
+      "key": "43-12-45",
+      "class": "B",
+      "candidatePath": "atos13/lote-006.mjs",
+      "moduleSha256": "44473ca08abab1700bc9f3d75b7bdf517738758204facaac2788a76692cd2f46"
+    },
+    {
+      "reference": "Atos 13:47",
+      "key": "43-12-46",
+      "class": "B",
+      "candidatePath": "atos13/lote-006.mjs",
+      "moduleSha256": "44473ca08abab1700bc9f3d75b7bdf517738758204facaac2788a76692cd2f46"
+    },
+    {
+      "reference": "Atos 13:49",
+      "key": "43-12-48",
+      "class": "B",
+      "candidatePath": "atos13/lote-006.mjs",
+      "moduleSha256": "44473ca08abab1700bc9f3d75b7bdf517738758204facaac2788a76692cd2f46"
+    },
+    {
+      "reference": "Atos 13:50",
+      "key": "43-12-49",
+      "class": "B",
+      "candidatePath": "atos13/lote-006.mjs",
+      "moduleSha256": "44473ca08abab1700bc9f3d75b7bdf517738758204facaac2788a76692cd2f46"
+    },
+    {
+      "reference": "Atos 13:51",
+      "key": "43-12-50",
+      "class": "B",
+      "candidatePath": "atos13/lote-006.mjs",
+      "moduleSha256": "44473ca08abab1700bc9f3d75b7bdf517738758204facaac2788a76692cd2f46"
+    },
+    {
+      "reference": "Atos 13:52",
+      "key": "43-12-51",
+      "class": "B",
+      "candidatePath": "atos13/lote-006.mjs",
+      "moduleSha256": "44473ca08abab1700bc9f3d75b7bdf517738758204facaac2788a76692cd2f46"
+    },
+    {
+      "reference": "Atos 14:1",
+      "key": "43-13-0",
+      "class": "B",
+      "candidatePath": "atos14/lote-001.mjs",
+      "moduleSha256": "f2c0ade51155d68d62f3cfe796e6f0dc7398da570a60ae85d2f27a8256fef560"
+    },
+    {
+      "reference": "Atos 14:2",
+      "key": "43-13-1",
+      "class": "B",
+      "candidatePath": "atos14/lote-002.mjs",
+      "moduleSha256": "f2f759b27eab011f3cb80fb2cfc2bb4bba7816e3a6e75d5d4ff036dd2a3cbb2e"
+    },
+    {
+      "reference": "Atos 14:3",
+      "key": "43-13-2",
+      "class": "B",
+      "candidatePath": "atos14/lote-002.mjs",
+      "moduleSha256": "f2f759b27eab011f3cb80fb2cfc2bb4bba7816e3a6e75d5d4ff036dd2a3cbb2e"
+    },
+    {
+      "reference": "Atos 14:4",
+      "key": "43-13-3",
+      "class": "B",
+      "candidatePath": "atos14/lote-002.mjs",
+      "moduleSha256": "f2f759b27eab011f3cb80fb2cfc2bb4bba7816e3a6e75d5d4ff036dd2a3cbb2e"
+    },
+    {
+      "reference": "Atos 14:5",
+      "key": "43-13-4",
+      "class": "B",
+      "candidatePath": "atos14/lote-002.mjs",
+      "moduleSha256": "f2f759b27eab011f3cb80fb2cfc2bb4bba7816e3a6e75d5d4ff036dd2a3cbb2e"
+    },
+    {
+      "reference": "Atos 14:6",
+      "key": "43-13-5",
+      "class": "B",
+      "candidatePath": "atos14/lote-002.mjs",
+      "moduleSha256": "f2f759b27eab011f3cb80fb2cfc2bb4bba7816e3a6e75d5d4ff036dd2a3cbb2e"
+    },
+    {
+      "reference": "Atos 14:7",
+      "key": "43-13-6",
+      "class": "B",
+      "candidatePath": "atos14/lote-002.mjs",
+      "moduleSha256": "f2f759b27eab011f3cb80fb2cfc2bb4bba7816e3a6e75d5d4ff036dd2a3cbb2e"
+    },
+    {
+      "reference": "Atos 14:8",
+      "key": "43-13-7",
+      "class": "B",
+      "candidatePath": "atos14/lote-002.mjs",
+      "moduleSha256": "f2f759b27eab011f3cb80fb2cfc2bb4bba7816e3a6e75d5d4ff036dd2a3cbb2e"
+    },
+    {
+      "reference": "Atos 14:9",
+      "key": "43-13-8",
+      "class": "B",
+      "candidatePath": "atos14/lote-002.mjs",
+      "moduleSha256": "f2f759b27eab011f3cb80fb2cfc2bb4bba7816e3a6e75d5d4ff036dd2a3cbb2e"
+    },
+    {
+      "reference": "Atos 14:10",
+      "key": "43-13-9",
+      "class": "B",
+      "candidatePath": "atos14/lote-002.mjs",
+      "moduleSha256": "f2f759b27eab011f3cb80fb2cfc2bb4bba7816e3a6e75d5d4ff036dd2a3cbb2e"
+    },
+    {
+      "reference": "Atos 14:11",
+      "key": "43-13-10",
+      "class": "B",
+      "candidatePath": "atos14/lote-002.mjs",
+      "moduleSha256": "f2f759b27eab011f3cb80fb2cfc2bb4bba7816e3a6e75d5d4ff036dd2a3cbb2e"
+    },
+    {
+      "reference": "Atos 14:12",
+      "key": "43-13-11",
+      "class": "B",
+      "candidatePath": "atos14/lote-003.mjs",
+      "moduleSha256": "bf20791624d1f03c4dc0c2e8512391084bfe8f20fd833110ef68163098b9fab7"
+    },
+    {
+      "reference": "Atos 14:13",
+      "key": "43-13-12",
+      "class": "B",
+      "candidatePath": "atos14/lote-003.mjs",
+      "moduleSha256": "bf20791624d1f03c4dc0c2e8512391084bfe8f20fd833110ef68163098b9fab7"
+    },
+    {
+      "reference": "Atos 14:14",
+      "key": "43-13-13",
+      "class": "B",
+      "candidatePath": "atos14/lote-003.mjs",
+      "moduleSha256": "bf20791624d1f03c4dc0c2e8512391084bfe8f20fd833110ef68163098b9fab7"
+    },
+    {
+      "reference": "Atos 14:15",
+      "key": "43-13-14",
+      "class": "B",
+      "candidatePath": "atos14/lote-003.mjs",
+      "moduleSha256": "bf20791624d1f03c4dc0c2e8512391084bfe8f20fd833110ef68163098b9fab7"
+    },
+    {
+      "reference": "Atos 14:16",
+      "key": "43-13-15",
+      "class": "B",
+      "candidatePath": "atos14/lote-003.mjs",
+      "moduleSha256": "bf20791624d1f03c4dc0c2e8512391084bfe8f20fd833110ef68163098b9fab7"
+    },
+    {
+      "reference": "Atos 14:17",
+      "key": "43-13-16",
+      "class": "B",
+      "candidatePath": "atos14/lote-003.mjs",
+      "moduleSha256": "bf20791624d1f03c4dc0c2e8512391084bfe8f20fd833110ef68163098b9fab7"
+    },
+    {
+      "reference": "Atos 14:18",
+      "key": "43-13-17",
+      "class": "B",
+      "candidatePath": "atos14/lote-003.mjs",
+      "moduleSha256": "bf20791624d1f03c4dc0c2e8512391084bfe8f20fd833110ef68163098b9fab7"
+    },
+    {
+      "reference": "Atos 14:19",
+      "key": "43-13-18",
+      "class": "B",
+      "candidatePath": "atos14/lote-003.mjs",
+      "moduleSha256": "bf20791624d1f03c4dc0c2e8512391084bfe8f20fd833110ef68163098b9fab7"
+    },
+    {
+      "reference": "Atos 14:20",
+      "key": "43-13-19",
+      "class": "B",
+      "candidatePath": "atos14/lote-003.mjs",
+      "moduleSha256": "bf20791624d1f03c4dc0c2e8512391084bfe8f20fd833110ef68163098b9fab7"
+    },
+    {
+      "reference": "Atos 14:21",
+      "key": "43-13-20",
+      "class": "B",
+      "candidatePath": "atos14/lote-003.mjs",
+      "moduleSha256": "bf20791624d1f03c4dc0c2e8512391084bfe8f20fd833110ef68163098b9fab7"
+    },
+    {
+      "reference": "Atos 14:22",
+      "key": "43-13-21",
+      "class": "B",
+      "candidatePath": "atos14/lote-004.mjs",
+      "moduleSha256": "c76a4f87ef498de8bf91eb948b99463a4417ecfcf05d1cb864d465fcb5770f5d"
+    },
+    {
+      "reference": "Atos 14:23",
+      "key": "43-13-22",
+      "class": "B",
+      "candidatePath": "atos14/lote-004.mjs",
+      "moduleSha256": "c76a4f87ef498de8bf91eb948b99463a4417ecfcf05d1cb864d465fcb5770f5d"
+    },
+    {
+      "reference": "Atos 14:24",
+      "key": "43-13-23",
+      "class": "B",
+      "candidatePath": "atos14/lote-004.mjs",
+      "moduleSha256": "c76a4f87ef498de8bf91eb948b99463a4417ecfcf05d1cb864d465fcb5770f5d"
+    },
+    {
+      "reference": "Atos 14:25",
+      "key": "43-13-24",
+      "class": "B",
+      "candidatePath": "atos14/lote-004.mjs",
+      "moduleSha256": "c76a4f87ef498de8bf91eb948b99463a4417ecfcf05d1cb864d465fcb5770f5d"
+    },
+    {
+      "reference": "Atos 14:26",
+      "key": "43-13-25",
+      "class": "B",
+      "candidatePath": "atos14/lote-004.mjs",
+      "moduleSha256": "c76a4f87ef498de8bf91eb948b99463a4417ecfcf05d1cb864d465fcb5770f5d"
+    },
+    {
+      "reference": "Atos 14:27",
+      "key": "43-13-26",
+      "class": "B",
+      "candidatePath": "atos14/lote-004.mjs",
+      "moduleSha256": "c76a4f87ef498de8bf91eb948b99463a4417ecfcf05d1cb864d465fcb5770f5d"
+    },
+    {
+      "reference": "Atos 14:28",
+      "key": "43-13-27",
+      "class": "B",
+      "candidatePath": "atos14/lote-004.mjs",
+      "moduleSha256": "c76a4f87ef498de8bf91eb948b99463a4417ecfcf05d1cb864d465fcb5770f5d"
+    },
+    {
+      "reference": "Atos 15:1",
+      "key": "43-14-0",
+      "class": "B",
+      "candidatePath": "atos15/lote-001.mjs",
+      "moduleSha256": "3a925a7e6c0922c5995eff341f7af5c2bbac3f288613e110ae7c730af34c15cf"
+    },
+    {
+      "reference": "Atos 15:2",
+      "key": "43-14-1",
+      "class": "B",
+      "candidatePath": "atos15/lote-001.mjs",
+      "moduleSha256": "3a925a7e6c0922c5995eff341f7af5c2bbac3f288613e110ae7c730af34c15cf"
+    },
+    {
+      "reference": "Atos 15:3",
+      "key": "43-14-2",
+      "class": "B",
+      "candidatePath": "atos15/lote-002.mjs",
+      "moduleSha256": "dd7c97ea11581c34d352dac5edd4118355d7b92e7c25fc26f8c817ef7b021e69"
+    },
+    {
+      "reference": "Atos 15:4",
+      "key": "43-14-3",
+      "class": "B",
+      "candidatePath": "atos15/lote-003.mjs",
+      "moduleSha256": "ca5470c66fc51b062b49a84d60a98589b5d01b3c52c4bbfb83a9a7e19348b7be"
+    },
+    {
+      "reference": "Atos 15:5",
+      "key": "43-14-4",
+      "class": "B",
+      "candidatePath": "atos15/lote-003.mjs",
+      "moduleSha256": "ca5470c66fc51b062b49a84d60a98589b5d01b3c52c4bbfb83a9a7e19348b7be"
+    },
+    {
+      "reference": "Atos 15:6",
+      "key": "43-14-5",
+      "class": "B",
+      "candidatePath": "atos15/lote-003.mjs",
+      "moduleSha256": "ca5470c66fc51b062b49a84d60a98589b5d01b3c52c4bbfb83a9a7e19348b7be"
+    },
+    {
+      "reference": "Atos 15:7",
+      "key": "43-14-6",
+      "class": "B",
+      "candidatePath": "atos15/lote-003.mjs",
+      "moduleSha256": "ca5470c66fc51b062b49a84d60a98589b5d01b3c52c4bbfb83a9a7e19348b7be"
+    },
+    {
+      "reference": "Atos 15:8",
+      "key": "43-14-7",
+      "class": "B",
+      "candidatePath": "atos15/lote-003.mjs",
+      "moduleSha256": "ca5470c66fc51b062b49a84d60a98589b5d01b3c52c4bbfb83a9a7e19348b7be"
+    },
+    {
+      "reference": "Atos 15:9",
+      "key": "43-14-8",
+      "class": "B",
+      "candidatePath": "atos15/lote-003.mjs",
+      "moduleSha256": "ca5470c66fc51b062b49a84d60a98589b5d01b3c52c4bbfb83a9a7e19348b7be"
+    },
+    {
+      "reference": "Atos 15:11",
+      "key": "43-14-10",
+      "class": "B",
+      "candidatePath": "atos15/lote-003.mjs",
+      "moduleSha256": "ca5470c66fc51b062b49a84d60a98589b5d01b3c52c4bbfb83a9a7e19348b7be"
+    },
+    {
+      "reference": "Atos 15:13",
+      "key": "43-14-12",
+      "class": "B",
+      "candidatePath": "atos15/lote-003.mjs",
+      "moduleSha256": "ca5470c66fc51b062b49a84d60a98589b5d01b3c52c4bbfb83a9a7e19348b7be"
+    },
+    {
+      "reference": "Atos 15:14",
+      "key": "43-14-13",
+      "class": "B",
+      "candidatePath": "atos15/lote-004.mjs",
+      "moduleSha256": "3d301b25a57c1d0efb9766fab3d5c7e398f0f134291fac87cb221a4fe4e17e47"
+    },
+    {
+      "reference": "Atos 15:15",
+      "key": "43-14-14",
+      "class": "B",
+      "candidatePath": "atos15/lote-004.mjs",
+      "moduleSha256": "3d301b25a57c1d0efb9766fab3d5c7e398f0f134291fac87cb221a4fe4e17e47"
+    },
+    {
+      "reference": "Atos 15:18",
+      "key": "43-14-17",
+      "class": "B",
+      "candidatePath": "atos15/lote-004.mjs",
+      "moduleSha256": "3d301b25a57c1d0efb9766fab3d5c7e398f0f134291fac87cb221a4fe4e17e47"
+    },
+    {
+      "reference": "Atos 15:19",
+      "key": "43-14-18",
+      "class": "B",
+      "candidatePath": "atos15/lote-004.mjs",
+      "moduleSha256": "3d301b25a57c1d0efb9766fab3d5c7e398f0f134291fac87cb221a4fe4e17e47"
+    },
+    {
+      "reference": "Atos 15:20",
+      "key": "43-14-19",
+      "class": "B",
+      "candidatePath": "atos15/lote-004.mjs",
+      "moduleSha256": "3d301b25a57c1d0efb9766fab3d5c7e398f0f134291fac87cb221a4fe4e17e47"
+    },
+    {
+      "reference": "Atos 15:22",
+      "key": "43-14-21",
+      "class": "B",
+      "candidatePath": "atos15/lote-004.mjs",
+      "moduleSha256": "3d301b25a57c1d0efb9766fab3d5c7e398f0f134291fac87cb221a4fe4e17e47"
+    },
+    {
+      "reference": "Atos 15:23",
+      "key": "43-14-22",
+      "class": "B",
+      "candidatePath": "atos15/lote-004.mjs",
+      "moduleSha256": "3d301b25a57c1d0efb9766fab3d5c7e398f0f134291fac87cb221a4fe4e17e47"
+    },
+    {
+      "reference": "Atos 15:25",
+      "key": "43-14-24",
+      "class": "B",
+      "candidatePath": "atos15/lote-005.mjs",
+      "moduleSha256": "518a49b488d6a803fe41dbfa1c1075616b585c55f1e4530b1700a9b6f70b998f"
+    },
+    {
+      "reference": "Atos 15:26",
+      "key": "43-14-25",
+      "class": "B",
+      "candidatePath": "atos15/lote-005.mjs",
+      "moduleSha256": "518a49b488d6a803fe41dbfa1c1075616b585c55f1e4530b1700a9b6f70b998f"
+    },
+    {
+      "reference": "Atos 15:27",
+      "key": "43-14-26",
+      "class": "B",
+      "candidatePath": "atos15/lote-005.mjs",
+      "moduleSha256": "518a49b488d6a803fe41dbfa1c1075616b585c55f1e4530b1700a9b6f70b998f"
+    },
+    {
+      "reference": "Atos 15:28",
+      "key": "43-14-27",
+      "class": "B",
+      "candidatePath": "atos15/lote-005.mjs",
+      "moduleSha256": "518a49b488d6a803fe41dbfa1c1075616b585c55f1e4530b1700a9b6f70b998f"
+    },
+    {
+      "reference": "Atos 15:29",
+      "key": "43-14-28",
+      "class": "B",
+      "candidatePath": "atos15/lote-005.mjs",
+      "moduleSha256": "518a49b488d6a803fe41dbfa1c1075616b585c55f1e4530b1700a9b6f70b998f"
+    },
+    {
+      "reference": "Atos 15:30",
+      "key": "43-14-29",
+      "class": "B",
+      "candidatePath": "atos15/lote-005.mjs",
+      "moduleSha256": "518a49b488d6a803fe41dbfa1c1075616b585c55f1e4530b1700a9b6f70b998f"
+    },
+    {
+      "reference": "Atos 15:31",
+      "key": "43-14-30",
+      "class": "B",
+      "candidatePath": "atos15/lote-005.mjs",
+      "moduleSha256": "518a49b488d6a803fe41dbfa1c1075616b585c55f1e4530b1700a9b6f70b998f"
+    },
+    {
+      "reference": "Atos 15:32",
+      "key": "43-14-31",
+      "class": "B",
+      "candidatePath": "atos15/lote-005.mjs",
+      "moduleSha256": "518a49b488d6a803fe41dbfa1c1075616b585c55f1e4530b1700a9b6f70b998f"
+    },
+    {
+      "reference": "Atos 15:33",
+      "key": "43-14-32",
+      "class": "B",
+      "candidatePath": "atos15/lote-005.mjs",
+      "moduleSha256": "518a49b488d6a803fe41dbfa1c1075616b585c55f1e4530b1700a9b6f70b998f"
+    },
+    {
+      "reference": "Atos 15:34",
+      "key": "43-14-33",
+      "class": "B",
+      "candidatePath": "atos15/lote-006.mjs",
+      "moduleSha256": "bae2ac5a8e07b03be6a564ebacbce2c61623b1f91e1edfc60bfae0d446211450"
+    },
+    {
+      "reference": "Atos 15:35",
+      "key": "43-14-34",
+      "class": "B",
+      "candidatePath": "atos15/lote-006.mjs",
+      "moduleSha256": "bae2ac5a8e07b03be6a564ebacbce2c61623b1f91e1edfc60bfae0d446211450"
+    },
+    {
+      "reference": "Atos 15:36",
+      "key": "43-14-35",
+      "class": "B",
+      "candidatePath": "atos15/lote-006.mjs",
+      "moduleSha256": "bae2ac5a8e07b03be6a564ebacbce2c61623b1f91e1edfc60bfae0d446211450"
+    },
+    {
+      "reference": "Atos 15:37",
+      "key": "43-14-36",
+      "class": "B",
+      "candidatePath": "atos15/lote-006.mjs",
+      "moduleSha256": "bae2ac5a8e07b03be6a564ebacbce2c61623b1f91e1edfc60bfae0d446211450"
+    },
+    {
+      "reference": "Atos 15:38",
+      "key": "43-14-37",
+      "class": "B",
+      "candidatePath": "atos15/lote-006.mjs",
+      "moduleSha256": "bae2ac5a8e07b03be6a564ebacbce2c61623b1f91e1edfc60bfae0d446211450"
+    },
+    {
+      "reference": "Atos 15:39",
+      "key": "43-14-38",
+      "class": "B",
+      "candidatePath": "atos15/lote-006.mjs",
+      "moduleSha256": "bae2ac5a8e07b03be6a564ebacbce2c61623b1f91e1edfc60bfae0d446211450"
+    },
+    {
+      "reference": "Atos 15:40",
+      "key": "43-14-39",
+      "class": "B",
+      "candidatePath": "atos15/lote-006.mjs",
+      "moduleSha256": "bae2ac5a8e07b03be6a564ebacbce2c61623b1f91e1edfc60bfae0d446211450"
+    },
+    {
+      "reference": "Atos 15:41",
+      "key": "43-14-40",
+      "class": "B",
+      "candidatePath": "atos15/lote-006.mjs",
+      "moduleSha256": "bae2ac5a8e07b03be6a564ebacbce2c61623b1f91e1edfc60bfae0d446211450"
+    },
+    {
+      "reference": "Atos 16:1",
+      "key": "43-15-0",
+      "class": "B",
+      "candidatePath": "atos15/lote-006.mjs",
+      "moduleSha256": "bae2ac5a8e07b03be6a564ebacbce2c61623b1f91e1edfc60bfae0d446211450"
+    },
+    {
+      "reference": "Atos 16:2",
+      "key": "43-15-1",
+      "class": "B",
+      "candidatePath": "atos15/lote-006.mjs",
+      "moduleSha256": "bae2ac5a8e07b03be6a564ebacbce2c61623b1f91e1edfc60bfae0d446211450"
+    },
+    {
+      "reference": "Atos 16:3",
+      "key": "43-15-2",
+      "class": "B",
+      "candidatePath": "atos16/lote-001.mjs",
+      "moduleSha256": "9a9b7191d477db67c50053d585572937f3216ce6f5f4a643f96020a2e11ebb94"
+    },
+    {
+      "reference": "Atos 16:4",
+      "key": "43-15-3",
+      "class": "B",
+      "candidatePath": "atos16/lote-001.mjs",
+      "moduleSha256": "9a9b7191d477db67c50053d585572937f3216ce6f5f4a643f96020a2e11ebb94"
+    },
+    {
+      "reference": "Atos 16:5",
+      "key": "43-15-4",
+      "class": "B",
+      "candidatePath": "atos16/lote-001.mjs",
+      "moduleSha256": "9a9b7191d477db67c50053d585572937f3216ce6f5f4a643f96020a2e11ebb94"
+    },
+    {
+      "reference": "Atos 16:6",
+      "key": "43-15-5",
+      "class": "B",
+      "candidatePath": "atos16/lote-001.mjs",
+      "moduleSha256": "9a9b7191d477db67c50053d585572937f3216ce6f5f4a643f96020a2e11ebb94"
+    },
+    {
+      "reference": "Atos 16:7",
+      "key": "43-15-6",
+      "class": "B",
+      "candidatePath": "atos16/lote-001.mjs",
+      "moduleSha256": "9a9b7191d477db67c50053d585572937f3216ce6f5f4a643f96020a2e11ebb94"
+    },
+    {
+      "reference": "Atos 16:8",
+      "key": "43-15-7",
+      "class": "B",
+      "candidatePath": "atos16/lote-001.mjs",
+      "moduleSha256": "9a9b7191d477db67c50053d585572937f3216ce6f5f4a643f96020a2e11ebb94"
+    },
+    {
+      "reference": "Atos 16:9",
+      "key": "43-15-8",
+      "class": "B",
+      "candidatePath": "atos16/lote-001.mjs",
+      "moduleSha256": "9a9b7191d477db67c50053d585572937f3216ce6f5f4a643f96020a2e11ebb94"
+    },
+    {
+      "reference": "Atos 16:10",
+      "key": "43-15-9",
+      "class": "B",
+      "candidatePath": "atos16/lote-001.mjs",
+      "moduleSha256": "9a9b7191d477db67c50053d585572937f3216ce6f5f4a643f96020a2e11ebb94"
+    },
+    {
+      "reference": "Atos 16:11",
+      "key": "43-15-10",
+      "class": "B",
+      "candidatePath": "atos16/lote-001.mjs",
+      "moduleSha256": "9a9b7191d477db67c50053d585572937f3216ce6f5f4a643f96020a2e11ebb94"
+    },
+    {
+      "reference": "Atos 16:12",
+      "key": "43-15-11",
+      "class": "B",
+      "candidatePath": "atos16/lote-001.mjs",
+      "moduleSha256": "9a9b7191d477db67c50053d585572937f3216ce6f5f4a643f96020a2e11ebb94"
+    },
+    {
+      "reference": "Atos 16:13",
+      "key": "43-15-12",
+      "class": "B",
+      "candidatePath": "atos16/lote-002.mjs",
+      "moduleSha256": "e63cccffd8e7a0d518d1b1a9aa4ca9893a511444668fcb44be124ee6dcd567a6"
+    },
+    {
+      "reference": "Atos 16:14",
+      "key": "43-15-13",
+      "class": "B",
+      "candidatePath": "atos16/lote-002.mjs",
+      "moduleSha256": "e63cccffd8e7a0d518d1b1a9aa4ca9893a511444668fcb44be124ee6dcd567a6"
+    },
+    {
+      "reference": "Atos 16:15",
+      "key": "43-15-14",
+      "class": "B",
+      "candidatePath": "atos16/lote-002.mjs",
+      "moduleSha256": "e63cccffd8e7a0d518d1b1a9aa4ca9893a511444668fcb44be124ee6dcd567a6"
+    },
+    {
+      "reference": "Atos 16:16",
+      "key": "43-15-15",
+      "class": "B",
+      "candidatePath": "atos16/lote-002.mjs",
+      "moduleSha256": "e63cccffd8e7a0d518d1b1a9aa4ca9893a511444668fcb44be124ee6dcd567a6"
+    },
+    {
+      "reference": "Atos 16:17",
+      "key": "43-15-16",
+      "class": "B",
+      "candidatePath": "atos16/lote-002.mjs",
+      "moduleSha256": "e63cccffd8e7a0d518d1b1a9aa4ca9893a511444668fcb44be124ee6dcd567a6"
+    },
+    {
+      "reference": "Atos 16:18",
+      "key": "43-15-17",
+      "class": "B",
+      "candidatePath": "atos16/lote-002.mjs",
+      "moduleSha256": "e63cccffd8e7a0d518d1b1a9aa4ca9893a511444668fcb44be124ee6dcd567a6"
+    },
+    {
+      "reference": "Atos 16:19",
+      "key": "43-15-18",
+      "class": "B",
+      "candidatePath": "atos16/lote-002.mjs",
+      "moduleSha256": "e63cccffd8e7a0d518d1b1a9aa4ca9893a511444668fcb44be124ee6dcd567a6"
+    },
+    {
+      "reference": "Atos 16:20",
+      "key": "43-15-19",
+      "class": "B",
+      "candidatePath": "atos16/lote-002.mjs",
+      "moduleSha256": "e63cccffd8e7a0d518d1b1a9aa4ca9893a511444668fcb44be124ee6dcd567a6"
+    },
+    {
+      "reference": "Atos 16:21",
+      "key": "43-15-20",
+      "class": "B",
+      "candidatePath": "atos16/lote-002.mjs",
+      "moduleSha256": "e63cccffd8e7a0d518d1b1a9aa4ca9893a511444668fcb44be124ee6dcd567a6"
+    },
+    {
+      "reference": "Atos 16:22",
+      "key": "43-15-21",
+      "class": "B",
+      "candidatePath": "atos16/lote-002.mjs",
+      "moduleSha256": "e63cccffd8e7a0d518d1b1a9aa4ca9893a511444668fcb44be124ee6dcd567a6"
+    },
+    {
+      "reference": "Atos 16:23",
+      "key": "43-15-22",
+      "class": "B",
+      "candidatePath": "atos16/lote-003.mjs",
+      "moduleSha256": "efdee5c1a4e8bf91deec336adc7ac3e0b41bb4643915159de2a49696ec2961d2"
+    },
+    {
+      "reference": "Atos 16:24",
+      "key": "43-15-23",
+      "class": "B",
+      "candidatePath": "atos16/lote-003.mjs",
+      "moduleSha256": "efdee5c1a4e8bf91deec336adc7ac3e0b41bb4643915159de2a49696ec2961d2"
+    },
+    {
+      "reference": "Atos 16:26",
+      "key": "43-15-25",
+      "class": "B",
+      "candidatePath": "atos16/lote-003.mjs",
+      "moduleSha256": "efdee5c1a4e8bf91deec336adc7ac3e0b41bb4643915159de2a49696ec2961d2"
+    },
+    {
+      "reference": "Atos 16:27",
+      "key": "43-15-26",
+      "class": "B",
+      "candidatePath": "atos16/lote-003.mjs",
+      "moduleSha256": "efdee5c1a4e8bf91deec336adc7ac3e0b41bb4643915159de2a49696ec2961d2"
+    },
+    {
+      "reference": "Atos 16:28",
+      "key": "43-15-27",
+      "class": "B",
+      "candidatePath": "atos16/lote-003.mjs",
+      "moduleSha256": "efdee5c1a4e8bf91deec336adc7ac3e0b41bb4643915159de2a49696ec2961d2"
+    },
+    {
+      "reference": "Atos 16:29",
+      "key": "43-15-28",
+      "class": "B",
+      "candidatePath": "atos16/lote-003.mjs",
+      "moduleSha256": "efdee5c1a4e8bf91deec336adc7ac3e0b41bb4643915159de2a49696ec2961d2"
+    },
+    {
+      "reference": "Atos 16:30",
+      "key": "43-15-29",
+      "class": "B",
+      "candidatePath": "atos16/lote-003.mjs",
+      "moduleSha256": "efdee5c1a4e8bf91deec336adc7ac3e0b41bb4643915159de2a49696ec2961d2"
+    },
+    {
+      "reference": "Atos 16:32",
+      "key": "43-15-31",
+      "class": "B",
+      "candidatePath": "atos16/lote-003.mjs",
+      "moduleSha256": "efdee5c1a4e8bf91deec336adc7ac3e0b41bb4643915159de2a49696ec2961d2"
+    },
+    {
+      "reference": "Atos 16:33",
+      "key": "43-15-32",
+      "class": "B",
+      "candidatePath": "atos16/lote-004.mjs",
+      "moduleSha256": "c8ca973d23738ea052aa0e77adaaeb082955167293fe834daf4ac37616eba7d5"
+    },
+    {
+      "reference": "Atos 16:34",
+      "key": "43-15-33",
+      "class": "B",
+      "candidatePath": "atos16/lote-004.mjs",
+      "moduleSha256": "c8ca973d23738ea052aa0e77adaaeb082955167293fe834daf4ac37616eba7d5"
+    },
+    {
+      "reference": "Atos 16:35",
+      "key": "43-15-34",
+      "class": "B",
+      "candidatePath": "atos16/lote-004.mjs",
+      "moduleSha256": "c8ca973d23738ea052aa0e77adaaeb082955167293fe834daf4ac37616eba7d5"
+    },
+    {
+      "reference": "Atos 16:36",
+      "key": "43-15-35",
+      "class": "B",
+      "candidatePath": "atos16/lote-004.mjs",
+      "moduleSha256": "c8ca973d23738ea052aa0e77adaaeb082955167293fe834daf4ac37616eba7d5"
+    },
+    {
+      "reference": "Atos 16:38",
+      "key": "43-15-37",
+      "class": "B",
+      "candidatePath": "atos16/lote-004.mjs",
+      "moduleSha256": "c8ca973d23738ea052aa0e77adaaeb082955167293fe834daf4ac37616eba7d5"
+    },
+    {
+      "reference": "Atos 16:40",
+      "key": "43-15-39",
+      "class": "B",
+      "candidatePath": "atos16/lote-004.mjs",
+      "moduleSha256": "c8ca973d23738ea052aa0e77adaaeb082955167293fe834daf4ac37616eba7d5"
+    },
+    {
+      "reference": "Atos 17:1",
+      "key": "43-16-0",
+      "class": "B",
+      "candidatePath": "atos17/lote-001.mjs",
+      "moduleSha256": "1cdbc9ee1ddeb3e7ea9afb306ad9aacd2accc7065fc60bcded79e08c5cf314b1"
+    },
+    {
+      "reference": "Atos 17:2",
+      "key": "43-16-1",
+      "class": "B",
+      "candidatePath": "atos17/lote-001.mjs",
+      "moduleSha256": "1cdbc9ee1ddeb3e7ea9afb306ad9aacd2accc7065fc60bcded79e08c5cf314b1"
+    },
+    {
+      "reference": "Atos 17:3",
+      "key": "43-16-2",
+      "class": "B",
+      "candidatePath": "atos17/lote-002.mjs",
+      "moduleSha256": "be82642903bae2740f56cb609e32b53542cdd1bb24beccb93cf7426d20e7b52d"
+    },
+    {
+      "reference": "Atos 17:4",
+      "key": "43-16-3",
+      "class": "B",
+      "candidatePath": "atos17/lote-002.mjs",
+      "moduleSha256": "be82642903bae2740f56cb609e32b53542cdd1bb24beccb93cf7426d20e7b52d"
+    },
+    {
+      "reference": "Atos 17:5",
+      "key": "43-16-4",
+      "class": "B",
+      "candidatePath": "atos17/lote-002.mjs",
+      "moduleSha256": "be82642903bae2740f56cb609e32b53542cdd1bb24beccb93cf7426d20e7b52d"
+    },
+    {
+      "reference": "Atos 17:6",
+      "key": "43-16-5",
+      "class": "B",
+      "candidatePath": "atos17/lote-002.mjs",
+      "moduleSha256": "be82642903bae2740f56cb609e32b53542cdd1bb24beccb93cf7426d20e7b52d"
+    },
+    {
+      "reference": "Atos 17:7",
+      "key": "43-16-6",
+      "class": "B",
+      "candidatePath": "atos17/lote-002.mjs",
+      "moduleSha256": "be82642903bae2740f56cb609e32b53542cdd1bb24beccb93cf7426d20e7b52d"
+    },
+    {
+      "reference": "Atos 17:8",
+      "key": "43-16-7",
+      "class": "B",
+      "candidatePath": "atos17/lote-002.mjs",
+      "moduleSha256": "be82642903bae2740f56cb609e32b53542cdd1bb24beccb93cf7426d20e7b52d"
+    },
+    {
+      "reference": "Atos 17:9",
+      "key": "43-16-8",
+      "class": "B",
+      "candidatePath": "atos17/lote-002.mjs",
+      "moduleSha256": "be82642903bae2740f56cb609e32b53542cdd1bb24beccb93cf7426d20e7b52d"
+    },
+    {
+      "reference": "Atos 17:10",
+      "key": "43-16-9",
+      "class": "B",
+      "candidatePath": "atos17/lote-002.mjs",
+      "moduleSha256": "be82642903bae2740f56cb609e32b53542cdd1bb24beccb93cf7426d20e7b52d"
+    },
+    {
+      "reference": "Atos 17:11",
+      "key": "43-16-10",
+      "class": "B",
+      "candidatePath": "atos17/lote-002.mjs",
+      "moduleSha256": "be82642903bae2740f56cb609e32b53542cdd1bb24beccb93cf7426d20e7b52d"
+    },
+    {
+      "reference": "Atos 17:12",
+      "key": "43-16-11",
+      "class": "B",
+      "candidatePath": "atos17/lote-002.mjs",
+      "moduleSha256": "be82642903bae2740f56cb609e32b53542cdd1bb24beccb93cf7426d20e7b52d"
+    },
+    {
+      "reference": "Atos 17:13",
+      "key": "43-16-12",
+      "class": "B",
+      "candidatePath": "atos17/lote-003.mjs",
+      "moduleSha256": "be319f45c02f9fb471a1c1bce30564a00ecc805c30b25a496b0d9d36b3215f1b"
+    },
+    {
+      "reference": "Atos 17:14",
+      "key": "43-16-13",
+      "class": "B",
+      "candidatePath": "atos17/lote-003.mjs",
+      "moduleSha256": "be319f45c02f9fb471a1c1bce30564a00ecc805c30b25a496b0d9d36b3215f1b"
+    },
+    {
+      "reference": "Atos 17:15",
+      "key": "43-16-14",
+      "class": "B",
+      "candidatePath": "atos17/lote-003.mjs",
+      "moduleSha256": "be319f45c02f9fb471a1c1bce30564a00ecc805c30b25a496b0d9d36b3215f1b"
+    },
+    {
+      "reference": "Atos 17:16",
+      "key": "43-16-15",
+      "class": "B",
+      "candidatePath": "atos17/lote-003.mjs",
+      "moduleSha256": "be319f45c02f9fb471a1c1bce30564a00ecc805c30b25a496b0d9d36b3215f1b"
+    },
+    {
+      "reference": "Atos 17:17",
+      "key": "43-16-16",
+      "class": "B",
+      "candidatePath": "atos17/lote-003.mjs",
+      "moduleSha256": "be319f45c02f9fb471a1c1bce30564a00ecc805c30b25a496b0d9d36b3215f1b"
+    },
+    {
+      "reference": "Atos 17:18",
+      "key": "43-16-17",
+      "class": "B",
+      "candidatePath": "atos17/lote-003.mjs",
+      "moduleSha256": "be319f45c02f9fb471a1c1bce30564a00ecc805c30b25a496b0d9d36b3215f1b"
+    },
+    {
+      "reference": "Atos 17:19",
+      "key": "43-16-18",
+      "class": "B",
+      "candidatePath": "atos17/lote-003.mjs",
+      "moduleSha256": "be319f45c02f9fb471a1c1bce30564a00ecc805c30b25a496b0d9d36b3215f1b"
+    },
+    {
+      "reference": "Atos 17:20",
+      "key": "43-16-19",
+      "class": "B",
+      "candidatePath": "atos17/lote-003.mjs",
+      "moduleSha256": "be319f45c02f9fb471a1c1bce30564a00ecc805c30b25a496b0d9d36b3215f1b"
+    },
+    {
+      "reference": "Atos 17:21",
+      "key": "43-16-20",
+      "class": "B",
+      "candidatePath": "atos17/lote-003.mjs",
+      "moduleSha256": "be319f45c02f9fb471a1c1bce30564a00ecc805c30b25a496b0d9d36b3215f1b"
+    },
+    {
+      "reference": "Atos 17:23",
+      "key": "43-16-22",
+      "class": "B",
+      "candidatePath": "atos17/lote-004.mjs",
+      "moduleSha256": "b880e9657d06a3909912e4c4d3ad2728a0b744e67a0d97b02b230b7791a2406d"
+    },
+    {
+      "reference": "Atos 17:24",
+      "key": "43-16-23",
+      "class": "B",
+      "candidatePath": "atos17/lote-004.mjs",
+      "moduleSha256": "b880e9657d06a3909912e4c4d3ad2728a0b744e67a0d97b02b230b7791a2406d"
+    },
+    {
+      "reference": "Atos 17:25",
+      "key": "43-16-24",
+      "class": "B",
+      "candidatePath": "atos17/lote-004.mjs",
+      "moduleSha256": "b880e9657d06a3909912e4c4d3ad2728a0b744e67a0d97b02b230b7791a2406d"
+    },
+    {
+      "reference": "Atos 17:26",
+      "key": "43-16-25",
+      "class": "B",
+      "candidatePath": "atos17/lote-004.mjs",
+      "moduleSha256": "b880e9657d06a3909912e4c4d3ad2728a0b744e67a0d97b02b230b7791a2406d"
+    },
+    {
+      "reference": "Atos 17:27",
+      "key": "43-16-26",
+      "class": "B",
+      "candidatePath": "atos17/lote-004.mjs",
+      "moduleSha256": "b880e9657d06a3909912e4c4d3ad2728a0b744e67a0d97b02b230b7791a2406d"
+    },
+    {
+      "reference": "Atos 17:28",
+      "key": "43-16-27",
+      "class": "B",
+      "candidatePath": "atos17/lote-004.mjs",
+      "moduleSha256": "b880e9657d06a3909912e4c4d3ad2728a0b744e67a0d97b02b230b7791a2406d"
+    },
+    {
+      "reference": "Atos 17:29",
+      "key": "43-16-28",
+      "class": "B",
+      "candidatePath": "atos17/lote-004.mjs",
+      "moduleSha256": "b880e9657d06a3909912e4c4d3ad2728a0b744e67a0d97b02b230b7791a2406d"
+    },
+    {
+      "reference": "Atos 17:30",
+      "key": "43-16-29",
+      "class": "B",
+      "candidatePath": "atos17/lote-004.mjs",
+      "moduleSha256": "b880e9657d06a3909912e4c4d3ad2728a0b744e67a0d97b02b230b7791a2406d"
+    },
+    {
+      "reference": "Atos 17:31",
+      "key": "43-16-30",
+      "class": "B",
+      "candidatePath": "atos17/lote-004.mjs",
+      "moduleSha256": "b880e9657d06a3909912e4c4d3ad2728a0b744e67a0d97b02b230b7791a2406d"
+    },
+    {
+      "reference": "Atos 17:32",
+      "key": "43-16-31",
+      "class": "B",
+      "candidatePath": "atos17/lote-004.mjs",
+      "moduleSha256": "b880e9657d06a3909912e4c4d3ad2728a0b744e67a0d97b02b230b7791a2406d"
+    },
+    {
+      "reference": "Atos 17:33",
+      "key": "43-16-32",
+      "class": "B",
+      "candidatePath": "atos17/lote-005-v2.mjs",
+      "moduleSha256": "ebc1d9eb603f315331f5d67a8a1ae8ad96b5d81846478dd56d180ee7ec8a0580"
+    },
+    {
+      "reference": "Atos 17:34",
+      "key": "43-16-33",
+      "class": "B",
+      "candidatePath": "atos17/lote-005-v2.mjs",
+      "moduleSha256": "ebc1d9eb603f315331f5d67a8a1ae8ad96b5d81846478dd56d180ee7ec8a0580"
+    },
+    {
+      "reference": "Atos 18:1",
+      "key": "43-17-0",
+      "class": "B",
+      "candidatePath": "atos18/lote-001-v2.mjs",
+      "moduleSha256": "50746050b3a6510fd18230d7b64054ce4d4328cd7963b61b495e07191daa47a9"
+    },
+    {
+      "reference": "Atos 18:2",
+      "key": "43-17-1",
+      "class": "B",
+      "candidatePath": "atos18/lote-001-v2.mjs",
+      "moduleSha256": "50746050b3a6510fd18230d7b64054ce4d4328cd7963b61b495e07191daa47a9"
+    },
+    {
+      "reference": "Atos 18:3",
+      "key": "43-17-2",
+      "class": "B",
+      "candidatePath": "atos18/lote-001-v2.mjs",
+      "moduleSha256": "50746050b3a6510fd18230d7b64054ce4d4328cd7963b61b495e07191daa47a9"
+    },
+    {
+      "reference": "Atos 18:4",
+      "key": "43-17-3",
+      "class": "B",
+      "candidatePath": "atos18/lote-001-v2.mjs",
+      "moduleSha256": "50746050b3a6510fd18230d7b64054ce4d4328cd7963b61b495e07191daa47a9"
+    },
+    {
+      "reference": "Atos 18:5",
+      "key": "43-17-4",
+      "class": "B",
+      "candidatePath": "atos18/lote-001-v2.mjs",
+      "moduleSha256": "50746050b3a6510fd18230d7b64054ce4d4328cd7963b61b495e07191daa47a9"
+    },
+    {
+      "reference": "Atos 18:6",
+      "key": "43-17-5",
+      "class": "B",
+      "candidatePath": "atos18/lote-001-v2.mjs",
+      "moduleSha256": "50746050b3a6510fd18230d7b64054ce4d4328cd7963b61b495e07191daa47a9"
+    },
+    {
+      "reference": "Atos 18:8",
+      "key": "43-17-7",
+      "class": "B",
+      "candidatePath": "atos18/lote-001-v2.mjs",
+      "moduleSha256": "50746050b3a6510fd18230d7b64054ce4d4328cd7963b61b495e07191daa47a9"
+    },
+    {
+      "reference": "Atos 18:9",
+      "key": "43-17-8",
+      "class": "B",
+      "candidatePath": "atos18/lote-002.mjs",
+      "moduleSha256": "94a51366ddd81dad070c1744bfc2e40f36a253ce0035f5dace8cb1aad3df92f3"
+    },
+    {
+      "reference": "Atos 18:11",
+      "key": "43-17-10",
+      "class": "B",
+      "candidatePath": "atos18/lote-002.mjs",
+      "moduleSha256": "94a51366ddd81dad070c1744bfc2e40f36a253ce0035f5dace8cb1aad3df92f3"
+    },
+    {
+      "reference": "Atos 18:12",
+      "key": "43-17-11",
+      "class": "B",
+      "candidatePath": "atos18/lote-002.mjs",
+      "moduleSha256": "94a51366ddd81dad070c1744bfc2e40f36a253ce0035f5dace8cb1aad3df92f3"
+    },
+    {
+      "reference": "Atos 18:13",
+      "key": "43-17-12",
+      "class": "B",
+      "candidatePath": "atos18/lote-002.mjs",
+      "moduleSha256": "94a51366ddd81dad070c1744bfc2e40f36a253ce0035f5dace8cb1aad3df92f3"
+    },
+    {
+      "reference": "Atos 18:14",
+      "key": "43-17-13",
+      "class": "B",
+      "candidatePath": "atos18/lote-002.mjs",
+      "moduleSha256": "94a51366ddd81dad070c1744bfc2e40f36a253ce0035f5dace8cb1aad3df92f3"
+    },
+    {
+      "reference": "Atos 18:15",
+      "key": "43-17-14",
+      "class": "B",
+      "candidatePath": "atos18/lote-002.mjs",
+      "moduleSha256": "94a51366ddd81dad070c1744bfc2e40f36a253ce0035f5dace8cb1aad3df92f3"
+    },
+    {
+      "reference": "Atos 18:16",
+      "key": "43-17-15",
+      "class": "B",
+      "candidatePath": "atos18/lote-002.mjs",
+      "moduleSha256": "94a51366ddd81dad070c1744bfc2e40f36a253ce0035f5dace8cb1aad3df92f3"
+    },
+    {
+      "reference": "Atos 18:18",
+      "key": "43-17-17",
+      "class": "B",
+      "candidatePath": "atos18/lote-002.mjs",
+      "moduleSha256": "94a51366ddd81dad070c1744bfc2e40f36a253ce0035f5dace8cb1aad3df92f3"
+    },
+    {
+      "reference": "Atos 18:19",
+      "key": "43-17-18",
+      "class": "B",
+      "candidatePath": "atos18/lote-003.mjs",
+      "moduleSha256": "44d07de034bfcf06edd03380e3c773d4a356e1185fb9bbf78883e24b4ded1043"
+    },
+    {
+      "reference": "Atos 18:20",
+      "key": "43-17-19",
+      "class": "B",
+      "candidatePath": "atos18/lote-003.mjs",
+      "moduleSha256": "44d07de034bfcf06edd03380e3c773d4a356e1185fb9bbf78883e24b4ded1043"
+    },
+    {
+      "reference": "Atos 18:21",
+      "key": "43-17-20",
+      "class": "B",
+      "candidatePath": "atos18/lote-003.mjs",
+      "moduleSha256": "44d07de034bfcf06edd03380e3c773d4a356e1185fb9bbf78883e24b4ded1043"
+    },
+    {
+      "reference": "Atos 18:22",
+      "key": "43-17-21",
+      "class": "B",
+      "candidatePath": "atos18/lote-003.mjs",
+      "moduleSha256": "44d07de034bfcf06edd03380e3c773d4a356e1185fb9bbf78883e24b4ded1043"
+    },
+    {
+      "reference": "Atos 18:23",
+      "key": "43-17-22",
+      "class": "B",
+      "candidatePath": "atos18/lote-003.mjs",
+      "moduleSha256": "44d07de034bfcf06edd03380e3c773d4a356e1185fb9bbf78883e24b4ded1043"
+    },
+    {
+      "reference": "Atos 18:24",
+      "key": "43-17-23",
+      "class": "B",
+      "candidatePath": "atos18/lote-003.mjs",
+      "moduleSha256": "44d07de034bfcf06edd03380e3c773d4a356e1185fb9bbf78883e24b4ded1043"
+    },
+    {
+      "reference": "Atos 18:25",
+      "key": "43-17-24",
+      "class": "B",
+      "candidatePath": "atos18/lote-003.mjs",
+      "moduleSha256": "44d07de034bfcf06edd03380e3c773d4a356e1185fb9bbf78883e24b4ded1043"
+    },
+    {
+      "reference": "Atos 18:26",
+      "key": "43-17-25",
+      "class": "B",
+      "candidatePath": "atos18/lote-003.mjs",
+      "moduleSha256": "44d07de034bfcf06edd03380e3c773d4a356e1185fb9bbf78883e24b4ded1043"
+    },
+    {
+      "reference": "Atos 18:27",
+      "key": "43-17-26",
+      "class": "B",
+      "candidatePath": "atos18/lote-003.mjs",
+      "moduleSha256": "44d07de034bfcf06edd03380e3c773d4a356e1185fb9bbf78883e24b4ded1043"
+    },
+    {
+      "reference": "Atos 18:28",
+      "key": "43-17-27",
+      "class": "B",
+      "candidatePath": "atos18/lote-003.mjs",
+      "moduleSha256": "44d07de034bfcf06edd03380e3c773d4a356e1185fb9bbf78883e24b4ded1043"
+    },
+    {
+      "reference": "Atos 19:1",
+      "key": "43-18-0",
+      "class": "B",
+      "candidatePath": "atos19/lote-001.mjs",
+      "moduleSha256": "dc15017d207995a82c9f26c43b6e26016c3b132e35334f2bf5068f99331f2dd1"
+    },
+    {
+      "reference": "Atos 19:3",
+      "key": "43-18-2",
+      "class": "B",
+      "candidatePath": "atos19/lote-001.mjs",
+      "moduleSha256": "dc15017d207995a82c9f26c43b6e26016c3b132e35334f2bf5068f99331f2dd1"
+    },
+    {
+      "reference": "Atos 19:4",
+      "key": "43-18-3",
+      "class": "B",
+      "candidatePath": "atos19/lote-001.mjs",
+      "moduleSha256": "dc15017d207995a82c9f26c43b6e26016c3b132e35334f2bf5068f99331f2dd1"
+    },
+    {
+      "reference": "Atos 19:5",
+      "key": "43-18-4",
+      "class": "B",
+      "candidatePath": "atos19/lote-001.mjs",
+      "moduleSha256": "dc15017d207995a82c9f26c43b6e26016c3b132e35334f2bf5068f99331f2dd1"
+    },
+    {
+      "reference": "Atos 19:6",
+      "key": "43-18-5",
+      "class": "B",
+      "candidatePath": "atos19/lote-001.mjs",
+      "moduleSha256": "dc15017d207995a82c9f26c43b6e26016c3b132e35334f2bf5068f99331f2dd1"
+    },
+    {
+      "reference": "Atos 19:7",
+      "key": "43-18-6",
+      "class": "B",
+      "candidatePath": "atos19/lote-001.mjs",
+      "moduleSha256": "dc15017d207995a82c9f26c43b6e26016c3b132e35334f2bf5068f99331f2dd1"
+    },
+    {
+      "reference": "Atos 19:8",
+      "key": "43-18-7",
+      "class": "B",
+      "candidatePath": "atos19/lote-001.mjs",
+      "moduleSha256": "dc15017d207995a82c9f26c43b6e26016c3b132e35334f2bf5068f99331f2dd1"
+    },
+    {
+      "reference": "Atos 19:9",
+      "key": "43-18-8",
+      "class": "B",
+      "candidatePath": "atos19/lote-001.mjs",
+      "moduleSha256": "dc15017d207995a82c9f26c43b6e26016c3b132e35334f2bf5068f99331f2dd1"
+    },
+    {
+      "reference": "Atos 19:10",
+      "key": "43-18-9",
+      "class": "B",
+      "candidatePath": "atos19/lote-001.mjs",
+      "moduleSha256": "dc15017d207995a82c9f26c43b6e26016c3b132e35334f2bf5068f99331f2dd1"
+    },
+    {
+      "reference": "Atos 19:11",
+      "key": "43-18-10",
+      "class": "B",
+      "candidatePath": "atos19/lote-002.mjs",
+      "moduleSha256": "0c530584a7368686c7436dcd94dc95351d8e5bf05f1c6d06ca70aa7ec4bd98d4"
+    },
+    {
+      "reference": "Atos 19:12",
+      "key": "43-18-11",
+      "class": "B",
+      "candidatePath": "atos19/lote-002.mjs",
+      "moduleSha256": "0c530584a7368686c7436dcd94dc95351d8e5bf05f1c6d06ca70aa7ec4bd98d4"
+    },
+    {
+      "reference": "Atos 19:13",
+      "key": "43-18-12",
+      "class": "B",
+      "candidatePath": "atos19/lote-002.mjs",
+      "moduleSha256": "0c530584a7368686c7436dcd94dc95351d8e5bf05f1c6d06ca70aa7ec4bd98d4"
+    },
+    {
+      "reference": "Atos 19:14",
+      "key": "43-18-13",
+      "class": "B",
+      "candidatePath": "atos19/lote-002.mjs",
+      "moduleSha256": "0c530584a7368686c7436dcd94dc95351d8e5bf05f1c6d06ca70aa7ec4bd98d4"
+    },
+    {
+      "reference": "Atos 19:15",
+      "key": "43-18-14",
+      "class": "B",
+      "candidatePath": "atos19/lote-002.mjs",
+      "moduleSha256": "0c530584a7368686c7436dcd94dc95351d8e5bf05f1c6d06ca70aa7ec4bd98d4"
+    },
+    {
+      "reference": "Atos 19:16",
+      "key": "43-18-15",
+      "class": "B",
+      "candidatePath": "atos19/lote-002.mjs",
+      "moduleSha256": "0c530584a7368686c7436dcd94dc95351d8e5bf05f1c6d06ca70aa7ec4bd98d4"
+    },
+    {
+      "reference": "Atos 19:17",
+      "key": "43-18-16",
+      "class": "B",
+      "candidatePath": "atos19/lote-002.mjs",
+      "moduleSha256": "0c530584a7368686c7436dcd94dc95351d8e5bf05f1c6d06ca70aa7ec4bd98d4"
+    },
+    {
+      "reference": "Atos 19:18",
+      "key": "43-18-17",
+      "class": "B",
+      "candidatePath": "atos19/lote-002.mjs",
+      "moduleSha256": "0c530584a7368686c7436dcd94dc95351d8e5bf05f1c6d06ca70aa7ec4bd98d4"
+    },
+    {
+      "reference": "Atos 19:19",
+      "key": "43-18-18",
+      "class": "B",
+      "candidatePath": "atos19/lote-002.mjs",
+      "moduleSha256": "0c530584a7368686c7436dcd94dc95351d8e5bf05f1c6d06ca70aa7ec4bd98d4"
+    },
+    {
+      "reference": "Atos 19:20",
+      "key": "43-18-19",
+      "class": "B",
+      "candidatePath": "atos19/lote-002.mjs",
+      "moduleSha256": "0c530584a7368686c7436dcd94dc95351d8e5bf05f1c6d06ca70aa7ec4bd98d4"
+    },
+    {
+      "reference": "Atos 19:21",
+      "key": "43-18-20",
+      "class": "B",
+      "candidatePath": "atos19/lote-003.mjs",
+      "moduleSha256": "bc51674174384048332fe22b9fc013bacd1868b70d0170229f1a01981354acab"
+    },
+    {
+      "reference": "Atos 19:22",
+      "key": "43-18-21",
+      "class": "B",
+      "candidatePath": "atos19/lote-003.mjs",
+      "moduleSha256": "bc51674174384048332fe22b9fc013bacd1868b70d0170229f1a01981354acab"
+    },
+    {
+      "reference": "Atos 19:23",
+      "key": "43-18-22",
+      "class": "B",
+      "candidatePath": "atos19/lote-003.mjs",
+      "moduleSha256": "bc51674174384048332fe22b9fc013bacd1868b70d0170229f1a01981354acab"
+    },
+    {
+      "reference": "Atos 19:24",
+      "key": "43-18-23",
+      "class": "B",
+      "candidatePath": "atos19/lote-003.mjs",
+      "moduleSha256": "bc51674174384048332fe22b9fc013bacd1868b70d0170229f1a01981354acab"
+    },
+    {
+      "reference": "Atos 19:25",
+      "key": "43-18-24",
+      "class": "B",
+      "candidatePath": "atos19/lote-003.mjs",
+      "moduleSha256": "bc51674174384048332fe22b9fc013bacd1868b70d0170229f1a01981354acab"
+    },
+    {
+      "reference": "Atos 19:26",
+      "key": "43-18-25",
+      "class": "B",
+      "candidatePath": "atos19/lote-003.mjs",
+      "moduleSha256": "bc51674174384048332fe22b9fc013bacd1868b70d0170229f1a01981354acab"
+    },
+    {
+      "reference": "Atos 19:27",
+      "key": "43-18-26",
+      "class": "B",
+      "candidatePath": "atos19/lote-003.mjs",
+      "moduleSha256": "bc51674174384048332fe22b9fc013bacd1868b70d0170229f1a01981354acab"
+    },
+    {
+      "reference": "Atos 19:28",
+      "key": "43-18-27",
+      "class": "B",
+      "candidatePath": "atos19/lote-003.mjs",
+      "moduleSha256": "bc51674174384048332fe22b9fc013bacd1868b70d0170229f1a01981354acab"
+    },
+    {
+      "reference": "Atos 19:29",
+      "key": "43-18-28",
+      "class": "B",
+      "candidatePath": "atos19/lote-003.mjs",
+      "moduleSha256": "bc51674174384048332fe22b9fc013bacd1868b70d0170229f1a01981354acab"
+    },
+    {
+      "reference": "Atos 19:31",
+      "key": "43-18-30",
+      "class": "B",
+      "candidatePath": "atos19/lote-004.mjs",
+      "moduleSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82"
+    },
+    {
+      "reference": "Atos 19:32",
+      "key": "43-18-31",
+      "class": "B",
+      "candidatePath": "atos19/lote-004.mjs",
+      "moduleSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82"
+    },
+    {
+      "reference": "Atos 19:33",
+      "key": "43-18-32",
+      "class": "B",
+      "candidatePath": "atos19/lote-004.mjs",
+      "moduleSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82"
+    },
+    {
+      "reference": "Atos 19:34",
+      "key": "43-18-33",
+      "class": "B",
+      "candidatePath": "atos19/lote-004.mjs",
+      "moduleSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82"
+    },
+    {
+      "reference": "Atos 19:35",
+      "key": "43-18-34",
+      "class": "B",
+      "candidatePath": "atos19/lote-004.mjs",
+      "moduleSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82"
+    },
+    {
+      "reference": "Atos 20:1",
+      "key": "43-19-0",
+      "class": "B",
+      "candidatePath": "atos20/lote-001.mjs",
+      "moduleSha256": "171ba44a3ee27968cc9d1af5422487da581b71b26a9286ea65fac025bbb7d86f"
+    },
+    {
+      "reference": "Atos 20:2",
+      "key": "43-19-1",
+      "class": "B",
+      "candidatePath": "atos20/lote-001.mjs",
+      "moduleSha256": "171ba44a3ee27968cc9d1af5422487da581b71b26a9286ea65fac025bbb7d86f"
+    },
+    {
+      "reference": "Atos 20:3",
+      "key": "43-19-2",
+      "class": "B",
+      "candidatePath": "atos20/lote-001.mjs",
+      "moduleSha256": "171ba44a3ee27968cc9d1af5422487da581b71b26a9286ea65fac025bbb7d86f"
+    },
+    {
+      "reference": "Atos 20:4",
+      "key": "43-19-3",
+      "class": "B",
+      "candidatePath": "atos20/lote-001.mjs",
+      "moduleSha256": "171ba44a3ee27968cc9d1af5422487da581b71b26a9286ea65fac025bbb7d86f"
+    },
+    {
+      "reference": "Atos 20:5",
+      "key": "43-19-4",
+      "class": "B",
+      "candidatePath": "atos20/lote-001.mjs",
+      "moduleSha256": "171ba44a3ee27968cc9d1af5422487da581b71b26a9286ea65fac025bbb7d86f"
+    },
+    {
+      "reference": "Atos 20:6",
+      "key": "43-19-5",
+      "class": "B",
+      "candidatePath": "atos20/lote-001.mjs",
+      "moduleSha256": "171ba44a3ee27968cc9d1af5422487da581b71b26a9286ea65fac025bbb7d86f"
+    },
+    {
+      "reference": "Atos 20:8",
+      "key": "43-19-7",
+      "class": "B",
+      "candidatePath": "atos20/lote-001.mjs",
+      "moduleSha256": "171ba44a3ee27968cc9d1af5422487da581b71b26a9286ea65fac025bbb7d86f"
+    },
+    {
+      "reference": "Atos 20:9",
+      "key": "43-19-8",
+      "class": "B",
+      "candidatePath": "atos20/lote-001.mjs",
+      "moduleSha256": "171ba44a3ee27968cc9d1af5422487da581b71b26a9286ea65fac025bbb7d86f"
+    },
+    {
+      "reference": "Atos 20:10",
+      "key": "43-19-9",
+      "class": "B",
+      "candidatePath": "atos20/lote-002.mjs",
+      "moduleSha256": "af9955f7bacbc57ac7c70fa482bcd0b0cf112094dcaf41d03afd13cb6187de37"
+    },
+    {
+      "reference": "Atos 20:11",
+      "key": "43-19-10",
+      "class": "B",
+      "candidatePath": "atos20/lote-002.mjs",
+      "moduleSha256": "af9955f7bacbc57ac7c70fa482bcd0b0cf112094dcaf41d03afd13cb6187de37"
+    },
+    {
+      "reference": "Atos 20:13",
+      "key": "43-19-12",
+      "class": "B",
+      "candidatePath": "atos20/lote-002.mjs",
+      "moduleSha256": "af9955f7bacbc57ac7c70fa482bcd0b0cf112094dcaf41d03afd13cb6187de37"
+    },
+    {
+      "reference": "Atos 20:14",
+      "key": "43-19-13",
+      "class": "B",
+      "candidatePath": "atos20/lote-002.mjs",
+      "moduleSha256": "af9955f7bacbc57ac7c70fa482bcd0b0cf112094dcaf41d03afd13cb6187de37"
+    },
+    {
+      "reference": "Atos 20:15",
+      "key": "43-19-14",
+      "class": "B",
+      "candidatePath": "atos20/lote-002.mjs",
+      "moduleSha256": "af9955f7bacbc57ac7c70fa482bcd0b0cf112094dcaf41d03afd13cb6187de37"
+    },
+    {
+      "reference": "Atos 20:18",
+      "key": "43-19-17",
+      "class": "B",
+      "candidatePath": "atos20/lote-002.mjs",
+      "moduleSha256": "af9955f7bacbc57ac7c70fa482bcd0b0cf112094dcaf41d03afd13cb6187de37"
+    },
+    {
+      "reference": "Atos 20:19",
+      "key": "43-19-18",
+      "class": "B",
+      "candidatePath": "atos20/lote-002.mjs",
+      "moduleSha256": "af9955f7bacbc57ac7c70fa482bcd0b0cf112094dcaf41d03afd13cb6187de37"
+    },
+    {
+      "reference": "Atos 20:20",
+      "key": "43-19-19",
+      "class": "B",
+      "candidatePath": "atos20/lote-003.mjs",
+      "moduleSha256": "c9b7adbdaf64d2428794577ce8ef82241a79b5706603a25331f979263abe76da"
+    },
+    {
+      "reference": "Atos 20:21",
+      "key": "43-19-20",
+      "class": "B",
+      "candidatePath": "atos20/lote-003.mjs",
+      "moduleSha256": "c9b7adbdaf64d2428794577ce8ef82241a79b5706603a25331f979263abe76da"
+    },
+    {
+      "reference": "Atos 20:23",
+      "key": "43-19-22",
+      "class": "B",
+      "candidatePath": "atos20/lote-003.mjs",
+      "moduleSha256": "c9b7adbdaf64d2428794577ce8ef82241a79b5706603a25331f979263abe76da"
+    },
+    {
+      "reference": "Atos 20:24",
+      "key": "43-19-23",
+      "class": "B",
+      "candidatePath": "atos20/lote-003.mjs",
+      "moduleSha256": "c9b7adbdaf64d2428794577ce8ef82241a79b5706603a25331f979263abe76da"
+    },
+    {
+      "reference": "Atos 20:25",
+      "key": "43-19-24",
+      "class": "B",
+      "candidatePath": "atos20/lote-003.mjs",
+      "moduleSha256": "c9b7adbdaf64d2428794577ce8ef82241a79b5706603a25331f979263abe76da"
+    },
+    {
+      "reference": "Atos 20:26",
+      "key": "43-19-25",
+      "class": "B",
+      "candidatePath": "atos20/lote-003.mjs",
+      "moduleSha256": "c9b7adbdaf64d2428794577ce8ef82241a79b5706603a25331f979263abe76da"
+    },
+    {
+      "reference": "Atos 20:27",
+      "key": "43-19-26",
+      "class": "B",
+      "candidatePath": "atos20/lote-003.mjs",
+      "moduleSha256": "c9b7adbdaf64d2428794577ce8ef82241a79b5706603a25331f979263abe76da"
+    },
+    {
+      "reference": "Atos 20:28",
+      "key": "43-19-27",
+      "class": "B",
+      "candidatePath": "atos20/lote-003.mjs",
+      "moduleSha256": "c9b7adbdaf64d2428794577ce8ef82241a79b5706603a25331f979263abe76da"
+    },
+    {
+      "reference": "Atos 20:29",
+      "key": "43-19-28",
+      "class": "B",
+      "candidatePath": "atos20/lote-003.mjs",
+      "moduleSha256": "c9b7adbdaf64d2428794577ce8ef82241a79b5706603a25331f979263abe76da"
+    },
+    {
+      "reference": "Atos 20:30",
+      "key": "43-19-29",
+      "class": "B",
+      "candidatePath": "atos20/lote-004.mjs",
+      "moduleSha256": "e12021bf4f685d49b08ae2c6e3134843f6ce93816748d9e6535e76c916b2aa8d"
+    },
+    {
+      "reference": "Atos 20:31",
+      "key": "43-19-30",
+      "class": "B",
+      "candidatePath": "atos20/lote-004.mjs",
+      "moduleSha256": "e12021bf4f685d49b08ae2c6e3134843f6ce93816748d9e6535e76c916b2aa8d"
+    },
+    {
+      "reference": "Atos 20:33",
+      "key": "43-19-32",
+      "class": "B",
+      "candidatePath": "atos20/lote-004.mjs",
+      "moduleSha256": "e12021bf4f685d49b08ae2c6e3134843f6ce93816748d9e6535e76c916b2aa8d"
+    },
+    {
+      "reference": "Atos 20:34",
+      "key": "43-19-33",
+      "class": "B",
+      "candidatePath": "atos20/lote-004.mjs",
+      "moduleSha256": "e12021bf4f685d49b08ae2c6e3134843f6ce93816748d9e6535e76c916b2aa8d"
+    },
+    {
+      "reference": "Atos 20:35",
+      "key": "43-19-34",
+      "class": "B",
+      "candidatePath": "atos20/lote-004.mjs",
+      "moduleSha256": "e12021bf4f685d49b08ae2c6e3134843f6ce93816748d9e6535e76c916b2aa8d"
+    },
+    {
+      "reference": "Atos 20:36",
+      "key": "43-19-35",
+      "class": "B",
+      "candidatePath": "atos20/lote-004.mjs",
+      "moduleSha256": "e12021bf4f685d49b08ae2c6e3134843f6ce93816748d9e6535e76c916b2aa8d"
+    },
+    {
+      "reference": "Atos 20:37",
+      "key": "43-19-36",
+      "class": "B",
+      "candidatePath": "atos20/lote-004.mjs",
+      "moduleSha256": "e12021bf4f685d49b08ae2c6e3134843f6ce93816748d9e6535e76c916b2aa8d"
+    },
+    {
+      "reference": "Atos 20:38",
+      "key": "43-19-37",
+      "class": "B",
+      "candidatePath": "atos20/lote-004.mjs",
+      "moduleSha256": "e12021bf4f685d49b08ae2c6e3134843f6ce93816748d9e6535e76c916b2aa8d"
+    },
+    {
+      "reference": "Atos 21:1",
+      "key": "43-20-0",
+      "class": "B",
+      "candidatePath": "atos21/lote-001.mjs",
+      "moduleSha256": "c79482d6df80e0cff21c55e384365501176822862e3682bfd867faa44e87051e"
+    },
+    {
+      "reference": "Atos 21:2",
+      "key": "43-20-1",
+      "class": "B",
+      "candidatePath": "atos21/lote-002.mjs",
+      "moduleSha256": "deda827114bdaabed7a07394da7c6b08f1e5a49179be350679bbeab1902008e1"
+    },
+    {
+      "reference": "Atos 21:3",
+      "key": "43-20-2",
+      "class": "B",
+      "candidatePath": "atos21/lote-002.mjs",
+      "moduleSha256": "deda827114bdaabed7a07394da7c6b08f1e5a49179be350679bbeab1902008e1"
+    },
+    {
+      "reference": "Atos 21:5",
+      "key": "43-20-4",
+      "class": "B",
+      "candidatePath": "atos21/lote-002.mjs",
+      "moduleSha256": "deda827114bdaabed7a07394da7c6b08f1e5a49179be350679bbeab1902008e1"
+    },
+    {
+      "reference": "Atos 21:6",
+      "key": "43-20-5",
+      "class": "B",
+      "candidatePath": "atos21/lote-002.mjs",
+      "moduleSha256": "deda827114bdaabed7a07394da7c6b08f1e5a49179be350679bbeab1902008e1"
+    },
+    {
+      "reference": "Atos 21:7",
+      "key": "43-20-6",
+      "class": "B",
+      "candidatePath": "atos21/lote-002.mjs",
+      "moduleSha256": "deda827114bdaabed7a07394da7c6b08f1e5a49179be350679bbeab1902008e1"
+    },
+    {
+      "reference": "Atos 21:8",
+      "key": "43-20-7",
+      "class": "B",
+      "candidatePath": "atos21/lote-002.mjs",
+      "moduleSha256": "deda827114bdaabed7a07394da7c6b08f1e5a49179be350679bbeab1902008e1"
+    },
+    {
+      "reference": "Atos 21:9",
+      "key": "43-20-8",
+      "class": "B",
+      "candidatePath": "atos21/lote-002.mjs",
+      "moduleSha256": "deda827114bdaabed7a07394da7c6b08f1e5a49179be350679bbeab1902008e1"
+    },
+    {
+      "reference": "Atos 21:11",
+      "key": "43-20-10",
+      "class": "B",
+      "candidatePath": "atos21/lote-002.mjs",
+      "moduleSha256": "deda827114bdaabed7a07394da7c6b08f1e5a49179be350679bbeab1902008e1"
+    },
+    {
+      "reference": "Atos 21:12",
+      "key": "43-20-11",
+      "class": "B",
+      "candidatePath": "atos21/lote-003.mjs",
+      "moduleSha256": "dc5f97a9214119ca81059181dad462b904dd575857a0d3cb7a04ab4a8db6d1dc"
+    },
+    {
+      "reference": "Atos 21:13",
+      "key": "43-20-12",
+      "class": "B",
+      "candidatePath": "atos21/lote-003.mjs",
+      "moduleSha256": "dc5f97a9214119ca81059181dad462b904dd575857a0d3cb7a04ab4a8db6d1dc"
+    },
+    {
+      "reference": "Atos 21:14",
+      "key": "43-20-13",
+      "class": "B",
+      "candidatePath": "atos21/lote-003.mjs",
+      "moduleSha256": "dc5f97a9214119ca81059181dad462b904dd575857a0d3cb7a04ab4a8db6d1dc"
+    },
+    {
+      "reference": "Atos 21:15",
+      "key": "43-20-14",
+      "class": "B",
+      "candidatePath": "atos21/lote-003.mjs",
+      "moduleSha256": "dc5f97a9214119ca81059181dad462b904dd575857a0d3cb7a04ab4a8db6d1dc"
+    },
+    {
+      "reference": "Atos 21:16",
+      "key": "43-20-15",
+      "class": "B",
+      "candidatePath": "atos21/lote-003.mjs",
+      "moduleSha256": "dc5f97a9214119ca81059181dad462b904dd575857a0d3cb7a04ab4a8db6d1dc"
+    },
+    {
+      "reference": "Atos 21:17",
+      "key": "43-20-16",
+      "class": "B",
+      "candidatePath": "atos21/lote-003.mjs",
+      "moduleSha256": "dc5f97a9214119ca81059181dad462b904dd575857a0d3cb7a04ab4a8db6d1dc"
+    },
+    {
+      "reference": "Atos 21:18",
+      "key": "43-20-17",
+      "class": "B",
+      "candidatePath": "atos21/lote-003.mjs",
+      "moduleSha256": "dc5f97a9214119ca81059181dad462b904dd575857a0d3cb7a04ab4a8db6d1dc"
+    },
+    {
+      "reference": "Atos 21:19",
+      "key": "43-20-18",
+      "class": "B",
+      "candidatePath": "atos21/lote-003.mjs",
+      "moduleSha256": "dc5f97a9214119ca81059181dad462b904dd575857a0d3cb7a04ab4a8db6d1dc"
+    },
+    {
+      "reference": "Atos 21:20",
+      "key": "43-20-19",
+      "class": "B",
+      "candidatePath": "atos21/lote-003.mjs",
+      "moduleSha256": "dc5f97a9214119ca81059181dad462b904dd575857a0d3cb7a04ab4a8db6d1dc"
+    },
+    {
+      "reference": "Atos 21:21",
+      "key": "43-20-20",
+      "class": "B",
+      "candidatePath": "atos21/lote-003.mjs",
+      "moduleSha256": "dc5f97a9214119ca81059181dad462b904dd575857a0d3cb7a04ab4a8db6d1dc"
+    },
+    {
+      "reference": "Atos 21:22",
+      "key": "43-20-21",
+      "class": "B",
+      "candidatePath": "atos21/lote-004.mjs",
+      "moduleSha256": "1c35f0909df007474cd4aa5a35fe09dd68ff67f19affab316208c6198616d485"
+    },
+    {
+      "reference": "Atos 21:24",
+      "key": "43-20-23",
+      "class": "B",
+      "candidatePath": "atos21/lote-004.mjs",
+      "moduleSha256": "1c35f0909df007474cd4aa5a35fe09dd68ff67f19affab316208c6198616d485"
+    },
+    {
+      "reference": "Atos 21:26",
+      "key": "43-20-25",
+      "class": "B",
+      "candidatePath": "atos21/lote-004.mjs",
+      "moduleSha256": "1c35f0909df007474cd4aa5a35fe09dd68ff67f19affab316208c6198616d485"
+    },
+    {
+      "reference": "Atos 21:27",
+      "key": "43-20-26",
+      "class": "B",
+      "candidatePath": "atos21/lote-004.mjs",
+      "moduleSha256": "1c35f0909df007474cd4aa5a35fe09dd68ff67f19affab316208c6198616d485"
+    },
+    {
+      "reference": "Atos 21:28",
+      "key": "43-20-27",
+      "class": "B",
+      "candidatePath": "atos21/lote-004.mjs",
+      "moduleSha256": "1c35f0909df007474cd4aa5a35fe09dd68ff67f19affab316208c6198616d485"
+    },
+    {
+      "reference": "Atos 21:32",
+      "key": "43-20-31",
+      "class": "B",
+      "candidatePath": "atos21/lote-006.mjs",
+      "moduleSha256": "f804891526522614e856785a25641f85a7ca4d9d40123429c80a824249ae0f21"
+    },
+    {
+      "reference": "Atos 21:35",
+      "key": "43-20-34",
+      "class": "B",
+      "candidatePath": "atos21/lote-006.mjs",
+      "moduleSha256": "f804891526522614e856785a25641f85a7ca4d9d40123429c80a824249ae0f21"
+    },
+    {
+      "reference": "Atos 21:40",
+      "key": "43-20-39",
+      "class": "B",
+      "candidatePath": "atos21/lote-006.mjs",
+      "moduleSha256": "f804891526522614e856785a25641f85a7ca4d9d40123429c80a824249ae0f21"
+    },
+    {
+      "reference": "Atos 22:2",
+      "key": "43-21-1",
+      "class": "B",
+      "candidatePath": "atos22/lote-002.mjs",
+      "moduleSha256": "a2034f4d61d46f7e56d0815ed93d58ed05f20b5afb49f1477f2162d0e4638ab5"
+    },
+    {
+      "reference": "Atos 22:3",
+      "key": "43-21-2",
+      "class": "B",
+      "candidatePath": "atos22/lote-002.mjs",
+      "moduleSha256": "a2034f4d61d46f7e56d0815ed93d58ed05f20b5afb49f1477f2162d0e4638ab5"
+    },
+    {
+      "reference": "Atos 22:5",
+      "key": "43-21-4",
+      "class": "B",
+      "candidatePath": "atos22/lote-002.mjs",
+      "moduleSha256": "a2034f4d61d46f7e56d0815ed93d58ed05f20b5afb49f1477f2162d0e4638ab5"
+    },
+    {
+      "reference": "Atos 22:10",
+      "key": "43-21-9",
+      "class": "B",
+      "candidatePath": "atos22/lote-002.mjs",
+      "moduleSha256": "a2034f4d61d46f7e56d0815ed93d58ed05f20b5afb49f1477f2162d0e4638ab5"
+    },
+    {
+      "reference": "Atos 22:11",
+      "key": "43-21-10",
+      "class": "B",
+      "candidatePath": "atos22/lote-002.mjs",
+      "moduleSha256": "a2034f4d61d46f7e56d0815ed93d58ed05f20b5afb49f1477f2162d0e4638ab5"
+    },
+    {
+      "reference": "Atos 22:12",
+      "key": "43-21-11",
+      "class": "B",
+      "candidatePath": "atos22/lote-003.mjs",
+      "moduleSha256": "17853f5ce8e88da4be602607cae408a18084d93af79e3dc10c9f67798e972caf"
+    },
+    {
+      "reference": "Atos 22:13",
+      "key": "43-21-12",
+      "class": "B",
+      "candidatePath": "atos22/lote-003.mjs",
+      "moduleSha256": "17853f5ce8e88da4be602607cae408a18084d93af79e3dc10c9f67798e972caf"
+    },
+    {
+      "reference": "Atos 22:14",
+      "key": "43-21-13",
+      "class": "B",
+      "candidatePath": "atos22/lote-003.mjs",
+      "moduleSha256": "17853f5ce8e88da4be602607cae408a18084d93af79e3dc10c9f67798e972caf"
+    },
+    {
+      "reference": "Atos 22:15",
+      "key": "43-21-14",
+      "class": "B",
+      "candidatePath": "atos22/lote-003.mjs",
+      "moduleSha256": "17853f5ce8e88da4be602607cae408a18084d93af79e3dc10c9f67798e972caf"
+    },
+    {
+      "reference": "Atos 22:16",
+      "key": "43-21-15",
+      "class": "B",
+      "candidatePath": "atos22/lote-003.mjs",
+      "moduleSha256": "17853f5ce8e88da4be602607cae408a18084d93af79e3dc10c9f67798e972caf"
+    },
+    {
+      "reference": "Atos 22:17",
+      "key": "43-21-16",
+      "class": "B",
+      "candidatePath": "atos22/lote-003.mjs",
+      "moduleSha256": "17853f5ce8e88da4be602607cae408a18084d93af79e3dc10c9f67798e972caf"
+    },
+    {
+      "reference": "Atos 22:18",
+      "key": "43-21-17",
+      "class": "B",
+      "candidatePath": "atos22/lote-003.mjs",
+      "moduleSha256": "17853f5ce8e88da4be602607cae408a18084d93af79e3dc10c9f67798e972caf"
+    },
+    {
+      "reference": "Atos 22:19",
+      "key": "43-21-18",
+      "class": "B",
+      "candidatePath": "atos22/lote-003.mjs",
+      "moduleSha256": "17853f5ce8e88da4be602607cae408a18084d93af79e3dc10c9f67798e972caf"
+    },
+    {
+      "reference": "Atos 22:20",
+      "key": "43-21-19",
+      "class": "B",
+      "candidatePath": "atos22/lote-003.mjs",
+      "moduleSha256": "17853f5ce8e88da4be602607cae408a18084d93af79e3dc10c9f67798e972caf"
+    },
+    {
+      "reference": "Atos 22:21",
+      "key": "43-21-20",
+      "class": "B",
+      "candidatePath": "atos22/lote-003.mjs",
+      "moduleSha256": "17853f5ce8e88da4be602607cae408a18084d93af79e3dc10c9f67798e972caf"
+    },
+    {
+      "reference": "Atos 22:22",
+      "key": "43-21-21",
+      "class": "B",
+      "candidatePath": "atos22/lote-004.mjs",
+      "moduleSha256": "e9bcf037d56135b6f9ea843875f25fd0b87551b05592e02f39eba68b9ccc2673"
+    },
+    {
+      "reference": "Atos 22:23",
+      "key": "43-21-22",
+      "class": "B",
+      "candidatePath": "atos22/lote-004.mjs",
+      "moduleSha256": "e9bcf037d56135b6f9ea843875f25fd0b87551b05592e02f39eba68b9ccc2673"
+    },
+    {
+      "reference": "Atos 22:24",
+      "key": "43-21-23",
+      "class": "B",
+      "candidatePath": "atos22/lote-004.mjs",
+      "moduleSha256": "e9bcf037d56135b6f9ea843875f25fd0b87551b05592e02f39eba68b9ccc2673"
+    },
+    {
+      "reference": "Atos 22:25",
+      "key": "43-21-24",
+      "class": "B",
+      "candidatePath": "atos22/lote-004.mjs",
+      "moduleSha256": "e9bcf037d56135b6f9ea843875f25fd0b87551b05592e02f39eba68b9ccc2673"
+    },
+    {
+      "reference": "Atos 22:26",
+      "key": "43-21-25",
+      "class": "B",
+      "candidatePath": "atos22/lote-004.mjs",
+      "moduleSha256": "e9bcf037d56135b6f9ea843875f25fd0b87551b05592e02f39eba68b9ccc2673"
+    },
+    {
+      "reference": "Atos 22:27",
+      "key": "43-21-26",
+      "class": "B",
+      "candidatePath": "atos22/lote-004.mjs",
+      "moduleSha256": "e9bcf037d56135b6f9ea843875f25fd0b87551b05592e02f39eba68b9ccc2673"
+    },
+    {
+      "reference": "Atos 22:28",
+      "key": "43-21-27",
+      "class": "B",
+      "candidatePath": "atos22/lote-004.mjs",
+      "moduleSha256": "e9bcf037d56135b6f9ea843875f25fd0b87551b05592e02f39eba68b9ccc2673"
+    },
+    {
+      "reference": "Atos 22:29",
+      "key": "43-21-28",
+      "class": "B",
+      "candidatePath": "atos22/lote-004.mjs",
+      "moduleSha256": "e9bcf037d56135b6f9ea843875f25fd0b87551b05592e02f39eba68b9ccc2673"
+    },
+    {
+      "reference": "Atos 22:30",
+      "key": "43-21-29",
+      "class": "B",
+      "candidatePath": "atos22/lote-004.mjs",
+      "moduleSha256": "e9bcf037d56135b6f9ea843875f25fd0b87551b05592e02f39eba68b9ccc2673"
+    },
+    {
+      "reference": "Atos 23:1",
+      "key": "43-22-0",
+      "class": "B",
+      "candidatePath": "atos23/lote-001.mjs",
+      "moduleSha256": "2a9eab1ffa3ac2b67b29706fbb300ac5e37d190a2eef258e41fb2ad4a5da9548"
+    },
+    {
+      "reference": "Atos 23:2",
+      "key": "43-22-1",
+      "class": "B",
+      "candidatePath": "atos23/lote-001.mjs",
+      "moduleSha256": "2a9eab1ffa3ac2b67b29706fbb300ac5e37d190a2eef258e41fb2ad4a5da9548"
+    },
+    {
+      "reference": "Atos 23:3",
+      "key": "43-22-2",
+      "class": "B",
+      "candidatePath": "atos23/lote-001.mjs",
+      "moduleSha256": "2a9eab1ffa3ac2b67b29706fbb300ac5e37d190a2eef258e41fb2ad4a5da9548"
+    },
+    {
+      "reference": "Atos 23:4",
+      "key": "43-22-3",
+      "class": "B",
+      "candidatePath": "atos23/lote-001.mjs",
+      "moduleSha256": "2a9eab1ffa3ac2b67b29706fbb300ac5e37d190a2eef258e41fb2ad4a5da9548"
+    },
+    {
+      "reference": "Atos 23:6",
+      "key": "43-22-5",
+      "class": "B",
+      "candidatePath": "atos23/lote-001.mjs",
+      "moduleSha256": "2a9eab1ffa3ac2b67b29706fbb300ac5e37d190a2eef258e41fb2ad4a5da9548"
+    },
+    {
+      "reference": "Atos 23:8",
+      "key": "43-22-7",
+      "class": "B",
+      "candidatePath": "atos23/lote-001.mjs",
+      "moduleSha256": "2a9eab1ffa3ac2b67b29706fbb300ac5e37d190a2eef258e41fb2ad4a5da9548"
+    },
+    {
+      "reference": "Atos 23:9",
+      "key": "43-22-8",
+      "class": "B",
+      "candidatePath": "atos23/lote-001.mjs",
+      "moduleSha256": "2a9eab1ffa3ac2b67b29706fbb300ac5e37d190a2eef258e41fb2ad4a5da9548"
+    },
+    {
+      "reference": "Atos 23:10",
+      "key": "43-22-9",
+      "class": "B",
+      "candidatePath": "atos23/lote-001.mjs",
+      "moduleSha256": "2a9eab1ffa3ac2b67b29706fbb300ac5e37d190a2eef258e41fb2ad4a5da9548"
+    },
+    {
+      "reference": "Atos 23:11",
+      "key": "43-22-10",
+      "class": "B",
+      "candidatePath": "atos23/lote-002.mjs",
+      "moduleSha256": "21204d73242f21673a14bf7f0996ccbb7939f1e1aa23512cc9413e7e3f74f413"
+    },
+    {
+      "reference": "Atos 23:12",
+      "key": "43-22-11",
+      "class": "B",
+      "candidatePath": "atos23/lote-002.mjs",
+      "moduleSha256": "21204d73242f21673a14bf7f0996ccbb7939f1e1aa23512cc9413e7e3f74f413"
+    },
+    {
+      "reference": "Atos 23:20",
+      "key": "43-22-19",
+      "class": "B",
+      "candidatePath": "atos23/lote-002.mjs",
+      "moduleSha256": "21204d73242f21673a14bf7f0996ccbb7939f1e1aa23512cc9413e7e3f74f413"
+    },
+    {
+      "reference": "Atos 23:29",
+      "key": "43-22-28",
+      "class": "B",
+      "candidatePath": "atos23/lote-003.mjs",
+      "moduleSha256": "a0a88b3a47c9ca75e27989bf4e2e4726d0f4e42706276999aa5c52c5588d7d9b"
+    },
+    {
+      "reference": "Atos 23:30",
+      "key": "43-22-29",
+      "class": "B",
+      "candidatePath": "atos23/lote-003.mjs",
+      "moduleSha256": "a0a88b3a47c9ca75e27989bf4e2e4726d0f4e42706276999aa5c52c5588d7d9b"
+    },
+    {
+      "reference": "Atos 24:2",
+      "key": "43-23-1",
+      "class": "B",
+      "candidatePath": "atos24/lote-001.mjs",
+      "moduleSha256": "14bf07e83d9cd225cec7a2af6278b64b6e29e3b7ad66b77ebec6e1887e1ec8ea"
+    },
+    {
+      "reference": "Atos 24:3",
+      "key": "43-23-2",
+      "class": "B",
+      "candidatePath": "atos24/lote-001.mjs",
+      "moduleSha256": "14bf07e83d9cd225cec7a2af6278b64b6e29e3b7ad66b77ebec6e1887e1ec8ea"
+    },
+    {
+      "reference": "Atos 24:4",
+      "key": "43-23-3",
+      "class": "B",
+      "candidatePath": "atos24/lote-001.mjs",
+      "moduleSha256": "14bf07e83d9cd225cec7a2af6278b64b6e29e3b7ad66b77ebec6e1887e1ec8ea"
+    },
+    {
+      "reference": "Atos 24:14",
+      "key": "43-23-13",
+      "class": "B",
+      "candidatePath": "atos24/lote-002.mjs",
+      "moduleSha256": "be510a391c8ec2cba32119f77c8b120e80fde0023cb9e005926ac17bdee17a60"
+    },
+    {
+      "reference": "Atos 24:15",
+      "key": "43-23-14",
+      "class": "B",
+      "candidatePath": "atos24/lote-002.mjs",
+      "moduleSha256": "be510a391c8ec2cba32119f77c8b120e80fde0023cb9e005926ac17bdee17a60"
+    },
+    {
+      "reference": "Atos 24:18",
+      "key": "43-23-17",
+      "class": "B",
+      "candidatePath": "atos24/lote-003.mjs",
+      "moduleSha256": "e7948391155fc51bcf1f839e3cc25e7facb941cd95f41f92f08781d4825dc7dc"
+    },
+    {
+      "reference": "Atos 24:22",
+      "key": "43-23-21",
+      "class": "B",
+      "candidatePath": "atos24/lote-003.mjs",
+      "moduleSha256": "e7948391155fc51bcf1f839e3cc25e7facb941cd95f41f92f08781d4825dc7dc"
+    },
+    {
+      "reference": "Atos 24:25",
+      "key": "43-23-24",
+      "class": "B",
+      "candidatePath": "atos24/lote-003.mjs",
+      "moduleSha256": "e7948391155fc51bcf1f839e3cc25e7facb941cd95f41f92f08781d4825dc7dc"
+    },
+    {
+      "reference": "Atos 24:26",
+      "key": "43-23-25",
+      "class": "B",
+      "candidatePath": "atos25/lote-001.mjs",
+      "moduleSha256": "76aa3ffeac8afe6f4aa16eee7a2123b0bcb65af30c46d6fbe909532ae9b7df9b"
+    },
+    {
+      "reference": "Atos 24:27",
+      "key": "43-23-26",
+      "class": "B",
+      "candidatePath": "atos25/lote-001.mjs",
+      "moduleSha256": "76aa3ffeac8afe6f4aa16eee7a2123b0bcb65af30c46d6fbe909532ae9b7df9b"
+    },
+    {
+      "reference": "Atos 25:16",
+      "key": "43-24-15",
+      "class": "B",
+      "candidatePath": "atos25/lote-002.mjs",
+      "moduleSha256": "c9924ab59b861c9acaad09606d78b6a53cdfd38708c41201938c5fbed156e998"
+    },
+    {
+      "reference": "Atos 25:26",
+      "key": "43-24-25",
+      "class": "B",
+      "candidatePath": "atos25/lote-003.mjs",
+      "moduleSha256": "bd34880fa2572b6783f8e51e68ac693da82df27b27730ee8bbf828064386beb2"
+    },
+    {
+      "reference": "Atos 25:27",
+      "key": "43-24-26",
+      "class": "B",
+      "candidatePath": "atos25/lote-003.mjs",
+      "moduleSha256": "bd34880fa2572b6783f8e51e68ac693da82df27b27730ee8bbf828064386beb2"
+    },
+    {
+      "reference": "Atos 26:7",
+      "key": "43-25-6",
+      "class": "B",
+      "candidatePath": "atos26/lote-001.mjs",
+      "moduleSha256": "09c5cb900353f96e935d291fb677f61df9387e52d67376c93bf595d06687431a"
+    },
+    {
+      "reference": "Atos 26:8",
+      "key": "43-25-7",
+      "class": "B",
+      "candidatePath": "atos26/lote-001.mjs",
+      "moduleSha256": "09c5cb900353f96e935d291fb677f61df9387e52d67376c93bf595d06687431a"
+    },
+    {
+      "reference": "Atos 26:17",
+      "key": "43-25-16",
+      "class": "B",
+      "candidatePath": "atos26/lote-002.mjs",
+      "moduleSha256": "379d30be3742f1925d1214a7e90dff881bb8e4b0502377d23e1eb778176ac410"
+    },
+    {
+      "reference": "Atos 26:18",
+      "key": "43-25-17",
+      "class": "B",
+      "candidatePath": "atos26/lote-002.mjs",
+      "moduleSha256": "379d30be3742f1925d1214a7e90dff881bb8e4b0502377d23e1eb778176ac410"
+    },
+    {
+      "reference": "Atos 26:22",
+      "key": "43-25-21",
+      "class": "B",
+      "candidatePath": "atos26/lote-003.mjs",
+      "moduleSha256": "f0f8c95c2c5be69e558ce82f62850562accc68f269cc2056da8a65190695ba29"
+    },
+    {
+      "reference": "Atos 26:26",
+      "key": "43-25-25",
+      "class": "B",
+      "candidatePath": "atos26/lote-003.mjs",
+      "moduleSha256": "f0f8c95c2c5be69e558ce82f62850562accc68f269cc2056da8a65190695ba29"
+    },
+    {
+      "reference": "Atos 26:29",
+      "key": "43-25-28",
+      "class": "B",
+      "candidatePath": "atos26/auditoria-corrigida-26-29-v1.mjs",
+      "moduleSha256": "d1424e7ab6a8479393a7d96dfbe5adcde6db022c32f756cc88fe1450e04b3c11"
+    },
+    {
+      "reference": "Atos 27:7",
+      "key": "43-26-6",
+      "class": "B",
+      "candidatePath": "atos27/lote-001.mjs",
+      "moduleSha256": "f8c05de7623aaa8c6a539177860a6edf7b63b9a6821a765d8d27d2e30ff3b4b6"
+    },
+    {
+      "reference": "Atos 27:9",
+      "key": "43-26-8",
+      "class": "B",
+      "candidatePath": "atos27/lote-002.mjs",
+      "moduleSha256": "e9783451a0f7deff68090edc2f138653fed0b21d1f46b7b8e9a59b8b193aa536"
+    },
+    {
+      "reference": "Atos 27:12",
+      "key": "43-26-11",
+      "class": "B",
+      "candidatePath": "atos27/lote-002.mjs",
+      "moduleSha256": "e9783451a0f7deff68090edc2f138653fed0b21d1f46b7b8e9a59b8b193aa536"
+    },
+    {
+      "reference": "Atos 27:31",
+      "key": "43-26-30",
+      "class": "B",
+      "candidatePath": "atos27/auditoria-complementar-27-29-38-v1.mjs",
+      "moduleSha256": "69f55ada2370312980b0655eaeecf3930e460edbf7c845088dedd9935747a6f8"
+    },
+    {
+      "reference": "Atos 27:36",
+      "key": "43-26-35",
+      "class": "B",
+      "candidatePath": "atos27/auditoria-complementar-27-29-38-v1.mjs",
+      "moduleSha256": "69f55ada2370312980b0655eaeecf3930e460edbf7c845088dedd9935747a6f8"
+    },
+    {
+      "reference": "Atos 27:38",
+      "key": "43-26-37",
+      "class": "B",
+      "candidatePath": "atos27/auditoria-complementar-27-29-38-v1.mjs",
+      "moduleSha256": "69f55ada2370312980b0655eaeecf3930e460edbf7c845088dedd9935747a6f8"
+    },
+    {
+      "reference": "Atos 27:41",
+      "key": "43-26-40",
+      "class": "B",
+      "candidatePath": "atos28/lote-001.mjs",
+      "moduleSha256": "23d4491626467e6fbe73ee6ca12bd103dd814987a407ee7e499cb8d10892d83d"
+    },
+    {
+      "reference": "Atos 28:3",
+      "key": "43-27-2",
+      "class": "B",
+      "candidatePath": "atos28/lote-001.mjs",
+      "moduleSha256": "23d4491626467e6fbe73ee6ca12bd103dd814987a407ee7e499cb8d10892d83d"
+    },
+    {
+      "reference": "Atos 28:4",
+      "key": "43-27-3",
+      "class": "B",
+      "candidatePath": "atos28/lote-001.mjs",
+      "moduleSha256": "23d4491626467e6fbe73ee6ca12bd103dd814987a407ee7e499cb8d10892d83d"
+    },
+    {
+      "reference": "Atos 28:6",
+      "key": "43-27-5",
+      "class": "B",
+      "candidatePath": "atos28/lote-002.mjs",
+      "moduleSha256": "ffab5d1b71910bcd74bd66731311ea2df7f86ade328d843289b18161fbce1fcb"
+    },
+    {
+      "reference": "Atos 28:11",
+      "key": "43-27-10",
+      "class": "B",
+      "candidatePath": "atos28/lote-002.mjs",
+      "moduleSha256": "ffab5d1b71910bcd74bd66731311ea2df7f86ade328d843289b18161fbce1fcb"
+    },
+    {
+      "reference": "Atos 28:16",
+      "key": "43-27-15",
+      "class": "B",
+      "candidatePath": "atos28/lote-003.mjs",
+      "moduleSha256": "127f15ac91c77ece5245699e65e1a18a38ddbe2616040f5a0af4f5a907372008"
+    },
+    {
+      "reference": "Atos 28:22",
+      "key": "43-27-21",
+      "class": "B",
+      "candidatePath": "atos28/lote-003.mjs",
+      "moduleSha256": "127f15ac91c77ece5245699e65e1a18a38ddbe2616040f5a0af4f5a907372008"
+    },
+    {
+      "reference": "Atos 28:23",
+      "key": "43-27-22",
+      "class": "B",
+      "candidatePath": "atos28/lote-003.mjs",
+      "moduleSha256": "127f15ac91c77ece5245699e65e1a18a38ddbe2616040f5a0af4f5a907372008"
+    },
+    {
+      "reference": "Atos 28:30",
+      "key": "43-27-29",
+      "class": "B",
+      "candidatePath": "atos28/lote-004.mjs",
+      "moduleSha256": "a5a0d24637b476e5eb0db0cd1997edfe6402868e172a80bb57029e8015e8b801"
+    },
+    {
+      "reference": "Atos 2:3",
+      "key": "43-1-2",
+      "class": "C",
+      "candidatePath": "atos2/lote-001.mjs",
+      "moduleSha256": "e5199888dbb8bb48489ec9ee19945609ccbae0f77b3df037be403a9e15ce1eca"
+    },
+    {
+      "reference": "Atos 4:10",
+      "key": "43-3-9",
+      "class": "C",
+      "candidatePath": "atos4/lote-001.mjs",
+      "moduleSha256": "96c7e56c8d843f97ea2aca41f4daaf9eabb11251a526cf363490424e4628a7bd"
+    },
+    {
+      "reference": "Atos 5:1",
+      "key": "43-4-0",
+      "class": "C",
+      "candidatePath": "atos5/lote-001.mjs",
+      "moduleSha256": "510726fa8c72eed43657912d643da0962a9b6bff4979b82890780cb3a2d958d5"
+    },
+    {
+      "reference": "Atos 5:13",
+      "key": "43-4-12",
+      "class": "C",
+      "candidatePath": "atos5/lote-002.mjs",
+      "moduleSha256": "0a320fd4ecc609d82ab84859306d68113bcd36eb45d37c0e31e8c70517b2b1fd"
+    },
+    {
+      "reference": "Atos 5:28",
+      "key": "43-4-27",
+      "class": "C",
+      "candidatePath": "atos5/lote-004.mjs",
+      "moduleSha256": "451c68a30a70d99ce0be4e5f919d89b39c32368b1a2af7d5c4ecf0cbe3671ad4"
+    },
+    {
+      "reference": "Atos 5:33",
+      "key": "43-4-32",
+      "class": "C",
+      "candidatePath": "atos5/lote-004.mjs",
+      "moduleSha256": "451c68a30a70d99ce0be4e5f919d89b39c32368b1a2af7d5c4ecf0cbe3671ad4"
+    },
+    {
+      "reference": "Atos 5:34",
+      "key": "43-4-33",
+      "class": "C",
+      "candidatePath": "atos5/lote-004.mjs",
+      "moduleSha256": "451c68a30a70d99ce0be4e5f919d89b39c32368b1a2af7d5c4ecf0cbe3671ad4"
+    },
+    {
+      "reference": "Atos 5:40",
+      "key": "43-4-39",
+      "class": "C",
+      "candidatePath": "atos5/lote-005.mjs",
+      "moduleSha256": "b2ea11b0d396b40dc61fb2e6c8d3dc695f1efa193b6583d229a9cba1b08873eb"
+    },
+    {
+      "reference": "Atos 7:53",
+      "key": "43-6-52",
+      "class": "C",
+      "candidatePath": "atos7/lote-006.mjs",
+      "moduleSha256": "c0d13090c03dff8fda45bf9c6c5ed81c03bd1987ca6b12831efb6dac2a113966"
+    },
+    {
+      "reference": "Atos 9:23",
+      "key": "43-8-22",
+      "class": "C",
+      "candidatePath": "atos9/lote-003.mjs",
+      "moduleSha256": "5b26b92c2bdcf25b8fe79ea1fe42d999578bb35174f46a982972fd10e42a8648"
+    },
+    {
+      "reference": "Atos 9:24",
+      "key": "43-8-23",
+      "class": "C",
+      "candidatePath": "atos9/lote-003.mjs",
+      "moduleSha256": "5b26b92c2bdcf25b8fe79ea1fe42d999578bb35174f46a982972fd10e42a8648"
+    },
+    {
+      "reference": "Atos 9:25",
+      "key": "43-8-24",
+      "class": "C",
+      "candidatePath": "atos9/lote-003.mjs",
+      "moduleSha256": "5b26b92c2bdcf25b8fe79ea1fe42d999578bb35174f46a982972fd10e42a8648"
+    },
+    {
+      "reference": "Atos 9:35",
+      "key": "43-8-34",
+      "class": "C",
+      "candidatePath": "atos9/auditoria-complementar-9-32-43-v1.mjs",
+      "moduleSha256": "cb2a71bf0ec10aaadd0b18aec7a24ca91bdfd9519b52e25a0572b78458a819ea"
+    },
+    {
+      "reference": "Atos 12:10",
+      "key": "43-11-9",
+      "class": "C",
+      "candidatePath": "atos12/lote-002.mjs",
+      "moduleSha256": "80d265f80a19f89a599bb9f36a03356c07e25e15115467169081aadab8183a8d"
+    },
+    {
+      "reference": "Atos 12:11",
+      "key": "43-11-10",
+      "class": "C",
+      "candidatePath": "atos12/lote-002.mjs",
+      "moduleSha256": "80d265f80a19f89a599bb9f36a03356c07e25e15115467169081aadab8183a8d"
+    },
+    {
+      "reference": "Atos 12:20",
+      "key": "43-11-19",
+      "class": "C",
+      "candidatePath": "atos12/lote-003.mjs",
+      "moduleSha256": "e4c016219818729e99af63dd6f20059bb3aaca615b228acddcbbacdafe1d2916"
+    },
+    {
+      "reference": "Atos 12:23",
+      "key": "43-11-22",
+      "class": "C",
+      "candidatePath": "atos12/lote-003.mjs",
+      "moduleSha256": "e4c016219818729e99af63dd6f20059bb3aaca615b228acddcbbacdafe1d2916"
+    },
+    {
+      "reference": "Atos 13:8",
+      "key": "43-12-7",
+      "class": "C",
+      "candidatePath": "atos13/lote-002.mjs",
+      "moduleSha256": "f2db09087427987d590556793949c919324fed5879300a65c94044b1e5b52abd"
+    },
+    {
+      "reference": "Atos 13:10",
+      "key": "43-12-9",
+      "class": "C",
+      "candidatePath": "atos13/lote-002.mjs",
+      "moduleSha256": "f2db09087427987d590556793949c919324fed5879300a65c94044b1e5b52abd"
+    },
+    {
+      "reference": "Atos 13:42",
+      "key": "43-12-41",
+      "class": "C",
+      "candidatePath": "atos13/lote-005.mjs",
+      "moduleSha256": "66d604d3679775bddc79f941ab6838c781bb0eb7843e5b14f2532151d0fad71b"
+    },
+    {
+      "reference": "Atos 15:10",
+      "key": "43-14-9",
+      "class": "C",
+      "candidatePath": "atos15/lote-003.mjs",
+      "moduleSha256": "ca5470c66fc51b062b49a84d60a98589b5d01b3c52c4bbfb83a9a7e19348b7be"
+    },
+    {
+      "reference": "Atos 15:12",
+      "key": "43-14-11",
+      "class": "C",
+      "candidatePath": "atos15/lote-003.mjs",
+      "moduleSha256": "ca5470c66fc51b062b49a84d60a98589b5d01b3c52c4bbfb83a9a7e19348b7be"
+    },
+    {
+      "reference": "Atos 15:24",
+      "key": "43-14-23",
+      "class": "C",
+      "candidatePath": "atos15/lote-005.mjs",
+      "moduleSha256": "518a49b488d6a803fe41dbfa1c1075616b585c55f1e4530b1700a9b6f70b998f"
+    },
+    {
+      "reference": "Atos 16:25",
+      "key": "43-15-24",
+      "class": "C",
+      "candidatePath": "atos16/lote-003.mjs",
+      "moduleSha256": "efdee5c1a4e8bf91deec336adc7ac3e0b41bb4643915159de2a49696ec2961d2"
+    },
+    {
+      "reference": "Atos 16:31",
+      "key": "43-15-30",
+      "class": "C",
+      "candidatePath": "atos16/lote-003.mjs",
+      "moduleSha256": "efdee5c1a4e8bf91deec336adc7ac3e0b41bb4643915159de2a49696ec2961d2"
+    },
+    {
+      "reference": "Atos 16:37",
+      "key": "43-15-36",
+      "class": "C",
+      "candidatePath": "atos16/lote-004.mjs",
+      "moduleSha256": "c8ca973d23738ea052aa0e77adaaeb082955167293fe834daf4ac37616eba7d5"
+    },
+    {
+      "reference": "Atos 16:39",
+      "key": "43-15-38",
+      "class": "C",
+      "candidatePath": "atos16/lote-004.mjs",
+      "moduleSha256": "c8ca973d23738ea052aa0e77adaaeb082955167293fe834daf4ac37616eba7d5"
+    },
+    {
+      "reference": "Atos 18:7",
+      "key": "43-17-6",
+      "class": "C",
+      "candidatePath": "atos18/lote-001-v2.mjs",
+      "moduleSha256": "50746050b3a6510fd18230d7b64054ce4d4328cd7963b61b495e07191daa47a9"
+    },
+    {
+      "reference": "Atos 18:17",
+      "key": "43-17-16",
+      "class": "C",
+      "candidatePath": "atos18/lote-002.mjs",
+      "moduleSha256": "94a51366ddd81dad070c1744bfc2e40f36a253ce0035f5dace8cb1aad3df92f3"
+    },
+    {
+      "reference": "Atos 19:30",
+      "key": "43-18-29",
+      "class": "C",
+      "candidatePath": "atos19/lote-003.mjs",
+      "moduleSha256": "bc51674174384048332fe22b9fc013bacd1868b70d0170229f1a01981354acab"
+    },
+    {
+      "reference": "Atos 19:36",
+      "key": "43-18-35",
+      "class": "C",
+      "candidatePath": "atos19/lote-004.mjs",
+      "moduleSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82"
+    },
+    {
+      "reference": "Atos 19:37",
+      "key": "43-18-36",
+      "class": "C",
+      "candidatePath": "atos19/lote-004.mjs",
+      "moduleSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82"
+    },
+    {
+      "reference": "Atos 19:38",
+      "key": "43-18-37",
+      "class": "C",
+      "candidatePath": "atos19/lote-004.mjs",
+      "moduleSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82"
+    },
+    {
+      "reference": "Atos 19:39",
+      "key": "43-18-38",
+      "class": "C",
+      "candidatePath": "atos19/lote-004.mjs",
+      "moduleSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82"
+    },
+    {
+      "reference": "Atos 19:40",
+      "key": "43-18-39",
+      "class": "C",
+      "candidatePath": "atos19/lote-004.mjs",
+      "moduleSha256": "3d358d2450205511061da6369a137f7ac0c1e2595e9e6e619eecc871754ecf82"
+    },
+    {
+      "reference": "Atos 19:41",
+      "key": "43-18-40",
+      "class": "C",
+      "candidatePath": "atos19/lote-005.mjs",
+      "moduleSha256": "81177433073bccd365582d8f3103a8a20a641c148ba713a9b8117ff59aa1db8a"
+    },
+    {
+      "reference": "Atos 20:32",
+      "key": "43-19-31",
+      "class": "C",
+      "candidatePath": "atos20/auditoria-corrigida-20-32-v1.mjs",
+      "moduleSha256": "af86cd0b2c469977ddd5174832d5c7ded8002d1c744eb39dced1b39844b600df"
+    },
+    {
+      "reference": "Atos 21:10",
+      "key": "43-20-9",
+      "class": "C",
+      "candidatePath": "atos21/lote-002.mjs",
+      "moduleSha256": "deda827114bdaabed7a07394da7c6b08f1e5a49179be350679bbeab1902008e1"
+    },
+    {
+      "reference": "Atos 21:29",
+      "key": "43-20-28",
+      "class": "C",
+      "candidatePath": "atos21/lote-004.mjs",
+      "moduleSha256": "1c35f0909df007474cd4aa5a35fe09dd68ff67f19affab316208c6198616d485"
+    },
+    {
+      "reference": "Atos 21:38",
+      "key": "43-20-37",
+      "class": "C",
+      "candidatePath": "atos21/lote-006.mjs",
+      "moduleSha256": "f804891526522614e856785a25641f85a7ca4d9d40123429c80a824249ae0f21"
+    },
+    {
+      "reference": "Atos 25:18",
+      "key": "43-24-17",
+      "class": "C",
+      "candidatePath": "atos25/lote-002.mjs",
+      "moduleSha256": "c9924ab59b861c9acaad09606d78b6a53cdfd38708c41201938c5fbed156e998"
+    },
+    {
+      "reference": "Atos 27:11",
+      "key": "43-26-10",
+      "class": "C",
+      "candidatePath": "atos27/lote-002.mjs",
+      "moduleSha256": "e9783451a0f7deff68090edc2f138653fed0b21d1f46b7b8e9a59b8b193aa536"
+    },
+    {
+      "reference": "Atos 27:18",
+      "key": "43-26-17",
+      "class": "C",
+      "candidatePath": "atos27/lote-002.mjs",
+      "moduleSha256": "e9783451a0f7deff68090edc2f138653fed0b21d1f46b7b8e9a59b8b193aa536"
+    }
+  ],
+  "staleNonBCandidateRefs": [
+    {
+      "reference": "Atos 1:24",
+      "files": [
+        "atos2/lote-001.mjs"
+      ],
+      "reason": "classification A; excluded from active B/C inventory"
+    },
+    {
+      "reference": "Atos 1:26",
+      "files": [
+        "atos2/lote-001.mjs"
+      ],
+      "reason": "classification A; excluded from active B/C inventory"
+    }
+  ],
+  "duplicateCandidateRefs": [
+    {
+      "reference": "Atos 27:31",
+      "files": [
+        "atos27/LOTE-COMPLEMENTAR-ATOS-27-29-38.mjs",
+        "atos27/auditoria-complementar-27-29-38-v1.mjs",
+        "atos27/lote-003.mjs"
+      ]
+    },
+    {
+      "reference": "Atos 27:36",
+      "files": [
+        "atos27/LOTE-COMPLEMENTAR-ATOS-27-29-38.mjs",
+        "atos27/auditoria-complementar-27-29-38-v1.mjs",
+        "atos27/lote-003.mjs"
+      ]
+    },
+    {
+      "reference": "Atos 27:38",
+      "files": [
+        "atos27/LOTE-COMPLEMENTAR-ATOS-27-29-38.mjs",
+        "atos27/auditoria-complementar-27-29-38-v1.mjs"
+      ]
+    },
+    {
+      "reference": "Atos 7:38",
+      "files": [
+        "atos7/lote-005-v2.mjs",
+        "atos7/lote-005.mjs"
+      ]
+    },
+    {
+      "reference": "Atos 7:39",
+      "files": [
+        "atos7/lote-005-v2.mjs",
+        "atos7/lote-005.mjs"
+      ]
+    },
+    {
+      "reference": "Atos 7:40",
+      "files": [
+        "atos7/lote-005-v2.mjs",
+        "atos7/lote-005.mjs"
+      ]
+    },
+    {
+      "reference": "Atos 7:41",
+      "files": [
+        "atos7/lote-005-v2.mjs",
+        "atos7/lote-005.mjs"
+      ]
+    },
+    {
+      "reference": "Atos 7:42",
+      "files": [
+        "atos7/lote-005-v2.mjs",
+        "atos7/lote-005.mjs"
+      ]
+    },
+    {
+      "reference": "Atos 9:32",
+      "files": [
+        "atos9/LOTE-COMPLEMENTAR-ATOS-9-32-43.mjs",
+        "atos9/auditoria-complementar-9-32-43-v1.mjs"
+      ]
+    },
+    {
+      "reference": "Atos 9:35",
+      "files": [
+        "atos9/LOTE-COMPLEMENTAR-ATOS-9-32-43.mjs",
+        "atos9/auditoria-complementar-9-32-43-v1.mjs"
+      ]
+    },
+    {
+      "reference": "Atos 9:38",
+      "files": [
+        "atos9/LOTE-COMPLEMENTAR-ATOS-9-32-43.mjs",
+        "atos9/auditoria-complementar-9-32-43-v1.mjs"
+      ]
+    },
+    {
+      "reference": "Atos 9:41",
+      "files": [
+        "atos9/LOTE-COMPLEMENTAR-ATOS-9-32-43.mjs",
+        "atos9/auditoria-complementar-9-32-43-v1.mjs"
+      ]
+    }
+  ],
+  "malformedHistoricalRecords": [
+    {
+      "file": "atos26/lote-003.mjs",
+      "key": "43-25-27",
+      "ref": "Atos 26:29",
+      "expected": "Atos 26:28"
+    },
+    {
+      "file": "atos7/lote-005.mjs",
+      "key": "43-6-42",
+      "ref": "Atos 7:44",
+      "expected": "Atos 7:43"
+    },
+    {
+      "file": "atos7/lote-005.mjs",
+      "key": "43-6-43",
+      "ref": "Atos 7:45",
+      "expected": "Atos 7:44"
+    },
+    {
+      "file": "atos7/lote-005.mjs",
+      "key": "43-6-44",
+      "ref": "Atos 7:46",
+      "expected": "Atos 7:45"
+    },
+    {
+      "file": "atos7/lote-005.mjs",
+      "key": "43-6-45",
+      "ref": "Atos 7:47",
+      "expected": "Atos 7:46"
+    }
+  ],
+  "historicalRawDistinctKeysBeforeV114": 685,
+  "missingBCandidateRefsBeforeV114": [
+    "Atos 20:32",
+    "Atos 26:29"
+  ],
+  "newSuccessors": [
+    "atos20/auditoria-corrigida-20-32-v1.mjs",
+    "atos26/auditoria-corrigida-26-29-v1.mjs"
+  ],
+  "officialHashBeforeAndAfter": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "editorialApproval": "pending human review"
+}

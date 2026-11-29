@@ -1,0 +1,35 @@
+{
+  "supplements": "RETOMADA-0043.json",
+  "addendum": "producao-estudos-20261113011230374/controle/ADENDO-LOTE-0043.md",
+  "addendumSHA256": "94daee3b9c48ba8c9af6a54b778f45ce3d18c05116d6839d7b77379b5c6271df",
+  "addendumManifest": "producao-estudos-20261113011230374/controle/HASHES-ADENDO-LOTE-0043.sha256",
+  "addendumManifestSHA256": "1cb872e1a29b6e80250a290db5dc860107764ef5ad4412f0ade052fa67619ba7",
+  "correctionOccurrence": "ocorrencia-lote-0043-mapeamento-0001.json",
+  "correctedCandidatePaths": [
+    {
+      "key": "39-25-46",
+      "originalPreserved": "producao-estudos-20261113011230374/mateus/estudos/39-25-46__a-prisao-de-jesus",
+      "successor": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-46-prisao/titleStudies.v2.candidate.mjs",
+      "successorSHA256": "09bec97977b286164d218a484e1ed5ad178ac449e43dacd295e65f86ddc3dd23"
+    },
+    {
+      "key": "39-25-56",
+      "originalPreserved": "producao-estudos-20261113011230374/mateus/estudos/39-25-56__jesus-diante-do-sinedrio",
+      "successor": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-56-julgamento-sumo-sacerdote/titleStudies.v2.candidate.mjs",
+      "successorSHA256": "a100da9a328da92906b980dd42979f11356e086cd330a6cd9b5798d31028501d"
+    },
+    {
+      "key": "39-25-68",
+      "originalPreserved": "producao-estudos-20261113011230374/mateus/estudos/39-25-68__pedro-nega-jesus",
+      "successor": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-68-pedro-nega/titleStudies.v2.candidate.mjs",
+      "successorSHA256": "888630cfc44a2c35217400e04ba2746fad9286a57cc5f4af0025d51239ce6d8d"
+    }
+  ],
+  "next": {
+    "book": "Marcos",
+    "reference": "Marcos 3:20–30",
+    "key": "40-2-19"
+  },
+  "officialFilesUnchanged": true,
+  "editorialApproval": "pendente"
+}

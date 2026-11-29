@@ -1,0 +1,39 @@
+{
+  "id": "ocorrencia-lote0061-operacao-0001",
+  "type": "referencias-invalidas-rejeitadas-antes-de-gravacao",
+  "attempts": [
+    {
+      "group": 1,
+      "invalidReferences": [
+        "3 João 5–8",
+        "3 João 13–14",
+        "3 João 3–4"
+      ],
+      "cause": "O parser exige capítulo explícito para livro de capítulo único.",
+      "resolution": "Referências alteradas no JSON temporário para 3 João 1:5–8, 1:13–14 e 1:3–4."
+    },
+    {
+      "group": 4,
+      "invalidReferences": [
+        "Ezequiel 2:8–3:3",
+        "Daniel 10:13,21",
+        "Daniel 7:2–8, 19–25"
+      ],
+      "cause": "A primeira referência atravessava capítulo; as outras combinavam intervalos descontínuos não suportados.",
+      "resolution": "Separadas em referências válidas limitadas a um capítulo e a um intervalo contínuo."
+    },
+    {
+      "group": 5,
+      "invalidReferences": [
+        "Joel 3:2,12",
+        "Daniel 7:7–8, 23–25",
+        "João 1:1,14"
+      ],
+      "cause": "Referências com versículos descontínuos separados por vírgula não são aceitas pelo validador.",
+      "resolution": "Cada intervalo descontínuo foi dividido em referências contínuas distintas."
+    }
+  ],
+  "result": "As pré-checagens ocorreram antes da gravação de qualquer candidato em cada grupo afetado. As entradas corrigidas foram revalidadas; todos os 55 candidatos finais passaram com erros 0 e avisos 0.",
+  "candidateOverwrites": 0,
+  "officialFilesTouched": false
+}

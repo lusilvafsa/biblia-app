@@ -208,51 +208,61 @@ function accountTemplate(user = null) {
 }
 
 function template(user = null) {
-  const favoritesCount =
-    favoritesRepository.getFavorites().length;
+  const favoritesState = favoritesRepository.getFavoritesState();
+  const notesState = favoritesRepository.getNotesState();
 
-  const notesCount =
-    favoritesRepository.getNotes().length;
+  const favoritesCount = favoritesState.ok
+    ? favoritesState.items.length
+    : '—';
 
-  const readVersesCount =
-    statsRepository.getReadVersesCount();
+  const notesCount = notesState.ok
+    ? notesState.items.length
+    : '—';
 
-  const audioVersesCount =
-    statsRepository.getAudioVersesCount();
+  const statsState = statsRepository.getStatsState();
+  const stats = statsState.stats;
 
-  const prayerCount =
-    statsRepository.getPrayerCount();
+  const readVersesCount = statsState.ok ? stats.readVerses.length : null;
+  const prayerCount = statsState.ok ? stats.prayerCount : null;
+  const bestStreakCount = statsState.ok ? stats.bestStreak : null;
+  const perfectQuizCount = statsState.ok ? stats.perfectQuizCount : null;
 
-  const bestStreakCount = statsRepository.getBestStreak();
-  const perfectQuizCount = statsRepository.getPerfectQuizCount();
+  const readVersesDisplay = statsState.ok ? readVersesCount : '—';
+  const prayerCountDisplay = statsState.ok ? prayerCount : '—';
+  const streakDisplay = statsState.ok ? statsState.streak : '—';
+  const bestStreakDisplay = statsState.ok ? bestStreakCount : '—';
 
-  const badgesComputados = [
+  const badgesComputados = statsState.ok ? [
     { icon: icons.badgeFirst, name: 'Primeira Leitura', unlocked: readVersesCount >= 1 },
     { icon: icons.badgeStreak, name: '7 Dias Seguidos', unlocked: bestStreakCount >= 7 },
     { icon: icons.prayer, name: 'Guerreiro de Oração', unlocked: prayerCount >= 5 },
     { icon: icons.badgeDouble, name: 'Estudioso da Bíblia', unlocked: readVersesCount >= 50 },
     { icon: icons.badgeQuiz, name: 'Mestre do Quiz', unlocked: perfectQuizCount >= 1 },
     { icon: icons.badgeFull, name: 'Bíblia Completa', unlocked: readVersesCount >= 31100 },
-  ];
+  ] : [];
 
-  const badgesHtml = badgesComputados.map(
-    (b) => `
-      <div class="badge-item ${b.unlocked ? 'unlocked' : ''}">
-        <div class="badge-icon">${b.icon}</div>
-        <div class="badge-name">${b.name}</div>
-      </div>
-    `
-  ).join('');
+  const badgesHtml = statsState.ok
+    ? badgesComputados.map(
+        (b) => `
+          <div class="badge-item ${b.unlocked ? 'unlocked' : ''}">
+            <div class="badge-icon">${b.icon}</div>
+            <div class="badge-name">${b.name}</div>
+          </div>
+        `
+      ).join('')
+    : '<p style="grid-column:1/-1;text-align:center;">Conquistas temporariamente indisponíveis.</p>';
 
-  const weekActivity = statsRepository.getWeekActivity();
-  const weekActivityHtml = weekActivity.map(
-    (d) => `
-      <div class="week-day ${d.active ? 'active' : ''}">
-        <span class="week-day-label">${d.label}</span>
-        <span class="week-day-dot"></span>
-      </div>
-    `
-  ).join('');
+  const weekActivity = statsState.ok ? statsRepository.getWeekActivity() : [];
+  const weekActivityHtml = statsState.ok
+    ? weekActivity.map(
+        (d) => `
+          <div class="week-day ${d.active ? 'active' : ''}">
+            <span class="week-day-label">${d.label}</span>
+            <span class="week-day-dot"></span>
+          </div>
+        `
+      ).join('')
+    : '<p style="text-align:center;">Atividade semanal temporariamente indisponível.</p>';
 
   return `
     ${accountTemplate(user)}
@@ -260,13 +270,13 @@ function template(user = null) {
     <div class="streak-banner">
       <div class="streak-flame">${icons.bible}</div>
       <div class="streak-info">
-        <h4>Sequência de leitura de ${statsRepository.getStreak()} dias</h4>
-        <p>Melhor: ${bestStreakCount} dias</p>
+        <h4>Sequência de leitura de ${streakDisplay} dias</h4>
+        <p>Melhor: ${bestStreakDisplay} dias</p>
       </div>
     </div>
 
     <div class="streak-banner" id="perfilUsoAssistente" role="button" style="cursor:pointer;">
-      <div class="streak-flame">✨</div>
+      <div class="streak-flame">${icons.angel}</div>
       <div class="streak-info">
         <h4>Assistente Bíblico</h4>
         <p data-uso-texto>Consultando...</p>
@@ -294,18 +304,8 @@ function template(user = null) {
         id="btnProfileBible"
       >
         <div class="menu-icon">${icons.bible}</div>
-        <div class="menu-title">${readVersesCount}</div>
+        <div class="menu-title">${readVersesDisplay}</div>
         <div class="menu-desc">Versículos lidos</div>
-      </button>
-
-      <button
-        type="button"
-        class="menu-item profile-action-item"
-        id="btnProfileAudio"
-      >
-        <div class="menu-icon">${icons.audio}</div>
-        <div class="menu-title">${audioVersesCount}</div>
-        <div class="menu-desc">Áudio ouvido</div>
       </button>
 
       <button
@@ -314,7 +314,7 @@ function template(user = null) {
         id="btnProfilePrayer"
       >
         <div class="menu-icon">${icons.prayer}</div>
-        <div class="menu-title">${prayerCount}</div>
+        <div class="menu-title">${prayerCountDisplay}</div>
         <div class="menu-desc">Orações feitas</div>
       </button>
 
@@ -326,16 +326,6 @@ function template(user = null) {
         <div class="menu-icon">📚</div>
         <div class="menu-title">${favoritesCount}</div>
         <div class="menu-desc">Meus Marcadores</div>
-      </button>
-
-      <button
-        type="button"
-        class="menu-item profile-action-item"
-        id="btnProfileAssistant"
-      >
-        <div class="menu-icon">${icons.explain}</div>
-        <div class="menu-title">Assistente Bíblico</div>
-        <div class="menu-desc">Estude, pesquise e crie ministrações com IA</div>
       </button>
 
     </div>
@@ -1231,19 +1221,7 @@ function bindNavigationEvents(container) {
   if (bibleBtn) {
     bibleBtn.addEventListener(
       'click',
-      () => navigateTo('/biblia')
-    );
-  }
-
-  const audioBtn =
-    container.querySelector(
-      '#btnProfileAudio'
-    );
-
-  if (audioBtn) {
-    audioBtn.addEventListener(
-      'click',
-      () => navigateTo('/audio')
+      () => navigateTo('/versiculos-lidos')
     );
   }
 
@@ -1271,17 +1249,6 @@ function bindNavigationEvents(container) {
     );
   }
 
-  const assistantBtn =
-    container.querySelector(
-      '#btnProfileAssistant'
-    );
-
-  if (assistantBtn) {
-    assistantBtn.addEventListener(
-      'click',
-      () => navigateTo('/assistente')
-    );
-  }
 }
 
 export const profilePage = {
@@ -1320,8 +1287,12 @@ async function sincronizarDadosDaConta(user) {
   sincronizacoesEmAndamento.add(userId);
 
   try {
-    await favoritesRepository.syncWithCloud(user);
-    console.log('[Cloud Sync] Favoritos sincronizados.');
+    const sincronizacaoFavoritos = await favoritesRepository.syncWithCloud(user);
+    if (sincronizacaoFavoritos === null) {
+      console.warn('[Cloud Sync] Favoritos não sincronizados: leitura local indisponível.');
+    } else {
+      console.log('[Cloud Sync] Favoritos sincronizados.');
+    }
 
     await progressRepository.syncWithCloud(user);
     console.log('[Cloud Sync] Progresso de leitura sincronizado.');

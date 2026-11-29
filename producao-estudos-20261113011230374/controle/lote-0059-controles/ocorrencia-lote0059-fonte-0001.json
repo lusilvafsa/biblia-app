@@ -1,0 +1,67 @@
+{
+  "id": "ocorrencia-lote0059-fonte-0001",
+  "type": "anomalias-textuais-ACF",
+  "source": "Texto ACF local preservado literalmente; nenhuma correção aplicada",
+  "items": [
+    {
+      "reference": "Hebreus 1:6",
+      "key": "57-0-4",
+      "sourceText": "E outra vez, quando introduz no mundo o primogênito, diz:E todos os anjos de Deus o adorem.",
+      "handling": "Espaçamento/grafia mantidos exatamente como na fonte e no Markdown; não propagados desnecessariamente à redação explicativa."
+    },
+    {
+      "reference": "Hebreus 1:9",
+      "key": "57-0-4",
+      "sourceText": "Amaste a justiça e odiaste a iniqüidade; por isso Deus, o teu Deus, te ungiuCom óleo de alegria mais do que a teus companheiros.",
+      "handling": "Espaçamento/grafia mantidos exatamente como na fonte e no Markdown; não propagados desnecessariamente à redação explicativa."
+    },
+    {
+      "reference": "Hebreus 2:6",
+      "key": "57-1-4",
+      "sourceText": "Mas em certo lugar testificou alguém, dizendo:Que é o homem, para que dele te lembres?Ou o filho do homem, para que o visites?",
+      "handling": "Espaçamento/grafia mantidos exatamente como na fonte e no Markdown; não propagados desnecessariamente à redação explicativa."
+    },
+    {
+      "reference": "Hebreus 2:8",
+      "key": "57-1-4",
+      "sourceText": "Todas as coisas lhe sujeitaste debaixo dos pés.Ora, visto que lhe sujeitou todas as coisas, nada deixou que lhe não esteja sujeito. Mas agora ainda não vemos que todas as coisas lhe estejam sujeitas.",
+      "handling": "Espaçamento/grafia mantidos exatamente como na fonte e no Markdown; não propagados desnecessariamente à redação explicativa."
+    },
+    {
+      "reference": "Hebreus 2:12",
+      "key": "57-1-4",
+      "sourceText": "Dizendo:Anunciarei o teu nome a meus irmãos,Cantar-te-ei louvores no meio da congregação.",
+      "handling": "Espaçamento/grafia mantidos exatamente como na fonte e no Markdown; não propagados desnecessariamente à redação explicativa."
+    },
+    {
+      "reference": "Hebreus 4:3",
+      "key": "57-3-0",
+      "sourceText": "Porque nós, os que temos crido, entramos no repouso, tal como disse:Assim jurei na minha ira Que não entrarão no meu repouso; embora as suas obras estivessem acabadas desde a fundação do mundo.",
+      "handling": "Espaçamento/grafia mantidos exatamente como na fonte e no Markdown; não propagados desnecessariamente à redação explicativa."
+    },
+    {
+      "reference": "Hebreus 4:5",
+      "key": "57-3-0",
+      "sourceText": "E outra vez neste lugar:Não entrarão no meu repouso.",
+      "handling": "Espaçamento/grafia mantidos exatamente como na fonte e no Markdown; não propagados desnecessariamente à redação explicativa."
+    },
+    {
+      "reference": "Hebreus 8:10",
+      "key": "57-7-0",
+      "sourceText": "Porque esta é a aliança que depois daqueles diasFarei com a casa de Israel, diz o Senhor; Porei as minhas leis no seu entendimento, E em seu coração as escreverei; E eu lhes serei por Deus, E eles me serão por povo;",
+      "handling": "Espaçamento/grafia mantidos exatamente como na fonte e no Markdown; não propagados desnecessariamente à redação explicativa."
+    },
+    {
+      "reference": "Hebreus 10:16",
+      "key": "57-9-0",
+      "sourceText": "Esta é a aliança que farei com eles Depois daqueles dias, diz o Senhor:Porei as minhas leis em seus corações,E as escreverei em seus entendimentos; acrescenta:",
+      "handling": "Espaçamento/grafia mantidos exatamente como na fonte e no Markdown; não propagados desnecessariamente à redação explicativa."
+    },
+    {
+      "reference": "Tiago 2:16",
+      "key": "58-1-13",
+      "sourceText": "E algum de vós lhes disser: Ide em paz, aquentai-vos, e fartai-vos; e nào lhes derdes as coisas necessárias para o corpo, que proveito virá daí?",
+      "handling": "Espaçamento/grafia mantidos exatamente como na fonte e no Markdown; não propagados desnecessariamente à redação explicativa."
+    }
+  ]
+}

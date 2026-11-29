@@ -1,0 +1,7 @@
+    +  '0-8-17': {
+    +    ref: 'Gênesis 9:18',
+    +    explicacao: 'O narrador identifica novamente os filhos de Noé e observa que Cão é pai de Canaã.',
+    +    contexto: 'A genealogia prepara o episódio familiar do fim do capítulo e a referência posterior aos povos descendentes de Noé.',
+    +    aplicacao: 'Ações familiares podem afetar relações entre gerações, como a narrativa demonstrará adiante.',
+    +    conceitos: 'A indicação sobre Canaã prepara a menção dele na maldição pronunciada por Noé no versículo 25.',
+    +  },

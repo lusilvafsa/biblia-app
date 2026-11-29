@@ -1,6 +1,7 @@
 import { el } from '../../utils/dom.js';
 import { navigateTo } from '../../router.js';
 import { favoritesRepository } from '../../data-access/favoritesRepository.js';
+import { toast } from '../../utils/toast.js';
 
 function escapeHtml(value) {
   return String(value ?? '')
@@ -17,8 +18,21 @@ export const favoritesPage = {
 
     function render() {
       if (!isCurrent()) return;
-      const items = favoritesRepository.getAll();
+      const estado = favoritesRepository.getAllState();
 
+      if (!estado.ok) {
+        container.innerHTML = `
+          <section class="favorites-page">
+            <div class="favorites-empty">
+              <h3>Favoritos temporariamente indisponíveis</h3>
+              <p>${escapeHtml(estado.motivo)}</p>
+            </div>
+          </section>
+        `;
+        return;
+      }
+
+      const items = estado.items;
       const favorites = items.filter(item => item.favorite === true);
       const notes = items.filter(
         item => typeof item.note === 'string' && item.note.trim()
@@ -110,9 +124,12 @@ export const favoritesPage = {
     }
 
     function getItemById(id) {
-      return favoritesRepository
-        .getAll()
-        .find(item => item.id === id);
+      const estado = favoritesRepository.getAllState();
+      if (!estado.ok) {
+        toast.error(estado.motivo);
+        return null;
+      }
+      return estado.items.find(item => item.id === id);
     }
 
     function openNoteEditor(item) {
@@ -125,7 +142,7 @@ export const favoritesPage = {
 
       if (note === null) return;
 
-      favoritesRepository.saveNote(
+      const resultado = favoritesRepository.saveNote(
         {
           bookIndex: item.bookIndex,
           bookName: item.bookName,
@@ -136,6 +153,12 @@ export const favoritesPage = {
         note
       );
 
+      if (resultado === null) {
+        toast.error('Não foi possível salvar a anotação.');
+        return;
+      }
+
+      toast.success('Anotação salva!');
       render();
     }
 
@@ -171,12 +194,18 @@ export const favoritesPage = {
             const item = getItemById(button.dataset.removeId);
             if (!item) return;
 
-            favoritesRepository.removeFavorite(
+            const resultado = favoritesRepository.removeFavorite(
               item.bookIndex,
               item.chapterIndex,
               item.verseIndex
             );
 
+            if (resultado === null) {
+              toast.error('Não foi possível remover o favorito.');
+              return;
+            }
+
+            if (resultado) toast.success('Favorito removido.');
             render();
           });
         });
@@ -199,12 +228,18 @@ export const favoritesPage = {
             const item = getItemById(button.dataset.removeNoteId);
             if (!item) return;
 
-            favoritesRepository.removeNote(
+            const resultado = favoritesRepository.removeNote(
               item.bookIndex,
               item.chapterIndex,
               item.verseIndex
             );
 
+            if (resultado === null) {
+              toast.error('Não foi possível apagar a anotação.');
+              return;
+            }
+
+            if (resultado) toast.success('Anotação apagada.');
             render();
           });
         });

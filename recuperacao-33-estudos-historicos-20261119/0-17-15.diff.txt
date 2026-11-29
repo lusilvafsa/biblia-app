@@ -1,0 +1,7 @@
+    +  '0-17-15': {
+    +    ref: 'Gênesis 18:16',
+    +    explicacao: 'Os visitantes partem na direção de Sodoma, e Abraão os acompanha por algum trecho do caminho.',
+    +    contexto: 'A narrativa muda da promessa a Sara para a situação das cidades da planície.',
+    +    aplicacao: 'A passagem liga a vida doméstica de Abraão a questões de justiça que afetam outras comunidades.',
+    +    conceitos: 'A direção de Sodoma prepara a revelação seguinte sobre o clamor e o juízo contra a cidade.',
+    +  },

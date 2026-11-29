@@ -1,0 +1,7 @@
+    +  '0-21-19': {
+    +    ref: 'Gênesis 22:20',
+    +    explicacao: 'Abraão recebe a notícia de que Milca também teve filhos com Naor, seu irmão.',
+    +    contexto: 'A genealogia prepara a ligação familiar com Rebeca, que será importante na história seguinte.',
+    +    aplicacao: 'Listas de parentesco podem preparar o leitor para encontros e escolhas futuras da narrativa.',
+    +    conceitos: 'Naor é irmão de Abraão e marido de Milca; os filhos serão enumerados nos versículos seguintes.',
+    +  },

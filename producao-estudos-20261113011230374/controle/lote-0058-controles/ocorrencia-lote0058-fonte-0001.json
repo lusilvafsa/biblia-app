@@ -1,0 +1,13 @@
+{
+  "id": "ocorrencia-lote0058-fonte-0001",
+  "type": "anomalia-fonte-ACF",
+  "source": "ACF local, sem modificação",
+  "items": [
+    {
+      "reference": "2 Tessalonicenses 3:16",
+      "key": "52-2-15",
+      "observed": "Ora, o mesmo Senhor da paz vos dê sempre paz de toda a maneira.O Senhor seja com todos vós.",
+      "handling": "Preservado literalmente na fonte e no Markdown; registrado para auditoria editorial."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "batch": "0048",
+  "book": "João",
+  "bookIndex": 42,
+  "newStudies": 4,
+  "chapters": [
+    {
+      "chapter": 1,
+      "file": "joao-capitulo-01-parcial.md",
+      "complete": false,
+      "studies": 4,
+      "expectedTitles": 7,
+      "sha256": "bb878778b88ded82eaf050352931c4429b610870a3931b1e7b75be4f5171d239",
+      "newStudies": 4,
+      "keys": [
+        "42-0-0",
+        "42-0-5",
+        "42-0-13",
+        "42-0-18"
+      ]
+    }
+  ],
+  "errors": 0,
+  "warnings": 0,
+  "editorialStatus": "pendente",
+  "previousBatchPreserved": true
+}

@@ -1,0 +1,1078 @@
+{
+  "book": "Mateus",
+  "bookIndex": 39,
+  "first": 8,
+  "last": 14,
+  "expected": 136,
+  "producedSoFar": 71,
+  "exported": 38,
+  "pending": 65,
+  "editorialPending": 38,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/markdown-parcial-008-014",
+  "slug": "mateus",
+  "manifestName": "hashes-parcial-008-014.sha256",
+  "manifestSHA256": "6a113e9c3c8d68ba86a8bdec8576e7a5e95b868e185f78c263c29477cb167782",
+  "files": {
+    "mateus-capitulo-08.md": "55370a6332df83d80211e172d9b41cac173f68a3f856549c62f41eacc75ae075",
+    "mateus-capitulo-09.md": "3c910820ca79d6a64cea9884fbb459c194007b05aa2c11d686cda9da53e1acbc",
+    "mateus-capitulo-10.md": "b7d52e1eb546377bffe2a86853829c02e31d78700a9529f45bb6fbd34727078f",
+    "mateus-capitulo-11.md": "a79e4698026722c8e0c09b5903a664c1ec7e4f97f483ab8e185d722c798e45f0",
+    "mateus-capitulo-12.md": "e7b2fc8b13eb45adeee914fe3c9627c0a680f1969e0bcf93a4104f94db8ef0db",
+    "mateus-capitulo-13.md": "2511118357ba0664be1c3631b7b0380ce0d658e44b79ba0e52b772883c833e7b",
+    "mateus-capitulo-14.md": "0409cc3fd6f51e756f075213d82066890e6554ca0c5c79b0ee4073b6dd63fa19",
+    "relatorio-parcial-008-014.md": "650282af6c995168a68702d198a15a140af4fce7e22741feb82263a0c67a9a19"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "39-7-0",
+        "book": "Mateus",
+        "chapter": 8,
+        "start": 1,
+        "end": 4,
+        "title": "A Cura de um Leproso",
+        "identificacao": "Mateus 8:1–4 — A Cura de um Leproso",
+        "version": "acf",
+        "verses": [
+          "E, descendo ele do monte, seguiu-o uma grande multidão.",
+          "E, eis que veio um leproso, e o adorou, dizendo: Senhor, se quiseres, podes tornar-me limpo.",
+          "E Jesus, estendendo a mão, tocou-o, dizendo: Quero; sê limpo. E logo ficou purificado da lepra.",
+          "Disse-lhe então Jesus: Olha, não o digas a alguém, mas vai, mostra-te ao sacerdote, e apresenta a oferta que Moisés determinou, para lhes servir de testemunho."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-7-0__a-cura-de-um-leproso/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ae057e3eefa1965e11e9f6d2daa88e29184760fb5d3318c442fe29769a43ff2e",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "39-7-4",
+        "book": "Mateus",
+        "chapter": 8,
+        "start": 5,
+        "end": 13,
+        "title": "A Fé do Centurião",
+        "identificacao": "Mateus 8:5–13 — A Fé do Centurião",
+        "version": "acf",
+        "verses": [
+          "E, entrando Jesus em Cafarnaum, chegou junto dele um centurião, rogando-lhe,",
+          "E dizendo: Senhor, o meu criado jaz em casa, paralítico, e violentamente atormentado.",
+          "E Jesus lhe disse: Eu irei, e lhe darei saúde.",
+          "E o centurião, respondendo, disse: Senhor, não sou digno de que entres debaixo do meu telhado, mas dize somente uma palavra, e o meu criado há de sarar.",
+          "Pois também eu sou homem sob autoridade, e tenho soldados às minhas ordens; e digo a este: Vai, e ele vai; e a outro: Vem, e ele vem; e ao meu criado: Faze isto, e ele o faz.",
+          "E maravilhou-se Jesus, ouvindo isto, e disse aos que o seguiam: Em verdade vos digo que nem mesmo em Israel encontrei tanta fé.",
+          "Mas eu vos digo que muitos virão do oriente e do ocidente, e assentar-se-ão à mesa com Abraão, e Isaque, e Jacó, no reino dos céus;",
+          "E os filhos do reino serão lançados nas trevas exteriores; ali haverá pranto e ranger de dentes.",
+          "Então disse Jesus ao centurião: Vai, e como creste te seja feito. E naquela mesma hora o seu criado sarou."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-7-4__a-fe-do-centuriao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4d39dd3ffc6cf61aa7a2ac56298b35418a3fc7bee9bbf53c2a97a0fc6c2d2dad",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "39-7-13",
+        "book": "Mateus",
+        "chapter": 8,
+        "start": 14,
+        "end": 17,
+        "title": "Jesus Cura Muitos Enfermos",
+        "identificacao": "Mateus 8:14–17 — Jesus Cura Muitos Enfermos",
+        "version": "acf",
+        "verses": [
+          "E Jesus, entrando em casa de Pedro, viu a sogra deste acamada, e com febre.",
+          "E tocou-lhe na mão, e a febre a deixou; e levantou-se, e serviu-os.",
+          "E, chegada a tarde, trouxeram-lhe muitos endemoninhados, e ele com a sua palavra expulsou deles os espíritos, e curou todos os que estavam enfermos;",
+          "Para que se cumprisse o que fora dito pelo profeta Isaías, que diz: Ele tomou sobre si as nossas enfermidades, e levou as nossas doenças."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-7-13__jesus-cura-muitos-enfermos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e9e4cc38515cee9a6e313c120b9577a7e0e2ccabcdc4172f01438e3e12a4a5ce",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "39-7-17",
+        "book": "Mateus",
+        "chapter": 8,
+        "start": 18,
+        "end": 22,
+        "title": "O Custo de Seguir Jesus",
+        "identificacao": "Mateus 8:18–22 — O Custo de Seguir Jesus",
+        "version": "acf",
+        "verses": [
+          "E Jesus, vendo em torno de si uma grande multidão, ordenou que passassem para o outro lado;",
+          "E, aproximando-se dele um escriba, disse-lhe: Mestre, aonde quer que fores, eu te seguirei.",
+          "E disse Jesus: As raposas têm covis, e as aves do céu têm ninhos, mas o Filho do homem não tem onde reclinar a cabeça.",
+          "E outro de seus discípulos lhe disse: Senhor, permite-me que primeiramente vá sepultar meu pai.",
+          "Jesus, porém, disse-lhe: Segue-me, e deixa os mortos sepultar os seus mortos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-7-17__o-custo-de-seguir-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f707fa07107f4611fd87a1240f92be42eb94f65e5a0b7768468e7b2640d7f3e6",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "39-7-22",
+        "book": "Mateus",
+        "chapter": 8,
+        "start": 23,
+        "end": 27,
+        "title": "Jesus Acalma a Tempestade",
+        "identificacao": "Mateus 8:23–27 — Jesus Acalma a Tempestade",
+        "version": "acf",
+        "verses": [
+          "E, entrando ele no barco, seus discípulos o seguiram;",
+          "E eis que no mar se levantou uma tempestade, tão grande que o barco era coberto pelas ondas; ele, porém, estava dormindo.",
+          "E os seus discípulos, aproximando-se, o despertaram, dizendo: Senhor, salva-nos! que perecemos.",
+          "E ele disse-lhes: Por que temeis, homens de pouca fé? Então, levantando-se, repreendeu os ventos e o mar, e seguiu-se uma grande bonança.",
+          "E aqueles homens se maravilharam, dizendo: Que homem é este, que até os ventos e o mar lhe obedecem?"
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-7-22__jesus-acalma-a-tempestade/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "cae591cbf504735b1fe51a1d2e030a2b0cb7634c8ac040fddfcbe6e801ec8d28",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "39-7-27",
+        "book": "Mateus",
+        "chapter": 8,
+        "start": 28,
+        "end": 34,
+        "title": "Os Endemoninhados Gadarenos",
+        "identificacao": "Mateus 8:28–34 — Os Endemoninhados Gadarenos",
+        "version": "acf",
+        "verses": [
+          "E, tendo chegado ao outro lado, à província dos gergesenos, saíram-lhe ao encontro dois endemoninhados, vindos dos sepulcros; tão ferozes eram que ninguém podia passar por aquele caminho.",
+          "E eis que clamaram, dizendo: Que temos nós contigo, Jesus, Filho de Deus? Vieste aqui atormentar-nos antes do tempo?",
+          "E andava pastando distante deles uma manada de muitos porcos.",
+          "E os demônios rogaram-lhe, dizendo: Se nos expulsas, permite-nos que entremos naquela manada de porcos.",
+          "E ele lhes disse: Ide. E, saindo eles, se introduziram na manada dos porcos; e eis que toda aquela manada de porcos se precipitou no mar por um despenhadeiro, e morreram nas águas.",
+          "Os porqueiros fugiram e, chegando à cidade, divulgaram tudo o que acontecera aos endemoninhados.",
+          "E eis que toda aquela cidade saiu ao encontro de Jesus e, vendo-o, rogaram-lhe que se retirasse dos seus termos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-7-27__os-endemoninhados-gadarenos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "94bf3246076726a64b8ed33e3158b711bc5c86ee4baf960faa63b431d0df222b",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "39-8-0",
+        "book": "Mateus",
+        "chapter": 9,
+        "start": 1,
+        "end": 8,
+        "title": "A Cura de um Paralítico",
+        "identificacao": "Mateus 9:1–8 — A Cura de um Paralítico",
+        "version": "acf",
+        "verses": [
+          "E, entrando no barco, passou para o outro lado, e chegou à sua cidade. E eis que lhe trouxeram um paralítico, deitado numa cama.",
+          "E Jesus, vendo a fé deles, disse ao paralítico: Filho, tem bom ânimo, perdoados te são os teus pecados.",
+          "E eis que alguns dos escribas diziam entre si: Ele blasfema.",
+          "Mas Jesus, conhecendo os seus pensamentos, disse: Por que pensais mal em vossos corações?",
+          "Pois, qual é mais fácil? dizer: Perdoados te são os teus pecados; ou dizer: Levanta-te e anda?",
+          "Ora, para que saibais que o Filho do homem tem na terra autoridade para perdoar pecados (disse então ao paralítico): Levanta-te, toma a tua cama, e vai para tua casa.",
+          "E, levantando-se, foi para sua casa.",
+          "E a multidão, vendo isto, maravilhou-se, e glorificou a Deus, que dera tal poder aos homens."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-8-0__a-cura-de-um-paralitico/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d2b9923fa63c3f35475cb90a756b14d9ee34824e06e748341d5ee04f3e03d32b",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "39-8-8",
+        "book": "Mateus",
+        "chapter": 9,
+        "start": 9,
+        "end": 13,
+        "title": "O Chamado de Mateus",
+        "identificacao": "Mateus 9:9–13 — O Chamado de Mateus",
+        "version": "acf",
+        "verses": [
+          "E Jesus, passando adiante dali, viu assentado na alfândega um homem, chamado Mateus, e disse-lhe: Segue-me. E ele, levantando-se, o seguiu.",
+          "E aconteceu que, estando ele em casa sentado à mesa, chegaram muitos publicanos e pecadores, e sentaram-se juntamente com Jesus e seus discípulos.",
+          "E os fariseus, vendo isto, disseram aos seus discípulos: Por que come o vosso Mestre com os publicanos e pecadores?",
+          "Jesus, porém, ouvindo, disse-lhes: Não necessitam de médico os sãos, mas, sim, os doentes.",
+          "Ide, porém, e aprendei o que significa: Misericórdia quero, e não sacrifício. Porque eu nào vim a chamar os justos, mas os pecadores, ao arrependimento."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-8-8__o-chamado-de-mateus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "fdbd5d4ea4e3d5d63b4b3df99c129b0da089a26c109418207aba37f6bf0fa91e",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "39-8-13",
+        "book": "Mateus",
+        "chapter": 9,
+        "start": 14,
+        "end": 17,
+        "title": "A Questão do Jejum",
+        "identificacao": "Mateus 9:14–17 — A Questão do Jejum",
+        "version": "acf",
+        "verses": [
+          "Então, chegaram ao pé dele os discípulos de João, dizendo: Por que jejuamos nós e os fariseus muitas vezes, e os teus discípulos não jejuam?",
+          "E disse-lhes Jesus: Podem porventura andar tristes os filhos das bodas, enquanto o esposo está com eles? Dias, porém, virão, em que lhes será tirado o esposo, e então jejuarão.",
+          "Ninguém deita remendo de pano novo em roupa velha, porque semelhante remendo rompe a roupa, e faz-se maior a rotura.",
+          "Nem se deita vinho novo em odres velhos; aliás rompem-se os odres, e entorna-se o vinho, e os odres estragam-se; mas deita-se vinho novo em odres novos, e assim ambos se conservam."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-8-13__a-questao-do-jejum/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c7108d8d470f34389e95d93e6332c2c5a130edd3533c093903a9c5eeaac83157",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "39-8-17",
+        "book": "Mateus",
+        "chapter": 9,
+        "start": 18,
+        "end": 26,
+        "title": "A Filha de Jairo e a Mulher com Hemorragia",
+        "identificacao": "Mateus 9:18–26 — A Filha de Jairo e a Mulher com Hemorragia",
+        "version": "acf",
+        "verses": [
+          "Dizendo-lhes ele estas coisas, eis que chegou um chefe, e o adorou, dizendo: Minha filha faleceu agora mesmo; mas vem, impõe-lhe a tua mão, e ela viverá.",
+          "E Jesus, levantando-se, seguiu-o, ele e os seus discípulos.",
+          "E eis que uma mulher que havia já doze anos padecia de um fluxo de sangue, chegando por detrás dele, tocou a orla de sua roupa;",
+          "Porque dizia consigo: Se eu tão-somente tocar a sua roupa, ficarei sã.",
+          "E Jesus, voltando-se, e vendo-a, disse: Tem ânimo, filha, a tua fé te salvou. E imediatamente a mulher ficou sã.",
+          "E Jesus, chegando à casa daquele chefe, e vendo os instrumentistas, e o povo em alvoroço,",
+          "Disse-lhes: Retirai-vos, que a menina não está morta, mas dorme. E riam-se dele.",
+          "E, logo que o povo foi posto fora, entrou Jesus, e pegou-lhe na mão, e a menina levantou-se.",
+          "E espalhou-se aquela notícia por todo aquele país."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-8-17__a-filha-de-jairo-e-a-mulher-com-hemorragia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "24c6bc8f22cfdf7221b563b90e44bc505566c92d2a556a8f4ecfe5bd3e2f9f2c",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "39-8-26",
+        "book": "Mateus",
+        "chapter": 9,
+        "start": 27,
+        "end": 31,
+        "title": "A Cura de Dois Cegos",
+        "identificacao": "Mateus 9:27–31 — A Cura de Dois Cegos",
+        "version": "acf",
+        "verses": [
+          "E, partindo Jesus dali, seguiram-no dois cegos, clamando, e dizendo: Tem compaixão de nós, filho de Davi.",
+          "E, quando chegou à casa, os cegos se aproximaram dele; e Jesus disse-lhes: Credes vós que eu possa fazer isto? Disseram-lhe eles: Sim, Senhor.",
+          "Tocou então os olhos deles, dizendo: Seja-vos feito segundo a vossa fé.",
+          "E os olhos se lhes abriram. E Jesus ameaçou-os, dizendo: Olhai que ninguém o saiba.",
+          "Mas, tendo eles saído, divulgaram a sua fama por toda aquela terra."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-8-26__a-cura-de-dois-cegos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7988436d28cfbc1b0c6c9987cc28e4d38a3758a42c8ef572062fb4d796d88b6d",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "39-8-31",
+        "book": "Mateus",
+        "chapter": 9,
+        "start": 32,
+        "end": 34,
+        "title": "A Cura de um Mudo",
+        "identificacao": "Mateus 9:32–34 — A Cura de um Mudo",
+        "version": "acf",
+        "verses": [
+          "E, havendo-se eles retirado, trouxeram-lhe um homem mudo e endemoninhado.",
+          "E, expulso o demônio, falou o mudo; e a multidão se maravilhou, dizendo: Nunca tal se viu em Israel.",
+          "Mas os fariseus diziam: Ele expulsa os demônios pelo príncipe dos demônios."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-8-31__a-cura-de-um-mudo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "caf60abe69de4b350c9f8520d2a66f66996f23eefad8e7778f384d2f0bb16fba",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "39-8-34",
+        "book": "Mateus",
+        "chapter": 9,
+        "start": 35,
+        "end": 38,
+        "title": "A Seara É Grande",
+        "identificacao": "Mateus 9:35–38 — A Seara É Grande",
+        "version": "acf",
+        "verses": [
+          "E percorria Jesus todas as cidades e aldeias, ensinando nas sinagogas deles, e pregando o evangelho do reino, e curando todas as enfermidades e moléstias entre o povo.",
+          "E, vendo as multidões, teve grande compaixão delas, porque andavam cansadas e desgarradas, como ovelhas que não têm pastor.",
+          "Então, disse aos seus discípulos: A seara é realmente grande, mas poucos os ceifeiros.",
+          "Rogai, pois, ao Senhor da seara, que mande ceifeiros para a sua seara."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-8-34__a-seara-e-grande/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ee151309f3ce476222243a46bc1f560c8315f1ea951a321158518e8ac3a5c135",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "39-9-0",
+        "book": "Mateus",
+        "chapter": 10,
+        "start": 1,
+        "end": 15,
+        "title": "Os Doze Apóstolos",
+        "identificacao": "Mateus 10:1–15 — Os Doze Apóstolos",
+        "version": "acf",
+        "verses": [
+          "E, chamando os seus doze discípulos, deu-lhes poder sobre os espíritos imundos, para os expulsarem, e para curarem toda a enfermidade e todo o mal.",
+          "Ora, os nomes dos doze apóstolos são estes: O primeiro, Simão, chamado Pedro, e André, seu irmão; Tiago, filho de Zebedeu, e João, seu irmão;",
+          "Filipe e Bartolomeu; Tomé e Mateus, o publicano; Tiago, filho de Alfeu, e Lebeu, apelidado Tadeu;",
+          "Simão, o Cananita, e Judas Iscariotes, aquele que o traiu.",
+          "Jesus enviou estes doze, e lhes ordenou, dizendo: Não ireis pelo caminho dos gentios, nem entrareis em cidade de samaritanos;",
+          "Mas ide antes às ovelhas perdidas da casa de Israel;",
+          "E, indo, pregai, dizendo: É chegado o reino dos céus.",
+          "Curai os enfermos, limpai os leprosos, ressuscitai os mortos, expulsai os demônios; de graça recebestes, de graça dai.",
+          "Não possuais ouro, nem prata, nem cobre, em vossos cintos,",
+          "Nem alforges para o caminho, nem duas túnicas, nem alparcas, nem bordões; porque digno é o operário do seu alimento.",
+          "E, em qualquer cidade ou aldeia em que entrardes, procurai saber quem nela seja digno, e hospedai-vos aí, até que vos retireis.",
+          "E, quando entrardes nalguma casa, saudai-a;",
+          "E, se a casa for digna, desça sobre ela a vossa paz; mas, se não for digna, torne para vós a vossa paz.",
+          "E, se ninguém vos receber, nem escutar as vossas palavras, saindo daquela casa ou cidade, sacudi o pó dos vossos pés.",
+          "Em verdade vos digo que, no dia do juízo, haverá menos rigor para o país de Sodoma e Gomorra do que para aquela cidade."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-9-0__os-doze-apostolos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "bde16c04bec9da801a220a6235dbec4bcf58bb3f3875b6a3d18477e39f9120cb",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-10.md"
+    },
+    {
+      "p": {
+        "key": "39-9-15",
+        "book": "Mateus",
+        "chapter": 10,
+        "start": 16,
+        "end": 25,
+        "title": "Perseguições Anunciadas",
+        "identificacao": "Mateus 10:16–25 — Perseguições Anunciadas",
+        "version": "acf",
+        "verses": [
+          "Eis que vos envio como ovelhas ao meio de lobos; portanto, sede prudentes como as serpentes e inofensivos como as pombas.",
+          "Acautelai-vos, porém, dos homens; porque eles vos entregarão aos sinédrios, e vos açoitarão nas suas sinagogas;",
+          "E sereis até conduzidos à presença dos governadores, e dos reis, por causa de mim, para lhes servir de testemunho a eles, e aos gentios.",
+          "Mas, quando vos entregarem, não vos dê cuidado como, ou o que haveis de falar, porque naquela mesma hora vos será ministrado o que haveis de dizer.",
+          "Porque não sois vós quem falará, mas o Espírito de vosso Pai é que fala em vós.",
+          "E o irmão entregará à morte o irmão, e o pai o filho; e os filhos se levantarão contra os pais, e os matarão.",
+          "E odiados de todos sereis por causa do meu nome; mas aquele que perseverar até ao fim, esse será salvo.",
+          "Quando pois vos perseguirem nesta cidade, fugi para outra; porque em verdade vos digo que não acabareis de percorrer as cidades de Israel sem que venha o Filho do homem.",
+          "Não é o discípulo mais do que o mestre, nem o servo mais do que o seu senhor.",
+          "Basta ao discípulo ser como seu mestre, e ao servo como seu senhor. Se chamaram Belzebu ao pai de família, quanto mais aos seus domésticos?"
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-9-15__perseguicoes-anunciadas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e2aaf455a0cb3826ff7297906ffb1a017288bd831cc1cce22b9386a3a59c0718",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-10.md"
+    },
+    {
+      "p": {
+        "key": "39-9-25",
+        "book": "Mateus",
+        "chapter": 10,
+        "start": 26,
+        "end": 33,
+        "title": "A Quem Temer",
+        "identificacao": "Mateus 10:26–33 — A Quem Temer",
+        "version": "acf",
+        "verses": [
+          "Portanto, não os temais; porque nada há encoberto que não haja de revelar-se, nem oculto que não haja de saber-se.",
+          "O que vos digo em trevas dizei-o em luz; e o que escutais ao ouvido pregai-o sobre os telhados.",
+          "E não temais os que matam o corpo e não podem matar a alma; temei antes aquele que pode fazer perecer no inferno a alma e o corpo.",
+          "Não se vendem dois passarinhos por um ceitil? e nenhum deles cairá em terra sem a vontade de vosso Pai.",
+          "E até mesmo os cabelos da vossa cabeça estão todos contados.",
+          "Não temais, pois; mais valeis vós do que muitos passarinhos.",
+          "Portanto, qualquer que me confessar diante dos homens, eu o confessarei diante de meu Pai, que está nos céus.",
+          "Mas qualquer que me negar diante dos homens, eu o negarei também diante de meu Pai, que está nos céus."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-9-25__a-quem-temer/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ed4095184adf18ee43bf38c6416abb75117797a77725b2f1651cb238473bd675",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-10.md"
+    },
+    {
+      "p": {
+        "key": "39-9-33",
+        "book": "Mateus",
+        "chapter": 10,
+        "start": 34,
+        "end": 42,
+        "title": "Não Vim Trazer Paz",
+        "identificacao": "Mateus 10:34–42 — Não Vim Trazer Paz",
+        "version": "acf",
+        "verses": [
+          "Não cuideis que vim trazer a paz à terra; não vim trazer paz, mas espada;",
+          "Porque eu vim pôr em dissensão o homem contra seu pai, e a filha contra sua mãe, e a nora contra sua sogra;",
+          "E assim os inimigos do homem serão os seus familiares.",
+          "Quem ama o pai ou a mãe mais do que a mim não é digno de mim; e quem ama o filho ou a filha mais do que a mim não é digno de mim.",
+          "E quem não toma a sua cruz, e não segue após mim, não é digno de mim.",
+          "Quem achar a sua vida perdê-la-á; e quem perder a sua vida, por amor de mim, achá-la-á.",
+          "Quem vos recebe, a mim me recebe; e quem me recebe a mim, recebe aquele que me enviou.",
+          "Quem recebe um profeta em qualidade de profeta, receberá galardão de profeta; e quem recebe um justo na qualidade de justo, receberá galardão de justo.",
+          "E qualquer que tiver dado só que seja um copo de água fria a um destes pequenos, em nome de discípulo, em verdade vos digo que de modo algum perderá o seu galardão."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-9-33__nao-vim-trazer-paz/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3ca2e653f46796be00f3d1b9e47a97a8fff4568a82711ee1eb34d7f85ce1c993",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-10.md"
+    },
+    {
+      "p": {
+        "key": "39-10-0",
+        "book": "Mateus",
+        "chapter": 11,
+        "start": 1,
+        "end": 19,
+        "title": "Jesus e João Batista",
+        "identificacao": "Mateus 11:1–19 — Jesus e João Batista",
+        "version": "acf",
+        "verses": [
+          "E aconteceu que, acabando Jesus de dar instruções aos seus doze discípulos, partiu dali a ensinar e a pregar nas cidades deles.",
+          "E João, ouvindo no cárcere falar dos feitos de Cristo, enviou dois dos seus discípulos,",
+          "A dizer-lhe: És tu aquele que havia de vir, ou esperamos outro?",
+          "E Jesus, respondendo, disse-lhes: Ide, e anunciai a João as coisas que ouvis e vedes:",
+          "Os cegos vêem, e os coxos andam; os leprosos são limpos, e os surdos ouvem; os mortos são ressuscitados, e aos pobres é anunciado o evangelho.",
+          "E bem-aventurado é aquele que não se escandalizar em mim.",
+          "E, partindo eles, começou Jesus a dizer às turbas, a respeito de João: Que fostes ver no deserto? uma cana agitada pelo vento?",
+          "Sim, que fostes ver? um homem ricamente vestido? Os que trajam ricamente estão nas casas dos reis.",
+          "Mas, então que fostes ver? um profeta? Sim, vos digo eu, e muito mais do que profeta;",
+          "Porque é este de quem está escrito:Eis que diante da tua face envio o meu anjo,que preparará diante de ti o teu caminho.",
+          "Em verdade vos digo que, entre os que de mulher têm nascido, não apareceu alguém maior do que João o Batista; mas aquele que é o menor no reino dos céus é maior do que ele.",
+          "E, desde os dias de João o Batista até agora, se faz violência ao reino dos céus, e pela força se apoderam dele.",
+          "Porque todos os profetas e a lei profetizaram até João.",
+          "E, se quereis dar crédito, é este o Elias que havia de vir.",
+          "Quem tem ouvidos para ouvir, ouça.",
+          "Mas, a quem assemelharei esta geração? É semelhante aos meninos que se assentam nas praças, e clamam aos seus companheiros,",
+          "E dizem: Tocamo-vos flauta, e não dançastes; cantamo-vos lamentações, e não chorastes.",
+          "Porquanto veio João, não comendo nem bebendo, e dizem: Tem demônio.",
+          "Veio o Filho do homem, comendo e bebendo, e dizem: Eis aí um homem comilão e beberrão, amigo dos publicanos e pecadores. Mas a sabedoria é justificada por seus filhos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-10-0__jesus-e-joao-batista/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6170514a084489d90deed8ea0411f973824877d2d8f5593f3a43b82db301e4db",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-11.md"
+    },
+    {
+      "p": {
+        "key": "39-10-19",
+        "book": "Mateus",
+        "chapter": 11,
+        "start": 20,
+        "end": 24,
+        "title": "Ai das Cidades Impenitentes",
+        "identificacao": "Mateus 11:20–24 — Ai das Cidades Impenitentes",
+        "version": "acf",
+        "verses": [
+          "Então começou ele a lançar em rosto às cidades onde se operou a maior parte dos seus prodígios o não se haverem arrependido, dizendo:",
+          "Ai de ti, Corazim! ai de ti, Betsaida! porque, se em Tiro e em Sidom fossem feitos os prodígios que em vós se fizeram, há muito que se teriam arrependido, com saco e com cinza.",
+          "Por isso eu vos digo que haverá menos rigor para Tiro e Sidom, no dia do juízo, do que para vós.",
+          "E tu, Cafarnaum, que te ergues até ao céu, serás abatida até ao inferno; porque, se em Sodoma tivessem sido feitos os prodígios que em ti se operaram, teria ela permanecido até hoje.",
+          "Eu vos digo, porém, que haverá menos rigor para os de Sodoma, no dia do juízo, do que para ti."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-10-19__ai-das-cidades-impenitentes/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b0152670513554f259fc0152fd9ec318a3d506d6263eeee88d855ff2a9a88334",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-11.md"
+    },
+    {
+      "p": {
+        "key": "39-10-24",
+        "book": "Mateus",
+        "chapter": 11,
+        "start": 25,
+        "end": 30,
+        "title": "Vinde a Mim",
+        "identificacao": "Mateus 11:25–30 — Vinde a Mim",
+        "version": "acf",
+        "verses": [
+          "Naquele tempo, respondendo Jesus, disse: Graças te dou, ó Pai, Senhor do céu e da terra, que ocultaste estas coisas aos sábios e entendidos, e as revelaste aos pequeninos.",
+          "Sim, ó Pai, porque assim te aprouve.",
+          "Todas as coisas me foram entregues por meu Pai, e ninguém conhece o Filho, senão o Pai; e ninguém conhece o Pai, senão o Filho, e aquele a quem o Filho o quiser revelar.",
+          "Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.",
+          "Tomai sobre vós o meu jugo, e aprendei de mim, que sou manso e humilde de coração; e encontrareis descanso para as vossas almas.",
+          "Porque o meu jugo é suave e o meu fardo é leve."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-10-24__vinde-a-mim/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d12a127c5a06d2abf286a6e9e76c78a5a263f22453661e42ef6cd12fa0bf7e33",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-11.md"
+    },
+    {
+      "p": {
+        "key": "39-11-0",
+        "book": "Mateus",
+        "chapter": 12,
+        "start": 1,
+        "end": 8,
+        "title": "O Senhor do Sábado",
+        "identificacao": "Mateus 12:1–8 — O Senhor do Sábado",
+        "version": "acf",
+        "verses": [
+          "Naquele tempo passou Jesus pelas searas, em um sábado; e os seus discípulos, tendo fome, começaram a colher espigas, e a comer.",
+          "E os fariseus, vendo isto, disseram-lhe: Eis que os teus discípulos fazem o que não é lícito fazer num sábado.",
+          "Ele, porém, lhes disse: Não tendes lido o que fez Davi, quando teve fome, ele e os que com ele estavam?",
+          "Como entrou na casa de Deus, e comeu os pães da proposição, que não lhe era lícito comer, nem aos que com ele estavam, mas só aos sacerdotes?",
+          "Ou não tendes lido na lei que, aos sábados, os sacerdotes no templo violam o sábado, e ficam sem culpa?",
+          "Pois eu vos digo que está aqui quem é maior do que o templo.",
+          "Mas, se vós soubésseis o que significa: Misericórdia quero, e não sacrifício, não condenaríeis os inocentes.",
+          "Porque o Filho do homem até do sábado é Senhor."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-11-0__o-senhor-do-sabado/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c124c8595d0fc57cc9185f946c29de862527ab1f52395deb5b924a9a42bed7f3",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "39-11-8",
+        "book": "Mateus",
+        "chapter": 12,
+        "start": 9,
+        "end": 14,
+        "title": "O Homem da Mão Ressequida",
+        "identificacao": "Mateus 12:9–14 — O Homem da Mão Ressequida",
+        "version": "acf",
+        "verses": [
+          "E, partindo dali, chegou à sinagoga deles.",
+          "E, estava ali um homem que tinha uma das mãos mirrada; e eles, para o acusarem, o interrogaram, dizendo: É lícito curar nos sábados?",
+          "E ele lhes disse: Qual dentre vós será o homem que tendo uma ovelha, se num sábado ela cair numa cova, não lançará mão dela, e a levantará?",
+          "Pois, quanto mais vale um homem do que uma ovelha? É, por conseqüência, lícito fazer bem nos sábados.",
+          "Então disse àquele homem: Estende a tua mão. E ele a estendeu, e ficou sã como a outra.",
+          "E os fariseus, tendo saído, formaram conselho contra ele, para o matarem."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-11-8__o-homem-da-mao-ressequida/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b75ba13dd0f4628ef287b081a54790aa013b199ac3ca8b64807db1398e306872",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "39-11-14",
+        "book": "Mateus",
+        "chapter": 12,
+        "start": 15,
+        "end": 21,
+        "title": "O Servo Escolhido",
+        "identificacao": "Mateus 12:15–21 — O Servo Escolhido",
+        "version": "acf",
+        "verses": [
+          "Jesus, sabendo isso, retirou-se dali, e acompanharam-no grandes multidões, e ele curou a todas.",
+          "E recomendava-lhes rigorosamente que o não descobrissem,",
+          "Para que se cumprisse o que fora dito pelo profeta Isaías, que diz:",
+          "Eis aqui o meu servo, que escolhi,o meu amado, em quem a minha alma se compraz;porei sobre ele o meu espírito,e anunciará aos gentios o juízo.",
+          "Não contenderá, nem clamará,Nem alguém ouvirá pelas ruas a sua voz;",
+          "Não esmagará a cana quebrada,enão apagará o morrão que fumega,até que faça triunfar o juízo;",
+          "E no seu nome os gentios esperarão."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-11-14__o-servo-escolhido/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "fd2c440f861ce5f7ffd46fc6c298a3493a417551d04d50793277e7d516afd887",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "39-11-21",
+        "book": "Mateus",
+        "chapter": 12,
+        "start": 22,
+        "end": 37,
+        "title": "Jesus e Belzebu",
+        "identificacao": "Mateus 12:22–37 — Jesus e Belzebu",
+        "version": "acf",
+        "verses": [
+          "Trouxeram-lhe, então, um endemoninhado cego e mudo; e, de tal modo o curou, que o cego e mudo falava e via.",
+          "E toda a multidão se admirava e dizia: Não é este o Filho de Davi?",
+          "Mas os fariseus, ouvindo isto, diziam: Este não expulsa os demônios senão por Belzebu, príncipe dos demônios.",
+          "Jesus, porém, conhecendo os seus pensamentos, disse-lhes: Todo o reino dividido contra si mesmo é devastado; e toda a cidade, ou casa, dividida contra si mesma não subsistirá.",
+          "E, se Satanás expulsa a Satanás, está dividido contra si mesmo; como subsistirá, pois, o seu reino?",
+          "E, se eu expulso os demônios por Belzebu, por quem os expulsam então vossos filhos? Portanto, eles mesmos serão os vossos juízes.",
+          "Mas, se eu expulso os demônios pelo Espírito de Deus, logo é chegado a vós o reino de Deus.",
+          "Ou, como pode alguém entrar na casa do homem valente, e furtar os seus bens, se primeiro não maniatar o valente, saqueando então a sua casa?",
+          "Quem não é comigo é contra mim; e quem comigo não ajunta, espalha.",
+          "Portanto, eu vos digo: Todo o pecado e blasfêmia se perdoará aos homens; mas a blasfêmia contra o Espírito não será perdoada aos homens.",
+          "E, se qualquer disser alguma palavra contra o Filho do homem, ser-lhe-á perdoado; mas, se alguém falar contra o Espírito Santo, não lhe será perdoado, nem neste século nem no futuro.",
+          "Ou fazei a árvore boa, e o seu fruto bom, ou fazei a árvore má, e o seu fruto mau; porque pelo fruto se conhece a árvore.",
+          "Raça de víboras, como podeis vós dizer boas coisas, sendo maus? Pois do que há em abundância no coração, disso fala a boca.",
+          "O homem bom tira boas coisas do bom tesouro do seu coração, e o homem mau do mau tesouro tira coisas más.",
+          "Mas eu vos digo que de toda a palavra ociosa que os homens disserem hão de dar conta no dia do juízo.",
+          "Porque por tuas palavras serás justificado, e por tuas palavras serás condenado."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-11-21__jesus-e-belzebu/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6f9477d49b2d898dbe6e879abc6bd72070f21d6091de026f6a7151866757a78a",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "39-11-37",
+        "book": "Mateus",
+        "chapter": 12,
+        "start": 38,
+        "end": 42,
+        "title": "O Sinal de Jonas",
+        "identificacao": "Mateus 12:38–42 — O Sinal de Jonas",
+        "version": "acf",
+        "verses": [
+          "Então alguns dos escribas e dos fariseus tomaram a palavra, dizendo: Mestre, quiséramos ver da tua parte algum sinal.",
+          "Mas ele lhes respondeu, e disse: Uma geração má e adúltera pede um sinal, porém, não se lhe dará outro sinal senão o sinal do profeta Jonas;",
+          "Pois, como Jonas esteve três dias e três noites no ventre da baleia, assim estará o Filho do homem três dias e três noites no seio da terra.",
+          "Os ninivitas ressurgirão no juízo com esta geração, e a condenarão, porque se arrependeram com a pregação de Jonas. E eis que está aqui quem é maior do que Jonas.",
+          "A rainha do sul se levantará no dia do juízo com esta geração, e a condenará; porque veio dos confins da terra para ouvir a sabedoria de Salomão. E eis que está aqui quem é maior do que Salomão."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-11-37__o-sinal-de-jonas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "94df9809461eff98802db2a39482e075ac456a3641b85603d6df32f7cbc7fdb8",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "39-11-42",
+        "book": "Mateus",
+        "chapter": 12,
+        "start": 43,
+        "end": 45,
+        "title": "O Espírito Impuro que Volta",
+        "identificacao": "Mateus 12:43–45 — O Espírito Impuro que Volta",
+        "version": "acf",
+        "verses": [
+          "E, quando o espírito imundo tem saído do homem, anda por lugares áridos, buscando repouso, e não o encontra.",
+          "Então diz: Voltarei para a minha casa, de onde saí. E, voltando, acha-a desocupada, varrida e adornada.",
+          "Então vai, e leva consigo outros sete espíritos piores do que ele e, entrando, habitam ali; e são os últimos atos desse homem piores do que os primeiros. Assim acontecerá também a esta geração má."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-11-42__o-espirito-impuro-que-volta/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "cb7d81e4e3e68feae332731cc53273ab1b2170a32e438e6fef84f115bcee9c5d",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "39-11-45",
+        "book": "Mateus",
+        "chapter": 12,
+        "start": 46,
+        "end": 50,
+        "title": "A Mãe e os Irmãos de Jesus",
+        "identificacao": "Mateus 12:46–50 — A Mãe e os Irmãos de Jesus",
+        "version": "acf",
+        "verses": [
+          "E, falando ele ainda à multidão, eis que estavam fora sua mãe e seus irmãos, pretendendo falar-lhe.",
+          "E disse-lhe alguém: Eis que estão ali fora tua mãe e teus irmãos, que querem falar-te.",
+          "Ele, porém, respondendo, disse ao que lhe falara: Quem é minha mãe? E quem são meus irmãos?",
+          "E, estendendo a sua mão para os seus discípulos, disse: Eis aqui minha mãe e meus irmãos;",
+          "Porque, qualquer que fizer a vontade de meu Pai que está nos céus, este é meu irmão, e irmã e mãe."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-11-45__a-mae-e-os-irmaos-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "de34b5ae2dbba0d8a9c3127c2cae8af4d6e0f1948d8ed2d69ae824d10a99c800",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-12.md"
+    },
+    {
+      "p": {
+        "key": "39-12-0",
+        "book": "Mateus",
+        "chapter": 13,
+        "start": 1,
+        "end": 9,
+        "title": "A Parábola do Semeador",
+        "identificacao": "Mateus 13:1–9 — A Parábola do Semeador",
+        "version": "acf",
+        "verses": [
+          "Tendo Jesus saído de casa, naquele dia, estava assentado junto ao mar;",
+          "E ajuntou-se muita gente ao pé dele, de sorte que, entrando num barco, se assentou; e toda a multidão estava em pé na praia.",
+          "E falou-lhe de muitas coisas por parábolas, dizendo: Eis que o semeador saiu a semear.",
+          "E, quando semeava, uma parte da semente caiu ao pé do caminho, e vieram as aves, e comeram-na;",
+          "E outra parte caiu em pedregais, onde não havia terra bastante, e logo nasceu, porque não tinha terra funda;",
+          "Mas, vindo o sol, queimou-se, e secou-se, porque não tinha raiz.",
+          "E outra caiu entre espinhos, e os espinhos cresceram e sufocaram-na.",
+          "E outra caiu em boa terra, e deu fruto: um a cem, outro a sessenta e outro a trinta.",
+          "Quem tem ouvidos para ouvir, ouça."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-12-0__a-parabola-do-semeador/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6e66a4218b2cfd2c68f4d3e371d6ae28efdb957dc7ce21006bec88931b9aa964",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-13.md"
+    },
+    {
+      "p": {
+        "key": "39-12-9",
+        "book": "Mateus",
+        "chapter": 13,
+        "start": 10,
+        "end": 23,
+        "title": "Por que Jesus Fala em Parábolas",
+        "identificacao": "Mateus 13:10–23 — Por que Jesus Fala em Parábolas",
+        "version": "acf",
+        "verses": [
+          "E, acercando-se dele os discípulos, disseram-lhe: Por que lhes falas por parábolas?",
+          "Ele, respondendo, disse-lhes: Porque a vós é dado conhecer os mistérios do reino dos céus, mas a eles não lhes é dado;",
+          "Porque àquele que tem, se dará, e terá em abundância; mas àquele que não tem, até aquilo que tem lhe será tirado.",
+          "Por isso lhes falo por parábolas; porque eles, vendo, não vêem; e, ouvindo, não ouvem nem compreendem.",
+          "E neles se cumpre a profecia de Isaías, que diz:Ouvindo, ouvireis, mas não compreendereis,e, vendo, vereis, mas não percebereis.",
+          "Porque o coração deste povo está endurecido,E ouviram de mau grado com seus ouvidos,E fecharam seus olhos;Para que não vejam com os olhos,E ouçam com os ouvidos,e compreendam com o coração,e se convertam,e eu os cure.",
+          "Mas, bem-aventurados os vossos olhos, porque vêem, e os vossos ouvidos, porque ouvem.",
+          "Porque em verdade vos digo que muitos profetas e justos desejaram ver o que vós vedes, e não o viram; e ouvir o que vós ouvis, e não o ouviram.",
+          "Escutai vós, pois, a parábola do semeador.",
+          "Ouvindo alguém a palavra do reino, e não a entendendo, vem o maligno, e arrebata o que foi semeado no seu coração; este é o que foi semeado ao pé do caminho.",
+          "O que foi semeado em pedregais é o que ouve a palavra, e logo a recebe com alegria;",
+          "Mas não tem raiz em si mesmo, antes é de pouca duração; e, chegada a angústia e a perseguição, por causa da palavra, logo se ofende;",
+          "E o que foi semeado entre espinhos é o que ouve a palavra, mas os cuidados deste mundo, e a sedução das riquezas sufocam a palavra, e fica infrutífera;",
+          "Mas, o que foi semeado em boa terra é o que ouve e compreende a palavra; e dá fruto, e um produz cem, outro sessenta, e outro trinta."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-12-9__por-que-jesus-fala-em-parabolas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c806d2357e4e07f3c65763bd0193206e1f317e5e94e9b252482720391136c572",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-13.md"
+    },
+    {
+      "p": {
+        "key": "39-12-23",
+        "book": "Mateus",
+        "chapter": 13,
+        "start": 24,
+        "end": 30,
+        "title": "O Trigo e o Joio",
+        "identificacao": "Mateus 13:24–30 — O Trigo e o Joio",
+        "version": "acf",
+        "verses": [
+          "Propôs-lhes outra parábola, dizendo: O reino dos céus é semelhante ao homem que semeia a boa semente no seu campo;",
+          "Mas, dormindo os homens, veio o seu inimigo, e semeou joio no meio do trigo, e retirou-se.",
+          "E, quando a erva cresceu e frutificou, apareceu também o joio.",
+          "E os servos do pai de família, indo ter com ele, disseram-lhe: Senhor, não semeaste tu, no teu campo, boa semente? Por que tem, então, joio?",
+          "E ele lhes disse: Um inimigo é quem fez isso. E os servos lhe disseram: Queres pois que vamos arrancá-lo?",
+          "Ele, porém, lhes disse: Não; para que, ao colher o joio, não arranqueis também o trigo com ele.",
+          "Deixai crescer ambos juntos até à ceifa; e, por ocasião da ceifa, direi aos ceifeiros: Colhei primeiro o joio, e atai-o em molhos para o queimar; mas, o trigo, ajuntai-o no meu celeiro."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-12-23__o-trigo-e-o-joio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1f38063c8aafbf1db608b95501cf88b6b219c5b78113945069d9d55e6f885f79",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-13.md"
+    },
+    {
+      "p": {
+        "key": "39-12-30",
+        "book": "Mateus",
+        "chapter": 13,
+        "start": 31,
+        "end": 43,
+        "title": "O Grão de Mostarda e o Fermento",
+        "identificacao": "Mateus 13:31–43 — O Grão de Mostarda e o Fermento",
+        "version": "acf",
+        "verses": [
+          "Outra parábola lhes propôs, dizendo: O reino dos céus é semelhante ao grão de mostarda que o homem, pegando nele, semeou no seu campo;",
+          "O qual é, realmente, a menor de todas as sementes; mas, crescendo, é a maior das plantas, e faz-se uma árvore, de sorte que vêm as aves do céu, e se aninham nos seus ramos.",
+          "Outra parábola lhes disse: O reino dos céus é semelhante ao fermento, que uma mulher toma e introduz em três medidas de farinha, até que tudo esteja levedado.",
+          "Tudo isto disse Jesus, por parábolas à multidão, e nada lhes falava sem parábolas;",
+          "Para que se cumprisse o que fora dito pelo profeta, que disse: Abrirei em parábolas a minha boca; Publicarei coisas ocultas desde a fundação do mundo.",
+          "Então, tendo despedido a multidão, foi Jesus para casa. E chegaram ao pé dele os seus discípulos, dizendo: Explica-nos a parábola do joio do campo.",
+          "E ele, respondendo, disse-lhes: O que semeia a boa semente, é o Filho do homem;",
+          "O campo é o mundo; e a boa semente são os filhos do reino; e o joio são os filhos do maligno;",
+          "O inimigo, que o semeou, é o diabo; e a ceifa é o fim do mundo; e os ceifeiros são os anjos.",
+          "Assim como o joio é colhido e queimado no fogo, assim será na consumação deste mundo.",
+          "Mandará o Filho do homem os seus anjos, e eles colherão do seu reino tudo o que causa escândalo, e os que cometem iniqüidade.",
+          "E lançá-los-ão na fornalha de fogo; ali haverá pranto e ranger de dentes.",
+          "Então os justos resplandecerão como o sol, no reino de seu Pai. Quem tem ouvidos para ouvir, ouça."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-12-30__o-grao-de-mostarda-e-o-fermento/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "9e9a6a4d8cf301693c59e249daeb8209ca88edd1b12bcd7f632463cac0f8ff0a",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-13.md"
+    },
+    {
+      "p": {
+        "key": "39-12-43",
+        "book": "Mateus",
+        "chapter": 13,
+        "start": 44,
+        "end": 46,
+        "title": "O Tesouro Escondido e a Pérola",
+        "identificacao": "Mateus 13:44–46 — O Tesouro Escondido e a Pérola",
+        "version": "acf",
+        "verses": [
+          "Também o reino dos céus é semelhante a um tesouro escondido num campo, que um homem achou e escondeu; e, pelo gozo dele, vai, vende tudo quanto tem, e compra aquele campo.",
+          "Outrossim o reino dos céus é semelhante ao homem, negociante, que busca boas pérolas;",
+          "E, encontrando uma pérola de grande valor, foi, vendeu tudo quanto tinha, e comprou-a."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-12-43__o-tesouro-escondido-e-a-perola/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e81d73c8c0758070367114f6ef48dc55ca1418dca3e2af33327e397fd2b5afb7",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-13.md"
+    },
+    {
+      "p": {
+        "key": "39-12-46",
+        "book": "Mateus",
+        "chapter": 13,
+        "start": 47,
+        "end": 52,
+        "title": "A Rede",
+        "identificacao": "Mateus 13:47–52 — A Rede",
+        "version": "acf",
+        "verses": [
+          "Igualmente o reino dos céus é semelhante a uma rede lançada ao mar, e que apanha toda a qualidade de peixes.",
+          "E, estando cheia, a puxam para a praia; e, assentando-se, apanham para os cestos os bons; os ruins, porém, lançam fora.",
+          "Assim será na consumação dos séculos: virão os anjos, e separarão os maus de entre os justos,",
+          "E lançá-los-ão na fornalha de fogo; ali haverá pranto e ranger de dentes.",
+          "E disse-lhes Jesus: Entendestes todas estas coisas? Disseram-lhe eles: Sim, Senhor.",
+          "E ele disse-lhes: Por isso, todo o escriba instruído acerca do reino dos céus é semelhante a um pai de família, que tira do seu tesouro coisas novas e velhas."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-12-46__a-rede/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7f923c66a4efb66c84d6cda722a2dd8516014b19576c4ab66bfcdb258e9c6d43",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-13.md"
+    },
+    {
+      "p": {
+        "key": "39-12-52",
+        "book": "Mateus",
+        "chapter": 13,
+        "start": 53,
+        "end": 58,
+        "title": "Jesus Rejeitado em Nazaré",
+        "identificacao": "Mateus 13:53–58 — Jesus Rejeitado em Nazaré",
+        "version": "acf",
+        "verses": [
+          "E aconteceu que Jesus, concluindo estas parábolas, se retirou dali.",
+          "E, chegando à sua pátria, ensinava-os na sinagoga deles, de sorte que se maravilhavam, e diziam: De onde veio a este a sabedoria, e estas maravilhas?",
+          "Não é este o filho do carpinteiro? e não se chama sua mãe Maria, e seus irmãos Tiago, e José, e Simão, e Judas?",
+          "E não estão entre nós todas as suas irmãs? De onde lhe veio, pois, tudo isto?",
+          "E escandalizavam-se nele. Jesus, porém, lhes disse: Não há profeta sem honra, a não ser na sua pátria e na sua casa.",
+          "E não fez ali muitas maravilhas, por causa da incredulidade deles."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-12-52__jesus-rejeitado-em-nazare/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1b4e474c2c6a4f21f8faf47d0c6717800f82892e13986ee4e6c4899c1fe63dda",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-13.md"
+    },
+    {
+      "p": {
+        "key": "39-13-0",
+        "book": "Mateus",
+        "chapter": 14,
+        "start": 1,
+        "end": 12,
+        "title": "A Morte de João Batista",
+        "identificacao": "Mateus 14:1–12 — A Morte de João Batista",
+        "version": "acf",
+        "verses": [
+          "Naquele tempo ouviu Herodes, o tetrarca, a fama de Jesus,",
+          "E disse aos seus criados: Este é João o Batista; ressuscitou dos mortos, e por isso estas maravilhas operam nele.",
+          "Porque Herodes tinha prendido João, e tinha-o maniatado e encerrado no cárcere, por causa de Herodias, mulher de seu irmão Filipe;",
+          "Porque João lhe dissera: Não te é lícito possuí-la.",
+          "E, querendo matá-lo, temia o povo; porque o tinham como profeta.",
+          "Festejando-se, porém, o dia natalício de Herodes, dançou a filha de Herodias diante dele, e agradou a Herodes.",
+          "Por isso prometeu, com juramento, dar-lhe tudo o que pedisse;",
+          "E ela, instruída previamente por sua mãe, disse: Dá-me aqui, num prato, a cabeça de João o Batista.",
+          "E o rei afligiu-se, mas, por causa do juramento, e dos que estavam à mesa com ele, ordenou que se lhe desse.",
+          "E mandou degolar João no cárcere.",
+          "E a sua cabeça foi trazida num prato, e dada à jovem, e ela a levou a sua mãe.",
+          "E chegaram os seus discípulos, e levaram o corpo, e o sepultaram; e foram anunciá-lo a Jesus."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-13-0__a-morte-de-joao-batista/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e382b2f4df8221d763f018f8bdbffc30424e60c00a52b1eac6380e15ca4e9ba9",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-14.md"
+    },
+    {
+      "p": {
+        "key": "39-13-12",
+        "book": "Mateus",
+        "chapter": 14,
+        "start": 13,
+        "end": 21,
+        "title": "A Alimentação dos Cinco Mil",
+        "identificacao": "Mateus 14:13–21 — A Alimentação dos Cinco Mil",
+        "version": "acf",
+        "verses": [
+          "E Jesus, ouvindo isto, retirou-se dali num barco, para um lugar deserto, apartado; e, sabendo-o o povo, seguiu-o a pé desde as cidades.",
+          "E, Jesus, saindo, viu uma grande multidão, e possuído de íntima compaixão para com ela, curou os seus enfermos.",
+          "E, sendo chegada a tarde, os seus discípulos aproximaram-se dele, dizendo: O lugar é deserto, e a hora é já avançada; despede a multidão, para que vão pelas aldeias, e comprem comida para si.",
+          "Jesus, porém, lhes disse: Não é mister que vão; dai-lhes vós de comer.",
+          "Então eles lhe disseram: Não temos aqui senão cinco pães e dois peixes.",
+          "E ele disse: Trazei-mos aqui.",
+          "E, tendo mandado que a multidão se assentasse sobre a erva, tomou os cinco pães e os dois peixes, e, erguendo os olhos ao céu, os abençoou, e, partindo os pães, deu-os aos discípulos, e os discípulos à multidão.",
+          "E comeram todos, e saciaramse; e levantaram dos pedaços, que sobejaram, doze alcofas cheias.",
+          "E os que comeram foram quase cinco mil homens, além das mulheres e crianças."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-13-12__a-alimentacao-dos-cinco-mil/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "00dcd727b2bbcf6438f51710966e969297da5fc222da73079e6cc2249d8d7f5f",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-14.md"
+    },
+    {
+      "p": {
+        "key": "39-13-21",
+        "book": "Mateus",
+        "chapter": 14,
+        "start": 22,
+        "end": 33,
+        "title": "Jesus Anda sobre o Mar",
+        "identificacao": "Mateus 14:22–33 — Jesus Anda sobre o Mar",
+        "version": "acf",
+        "verses": [
+          "E logo ordenou Jesus que os seus discípulos entrassem no barco, e fossem adiante para o outro lado, enquanto despedia a multidão.",
+          "E, despedida a multidão, subiu ao monte para orar, à parte. E, chegada já a tarde, estava ali só.",
+          "E o barco estava já no meio do mar, açoitado pelas ondas; porque o vento era contrário;",
+          "Mas, à quarta vigília da noite, dirigiu-se Jesus para eles, andan-do por cima do mar.",
+          "E os discípulos, vendo-o an-dando sobre o mar, assustaram-se, dizendo: É um fantasma. E gritaram com medo.",
+          "Jesus, porém, lhes falou logo, dizendo: Tende bom ânimo, sou eu, não temais.",
+          "E respondeu-lhe Pedro, e disse: Senhor, se és tu, manda-me ir ter contigo por cima das águas.",
+          "E ele disse: Vem. E Pedro, descendo do barco, andou sobre as águas para ir ter com Jesus.",
+          "Mas, sentindo o vento forte, teve medo; e, começando a ir para o fundo, clamou, dizendo: Senhor, salva-me!",
+          "E logo Jesus, estendendo a mão, segurou-o, e disse-lhe: Homem de pouca fé, por que duvidaste?",
+          "E, quando subiram para o barco, acalmou o vento.",
+          "Então aproximaram-se os que estavam no barco, e adoraram-no, dizendo: És verdadeiramente o Filho de Deus."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-13-21__jesus-anda-sobre-o-mar/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "53ce442125edc03cbef83e430b7cc602f6e199d320f468d5d21eadb3acc007d1",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-14.md"
+    },
+    {
+      "p": {
+        "key": "39-13-33",
+        "book": "Mateus",
+        "chapter": 14,
+        "start": 34,
+        "end": 36,
+        "title": "Curas em Genesaré",
+        "identificacao": "Mateus 14:34–36 — Curas em Genesaré",
+        "version": "acf",
+        "verses": [
+          "E, tendo passado para o outro lado, chegaram à terra de Genesaré.",
+          "E, quando os homens daquele lugar o conheceram, mandaram por todas aquelas terras em redor e trouxeram-lhe todos os que estavam enfermos.",
+          "E rogavam-lhe que ao menos eles pudessem tocar a orla da sua roupa; e todos os que a tocavam ficavam sãos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-13-33__curas-em-genesare/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "2c1e60f67ca738a7752848ab48ffdb5c932440496a613242714ac75d9f497fc5",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-14.md"
+    }
+  ],
+  "bookComplete": false
+}

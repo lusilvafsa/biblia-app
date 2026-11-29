@@ -1,0 +1,134 @@
+{
+  "id": "lote-0046-recuperacao-0001",
+  "status": "resolvido/diagnostico completo salvo limite do Bad Request",
+  "workingDirectories": {
+    "hashCommands": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374",
+    "firstMarkdownNode": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374",
+    "firstAuditNode": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle",
+    "officialHashSuccessful": "/data/data/com.termux/files/home/biblia-app"
+  },
+  "failures": [
+    {
+      "operation": "sha256sum ../../www/data/{titleStudies.js,verseCommentaryExtra.js,js/features/bible/reader.js}",
+      "cause": "cwd era a raiz da pasta de produção; ../../www resolvia para /data/data/com.termux/files/home/www, fora da raiz real do projeto.",
+      "exactShellError": "sha256sum: ../../www/data/titleStudies.js: No such file or directory\nsha256sum: ../../www/data/verseCommentaryExtra.js: No such file or directory\nsha256sum: ../../www/js/features/bible/reader.js: No such file or directory",
+      "correction": "Executado da raiz do projeto, usando caminhos project-relative; hashes conferidos contra RETOMADA-0045."
+    },
+    {
+      "operation": "markdown export Node, tentativa inicial",
+      "cause": "require relativo incorreto para cwd da raiz de produção: ../../scripts deveria ser ../scripts.",
+      "exactError": "node:internal/modules/cjs/loader:1607\n  throw err;\n  ^\n\nError: Cannot find module '../../scripts/title-studies/core.cjs'\nRequire stack:\n- /data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/[stdin]\n    at Module._resolveFilename (node:internal/modules/cjs/loader:1607:15)\n    at wrapResolveFilename (node:internal/modules/cjs/loader:1181:27)\n    at defaultResolveImpl (node:internal/modules/cjs/loader:1073:19)\n    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1079:22)\n    at Module._load (node:internal/modules/cjs/loader:1239:37)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:243:24)\n    at Module.require (node:internal/modules/cjs/loader:1491:12)\n    at require (node:internal/modules/helpers:135:16)\n    at [stdin]:1:132 {\n  code: 'MODULE_NOT_FOUND',\n  requireStack: [\n    '/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/[stdin]'\n  ]\n}\nNode.js v26.13.0",
+      "correction": "A chamada posterior corrigiu o require para ../scripts/title-studies/core.cjs; exportação criada."
+    },
+    {
+      "operation": "primeiro Node da auditoria de entrada",
+      "cause": "cwd estava em controle, mas os nomes passados já começavam com controle/, duplicando o segmento.",
+      "exactError": "node:fs:624\n    return binding.readFileUtf8(path, stringToFlags(options.flag));\n                   ^\n\nError: ENOENT: no such file or directory, open 'controle/marcos-lote0045-01.json'\n    at Object.readFileSync (node:fs:624:20)\n    at [stdin]:3:189\n    at runScriptInThisContext (node:internal/vm:219:10)\n    at node:internal/process/execution:451:12\n    at [stdin]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:449:60)\n    at evalFunction (node:internal/process/execution:283:30)\n    at evalTypeScript (node:internal/process/execution:295:3)\n    at node:internal/main/eval_stdin:53:5\nNode.js v26.13.0",
+      "correction": "A tentativa subsequente usou nomes relativos ao cwd; no lote 0046, a auditoria final passou com 40 chaves únicas e zero falhas."
+    },
+    {
+      "operation": "Bad Request final",
+      "cause": "Não há mensagem capturada no stderr dos comandos, arquivo de execução ou logs do lote. A resposta exata parece ter ocorrido fora do processo de shell; sua origem e payload não podem ser determinados pelas evidências disponíveis.",
+      "effect": "A auditoria do filesystem confirma que os 40 candidatos e os 8 Markdown locais já estavam gravados; faltavam cópias Downloads e controles finais. Não atribuir uma causa técnica especulativa."
+    },
+    {
+      "operation": "última conferência de hashes nesta auditoria",
+      "workingDirectory": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374",
+      "exactShellError": "sha256sum: www/data/titleStudies.js: No such file or directory\nsha256sum: www/data/verseCommentaryExtra.js: No such file or directory\nsha256sum: www/js/features/bible/reader.js: No such file or directory",
+      "cause": "O comando voltou a usar caminhos relativos à raiz do projeto embora estivesse na raiz da pasta de produção.",
+      "correction": "Reexecutado imediatamente com ../www/...; os três hashes coincidiram com RETOMADA-0045."
+    }
+  ],
+  "hashManifest": {
+    "path": "controle/HASHES-LOTE-0046-recuperacao-0001.sha256",
+    "sha256": "90a0fd7baa3961ba81849adaf1d5423426f812b073f87ed941850fb661c90c6b",
+    "markdownManifestOriginal": "lucas/markdown-lote-0046/hashes-markdown-lote-0046.sha256",
+    "originalManifestSHA256": "2f049cec3f222913809417aed91e4cd0ab1106dc13f6da9a848cbd34f50dbba8",
+    "originalManifestEntriesVerified": 9
+  },
+  "state": {
+    "newCandidates": 40,
+    "validCandidates": 40,
+    "keys": [
+      "41-1-7",
+      "41-1-20",
+      "41-1-40",
+      "41-2-0",
+      "41-2-20",
+      "41-2-22",
+      "41-3-0",
+      "41-3-13",
+      "41-3-30",
+      "41-3-37",
+      "41-3-41",
+      "41-4-0",
+      "41-4-11",
+      "41-4-16",
+      "41-4-26",
+      "41-4-32",
+      "41-5-0",
+      "41-5-5",
+      "41-5-11",
+      "41-5-16",
+      "41-5-26",
+      "41-5-36",
+      "41-5-42",
+      "41-5-45",
+      "41-6-0",
+      "41-6-10",
+      "41-6-17",
+      "41-6-35",
+      "41-7-0",
+      "41-7-3",
+      "41-7-15",
+      "41-7-18",
+      "41-7-21",
+      "41-7-25",
+      "41-7-39",
+      "41-8-0",
+      "41-8-6",
+      "41-8-9",
+      "41-8-17",
+      "41-8-27"
+    ],
+    "lastProduced": {
+      "ref": "Lucas 9:28–36",
+      "key": "41-8-27"
+    },
+    "next": {
+      "ref": "Lucas 9:37–45",
+      "key": "41-8-36"
+    },
+    "chapterMarkdown": {
+      "complete": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "partial": [
+        {
+          "chapter": 9,
+          "produced": 5,
+          "expected": 9
+        }
+      ],
+      "candidateKeysWithoutMarkdown": [],
+      "chapterExportsMissingFromManifest": [],
+      "duplicates": [],
+      "gaps": []
+    },
+    "downloadsCopiedAndVerified": 11
+  },
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "officialHashesMatchResume0045": true,
+  "authorizedAtos6ChangesPreserved": true,
+  "noOfficialFilesModified": true
+}

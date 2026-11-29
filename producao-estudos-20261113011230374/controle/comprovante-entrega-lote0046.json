@@ -1,0 +1,25 @@
+{
+  "batch": "0046",
+  "book": "Lucas",
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0046",
+  "files": {
+    "lucas-capitulo-02.md": "3ab4d6c5b0ed273745d1508389f239a9dd8b65554966ad865461adbcbfbdae68",
+    "lucas-capitulo-03.md": "ae7bb9550cd1f2cb5dfff862ae266da37c2837f340c1a925e3d1cbd11b2f4ce4",
+    "lucas-capitulo-04.md": "55f02fd4f24e494cd2cbd995219e2f64323c47b1c4d157c5178ffa05f77a8eb5",
+    "lucas-capitulo-05.md": "f4dcb6cd229fb277eb11bcd603349d2a3ba8fd27ac92be8f9b14e248358d90eb",
+    "lucas-capitulo-06.md": "a0b5652b57347e683e5403b13f6888fe2ce659af92eaa5d98cf6dc6f50246767",
+    "lucas-capitulo-07.md": "d3a621ac1b19d10b96f2816507b408021c133be4774b5eadbbb9412c80513b18",
+    "lucas-capitulo-08.md": "40fbdeca4c23ba550a97599ad0054bb467217cd21a23a95a4290bd71ed029c2f",
+    "lucas-capitulo-09-parcial.md": "543e75cc9194690b4ea2345ef1a6d5c50d74d07202ead9df023b7a5323b216f9",
+    "relatorio-lote-0046.md": "ae9d35a97dc3a211c0f631ee4b7ebd9dfd62a35cfcde5996853d9bbfa454fe4e",
+    "hashes-markdown-lote-0046.sha256": "2f049cec3f222913809417aed91e4cd0ab1106dc13f6da9a848cbd34f50dbba8",
+    "indice-lote-0046.json": "ff1c11bceecadc2fe2a60698e95cb2e159252596120d3343df38ccf398a2caf2"
+  },
+  "filesCopied": 11,
+  "hashesVerified": true,
+  "newFilesOnly": true,
+  "sourceDirectory": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0046",
+  "newStudies": 40,
+  "validStudies": 40,
+  "editorialPending": 40
+}

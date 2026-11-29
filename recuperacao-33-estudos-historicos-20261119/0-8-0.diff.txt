@@ -1,0 +1,7 @@
+    +  '0-8-0': {
+    +    ref: 'Gênesis 9:1',
+    +    explicacao: 'Deus abençoa Noé e seus filhos e lhes confia novamente a tarefa de povoar a terra.',
+    +    contexto: 'Depois do dilúvio, a bênção retoma a ordem dada à humanidade na criação, em Gênesis 1:28.',
+    +    aplicacao: 'O recomeço é apresentado como oportunidade e responsabilidade de construir uma vida que respeite a criação.',
+    +    conceitos: 'A bênção da fecundidade conecta o mundo renovado à história da criação.',
+    +  },

@@ -1,0 +1,16 @@
+{
+  "type": "retomada-correction",
+  "sourceControl": "PROGRESSO-LOTE-002.json",
+  "previousNext": "Atos 1:21–28",
+  "verifiedAgainst": "www/data/bible/acf/43.json",
+  "chapter1VerseCount": 26,
+  "invalidReferences": [
+    "Atos 1:27",
+    "Atos 1:28"
+  ],
+  "correctedSequence": [
+    "Atos 1:21–26",
+    "Atos 2:1–4"
+  ],
+  "preservedOriginalControl": true
+}

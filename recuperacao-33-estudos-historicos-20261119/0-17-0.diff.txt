@@ -1,0 +1,7 @@
+    +  '0-17-0': {
+    +    ref: 'Gênesis 18:1',
+    +    explicacao: 'O Senhor aparece a Abraão junto aos carvalhais de Manre, enquanto ele descansa perto de sua tenda no calor do dia.',
+    +    contexto: 'A cena retoma o lugar onde Abraão havia acampado e prepara o encontro com três visitantes.',
+    +    aplicacao: 'O relato apresenta a visita divina dentro de uma situação cotidiana de descanso e hospitalidade.',
+    +    conceitos: 'A narrativa identifica o visitante como o Senhor, mas logo descreve três homens; as tradições explicam essa relação de modos distintos.',
+    +  },

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "group": "007",
+  "status": "aprovado_editorialmente_pendente_de_incorporacao_oficial",
+  "officialFile": "www/data/verseCommentaryExtra.js",
+  "officialSha256Before": "cf75ad647448e6011f452c5e2714ed69bfb7b546a692ab9cf799fabc71905942",
+  "officialSha256After": "cf75ad647448e6011f452c5e2714ed69bfb7b546a692ab9cf799fabc71905942",
+  "officialFileModified": "false",
+  "historicalCandidatesPreserved": "true",
+  "preservedExistingSuccessor": {
+    "path": "atos5/lote-004-v2.mjs",
+    "sha256": "97f9ae249d636bebdff0cf7a452f3d14126d5ba734296a3cc7c8ee1ffc654fd8",
+    "records": [
+      "Atos 5:33",
+      "Atos 5:34"
+    ]
+  },
+  "successors": [
+    {
+      "reference": "Atos 2:3",
+      "key": "43-1-2",
+      "source": {
+        "path": "atos2/lote-001.mjs",
+        "sha256": "e5199888dbb8bb48489ec9ee19945609ccbae0f77b3df037be403a9e15ce1eca"
+      },
+      "successor": {
+        "path": "atos2/lote-001-v2.mjs",
+        "sha256": "19b5815e1de1251142932c3936425cf6e9826f78bd20d30f30c06b46edd65414"
+      },
+      "fields": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "validation": "node --check OK; import OK; chave/ref/campos iguais ao texto aprovado"
+    },
+    {
+      "reference": "Atos 4:10",
+      "key": "43-3-9",
+      "source": {
+        "path": "atos4/lote-001.mjs",
+        "sha256": "96c7e56c8d843f97ea2aca41f4daaf9eabb11251a526cf363490424e4628a7bd"
+      },
+      "successor": {
+        "path": "atos4/lote-001-v2.mjs",
+        "sha256": "14644c2593d9a25bd06fb6249c38595445a455f9d070cff4f51b8a2468877ed3"
+      },
+      "fields": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "validation": "node --check OK; import OK; chave/ref/campos iguais ao texto aprovado"
+    },
+    {
+      "reference": "Atos 5:1",
+      "key": "43-4-0",
+      "source": {
+        "path": "atos5/lote-001.mjs",
+        "sha256": "510726fa8c72eed43657912d643da0962a9b6bff4979b82890780cb3a2d958d5"
+      },
+      "successor": {
+        "path": "atos5/lote-001-v2.mjs",
+        "sha256": "aaed9c666aa2e39b14e73ed6db598c6610134160030ff367e401ba0783dd37a9"
+      },
+      "fields": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "validation": "node --check OK; import OK; chave/ref/campos iguais ao texto aprovado"
+    },
+    {
+      "reference": "Atos 5:13",
+      "key": "43-4-12",
+      "source": {
+        "path": "atos5/lote-002.mjs",
+        "sha256": "0a320fd4ecc609d82ab84859306d68113bcd36eb45d37c0e31e8c70517b2b1fd"
+      },
+      "successor": {
+        "path": "atos5/lote-002-v2.mjs",
+        "sha256": "ed514f9664a2ea1d9c39571797c75eb0d21516e07200edb65ddcfe9fa4019a90"
+      },
+      "fields": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "validation": "node --check OK; import OK; chave/ref/campos iguais ao texto aprovado"
+    },
+    {
+      "reference": "Atos 5:28",
+      "key": "43-4-27",
+      "source": {
+        "path": "atos5/lote-004.mjs",
+        "sha256": "451c68a30a70d99ce0be4e5f919d89b39c32368b1a2af7d5c4ecf0cbe3671ad4"
+      },
+      "successor": {
+        "path": "atos5/lote-004-v3.mjs",
+        "sha256": "54b52f686bdf4b48aa287195cef9acca414a5fc9e099a5b5fe0b4e3dac656d09"
+      },
+      "fields": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "validation": "node --check OK; import OK; chave/ref/campos iguais ao texto aprovado"
+    }
+  ],
+  "controlDocuments": [
+    {
+      "path": "REGISTRO-SUCESSAO-EDITORIAL-007.md",
+      "sha256": "34eeb38312858fc8dbe90502c60c44da7278bb886c074026fb098dff79ad15cc"
+    }
+  ],
+  "validation": {
+    "sourceHashes": "5/5 aprovados",
+    "destinationCollisionChecks": "5/5 livres antes da criação",
+    "syntax": "5/5 node --check aprovados",
+    "import": "5/5 importados",
+    "singleExpectedKey": "5/5",
+    "referencesAndFields": "5/5 exatos",
+    "officialHashUnchanged": true,
+    "oldLote004V2Preserved": true
+  }
+}

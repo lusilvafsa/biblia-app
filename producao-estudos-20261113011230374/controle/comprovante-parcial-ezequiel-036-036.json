@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "036-036",
+  "studies": 2,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-36.md": "b34ef35eafbc7a50c8945f727aa42d6a198a7c9f9c43edddaf241db1270285af",
+    "relatorio-parcial-036-036.md": "47d688cbf08c607d680a6314e994cedd5f15670148c31f5ebb2886708c91ee36",
+    "hashes-parcial-036-036.sha256": "4e124a30ba185920c35a908850a4ab999188e6894138d56bb8b0fbcc0219d1dd"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

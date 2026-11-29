@@ -1,0 +1,11 @@
+{
+  "id": "lote0050-controles-0002",
+  "date": "2026-11-14",
+  "type": "controle-intermediario-supersedido",
+  "description": "Durante a recuperação da colisão, foi criado o recibo comprovante-controles-lote0050-v2.json antes de a cópia sucessora ocorrer. Seu campo hashesVerified=true era prematuro e não constitui evidência de entrega. O recibo e a retomada v2 são preservados para histórico, mas supersedidos por recibo e retomada v3 após cópia e conferência reais.",
+  "supersededFiles": [
+    "controle/comprovante-controles-lote0050-v2.json",
+    "controle/RETOMADA-0050-v2.json"
+  ],
+  "validEvidence": "Somente o recibo v3 e o manifesto de controle posterior à verificação comprovam a cópia final."
+}

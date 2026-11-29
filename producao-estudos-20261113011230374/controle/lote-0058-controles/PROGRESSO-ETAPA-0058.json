@@ -1,0 +1,36 @@
+{
+  "batch": "0058",
+  "producedThisExecution": 40,
+  "producedTotal": 1881,
+  "totalExpected": 2016,
+  "pending": 135,
+  "completedProductionBooks": 54,
+  "booksCompletedThisExecution": [
+    "2 Tessalonicenses",
+    "1 Timóteo",
+    "2 Timóteo"
+  ],
+  "currentBook": {
+    "name": "Tito",
+    "produced": 5,
+    "expected": 8,
+    "pending": 3,
+    "chapterMarkdownDelivered": [
+      1,
+      2
+    ]
+  },
+  "completeChapterMarkdownThisExecution": 15,
+  "partialChapterMarkdownThisExecution": 0,
+  "validated": 40,
+  "errors": 0,
+  "warnings": 0,
+  "editorialReview": "pendente para todos",
+  "legacyDownloadFilesVerified": 37,
+  "actualMarkdownFilesDeliveredThisExecution": 15,
+  "next": {
+    "book": "Tito",
+    "key": "55-2-0",
+    "identificacao": "Tito 3:1–8 — Submissão e Bondade"
+  }
+}

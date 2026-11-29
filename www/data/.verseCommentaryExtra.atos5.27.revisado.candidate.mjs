@@ -1,0 +1,9 @@
+export const VERSE_COMMENTARY_EXTRA = {
+  '43-4-26': {
+    ref: "Atos 5:27",
+    explicacao: "Os apóstolos são conduzidos pelos servidores e apresentados diante do conselho, reunido para tratar da atuação deles. O sumo sacerdote assume a palavra e começa a interrogá-los, dando início a um novo momento de confronto entre as autoridades religiosas e os discípulos de Jesus. A apresentação dos apóstolos demonstra que, apesar de terem sido libertados da prisão, ainda precisariam responder às autoridades por continuarem anunciando o evangelho. O episódio prepara o cenário para o questionamento que será desenvolvido nos versículos seguintes.",
+    contexto: "Depois de serem libertados da prisão por um anjo do Senhor, os apóstolos voltaram ao templo e continuaram ensinando ao povo. Quando o conselho descobriu que eles estavam novamente no local, enviou o capitão do templo e seus servidores para buscá-los. A abordagem ocorreu sem violência, porque as autoridades temiam a reação da multidão. Agora, os apóstolos são apresentados diante do conselho, e o sumo sacerdote inicia o interrogatório que dará continuidade ao conflito entre os líderes religiosos e os seguidores de Jesus.",
+    aplicacao: "A atitude dos apóstolos nos ensina que permanecer fiel a Deus nem sempre significa estar livre de questionamentos, pressões ou dificuldades. Mesmo depois de uma libertação extraordinária, eles precisaram enfrentar novamente as autoridades por causa de sua missão. Isso nos encoraja a manter a firmeza na fé quando somos confrontados por nossas convicções. Também aprendemos que devemos responder às situações difíceis com coragem, sabedoria e respeito, sem abandonar os princípios da Palavra de Deus.",
+    conceitos: "Interrogatório dos apóstolos; conselho religioso; sumo sacerdote; oposição ao evangelho; perseverança na fé; testemunho cristão; fidelidade a Deus; coragem diante das autoridades."
+  }
+};

@@ -76,9 +76,13 @@ function toggleBookmark(ref) {
 function planCardData(planId) {
   const plan = getReadingPlan(planId);
   const total = plan.dias.length;
-  const feitos = planProgressRepository.getDoneDays(planId).length;
-  const percent = total ? Math.round((feitos / total) * 100) : 0;
-  return { plan, total, feitos, percent };
+  const estado = planProgressRepository.getDoneDaysState(planId);
+  const feitos = estado.ok ? estado.dias.length : null;
+  const percent = estado.ok && total
+    ? Math.round((feitos / total) * 100)
+    : null;
+
+  return { plan, total, feitos, percent, progressoDisponivel: estado.ok };
 }
 
 const NOMES_FEMININOS = ['Coríntios', 'Tessalonicenses', 'Timóteo', 'Pedro', 'João', 'Crônicas'];
@@ -173,7 +177,8 @@ function getTodaysPrayer() {
 function template() {
   prayerIndex = null;
   const oracao = getTodaysPrayer();
-  const streak = statsRepository.getStreak();
+  const statsState = statsRepository.getStatsState();
+  const streak = statsState.ok ? statsState.streak : null;
   const song = getTodaysSong();
   const verse = DAILY_VERSES[verseIndex];
   const plan1 = planCardData('trinta-dias-com-jesus');
@@ -233,8 +238,12 @@ function template() {
     <div class="streak-banner">
       <div class="streak-flame">${icons.bible}</div>
       <div class="streak-info">
-        <h4>Sequência de ${streak} ${streak === 1 ? 'dia' : 'dias'}</h4>
-        <p>${streak > 0 ? 'Continue lendo para manter sua sequência' : 'Leia hoje para começar uma sequência'}</p>
+        <h4>${statsState.ok
+          ? `Sequência de ${streak} ${streak === 1 ? 'dia' : 'dias'}`
+          : 'Sequência de leitura indisponível'}</h4>
+        <p>${statsState.ok
+          ? (streak > 0 ? 'Continue lendo para manter sua sequência' : 'Leia hoje para começar uma sequência')
+          : 'Não foi possível consultar suas estatísticas no momento.'}</p>
       </div>
     </div>
 
@@ -281,13 +290,13 @@ function template() {
     </div>
     <button class="plan-card" id="plan1">
       <div class="plan-icon-box">${icons.planBook}</div>
-      <div class="plan-info"><h4>${plan1.plan.titulo}</h4><p>Dia ${plan1.feitos} de ${plan1.total}</p></div>
-      <div class="plan-progress">${plan1.percent}%</div>
+      <div class="plan-info"><h4>${plan1.plan.titulo}</h4><p>${plan1.progressoDisponivel ? `Dia ${plan1.feitos} de ${plan1.total}` : 'Progresso indisponível'}</p></div>
+      <div class="plan-progress" title="${plan1.progressoDisponivel ? 'Progresso do plano' : 'Progresso indisponível'}">${plan1.progressoDisponivel ? `${plan1.percent}%` : '—'}</div>
     </button>
     <button class="plan-card" id="plan2">
       <div class="plan-icon-box">${icons.planBook}</div>
-      <div class="plan-info"><h4>${plan2.plan.titulo}</h4><p>Dia ${plan2.feitos} de ${plan2.total}</p></div>
-      <div class="plan-progress">${plan2.percent}%</div>
+      <div class="plan-info"><h4>${plan2.plan.titulo}</h4><p>${plan2.progressoDisponivel ? `Dia ${plan2.feitos} de ${plan2.total}` : 'Progresso indisponível'}</p></div>
+      <div class="plan-progress" title="${plan2.progressoDisponivel ? 'Progresso do plano' : 'Progresso indisponível'}">${plan2.progressoDisponivel ? `${plan2.percent}%` : '—'}</div>
     </button>
 
   `;
@@ -397,8 +406,8 @@ async function renderPsalmOfDay(container) {
         <div class="prayer-card" style="position:relative;">
           
           <div id="btnOpenPsalm" style="cursor:pointer;">
-            <h4>${icons.bible} Salmos ${chapterIndex + 1}:1</h4>
-            <p class="verse-text" style="margin-bottom:16px; color:var(--text-primary); font-size:19px; line-height:1.65;">${texto}</p>
+            <h4>${icons.bible} <span class="psalm-ref"></span></h4>
+            <p class="verse-text psalm-text" style="margin-bottom:16px; color:var(--text-primary); font-size:19px; line-height:1.65;"></p>
           </div>
           <div class="verse-actions">
             <button class="icon-btn" id="btnPsalmTTS" title="Ouvir salmo" aria-label="Ouvir salmo do dia">${icons.listen}</button>
@@ -410,6 +419,11 @@ async function renderPsalmOfDay(container) {
           </div>
         </div>
       `;
+      const refElement = qs('.psalm-ref', slot);
+      if (refElement) refElement.textContent = ref;
+      const textoElement = qs('.psalm-text', slot);
+      if (textoElement) textoElement.textContent = texto;
+
       const btnTTSSalmo = qs('#btnPsalmTTS', slot);
       btnTTSSalmo.addEventListener('click', () => falarCartao(btnTTSSalmo, referenciaFalada(ref) + '. ' + texto, 'Lendo salmo do dia...'));
       const marcador = qs('#btnBookmarkPsalm', slot);

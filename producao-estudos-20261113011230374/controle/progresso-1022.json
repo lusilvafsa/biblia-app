@@ -1,0 +1,139 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 56,
+      "expected": 56
+    },
+    {
+      "book": "Deuteronômio",
+      "produced": 65,
+      "expected": 65
+    },
+    {
+      "book": "Josué",
+      "produced": 34,
+      "expected": 34
+    },
+    {
+      "book": "Juízes",
+      "produced": 32,
+      "expected": 32
+    },
+    {
+      "book": "Rute",
+      "produced": 6,
+      "expected": 6
+    },
+    {
+      "book": "1 Samuel",
+      "produced": 38,
+      "expected": 38
+    },
+    {
+      "book": "2 Samuel",
+      "produced": 33,
+      "expected": 33
+    },
+    {
+      "book": "1 Reis",
+      "produced": 47,
+      "expected": 47
+    },
+    {
+      "book": "2 Reis",
+      "produced": 51,
+      "expected": 51
+    },
+    {
+      "book": "1 Crônicas",
+      "produced": 38,
+      "expected": 38
+    },
+    {
+      "book": "2 Crônicas",
+      "produced": 47,
+      "expected": 47
+    },
+    {
+      "book": "Esdras",
+      "produced": 15,
+      "expected": 15
+    },
+    {
+      "book": "Neemias",
+      "produced": 21,
+      "expected": 21
+    },
+    {
+      "book": "Ester",
+      "produced": 14,
+      "expected": 14
+    },
+    {
+      "book": "Jó",
+      "produced": 37,
+      "expected": 37
+    },
+    {
+      "book": "Salmos",
+      "produced": 150,
+      "expected": 150
+    },
+    {
+      "book": "Provérbios",
+      "produced": 22,
+      "expected": 22
+    },
+    {
+      "book": "Eclesiastes",
+      "produced": 16,
+      "expected": 16
+    },
+    {
+      "book": "Cânticos",
+      "produced": 13,
+      "expected": 13
+    },
+    {
+      "book": "Isaías",
+      "produced": 88,
+      "expected": 88
+    },
+    {
+      "book": "Jeremias",
+      "produced": 64,
+      "expected": 64
+    },
+    {
+      "book": "Lamentações de Jeremias",
+      "produced": 7,
+      "expected": 7
+    },
+    {
+      "book": "Ezequiel",
+      "produced": 7,
+      "expected": 62
+    }
+  ],
+  "produced": 1022,
+  "validated": 1022,
+  "pending": 994,
+  "next": {
+    "book": "Ezequiel",
+    "key": "25-6-0",
+    "identificacao": "Ezequiel 7:1–27 — O Fim Chegou"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

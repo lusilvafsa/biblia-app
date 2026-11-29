@@ -1,0 +1,90 @@
+{
+  "batch": "0054",
+  "book": "1 Coríntios",
+  "sourceResume": "RETOMADA-0053-v5.json",
+  "studies": [
+    {
+      "key": "45-0-0",
+      "identificacao": "1 Coríntios 1:1–9 — Saudação",
+      "chapter": 1,
+      "start": 1,
+      "end": 9,
+      "candidate": "estudos/45-0-0__saudacao/titleStudies.v1.candidate.mjs",
+      "validation": "estudos/45-0-0__saudacao/validacao.v1.json",
+      "markdown": "markdown-lote-0054/1-corintios-capitulo-01.md",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "45-0-9",
+      "identificacao": "1 Coríntios 1:10–17 — Divisões na Igreja",
+      "chapter": 1,
+      "start": 10,
+      "end": 17,
+      "candidate": "estudos/45-0-9__divisoes-na-igreja/titleStudies.v1.candidate.mjs",
+      "validation": "estudos/45-0-9__divisoes-na-igreja/validacao.v1.json",
+      "markdown": "markdown-lote-0054/1-corintios-capitulo-01.md",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "45-0-17",
+      "identificacao": "1 Coríntios 1:18–31 — Cristo, Poder e Sabedoria de Deus",
+      "chapter": 1,
+      "start": 18,
+      "end": 31,
+      "candidate": "estudos/45-0-17__cristo-poder-e-sabedoria-de-deus/titleStudies.v1.candidate.mjs",
+      "validation": "estudos/45-0-17__cristo-poder-e-sabedoria-de-deus/validacao.v1.json",
+      "markdown": "markdown-lote-0054/1-corintios-capitulo-01.md",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "45-1-0",
+      "identificacao": "1 Coríntios 2:1–5 — A Mensagem da Cruz",
+      "chapter": 2,
+      "start": 1,
+      "end": 5,
+      "candidate": "estudos/45-1-0__a-mensagem-da-cruz/titleStudies.v1.candidate.mjs",
+      "validation": "estudos/45-1-0__a-mensagem-da-cruz/validacao.v1.json",
+      "markdown": "markdown-lote-0054/1-corintios-capitulo-02.md",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "45-1-5",
+      "identificacao": "1 Coríntios 2:6–16 — A Sabedoria de Deus Revelada pelo Espírito",
+      "chapter": 2,
+      "start": 6,
+      "end": 16,
+      "candidate": "estudos/45-1-5__a-sabedoria-de-deus-revelada-pelo-espirito/titleStudies.v1.candidate.mjs",
+      "validation": "estudos/45-1-5__a-sabedoria-de-deus-revelada-pelo-espirito/validacao.v1.json",
+      "markdown": "markdown-lote-0054/1-corintios-capitulo-02.md",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "45-2-0",
+      "identificacao": "1 Coríntios 3:1–9 — Servos de Deus",
+      "chapter": 3,
+      "start": 1,
+      "end": 9,
+      "candidate": "estudos/45-2-0__servos-de-deus/titleStudies.v1.candidate.mjs",
+      "validation": "estudos/45-2-0__servos-de-deus/validacao.v1.json",
+      "markdown": "markdown-lote-0054/1-corintios-capitulo-03.md",
+      "editorialStatus": "pendente"
+    },
+    {
+      "key": "45-2-9",
+      "identificacao": "1 Coríntios 3:10–23 — O Alicerce É Cristo",
+      "chapter": 3,
+      "start": 10,
+      "end": 23,
+      "candidate": "estudos/45-2-9__o-alicerce-e-cristo/titleStudies.v1.candidate.mjs",
+      "validation": "estudos/45-2-9__o-alicerce-e-cristo/validacao.v1.json",
+      "markdown": "markdown-lote-0054/1-corintios-capitulo-03.md",
+      "editorialStatus": "pendente"
+    }
+  ],
+  "chaptersCompleted": [
+    1,
+    2,
+    3
+  ],
+  "markdownStatus": "3 capítulos completos; revisão editorial pendente"
+}

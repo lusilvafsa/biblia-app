@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "046-046",
+  "studies": 1,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-46.md": "f57dd8df8d4a7b7ed3c4a7fa097eae1ad32f38ee8487375e90c776fe982bed44",
+    "relatorio-parcial-046-046.md": "3cccb0c62e6ef8f13bb278ae30e24c9469fc99a249611ea181660f4f6b760c2a",
+    "hashes-parcial-046-046.sha256": "b1d1649738106cabad9890a38fb3e427e56dadbf8d629f47e173b2cd2f601ec1"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

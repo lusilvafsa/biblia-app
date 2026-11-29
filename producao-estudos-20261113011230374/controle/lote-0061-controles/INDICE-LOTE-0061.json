@@ -1,0 +1,705 @@
+{
+  "batch": "0061",
+  "produced": 55,
+  "validated": 55,
+  "errors": 0,
+  "warnings": 0,
+  "editorialStatus": "pendente",
+  "first": {
+    "key": "61-4-0",
+    "identificacao": "1 João 5:1–5 — A Vitória da Fé"
+  },
+  "last": {
+    "key": "65-21-5",
+    "identificacao": "Apocalipse 22:6–21 — A Volta de Jesus"
+  },
+  "booksCompleted": [
+    "1 João",
+    "2 João",
+    "3 João",
+    "Judas",
+    "Apocalipse"
+  ],
+  "chapters": [
+    {
+      "book": "1 João",
+      "chapter": 5,
+      "complete": true,
+      "titleCount": 3,
+      "markdown": "1-joao/markdown-lote-0061/1-joao-capitulo-05.md"
+    },
+    {
+      "book": "2 João",
+      "chapter": 1,
+      "complete": true,
+      "titleCount": 4,
+      "markdown": "2-joao/markdown-lote-0061/2-joao-capitulo-01.md"
+    },
+    {
+      "book": "3 João",
+      "chapter": 1,
+      "complete": true,
+      "titleCount": 4,
+      "markdown": "3-joao/markdown-lote-0061/3-joao-capitulo-01.md"
+    },
+    {
+      "book": "Judas",
+      "chapter": 1,
+      "complete": true,
+      "titleCount": 5,
+      "markdown": "judas/markdown-lote-0061/judas-capitulo-01.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 1,
+      "complete": true,
+      "titleCount": 3,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-01.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 2,
+      "complete": true,
+      "titleCount": 4,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-02.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 3,
+      "complete": true,
+      "titleCount": 3,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-03.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 4,
+      "complete": true,
+      "titleCount": 1,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-04.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 5,
+      "complete": true,
+      "titleCount": 1,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-05.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 6,
+      "complete": true,
+      "titleCount": 1,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-06.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 7,
+      "complete": true,
+      "titleCount": 2,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-07.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 8,
+      "complete": true,
+      "titleCount": 2,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-08.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 9,
+      "complete": true,
+      "titleCount": 1,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-09.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 10,
+      "complete": true,
+      "titleCount": 1,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-10.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 11,
+      "complete": true,
+      "titleCount": 2,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-11.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 12,
+      "complete": true,
+      "titleCount": 1,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-12.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 13,
+      "complete": true,
+      "titleCount": 2,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-13.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 14,
+      "complete": true,
+      "titleCount": 3,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-14.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 15,
+      "complete": true,
+      "titleCount": 1,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-15.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 16,
+      "complete": true,
+      "titleCount": 1,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-16.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 17,
+      "complete": true,
+      "titleCount": 1,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-17.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 18,
+      "complete": true,
+      "titleCount": 1,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-18.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 19,
+      "complete": true,
+      "titleCount": 2,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-19.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 20,
+      "complete": true,
+      "titleCount": 2,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-20.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 21,
+      "complete": true,
+      "titleCount": 2,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-21.md"
+    },
+    {
+      "book": "Apocalipse",
+      "chapter": 22,
+      "complete": true,
+      "titleCount": 2,
+      "markdown": "apocalipse/markdown-lote-0061/apocalipse-capitulo-22.md"
+    }
+  ],
+  "studies": [
+    {
+      "key": "61-4-0",
+      "identificacao": "1 João 5:1–5 — A Vitória da Fé",
+      "book": "1 João",
+      "chapter": 5,
+      "start": 1,
+      "end": 5,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-4-0__a-vitoria-da-fe/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "61-4-5",
+      "identificacao": "1 João 5:6–12 — O Testemunho sobre o Filho",
+      "book": "1 João",
+      "chapter": 5,
+      "start": 6,
+      "end": 12,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-4-5__o-testemunho-sobre-o-filho/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "61-4-12",
+      "identificacao": "1 João 5:13–21 — Certeza da Vida Eterna",
+      "book": "1 João",
+      "chapter": 5,
+      "start": 13,
+      "end": 21,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-4-12__certeza-da-vida-eterna/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "62-0-0",
+      "identificacao": "2 João 1:1–3 — Saudação",
+      "book": "2 João",
+      "chapter": 1,
+      "start": 1,
+      "end": 3,
+      "candidate": "producao-estudos-20261113011230374/2-joao/estudos/62-0-0__saudacao/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "62-0-3",
+      "identificacao": "2 João 1:4–6 — Andar na Verdade",
+      "book": "2 João",
+      "chapter": 1,
+      "start": 4,
+      "end": 6,
+      "candidate": "producao-estudos-20261113011230374/2-joao/estudos/62-0-3__andar-na-verdade/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "62-0-6",
+      "identificacao": "2 João 1:7–11 — Cuidado com os Enganadores",
+      "book": "2 João",
+      "chapter": 1,
+      "start": 7,
+      "end": 11,
+      "candidate": "producao-estudos-20261113011230374/2-joao/estudos/62-0-6__cuidado-com-os-enganadores/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "62-0-11",
+      "identificacao": "2 João 1:12–13 — Despedida",
+      "book": "2 João",
+      "chapter": 1,
+      "start": 12,
+      "end": 13,
+      "candidate": "producao-estudos-20261113011230374/2-joao/estudos/62-0-11__despedida/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "63-0-0",
+      "identificacao": "3 João 1:1–4 — Saudação",
+      "book": "3 João",
+      "chapter": 1,
+      "start": 1,
+      "end": 4,
+      "candidate": "producao-estudos-20261113011230374/3-joao/estudos/63-0-0__saudacao/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "63-0-4",
+      "identificacao": "3 João 1:5–8 — Elogio a Gaio",
+      "book": "3 João",
+      "chapter": 1,
+      "start": 5,
+      "end": 8,
+      "candidate": "producao-estudos-20261113011230374/3-joao/estudos/63-0-4__elogio-a-gaio/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "63-0-8",
+      "identificacao": "3 João 1:9–12 — Diótrefes e Demétrio",
+      "book": "3 João",
+      "chapter": 1,
+      "start": 9,
+      "end": 12,
+      "candidate": "producao-estudos-20261113011230374/3-joao/estudos/63-0-8__diotrefes-e-demetrio/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "63-0-12",
+      "identificacao": "3 João 1:13–15 — Despedida",
+      "book": "3 João",
+      "chapter": 1,
+      "start": 13,
+      "end": 15,
+      "candidate": "producao-estudos-20261113011230374/3-joao/estudos/63-0-12__despedida/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "64-0-0",
+      "identificacao": "Judas 1:1–2 — Saudação",
+      "book": "Judas",
+      "chapter": 1,
+      "start": 1,
+      "end": 2,
+      "candidate": "producao-estudos-20261113011230374/judas/estudos/64-0-0__saudacao/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "64-0-2",
+      "identificacao": "Judas 1:3–4 — Combater pela Fé",
+      "book": "Judas",
+      "chapter": 1,
+      "start": 3,
+      "end": 4,
+      "candidate": "producao-estudos-20261113011230374/judas/estudos/64-0-2__combater-pela-fe/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "64-0-4",
+      "identificacao": "Judas 1:5–16 — Exemplos de Juízo",
+      "book": "Judas",
+      "chapter": 1,
+      "start": 5,
+      "end": 16,
+      "candidate": "producao-estudos-20261113011230374/judas/estudos/64-0-4__exemplos-de-juizo/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "64-0-16",
+      "identificacao": "Judas 1:17–23 — Perseverar no Amor de Deus",
+      "book": "Judas",
+      "chapter": 1,
+      "start": 17,
+      "end": 23,
+      "candidate": "producao-estudos-20261113011230374/judas/estudos/64-0-16__perseverar-no-amor-de-deus/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "64-0-23",
+      "identificacao": "Judas 1:24–25 — Doxologia",
+      "book": "Judas",
+      "chapter": 1,
+      "start": 24,
+      "end": 25,
+      "candidate": "producao-estudos-20261113011230374/judas/estudos/64-0-23__doxologia/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-0-0",
+      "identificacao": "Apocalipse 1:1–3 — A Revelação de Jesus Cristo",
+      "book": "Apocalipse",
+      "chapter": 1,
+      "start": 1,
+      "end": 3,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-0-0__a-revelacao-de-jesus-cristo/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-0-3",
+      "identificacao": "Apocalipse 1:4–8 — Saudação às Sete Igrejas",
+      "book": "Apocalipse",
+      "chapter": 1,
+      "start": 4,
+      "end": 8,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-0-3__saudacao-as-sete-igrejas/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-0-8",
+      "identificacao": "Apocalipse 1:9–20 — A Visão do Filho do Homem",
+      "book": "Apocalipse",
+      "chapter": 1,
+      "start": 9,
+      "end": 20,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-0-8__a-visao-do-filho-do-homem/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-1-0",
+      "identificacao": "Apocalipse 2:1–7 — A Carta a Éfeso",
+      "book": "Apocalipse",
+      "chapter": 2,
+      "start": 1,
+      "end": 7,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-1-0__a-carta-a-efeso/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-1-7",
+      "identificacao": "Apocalipse 2:8–11 — A Carta a Esmirna",
+      "book": "Apocalipse",
+      "chapter": 2,
+      "start": 8,
+      "end": 11,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-1-7__a-carta-a-esmirna/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-1-11",
+      "identificacao": "Apocalipse 2:12–17 — A Carta a Pérgamo",
+      "book": "Apocalipse",
+      "chapter": 2,
+      "start": 12,
+      "end": 17,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-1-11__a-carta-a-pergamo/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-1-17",
+      "identificacao": "Apocalipse 2:18–29 — A Carta a Tiatira",
+      "book": "Apocalipse",
+      "chapter": 2,
+      "start": 18,
+      "end": 29,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-1-17__a-carta-a-tiatira/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-2-0",
+      "identificacao": "Apocalipse 3:1–6 — A Carta a Sardes",
+      "book": "Apocalipse",
+      "chapter": 3,
+      "start": 1,
+      "end": 6,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-2-0__a-carta-a-sardes/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-2-6",
+      "identificacao": "Apocalipse 3:7–13 — A Carta a Filadélfia",
+      "book": "Apocalipse",
+      "chapter": 3,
+      "start": 7,
+      "end": 13,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-2-6__a-carta-a-filadelfia/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-2-13",
+      "identificacao": "Apocalipse 3:14–22 — A Carta a Laodiceia",
+      "book": "Apocalipse",
+      "chapter": 3,
+      "start": 14,
+      "end": 22,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-2-13__a-carta-a-laodiceia/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-3-0",
+      "identificacao": "Apocalipse 4:1–11 — O Trono no Céu",
+      "book": "Apocalipse",
+      "chapter": 4,
+      "start": 1,
+      "end": 11,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-3-0__o-trono-no-ceu/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-4-0",
+      "identificacao": "Apocalipse 5:1–14 — O Livro Selado e o Cordeiro",
+      "book": "Apocalipse",
+      "chapter": 5,
+      "start": 1,
+      "end": 14,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-4-0__o-livro-selado-e-o-cordeiro/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-5-0",
+      "identificacao": "Apocalipse 6:1–17 — Os Seis Primeiros Selos",
+      "book": "Apocalipse",
+      "chapter": 6,
+      "start": 1,
+      "end": 17,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-5-0__os-seis-primeiros-selos/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-6-0",
+      "identificacao": "Apocalipse 7:1–8 — Os Servos de Deus Selados",
+      "book": "Apocalipse",
+      "chapter": 7,
+      "start": 1,
+      "end": 8,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-6-0__os-servos-de-deus-selados/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-6-8",
+      "identificacao": "Apocalipse 7:9–17 — A Multidão Vestida de Branco",
+      "book": "Apocalipse",
+      "chapter": 7,
+      "start": 9,
+      "end": 17,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-6-8__a-multidao-vestida-de-branco/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-7-0",
+      "identificacao": "Apocalipse 8:1–5 — O Sétimo Selo",
+      "book": "Apocalipse",
+      "chapter": 8,
+      "start": 1,
+      "end": 5,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-7-0__o-setimo-selo/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-7-5",
+      "identificacao": "Apocalipse 8:6–13 — As Quatro Primeiras Trombetas",
+      "book": "Apocalipse",
+      "chapter": 8,
+      "start": 6,
+      "end": 13,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-7-5__as-quatro-primeiras-trombetas/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-8-0",
+      "identificacao": "Apocalipse 9:1–21 — A Quinta e a Sexta Trombetas",
+      "book": "Apocalipse",
+      "chapter": 9,
+      "start": 1,
+      "end": 21,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-8-0__a-quinta-e-a-sexta-trombetas/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-9-0",
+      "identificacao": "Apocalipse 10:1–11 — O Anjo e o Livrinho",
+      "book": "Apocalipse",
+      "chapter": 10,
+      "start": 1,
+      "end": 11,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-9-0__o-anjo-e-o-livrinho/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-10-0",
+      "identificacao": "Apocalipse 11:1–14 — As Duas Testemunhas",
+      "book": "Apocalipse",
+      "chapter": 11,
+      "start": 1,
+      "end": 14,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-10-0__as-duas-testemunhas/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-10-14",
+      "identificacao": "Apocalipse 11:15–19 — A Sétima Trombeta",
+      "book": "Apocalipse",
+      "chapter": 11,
+      "start": 15,
+      "end": 19,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-10-14__a-setima-trombeta/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-11-0",
+      "identificacao": "Apocalipse 12:1–17 — A Mulher e o Dragão",
+      "book": "Apocalipse",
+      "chapter": 12,
+      "start": 1,
+      "end": 17,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-11-0__a-mulher-e-o-dragao/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-12-0",
+      "identificacao": "Apocalipse 13:1–10 — A Besta que Sai do Mar",
+      "book": "Apocalipse",
+      "chapter": 13,
+      "start": 1,
+      "end": 10,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-12-0__a-besta-que-sai-do-mar/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-12-10",
+      "identificacao": "Apocalipse 13:11–18 — A Besta que Sai da Terra",
+      "book": "Apocalipse",
+      "chapter": 13,
+      "start": 11,
+      "end": 18,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-12-10__a-besta-que-sai-da-terra/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-13-0",
+      "identificacao": "Apocalipse 14:1–5 — O Cordeiro e os Cento e Quarenta e Quatro Mil",
+      "book": "Apocalipse",
+      "chapter": 14,
+      "start": 1,
+      "end": 5,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-13-0__o-cordeiro-e-os-cento-e-quarenta-e-quatro-mil/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-13-5",
+      "identificacao": "Apocalipse 14:6–13 — Os Três Anjos",
+      "book": "Apocalipse",
+      "chapter": 14,
+      "start": 6,
+      "end": 13,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-13-5__os-tres-anjos/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-13-13",
+      "identificacao": "Apocalipse 14:14–20 — A Colheita da Terra",
+      "book": "Apocalipse",
+      "chapter": 14,
+      "start": 14,
+      "end": 20,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-13-13__a-colheita-da-terra/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-14-0",
+      "identificacao": "Apocalipse 15:1–8 — O Cântico de Moisés e do Cordeiro",
+      "book": "Apocalipse",
+      "chapter": 15,
+      "start": 1,
+      "end": 8,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-14-0__o-cantico-de-moises-e-do-cordeiro/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-15-0",
+      "identificacao": "Apocalipse 16:1–21 — As Sete Taças da Ira de Deus",
+      "book": "Apocalipse",
+      "chapter": 16,
+      "start": 1,
+      "end": 21,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-15-0__as-sete-tacas-da-ira-de-deus/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-16-0",
+      "identificacao": "Apocalipse 17:1–18 — A Grande Prostituta e a Besta",
+      "book": "Apocalipse",
+      "chapter": 17,
+      "start": 1,
+      "end": 18,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-16-0__a-grande-prostituta-e-a-besta/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-17-0",
+      "identificacao": "Apocalipse 18:1–24 — A Queda de Babilônia",
+      "book": "Apocalipse",
+      "chapter": 18,
+      "start": 1,
+      "end": 24,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-17-0__a-queda-de-babilonia/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-18-0",
+      "identificacao": "Apocalipse 19:1–10 — O Louvor no Céu",
+      "book": "Apocalipse",
+      "chapter": 19,
+      "start": 1,
+      "end": 10,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-18-0__o-louvor-no-ceu/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-18-10",
+      "identificacao": "Apocalipse 19:11–21 — O Cavaleiro do Cavalo Branco",
+      "book": "Apocalipse",
+      "chapter": 19,
+      "start": 11,
+      "end": 21,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-18-10__o-cavaleiro-do-cavalo-branco/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-19-0",
+      "identificacao": "Apocalipse 20:1–10 — Os Mil Anos",
+      "book": "Apocalipse",
+      "chapter": 20,
+      "start": 1,
+      "end": 10,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-19-0__os-mil-anos/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-19-10",
+      "identificacao": "Apocalipse 20:11–15 — O Juízo Final",
+      "book": "Apocalipse",
+      "chapter": 20,
+      "start": 11,
+      "end": 15,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-19-10__o-juizo-final/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-20-0",
+      "identificacao": "Apocalipse 21:1–8 — O Novo Céu e a Nova Terra",
+      "book": "Apocalipse",
+      "chapter": 21,
+      "start": 1,
+      "end": 8,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-20-0__o-novo-ceu-e-a-nova-terra/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-20-8",
+      "identificacao": "Apocalipse 21:9–27 — A Nova Jerusalém",
+      "book": "Apocalipse",
+      "chapter": 21,
+      "start": 9,
+      "end": 27,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-20-8__a-nova-jerusalem/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-21-0",
+      "identificacao": "Apocalipse 22:1–5 — O Rio da Vida",
+      "book": "Apocalipse",
+      "chapter": 22,
+      "start": 1,
+      "end": 5,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-21-0__o-rio-da-vida/titleStudies.v1.candidate.mjs"
+    },
+    {
+      "key": "65-21-5",
+      "identificacao": "Apocalipse 22:6–21 — A Volta de Jesus",
+      "book": "Apocalipse",
+      "chapter": 22,
+      "start": 6,
+      "end": 21,
+      "candidate": "producao-estudos-20261113011230374/apocalipse/estudos/65-21-5__a-volta-de-jesus/titleStudies.v1.candidate.mjs"
+    }
+  ],
+  "next": null
+}

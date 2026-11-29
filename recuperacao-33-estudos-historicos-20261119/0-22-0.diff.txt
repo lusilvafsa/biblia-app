@@ -1,0 +1,7 @@
+    +  '0-22-0': {
+    +    ref: 'Gênesis 23:1',
+    +    explicacao: 'Sara vive cento e vinte e sete anos; o narrador registra a duração de sua vida antes de contar sua morte.',
+    +    contexto: 'A idade de Sara introduz um capítulo dedicado ao luto de Abraão e à aquisição de um lugar para sepultá-la.',
+    +    aplicacao: 'A memória de Sara ocupa lugar próprio na história; o texto a identifica pelo nome e registra sua vida.',
+    +    conceitos: 'Sara é a única mulher cuja idade ao morrer é informada em Gênesis.',
+    +  },

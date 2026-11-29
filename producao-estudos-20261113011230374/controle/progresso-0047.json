@@ -1,0 +1,19 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 47,
+      "expected": 81
+    }
+  ],
+  "produced": 47,
+  "validated": 47,
+  "pending": 1969,
+  "next": {
+    "book": "Êxodo",
+    "key": "1-24-0",
+    "identificacao": "Êxodo 25:1–9 — As Ofertas para o Tabernáculo"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

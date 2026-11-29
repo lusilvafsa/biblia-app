@@ -1,0 +1,41 @@
+{
+  "batch": "0050",
+  "supersedes": "controle/PROGRESSO-ETAPA-0050.json",
+  "sourceResume": "controle/RETOMADA-0049.json",
+  "producedThisExecution": 40,
+  "producedAccumulated": 1610,
+  "remaining": 406,
+  "completedBooks": 42,
+  "currentBook": "Atos",
+  "currentBookProduced": 12,
+  "currentBookExpected": 78,
+  "next": {
+    "book": "Atos",
+    "key": "43-4-0",
+    "identificacao": "Atos 5:1–11 — Ananias e Safira"
+  },
+  "validated": 40,
+  "errors": 0,
+  "warnings": 0,
+  "editorialApproval": "pendente",
+  "markdownChapters": 13,
+  "downloadStudyFiles": 19,
+  "studyFilesSHA256Verified": true,
+  "controlCopyStatus": "conferida sem sobrescrita; ver ocorrências de colisão e supersessão",
+  "controlManifest": "controle/PACOTE-CONTROLES-LOTE-0050-v2.sha256",
+  "controlManifestSHA256": "94c7b6108eef4c61ff9daf4fb2bd855e5e4b731b07b12bd008b09e5274fde1d8",
+  "controlManifestEntries": 25,
+  "controlManifestVerification": "25/25 OK",
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "officialFilesUnmodified": true,
+  "occurrences": [
+    "controle/ocorrencia-lote0050-exportacao-0001.json",
+    "controle/ocorrencia-lote0050-fonte-0001.json",
+    "controle/ocorrencia-lote0050-controles-0001.json",
+    "controle/ocorrencia-lote0050-controles-0002.json"
+  ]
+}

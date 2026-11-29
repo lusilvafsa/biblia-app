@@ -1,0 +1,533 @@
+{
+  "batch": "0060",
+  "produced": 40,
+  "validated": 40,
+  "errors": 0,
+  "warnings": 0,
+  "editorialStatus": "pendente",
+  "first": "Tiago 3:1–12 — Domar a Língua",
+  "last": "1 João 4:7–21 — Deus É Amor",
+  "studies": [
+    {
+      "key": "58-2-0",
+      "identificacao": "Tiago 3:1–12 — Domar a Língua",
+      "book": "Tiago",
+      "chapter": 3,
+      "start": 1,
+      "end": 12,
+      "candidate": "producao-estudos-20261113011230374/tiago/estudos/58-2-0__domar-a-lingua/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/tiago/estudos/58-2-0__domar-a-lingua/validacao.v1.json"
+    },
+    {
+      "key": "58-2-12",
+      "identificacao": "Tiago 3:13–18 — A Verdadeira Sabedoria",
+      "book": "Tiago",
+      "chapter": 3,
+      "start": 13,
+      "end": 18,
+      "candidate": "producao-estudos-20261113011230374/tiago/estudos/58-2-12__a-verdadeira-sabedoria/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/tiago/estudos/58-2-12__a-verdadeira-sabedoria/validacao.v1.json"
+    },
+    {
+      "key": "58-3-0",
+      "identificacao": "Tiago 4:1–6 — Amizade com o Mundo",
+      "book": "Tiago",
+      "chapter": 4,
+      "start": 1,
+      "end": 6,
+      "candidate": "producao-estudos-20261113011230374/tiago/estudos/58-3-0__amizade-com-o-mundo/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/tiago/estudos/58-3-0__amizade-com-o-mundo/validacao.v1.json"
+    },
+    {
+      "key": "58-3-6",
+      "identificacao": "Tiago 4:7–12 — Submetei-vos a Deus",
+      "book": "Tiago",
+      "chapter": 4,
+      "start": 7,
+      "end": 12,
+      "candidate": "producao-estudos-20261113011230374/tiago/estudos/58-3-6__submetei-vos-a-deus/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/tiago/estudos/58-3-6__submetei-vos-a-deus/validacao.v1.json"
+    },
+    {
+      "key": "58-3-12",
+      "identificacao": "Tiago 4:13–17 — Não Presumais do Amanhã",
+      "book": "Tiago",
+      "chapter": 4,
+      "start": 13,
+      "end": 17,
+      "candidate": "producao-estudos-20261113011230374/tiago/estudos/58-3-12__nao-presumais-do-amanha/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/tiago/estudos/58-3-12__nao-presumais-do-amanha/validacao.v1.json"
+    },
+    {
+      "key": "58-4-0",
+      "identificacao": "Tiago 5:1–6 — Advertência aos Ricos",
+      "book": "Tiago",
+      "chapter": 5,
+      "start": 1,
+      "end": 6,
+      "candidate": "producao-estudos-20261113011230374/tiago/estudos/58-4-0__advertencia-aos-ricos/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/tiago/estudos/58-4-0__advertencia-aos-ricos/validacao.v1.json"
+    },
+    {
+      "key": "58-4-6",
+      "identificacao": "Tiago 5:7–12 — Paciência no Sofrimento",
+      "book": "Tiago",
+      "chapter": 5,
+      "start": 7,
+      "end": 12,
+      "candidate": "producao-estudos-20261113011230374/tiago/estudos/58-4-6__paciencia-no-sofrimento/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/tiago/estudos/58-4-6__paciencia-no-sofrimento/validacao.v1.json"
+    },
+    {
+      "key": "58-4-12",
+      "identificacao": "Tiago 5:13–20 — A Oração da Fé",
+      "book": "Tiago",
+      "chapter": 5,
+      "start": 13,
+      "end": 20,
+      "candidate": "producao-estudos-20261113011230374/tiago/estudos/58-4-12__a-oracao-da-fe/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/tiago/estudos/58-4-12__a-oracao-da-fe/validacao.v1.json"
+    },
+    {
+      "key": "59-0-0",
+      "identificacao": "1 Pedro 1:1–2 — Saudação",
+      "book": "1 Pedro",
+      "chapter": 1,
+      "start": 1,
+      "end": 2,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-0-0__saudacao/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-0-0__saudacao/validacao.v1.json"
+    },
+    {
+      "key": "59-0-2",
+      "identificacao": "1 Pedro 1:3–12 — Uma Viva Esperança",
+      "book": "1 Pedro",
+      "chapter": 1,
+      "start": 3,
+      "end": 12,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-0-2__uma-viva-esperanca/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-0-2__uma-viva-esperanca/validacao.v1.json"
+    },
+    {
+      "key": "59-0-12",
+      "identificacao": "1 Pedro 1:13–25 — Chamados à Santidade",
+      "book": "1 Pedro",
+      "chapter": 1,
+      "start": 13,
+      "end": 25,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-0-12__chamados-a-santidade/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-0-12__chamados-a-santidade/validacao.v1.json"
+    },
+    {
+      "key": "59-1-0",
+      "identificacao": "1 Pedro 2:1–3 — Desejai o Leite Espiritual",
+      "book": "1 Pedro",
+      "chapter": 2,
+      "start": 1,
+      "end": 3,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-1-0__desejai-o-leite-espiritual/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-1-0__desejai-o-leite-espiritual/validacao.v1.json"
+    },
+    {
+      "key": "59-1-3",
+      "identificacao": "1 Pedro 2:4–10 — A Pedra Viva",
+      "book": "1 Pedro",
+      "chapter": 2,
+      "start": 4,
+      "end": 10,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-1-3__a-pedra-viva/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-1-3__a-pedra-viva/validacao.v1.json"
+    },
+    {
+      "key": "59-1-10",
+      "identificacao": "1 Pedro 2:11–12 — Viver como Peregrinos",
+      "book": "1 Pedro",
+      "chapter": 2,
+      "start": 11,
+      "end": 12,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-1-10__viver-como-peregrinos/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-1-10__viver-como-peregrinos/validacao.v1.json"
+    },
+    {
+      "key": "59-1-12",
+      "identificacao": "1 Pedro 2:13–17 — Submissão às Autoridades",
+      "book": "1 Pedro",
+      "chapter": 2,
+      "start": 13,
+      "end": 17,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-1-12__submissao-as-autoridades/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-1-12__submissao-as-autoridades/validacao.v1.json"
+    },
+    {
+      "key": "59-1-17",
+      "identificacao": "1 Pedro 2:18–25 — O Exemplo de Cristo no Sofrimento",
+      "book": "1 Pedro",
+      "chapter": 2,
+      "start": 18,
+      "end": 25,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-1-17__o-exemplo-de-cristo-no-sofrimento/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-1-17__o-exemplo-de-cristo-no-sofrimento/validacao.v1.json"
+    },
+    {
+      "key": "59-2-0",
+      "identificacao": "1 Pedro 3:1–7 — Esposas e Maridos",
+      "book": "1 Pedro",
+      "chapter": 3,
+      "start": 1,
+      "end": 7,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-2-0__esposas-e-maridos/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-2-0__esposas-e-maridos/validacao.v1.json"
+    },
+    {
+      "key": "59-2-7",
+      "identificacao": "1 Pedro 3:8–22 — Sofrer por Fazer o Bem",
+      "book": "1 Pedro",
+      "chapter": 3,
+      "start": 8,
+      "end": 22,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-2-7__sofrer-por-fazer-o-bem/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-2-7__sofrer-por-fazer-o-bem/validacao.v1.json"
+    },
+    {
+      "key": "59-3-0",
+      "identificacao": "1 Pedro 4:1–11 — Viver para a Vontade de Deus",
+      "book": "1 Pedro",
+      "chapter": 4,
+      "start": 1,
+      "end": 11,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-3-0__viver-para-a-vontade-de-deus/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-3-0__viver-para-a-vontade-de-deus/validacao.v1.json"
+    },
+    {
+      "key": "59-3-11",
+      "identificacao": "1 Pedro 4:12–19 — Sofrer como Cristão",
+      "book": "1 Pedro",
+      "chapter": 4,
+      "start": 12,
+      "end": 19,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-3-11__sofrer-como-cristao/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-3-11__sofrer-como-cristao/validacao.v1.json"
+    },
+    {
+      "key": "59-4-0",
+      "identificacao": "1 Pedro 5:1–5 — Aos Presbíteros e aos Jovens",
+      "book": "1 Pedro",
+      "chapter": 5,
+      "start": 1,
+      "end": 5,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-4-0__aos-presbiteros-e-aos-jovens/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-4-0__aos-presbiteros-e-aos-jovens/validacao.v1.json"
+    },
+    {
+      "key": "59-4-5",
+      "identificacao": "1 Pedro 5:6–11 — Humildade e Vigilância",
+      "book": "1 Pedro",
+      "chapter": 5,
+      "start": 6,
+      "end": 11,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-4-5__humildade-e-vigilancia/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-4-5__humildade-e-vigilancia/validacao.v1.json"
+    },
+    {
+      "key": "59-4-11",
+      "identificacao": "1 Pedro 5:12–14 — Saudações Finais",
+      "book": "1 Pedro",
+      "chapter": 5,
+      "start": 12,
+      "end": 14,
+      "candidate": "producao-estudos-20261113011230374/1-pedro/estudos/59-4-11__saudacoes-finais/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-pedro/estudos/59-4-11__saudacoes-finais/validacao.v1.json"
+    },
+    {
+      "key": "60-0-0",
+      "identificacao": "2 Pedro 1:1–2 — Saudação",
+      "book": "2 Pedro",
+      "chapter": 1,
+      "start": 1,
+      "end": 2,
+      "candidate": "producao-estudos-20261113011230374/2-pedro/estudos/60-0-0__saudacao/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-pedro/estudos/60-0-0__saudacao/validacao.v1.json"
+    },
+    {
+      "key": "60-0-2",
+      "identificacao": "2 Pedro 1:3–15 — Firmar o Chamado e a Eleição",
+      "book": "2 Pedro",
+      "chapter": 1,
+      "start": 3,
+      "end": 15,
+      "candidate": "producao-estudos-20261113011230374/2-pedro/estudos/60-0-2__firmar-o-chamado-e-a-eleicao/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-pedro/estudos/60-0-2__firmar-o-chamado-e-a-eleicao/validacao.v1.json"
+    },
+    {
+      "key": "60-0-15",
+      "identificacao": "2 Pedro 1:16–21 — Testemunhas da Majestade de Cristo",
+      "book": "2 Pedro",
+      "chapter": 1,
+      "start": 16,
+      "end": 21,
+      "candidate": "producao-estudos-20261113011230374/2-pedro/estudos/60-0-15__testemunhas-da-majestade-de-cristo/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-pedro/estudos/60-0-15__testemunhas-da-majestade-de-cristo/validacao.v1.json"
+    },
+    {
+      "key": "60-1-0",
+      "identificacao": "2 Pedro 2:1–22 — Os Falsos Mestres",
+      "book": "2 Pedro",
+      "chapter": 2,
+      "start": 1,
+      "end": 22,
+      "candidate": "producao-estudos-20261113011230374/2-pedro/estudos/60-1-0__os-falsos-mestres/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-pedro/estudos/60-1-0__os-falsos-mestres/validacao.v1.json"
+    },
+    {
+      "key": "60-2-0",
+      "identificacao": "2 Pedro 3:1–13 — A Promessa da Vinda do Senhor",
+      "book": "2 Pedro",
+      "chapter": 3,
+      "start": 1,
+      "end": 13,
+      "candidate": "producao-estudos-20261113011230374/2-pedro/estudos/60-2-0__a-promessa-da-vinda-do-senhor/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-pedro/estudos/60-2-0__a-promessa-da-vinda-do-senhor/validacao.v1.json"
+    },
+    {
+      "key": "60-2-13",
+      "identificacao": "2 Pedro 3:14–18 — Crescei na Graça",
+      "book": "2 Pedro",
+      "chapter": 3,
+      "start": 14,
+      "end": 18,
+      "candidate": "producao-estudos-20261113011230374/2-pedro/estudos/60-2-13__crescei-na-graca/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-pedro/estudos/60-2-13__crescei-na-graca/validacao.v1.json"
+    },
+    {
+      "key": "61-0-0",
+      "identificacao": "1 João 1:1–4 — O Verbo da Vida",
+      "book": "1 João",
+      "chapter": 1,
+      "start": 1,
+      "end": 4,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-0-0__o-verbo-da-vida/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-joao/estudos/61-0-0__o-verbo-da-vida/validacao.v1.json"
+    },
+    {
+      "key": "61-0-4",
+      "identificacao": "1 João 1:5–10 — Andar na Luz",
+      "book": "1 João",
+      "chapter": 1,
+      "start": 5,
+      "end": 10,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-0-4__andar-na-luz/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-joao/estudos/61-0-4__andar-na-luz/validacao.v1.json"
+    },
+    {
+      "key": "61-1-0",
+      "identificacao": "1 João 2:1–6 — Cristo, Nosso Advogado",
+      "book": "1 João",
+      "chapter": 2,
+      "start": 1,
+      "end": 6,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-1-0__cristo-nosso-advogado/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-joao/estudos/61-1-0__cristo-nosso-advogado/validacao.v1.json"
+    },
+    {
+      "key": "61-1-6",
+      "identificacao": "1 João 2:7–14 — O Novo Mandamento",
+      "book": "1 João",
+      "chapter": 2,
+      "start": 7,
+      "end": 14,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-1-6__o-novo-mandamento/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-joao/estudos/61-1-6__o-novo-mandamento/validacao.v1.json"
+    },
+    {
+      "key": "61-1-14",
+      "identificacao": "1 João 2:15–17 — Não Ameis o Mundo",
+      "book": "1 João",
+      "chapter": 2,
+      "start": 15,
+      "end": 17,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-1-14__nao-ameis-o-mundo/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-joao/estudos/61-1-14__nao-ameis-o-mundo/validacao.v1.json"
+    },
+    {
+      "key": "61-1-17",
+      "identificacao": "1 João 2:18–29 — Cuidado com os Anticristos",
+      "book": "1 João",
+      "chapter": 2,
+      "start": 18,
+      "end": 29,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-1-17__cuidado-com-os-anticristos/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-joao/estudos/61-1-17__cuidado-com-os-anticristos/validacao.v1.json"
+    },
+    {
+      "key": "61-2-0",
+      "identificacao": "1 João 3:1–10 — Filhos de Deus",
+      "book": "1 João",
+      "chapter": 3,
+      "start": 1,
+      "end": 10,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-2-0__filhos-de-deus/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-joao/estudos/61-2-0__filhos-de-deus/validacao.v1.json"
+    },
+    {
+      "key": "61-2-10",
+      "identificacao": "1 João 3:11–18 — Amar uns aos Outros",
+      "book": "1 João",
+      "chapter": 3,
+      "start": 11,
+      "end": 18,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-2-10__amar-uns-aos-outros/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-joao/estudos/61-2-10__amar-uns-aos-outros/validacao.v1.json"
+    },
+    {
+      "key": "61-2-18",
+      "identificacao": "1 João 3:19–24 — Confiança diante de Deus",
+      "book": "1 João",
+      "chapter": 3,
+      "start": 19,
+      "end": 24,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-2-18__confianca-diante-de-deus/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-joao/estudos/61-2-18__confianca-diante-de-deus/validacao.v1.json"
+    },
+    {
+      "key": "61-3-0",
+      "identificacao": "1 João 4:1–6 — Provai os Espíritos",
+      "book": "1 João",
+      "chapter": 4,
+      "start": 1,
+      "end": 6,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-3-0__provai-os-espiritos/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-joao/estudos/61-3-0__provai-os-espiritos/validacao.v1.json"
+    },
+    {
+      "key": "61-3-6",
+      "identificacao": "1 João 4:7–21 — Deus É Amor",
+      "book": "1 João",
+      "chapter": 4,
+      "start": 7,
+      "end": 21,
+      "candidate": "producao-estudos-20261113011230374/1-joao/estudos/61-3-6__deus-e-amor/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-joao/estudos/61-3-6__deus-e-amor/validacao.v1.json"
+    }
+  ],
+  "chapters": [
+    {
+      "book": "Tiago",
+      "chapter": 3,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/tiago/markdown-lote-0060/tiago-capitulo-03.md"
+    },
+    {
+      "book": "Tiago",
+      "chapter": 4,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/tiago/markdown-lote-0060/tiago-capitulo-04.md"
+    },
+    {
+      "book": "Tiago",
+      "chapter": 5,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/tiago/markdown-lote-0060/tiago-capitulo-05.md"
+    },
+    {
+      "book": "1 Pedro",
+      "chapter": 1,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/1-pedro/markdown-lote-0060/1-pedro-capitulo-01.md"
+    },
+    {
+      "book": "1 Pedro",
+      "chapter": 2,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/1-pedro/markdown-lote-0060/1-pedro-capitulo-02.md"
+    },
+    {
+      "book": "1 Pedro",
+      "chapter": 3,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/1-pedro/markdown-lote-0060/1-pedro-capitulo-03.md"
+    },
+    {
+      "book": "1 Pedro",
+      "chapter": 4,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/1-pedro/markdown-lote-0060/1-pedro-capitulo-04.md"
+    },
+    {
+      "book": "1 Pedro",
+      "chapter": 5,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/1-pedro/markdown-lote-0060/1-pedro-capitulo-05.md"
+    },
+    {
+      "book": "2 Pedro",
+      "chapter": 1,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/2-pedro/markdown-lote-0060/2-pedro-capitulo-01.md"
+    },
+    {
+      "book": "2 Pedro",
+      "chapter": 2,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/2-pedro/markdown-lote-0060/2-pedro-capitulo-02.md"
+    },
+    {
+      "book": "2 Pedro",
+      "chapter": 3,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/2-pedro/markdown-lote-0060/2-pedro-capitulo-03.md"
+    },
+    {
+      "book": "1 João",
+      "chapter": 1,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/1-joao/markdown-lote-0060/1-joao-capitulo-01.md"
+    },
+    {
+      "book": "1 João",
+      "chapter": 2,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/1-joao/markdown-lote-0060/1-joao-capitulo-02.md"
+    },
+    {
+      "book": "1 João",
+      "chapter": 3,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/1-joao/markdown-lote-0060/1-joao-capitulo-03.md"
+    },
+    {
+      "book": "1 João",
+      "chapter": 4,
+      "complete": true,
+      "markdown": "producao-estudos-20261113011230374/1-joao/markdown-lote-0060/1-joao-capitulo-04.md"
+    }
+  ],
+  "recovery": {
+    "successorReport": "LOTE-0060-v2.md",
+    "occurrence": "ocorrencia-lote0060-operacao-0002.json",
+    "overwriteCount": 0,
+    "copyPolicy": "destinos preexistentes devem coincidir byte a byte; ausentes copiados com COPYFILE_EXCL"
+  },
+  "finalization": {
+    "successorReport": "LOTE-0060-v3.md",
+    "operationalOccurrences": [
+      "ocorrencia-lote0060-operacao-0001.json",
+      "ocorrencia-lote0060-operacao-0002.json",
+      "ocorrencia-lote0060-operacao-0003.json"
+    ],
+    "downloadPackageManifest": "lote-0060-controles/HASHES-ENTREGAS-LOTE-0060-v3.sha256"
+  },
+  "delivery": {
+    "report": "LOTE-0060-v4.md",
+    "candidateManifest": "HASHES-CANDIDATOS-LOTE-0060.sha256",
+    "markdownSourceManifest": "HASHES-MARKDOWN-FONTE-LOTE-0060.sha256",
+    "downloadPackageManifest": "lote-0060-controles/HASHES-ENTREGAS-LOTE-0060-v5.sha256",
+    "markdownFiles": 15,
+    "completeChapters": 15,
+    "partialChapters": 0,
+    "operationalOccurrences": [
+      "ocorrencia-lote0060-operacao-0001.json",
+      "ocorrencia-lote0060-operacao-0002.json",
+      "ocorrencia-lote0060-operacao-0003.json"
+    ]
+  }
+}

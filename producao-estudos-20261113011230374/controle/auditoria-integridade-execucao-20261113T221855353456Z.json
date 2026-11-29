@@ -1,0 +1,16 @@
+{
+  "baseline": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/integridade-execucao-20261113T212213193960Z.json",
+  "checked": 19522,
+  "backupsChecked": 166,
+  "backupsIdentical": true,
+  "missing": [],
+  "changes": [
+    {
+      "path": "/data/data/com.termux/files/home/biblia-app/www/data/verseCommentaryExtra.js",
+      "before": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+      "after": "efe8ead80bd238e3e016416a25d21f55f82a31524647e6719b4cbfb1ae9326f0"
+    }
+  ],
+  "titleStudiesUnchanged": true,
+  "notice": "A única alteração permitida nesta auditoria é a concorrência separadamente documentada dos comentários; nenhuma escrita ou restauração desse arquivo foi feita pela produção."
+}

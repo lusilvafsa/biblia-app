@@ -1,0 +1,26 @@
+{
+  "record": "correção separada de metadados da etapa 0035; RETOMADA-0034 e RETOMADA-0035 preservados",
+  "cause": "O script registrar-retomada.v2.py calcula os campos “new...ThisExecution” contra uma linha de base histórica fixa, e não contra a retomada imediatamente anterior.",
+  "resume": "RETOMADA-0035.json",
+  "previousProduced": 1110,
+  "currentProduced": 1130,
+  "actualNewStudiesThisBatch": 20,
+  "resumeFieldNewStudiesThisExecution": 178,
+  "actualNewChapterMarkdownDelivered": 16,
+  "resumeFieldNewChapterMarkdownThisExecution": 146,
+  "completedBooksThisBatch": [
+    "Amós",
+    "Obadias",
+    "Jonas"
+  ],
+  "partialBook": "Miquéias",
+  "partialStudies": 2,
+  "validationErrors": 0,
+  "validationWarnings": 0,
+  "next": {
+    "book": "Miquéias",
+    "key": "32-2-0",
+    "identificacao": "Miquéias 3:1–12 — Contra os Líderes de Israel"
+  },
+  "action": "A contagem efetiva do lote foi conferida como diferença entre RETOMADA-0034 e progresso-1130. Os registros anteriores não foram sobrescritos."
+}

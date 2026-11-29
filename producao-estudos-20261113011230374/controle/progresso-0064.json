@@ -1,0 +1,19 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 64,
+      "expected": 81
+    }
+  ],
+  "produced": 64,
+  "validated": 64,
+  "pending": 1952,
+  "next": {
+    "book": "Êxodo",
+    "key": "1-31-0",
+    "identificacao": "Êxodo 32:1–29 — O Bezerro de Ouro"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

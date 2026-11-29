@@ -1,0 +1,21 @@
+{
+  "id": "ocorrencia-lote0056-operacao-0002",
+  "stage": "0056",
+  "severity": "verificacao recuperada; nenhum conteúdo perdido",
+  "events": [
+    {
+      "command": "sha256sum -c dos manifestos do Lote 0056",
+      "failure": "A verificação foi executada a partir de controle/lote-0056-controles, mas os manifestos de candidatos e entrega usam caminhos relativos à raiz do projeto; a execução exibiu arquivos inexistentes (No such file or directory / FAILED open or read).",
+      "cause": "Diretório de trabalho incorreto para esses manifestos.",
+      "resolution": "Executadas novamente as verificações a partir da raiz do projeto; manifestos por livro a partir de cada diretório de Markdown; pacote e controles a partir da raiz Downloads. Todas as verificações corrigidas passaram."
+    },
+    {
+      "command": "tentativa de registrar saída auxiliar de auditoria em /tmp",
+      "failure": "O redirecionamento não pôde criar /tmp/manifest-check-wrongcwd.out porque esse caminho não existe neste ambiente Termux.",
+      "cause": "Caminho temporário Unix presumido sem verificar sua disponibilidade.",
+      "resolution": "Nenhum sha256sum foi executado por esse comando, nenhum arquivo de produção foi alterado; os registros auxiliares seguintes foram gravados sob o diretório temporário Termux já existente."
+    }
+  ],
+  "integrity": "Somente comandos de leitura falharam por caminho/diretório. Candidatos e entregas preservados. A verificação final corrigida foi aprovada.",
+  "editorialStatus": "pendente"
+}

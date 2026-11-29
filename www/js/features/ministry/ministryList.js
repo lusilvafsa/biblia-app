@@ -88,7 +88,15 @@ export const ministryListPage = {
       voltarBtn.addEventListener('click', () => renderList(input.value));
 
       const painel = el('div', { className: 'verse-explain-fallback', style: 'text-align:left; padding:8px 4px;' });
-      painel.innerHTML = `<h3 style="color:var(--gold); margin-bottom:12px;">✨ ${item.tema}</h3>` + formatarResposta(item.mensagem);
+      const titulo = document.createElement('h3');
+      titulo.style.color = 'var(--gold)';
+      titulo.style.marginBottom = '12px';
+      titulo.textContent = `✨ ${item.tema}`;
+      painel.appendChild(titulo);
+
+      const conteudo = document.createElement('template');
+      conteudo.innerHTML = formatarResposta(item.mensagem);
+      painel.appendChild(conteudo.content);
 
       results.appendChild(voltarBtn);
       results.appendChild(painel);
@@ -110,8 +118,9 @@ export const ministryListPage = {
 
       const searchBtn = el('button', {
         onClick: () => openExternalExplanation(`esboço de estudo bíblico sobre ${query}`),
-        html: `${icons.explain} Buscar sobre "${query}"`,
       });
+      searchBtn.appendChild(el('span', { html: icons.explain }));
+      searchBtn.appendChild(document.createTextNode(` Buscar sobre "${query}"`));
 
       wrapper.appendChild(aiBtn);
       wrapper.appendChild(resultEl);

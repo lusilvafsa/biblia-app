@@ -1,0 +1,37 @@
+[
+  {
+    "book": "Provérbios",
+    "chapters": 31,
+    "titles": 22,
+    "chapterACFAvailable": true,
+    "officialPassagesMatch": true,
+    "chaptersWithoutTitles": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      23,
+      26,
+      27,
+      28,
+      29
+    ],
+    "organization": "Um candidato separado por título; Markdown por capítulo, incluindo indicação expressa dos capítulos sem títulos; sem extensão entre capítulos; aprovação editorial pendente."
+  },
+  {
+    "book": "Eclesiastes",
+    "chapters": 12,
+    "titles": 16,
+    "chapterACFAvailable": true,
+    "officialPassagesMatch": true,
+    "chaptersWithoutTitles": [],
+    "organization": "Um candidato separado por título; Markdown por capítulo, incluindo indicação expressa dos capítulos sem títulos; sem extensão entre capítulos; aprovação editorial pendente."
+  }
+]

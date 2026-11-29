@@ -1,0 +1,27 @@
+{
+  "classification": "Alterações concorrentes observadas nos comentários de Atos 5:38–39. Não escritas nem restauradas pela produção de estudos por título. Confirmação editorial não presumida; preservar todos os arquivos e backups.",
+  "chain": [
+    {
+      "before": "www/data/verseCommentaryExtra.js.backup.atos5.38.20261113-170616",
+      "beforeSHA256": "6eb5ba4ac5f7fe2a3b0b36e583a2e0613b585e0fa829102d0afe244264c4edc1",
+      "after": "www/data/verseCommentaryExtra.js.backup.atos5.39.20261113-173032",
+      "afterSHA256": "f0314f7e6c12e49cc2451410f5a056d761c0440ec65f21828b9a9b48cdc98b44",
+      "changed": [
+        "43-4-37"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "before": "www/data/verseCommentaryExtra.js.backup.atos5.39.20261113-173032",
+      "beforeSHA256": "f0314f7e6c12e49cc2451410f5a056d761c0440ec65f21828b9a9b48cdc98b44",
+      "after": "www/data/verseCommentaryExtra.js",
+      "afterSHA256": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+      "changed": [
+        "43-4-38"
+      ],
+      "added": [],
+      "removed": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "032-032",
+  "studies": 1,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-32.md": "deb9a62d8ebeb49b2c10a4e6a66a21885518e4b190cab99b90ade3685dc92006",
+    "relatorio-parcial-032-032.md": "9c5191f78dcec2d365c9cc8b557842eb0f4462f0abc07f99f975ad461fa1a995",
+    "hashes-parcial-032-032.sha256": "8456c9235f7e41c96ad35be3b7b85a4147ab3a6dac3a004dba0bbc7487a389a1"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

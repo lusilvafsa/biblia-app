@@ -1,0 +1,66 @@
+{
+  "id": "sucessao-editorial-002",
+  "type": "revisao-editorial",
+  "status": "aprovado_editorialmente_pendente_de_incorporacao_oficial",
+  "createdAt": "2026-11-17",
+  "basedOnManifest": "reconciliacao-candidatos-v114/MANIFESTO-CANDIDATOS-ATIVOS-v114.json",
+  "officialFileModified": false,
+  "historicalCandidatesPreserved": true,
+  "records": [
+    {
+      "reference": "Atos 9:24",
+      "key": "43-8-23",
+      "originalClass": "C",
+      "originalCandidatePath": "atos9/lote-003.mjs",
+      "originalModuleSha256": "5b26b92c2bdcf25b8fe79ea1fe42d999578bb35174f46a982972fd10e42a8648",
+      "successorCandidatePath": "atos9/lote-003-v2.mjs",
+      "successorModuleSha256": "6121c8cf35d0824705ffe1f707a8015afb4297a583fc409ab692b8d57a9c3e44",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 9:25",
+      "key": "43-8-24",
+      "originalClass": "C",
+      "originalCandidatePath": "atos9/lote-003.mjs",
+      "originalModuleSha256": "5b26b92c2bdcf25b8fe79ea1fe42d999578bb35174f46a982972fd10e42a8648",
+      "successorCandidatePath": "atos9/lote-003-v2.mjs",
+      "successorModuleSha256": "6121c8cf35d0824705ffe1f707a8015afb4297a583fc409ab692b8d57a9c3e44",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 9:35",
+      "key": "43-8-34",
+      "originalClass": "C",
+      "originalCandidatePath": "atos9/auditoria-complementar-9-32-43-v1.mjs",
+      "originalModuleSha256": "cb2a71bf0ec10aaadd0b18aec7a24ca91bdfd9519b52e25a0572b78458a819ea",
+      "successorCandidatePath": "atos9/auditoria-complementar-9-32-43-v2.mjs",
+      "successorModuleSha256": "fbf040a554a07f0b54aad89a9dcdb62a4701e4c344d9dd806f9fbeda41e489d5",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 12:10",
+      "key": "43-11-9",
+      "originalClass": "C",
+      "originalCandidatePath": "atos12/lote-002.mjs",
+      "originalModuleSha256": "80d265f80a19f89a599bb9f36a03356c07e25e15115467169081aadab8183a8d",
+      "successorCandidatePath": "atos12/lote-002-v2.mjs",
+      "successorModuleSha256": "804e635ad013ccd4b8fd0551887bcc6360cea2975022023098f537da2f1a0b6b",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 12:20",
+      "key": "43-11-19",
+      "originalClass": "C",
+      "originalCandidatePath": "atos12/lote-003.mjs",
+      "originalModuleSha256": "e4c016219818729e99af63dd6f20059bb3aaca615b228acddcbbacdafe1d2916",
+      "successorCandidatePath": "atos12/lote-003-v2.mjs",
+      "successorModuleSha256": "85ecb3ff6bff2e3e232f9c86c17325ac69cdeceb6c8768751486319a4fbb24bf",
+      "editorialApproval": true,
+      "officialIncorporation": false
+    }
+  ]
+}

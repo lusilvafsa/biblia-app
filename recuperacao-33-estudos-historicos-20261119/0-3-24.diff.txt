@@ -1,0 +1,7 @@
+    +  '0-3-24': {
+    +    ref: 'Gênesis 4:25',
+    +    explicacao: 'Eva tem outro filho, Sete, que considera uma dádiva de Deus no lugar de Abel, morto por Caim.',
+    +    contexto: 'Depois da genealogia de Caim, a narrativa retorna à família de Adão e Eva e apresenta a continuidade da linhagem.',
+    +    aplicacao: 'A passagem reconhece a dor da perda e, ao mesmo tempo, a possibilidade de continuidade da vida familiar.',
+    +    conceitos: 'Sete é associado no relato a "outro" descendente concedido por Deus; o capítulo não afirma que ele substitua Abel em todos os sentidos.',
+    +  },

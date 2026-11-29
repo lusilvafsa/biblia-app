@@ -1,0 +1,7 @@
+    +  '0-7-0': {
+    +    ref: 'Gênesis 8:1',
+    +    explicacao: 'Deus volta sua atenção a Noé e aos animais na arca; um vento faz as águas começarem a baixar.',
+    +    contexto: 'Depois do período de inundação, este versículo inicia a reversão do dilúvio e a renovação da terra.',
+    +    aplicacao: 'A lembrança de Deus na narrativa sinaliza cuidado durante uma longa espera, mesmo quando a mudança ainda é gradual.',
+    +    conceitos: '"Lembrou-se" expressa atenção e ação de Deus, não esquecimento literal; o vento participa da diminuição das águas.',
+    +  },

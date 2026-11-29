@@ -1,6 +1,7 @@
 // Tela: detalhe de um tema do Guia de Ministração — passagem principal,
 // esboço estruturado, aplicação prática e sugestão de oração final.
 import { icons } from '../../components/icons.js';
+import { escapeHtml } from '../../utils/dom.js';
 import { toast } from '../../utils/toast.js';
 import { carregarHtml2Canvas } from '../../utils/html2canvasLoader.js';
 import { navigateTo } from '../../router.js';
@@ -44,10 +45,10 @@ export const ministryDetailPage = {
     setHeaderTitle(item.tema);
 
     const pontosHtml = item.esboco.pontos
-      .map((p) => `<div class="ministry-point"><h4>${p.titulo}</h4><p>${p.texto}</p></div>`)
+      .map((p) => `<div class="ministry-point"><h4>${escapeHtml(p.titulo)}</h4><p>${escapeHtml(p.texto)}</p></div>`)
       .join('');
 
-    const apoioHtml = item.versiculosApoio.map((ref) => `<span class="ministry-ref-chip">${ref}</span>`).join('');
+    const apoioHtml = item.versiculosApoio.map((ref) => `<span class="ministry-ref-chip">${escapeHtml(ref)}</span>`).join('');
 
     container.innerHTML = `
       <div class="ministry-share-actions no-print">
@@ -59,13 +60,13 @@ export const ministryDetailPage = {
       <div id="ministryCaptureArea">
       <div class="ministry-header-card">
         <div class="ministry-theme-label">${icons.explain} TEMA</div>
-        <h2>${item.tema}</h2>
+        <h2>${escapeHtml(item.tema)}</h2>
       </div>
 
       <div class="verse-card" style="margin-top:16px;">
         <div class="verse-label">📖 Passagem Principal</div>
-        <div class="verse-text">"${item.versiculoPrincipal.texto}"</div>
-        <div class="verse-ref">${item.versiculoPrincipal.ref}</div>
+        <div class="verse-text">"${escapeHtml(item.versiculoPrincipal.texto)}"</div>
+        <div class="verse-ref">${escapeHtml(item.versiculoPrincipal.ref)}</div>
         <div class="verse-actions no-print">
           <button class="icon-btn" id="btnOpenPassage" title="Abrir no leitor">${icons.bibleNav}</button>
         </div>
@@ -73,15 +74,15 @@ export const ministryDetailPage = {
 
       <div class="settings-section-title" style="margin-top:20px;">Esboço</div>
       <div class="ministry-outline-card">
-        <p class="ministry-intro-text">${item.esboco.introducao}</p>
+        <p class="ministry-intro-text">${escapeHtml(item.esboco.introducao)}</p>
         ${pontosHtml}
       </div>
 
       <div class="settings-section-title" style="margin-top:20px;">Aplicação</div>
-      <div class="settings-card"><p class="ministry-plain-text">${item.esboco.aplicacao}</p></div>
+      <div class="settings-card"><p class="ministry-plain-text">${escapeHtml(item.esboco.aplicacao)}</p></div>
 
       <div class="settings-section-title" style="margin-top:20px;">Sugestão de Oração Final</div>
-      <div class="settings-card"><p class="ministry-plain-text">🙏 ${item.esboco.oracaoFinal}</p></div>
+      <div class="settings-card"><p class="ministry-plain-text">🙏 ${escapeHtml(item.esboco.oracaoFinal)}</p></div>
 
       ${item.versiculosApoio.length ? `
         <div class="settings-section-title" style="margin-top:20px;">Versículos de Apoio</div>

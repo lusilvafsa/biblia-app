@@ -1,0 +1,15 @@
+{
+  "book": "Mateus",
+  "range": "027-028",
+  "studies": 11,
+  "markdownFiles": 3,
+  "files": {
+    "mateus-capitulo-27.md": "1bac38092fb0bc802e6f944cb7b593011ebb4939f940e9a82df99be95cf27e3a",
+    "mateus-capitulo-28.md": "d5ef03fa57af7a791cd7ac55546b54170772122753b19b9a875d65953f1b2195",
+    "relatorio-parcial-027-028.md": "785254cb1c53c1fce3c42a56a50735fb8f40ef4c52011c7bbca27f35bc9b430e",
+    "hashes-parcial-027-028.sha256": "623eec486d2129018fbd25f657f036eeb51ebbb693c103180e269bec129e0398"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus",
+  "hashesVerified": true,
+  "bookComplete": false
+}

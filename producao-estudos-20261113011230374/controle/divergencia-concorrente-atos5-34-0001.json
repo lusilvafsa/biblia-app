@@ -1,0 +1,19 @@
+{
+  "backup": "/data/data/com.termux/files/usr/tmp/atos5.34-backup-hrRb28/verseCommentaryExtra.js.backup",
+  "backupSHA256": "57c1c4fcffef713cd17ffe4d293754bafeedb9b99b37fd4ca870ddcda158aa47",
+  "currentSHA256": "4f00aaee3ca036a62afcd29a62c9b68a4637496190b735e4bb53fd556dfa1271",
+  "changed": [
+    "43-4-33"
+  ],
+  "added": [],
+  "removed": [],
+  "candidateFieldEquality": {
+    "ref": true,
+    "explicacao": true,
+    "contexto": true,
+    "aplicacao": true,
+    "conceitos": false
+  },
+  "conceptsMatchAfterArrayToSemicolonString": true,
+  "classification": "Mudança concorrente restrita ao registro de Atos 5:34; quatro campos iguais ao candidato editorial e conceitos convertidos de array em string. Hash atual ainda não confirmado pelo usuário; nenhuma escrita desta produção no arquivo oficial."
+}

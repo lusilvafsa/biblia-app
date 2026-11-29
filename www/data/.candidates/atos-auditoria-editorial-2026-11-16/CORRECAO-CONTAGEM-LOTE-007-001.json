@@ -1,0 +1,9 @@
+{
+  "control": "PROGRESSO-LOTE-007.json",
+  "preserved": true,
+  "reportedCandidates": 31,
+  "recalculatedCandidates": 33,
+  "method": "Soma dos candidatos por lote: 5 + 7 + 8 + 8 + 1 + 2 + 2.",
+  "cause": "O relatório e controle do Lote 007 não somaram os dois candidatos B do próprio lote.",
+  "status": "corrigido por registro sucessor; arquivos originais mantidos"
+}

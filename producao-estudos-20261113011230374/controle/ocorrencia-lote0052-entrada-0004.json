@@ -1,0 +1,13 @@
+{
+  "id": "lote0052-entrada-0004",
+  "date": "2026-11-14",
+  "type": "caractere-espurio-em-referencia",
+  "finding": "A pré-validação detectou um caractere Unicode espúrio numa referência cruzada; a execução parou antes de gerar candidatos.",
+  "sourceInput": "controle/atos-romanos-lote0052-03-v2.json",
+  "successorInput": "controle/atos-romanos-lote0052-03-v3.json",
+  "key": "44-0-0",
+  "referenceBefore": "Atos 13:32–್ಯ39",
+  "referenceAfter": "Atos 13:32–39",
+  "candidatesGeneratedFromSource": 0,
+  "sourceInputPreserved": true
+}

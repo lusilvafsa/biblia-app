@@ -1,0 +1,96 @@
+{
+  "completedBooks": [
+    {
+      "book": "Deuteronômio",
+      "studies": 65,
+      "chapters": 34,
+      "markdownFiles": 35,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/deuteronomio",
+      "hashesVerified": true,
+      "editorialPending": 65,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "Êxodo",
+      "studies": 81,
+      "chapters": 40,
+      "markdownFiles": 41,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/exodo",
+      "hashesVerified": true,
+      "editorialPending": 81,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "Josué",
+      "studies": 34,
+      "chapters": 24,
+      "markdownFiles": 25,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/josue",
+      "hashesVerified": true,
+      "editorialPending": 34,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "Juízes",
+      "studies": 32,
+      "chapters": 21,
+      "markdownFiles": 22,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/juizes",
+      "hashesVerified": true,
+      "editorialPending": 32,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "Levítico",
+      "studies": 40,
+      "chapters": 27,
+      "markdownFiles": 28,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/levitico",
+      "hashesVerified": true,
+      "editorialPending": 40,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "Números",
+      "studies": 56,
+      "chapters": 36,
+      "markdownFiles": 37,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/numeros",
+      "hashesVerified": true,
+      "editorialPending": 56,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "Rute",
+      "studies": 6,
+      "chapters": 4,
+      "markdownFiles": 5,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/rute",
+      "hashesVerified": true,
+      "editorialPending": 6,
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "deliveredStudies": 314,
+  "deliveredChapterMarkdown": 186,
+  "nextBook": "1 Samuel",
+  "scopeBooks": 65,
+  "scopeStudies": 2016,
+  "editorialApproval": "pendente para todos os novos estudos",
+  "technicalRoot": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374",
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia"
+}

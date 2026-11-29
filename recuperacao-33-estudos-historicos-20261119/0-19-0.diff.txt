@@ -1,0 +1,7 @@
+    +  '0-19-0': {
+    +    ref: 'Gênesis 20:1',
+    +    explicacao: 'Abraão parte para Gerar e continua vivendo como estrangeiro itinerante.',
+    +    contexto: 'A mudança de lugar prepara o episódio envolvendo Sara e Abimeleque, semelhante ao ocorrido anteriormente no Egito.',
+    +    aplicacao: 'Mudanças de cenário não eliminam desafios antigos; a narrativa convida a agir com confiança e responsabilidade.',
+    +    conceitos: 'Gerar era uma cidade governada por Abimeleque; “peregrinar” descreve uma vida sem residência permanente.',
+    +  },

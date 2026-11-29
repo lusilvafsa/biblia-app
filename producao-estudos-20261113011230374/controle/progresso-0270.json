@@ -1,0 +1,39 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 56,
+      "expected": 56
+    },
+    {
+      "book": "Deuteronômio",
+      "produced": 65,
+      "expected": 65
+    },
+    {
+      "book": "Josué",
+      "produced": 28,
+      "expected": 34
+    }
+  ],
+  "produced": 270,
+  "validated": 270,
+  "pending": 1746,
+  "next": {
+    "book": "Josué",
+    "key": "5-19-0",
+    "identificacao": "Josué 20:1–9 — As Cidades de Refúgio"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

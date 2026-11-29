@@ -1,0 +1,7 @@
+    +  '0-4-0': {
+    +    ref: 'Gênesis 5:1',
+    +    explicacao: 'A genealogia de Adão começa recordando que Deus criou a humanidade à sua semelhança.',
+    +    contexto: 'Depois do relato de Caim, Abel e Sete, o capítulo acompanha a linhagem de Adão até Noé.',
+    +    aplicacao: 'A dignidade humana permanece ligada à criação por Deus e não depende de realizações ou posição social.',
+    +    conceitos: 'A expressão "livro das gerações" introduz uma genealogia que também funciona como resumo da história familiar.',
+    +  },

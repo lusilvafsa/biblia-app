@@ -2,7 +2,7 @@
 // aparelho); quando o usuário entra na conta, sincroniza com o Supabase e
 // mescla com o que já existia na nuvem — igual ao que já acontece com
 // favoritos e anotações.
-import { getItem, setItem, STORAGE_KEYS } from '../utils/storage.js';
+import { setItem, getItemStatus, STORAGE_KEYS } from '../utils/storage.js';
 import { supabase } from '../supabaseClient.js';
 import { usuarioAtual } from '../supabaseAuth.js';
 
@@ -27,12 +27,56 @@ function getStorageKey(user = getUser()) {
     : STORAGE_KEYS.highlights;
 }
 
-function readAll(user = getUser()) {
-  return getItem(getStorageKey(user), {});
+function objetoValido(valor) {
+  return !!valor && typeof valor === 'object' && !Array.isArray(valor) &&
+    Object.getPrototypeOf(valor) === Object.prototype;
 }
 
-function writeAll(data, user = getUser()) {
-  setItem(getStorageKey(user), data);
+function chaveValida(chave) {
+  if (typeof chave !== 'string' || !/^(0|[1-9]\d{0,2})-(0|[1-9]\d{0,2})-(0|[1-9]\d{0,2})$/.test(chave)) return false;
+  const [livro, capitulo, versiculo] = chave.split('-').map(Number);
+  return livro >= 0 && livro <= 65 &&
+    capitulo >= 0 && capitulo <= 149 &&
+    versiculo >= 0 && versiculo <= 999;
+}
+
+function corValida(cor) {
+  return HIGHLIGHT_COLORS.some((item) => item.id === cor);
+}
+
+function mapaValido(valor) {
+  return objetoValido(valor) && Object.entries(valor).every(
+    ([chave, cor]) => chaveValida(chave) && corValida(cor)
+  );
+}
+
+// Distingue chave ausente de dados corrompidos/indisponíveis.
+// Em estado protegido, nenhuma escrita deve substituir o conteúdo bruto.
+function readAllStatus(user = getUser()) {
+  const estado = getItemStatus(getStorageKey(user));
+  if (estado.status === 'missing') {
+    return { ok: true, data: {}, snapshot: estado };
+  }
+  if (estado.status !== 'ok' || !mapaValido(estado.value)) {
+    return { ok: false, data: {}, snapshot: estado, reason: estado.status };
+  }
+  return { ok: true, data: estado.value, snapshot: estado };
+}
+
+function readAll(user = getUser()) {
+  const estado = readAllStatus(user);
+  return estado.ok ? estado.data : {};
+}
+
+function writeAll(data, user = getUser(), snapshot = null) {
+  if (!mapaValido(data)) return false;
+  const chave = getStorageKey(user);
+  const atual = getItemStatus(chave);
+  if (atual.status === 'corrupt' || atual.status === 'unavailable') return false;
+  if (snapshot) {
+    if (atual.status !== snapshot.status || atual.raw !== snapshot.raw) return false;
+  }
+  return setItem(chave, data) === true;
 }
 
 function syncItem(chave, colorId) {
@@ -75,10 +119,17 @@ function deleteItemCloud(chave) {
 }
 
 export const highlightRepository = {
-  async syncWithCloud(user = getUser()) {
+  async syncWithCloud(user = getUser(), detalhado = false) {
     if (!user) return {};
 
-    const local = readAll(user);
+    const estadoLocal = readAllStatus(user);
+    if (!estadoLocal.ok) {
+      console.warn('[Grifos] Sincronização suspensa: armazenamento local protegido.');
+      return detalhado
+        ? { dados: {}, sincronizado: false, motivo: 'armazenamento-protegido' }
+        : {};
+    }
+    const local = estadoLocal.data;
 
     try {
       const { data, error } = await supabase
@@ -89,12 +140,25 @@ export const highlightRepository = {
       if (error) throw error;
 
       const merged = { ...local };
+      let registrosRemotosInvalidos = 0;
       (data || []).forEach((row) => {
-        if (!(row.id in merged)) merged[row.id] = row.color_id;
+        if (!objetoValido(row) || !chaveValida(row.id) || !corValida(row.color_id)) {
+          registrosRemotosInvalidos++;
+          return;
+        }
+        if (!Object.prototype.hasOwnProperty.call(merged, row.id)) merged[row.id] = row.color_id;
       });
+      if (registrosRemotosInvalidos) {
+        console.warn(`[Grifos] ${registrosRemotosInvalidos} registro(s) remoto(s) inválido(s) foram ignorados.`);
+      }
 
       // Mantém a gravação vinculada à conta capturada no início.
-      writeAll(merged, user);
+      if (!writeAll(merged, user, estadoLocal.snapshot)) {
+        console.warn('[Grifos] Sincronização suspensa: não foi possível gravar localmente.');
+        return detalhado
+          ? { dados: local, sincronizado: false, motivo: 'falha-gravacao-local' }
+          : local;
+      }
 
       const rows = Object.entries(merged).map(([chave, colorId]) => {
         const [b, c, v] = chave.split('-').map(Number);
@@ -117,32 +181,63 @@ export const highlightRepository = {
         if (upsertError) throw upsertError;
       }
 
-      return merged;
+      return detalhado ? { dados: merged, sincronizado: true } : merged;
     } catch (e) {
       console.error('[Supabase] Erro ao sincronizar grifos:', e);
-      return readAll(user);
+      const dados = readAll(user);
+      return detalhado
+        ? { dados, sincronizado: false, motivo: 'falha-supabase' }
+        : dados;
     }
   },
 
   async importMap(incoming) {
     const user = getUser();
-    if (!user) return { ok: false, adicionados: 0, mantidos: 0 };
-    const merged = { ...readAll(user) };
+    if (!user) return { ok: false, adicionados: 0, mantidos: 0, motivo: 'sem-login' };
+    if (!objetoValido(incoming)) {
+      return { ok: false, adicionados: 0, mantidos: 0, motivo: 'entrada-invalida' };
+    }
+
+    const estado = readAllStatus(user);
+    if (!estado.ok) {
+      return { ok: false, adicionados: 0, mantidos: 0, motivo: 'armazenamento-protegido' };
+    }
+
+    const merged = { ...estado.data };
     let adicionados = 0;
     let mantidos = 0;
+    let descartados = 0;
     for (const [chave, cor] of Object.entries(incoming)) {
-      if (chave in merged) {
+      if (!chaveValida(chave) || !corValida(cor)) {
+        descartados++;
+        continue;
+      }
+      if (Object.prototype.hasOwnProperty.call(merged, chave)) {
         mantidos++;
       } else {
         merged[chave] = cor;
         adicionados++;
       }
     }
-    writeAll(merged, user);
-    await this.syncWithCloud(user);
-    return { ok: true, adicionados, mantidos };
+
+    if (!writeAll(merged, user, estado.snapshot)) {
+      return { ok: false, adicionados: 0, mantidos, motivo: 'falha-gravacao-local' };
+    }
+    const sincronizacao = await this.syncWithCloud(user, true);
+    return {
+      ok: true,
+      adicionados,
+      mantidos,
+      sincronizacao: sincronizacao.sincronizado ? 'ok' : 'pendente',
+      descartados,
+    };
   },
 
+  exportAll() {
+    const estado = readAllStatus();
+    if (!estado.ok) throw new Error('Não foi possível exportar os grifos: armazenamento protegido ou inválido.');
+    return { ...estado.data };
+  },
   getAll() {
     return readAll();
   },
@@ -151,17 +246,31 @@ export const highlightRepository = {
     return all[`${bookIndex}-${chapterIndex}-${verseIndex}`] || null;
   },
   set(bookIndex, chapterIndex, verseIndex, colorId) {
-    const all = readAll();
+    if (![bookIndex, chapterIndex, verseIndex].every(
+      (n) => Number.isInteger(n) && n >= 0 && n < 1000
+    )) return false;
+    if (!corValida(colorId)) {
+      return false;
+    }
+    const estado = readAllStatus();
+    if (!estado.ok) return false;
     const chave = `${bookIndex}-${chapterIndex}-${verseIndex}`;
-    all[chave] = colorId;
-    writeAll(all);
+    const all = { ...estado.data, [chave]: colorId };
+    if (!writeAll(all, getUser(), estado.snapshot)) return false;
     syncItem(chave, colorId);
+    return true;
   },
   remove(bookIndex, chapterIndex, verseIndex) {
-    const all = readAll();
+    if (![bookIndex, chapterIndex, verseIndex].every(
+      (n) => Number.isInteger(n) && n >= 0 && n < 1000
+    )) return false;
+    const estado = readAllStatus();
+    if (!estado.ok) return false;
     const chave = `${bookIndex}-${chapterIndex}-${verseIndex}`;
+    const all = { ...estado.data };
     delete all[chave];
-    writeAll(all);
+    if (!writeAll(all, getUser(), estado.snapshot)) return false;
     deleteItemCloud(chave);
+    return true;
   },
 };

@@ -1,0 +1,131 @@
+{
+  "stage": "lote-0043",
+  "newStudies": 40,
+  "newUniqueKeys": 40,
+  "acceptedCandidateValidation": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "downloadCopiesVerified": 18,
+  "chapterMarkdown": 8,
+  "downloadHashes": [
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus/mateus-capitulo-24.md",
+      "sha256": "720f5a0b1a6c06f6f9935b072b4eef98825b2eaa1a797050e79ea341689b38dc",
+      "sourceHash": "720f5a0b1a6c06f6f9935b072b4eef98825b2eaa1a797050e79ea341689b38dc"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus/mateus-capitulo-25.md",
+      "sha256": "1077973df2714be4cbb296b67bf49540966f5b780feeac8cdf76282418baedf8",
+      "sourceHash": "1077973df2714be4cbb296b67bf49540966f5b780feeac8cdf76282418baedf8"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus/relatorio-parcial-024-025.md",
+      "sha256": "2dc18debc4391075e9a00a6fad43c8f8a87b6de2bad52832925efb40c38bcfc5",
+      "sourceHash": "2dc18debc4391075e9a00a6fad43c8f8a87b6de2bad52832925efb40c38bcfc5"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus/hashes-parcial-024-025.sha256",
+      "sha256": "52cf0b044a2b95bddf9c7802ddeae0251953f1bb1f17bed28d200866a07b6382",
+      "sourceHash": "52cf0b044a2b95bddf9c7802ddeae0251953f1bb1f17bed28d200866a07b6382"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus/mateus-capitulo-27.md",
+      "sha256": "1bac38092fb0bc802e6f944cb7b593011ebb4939f940e9a82df99be95cf27e3a",
+      "sourceHash": "1bac38092fb0bc802e6f944cb7b593011ebb4939f940e9a82df99be95cf27e3a"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus/mateus-capitulo-28.md",
+      "sha256": "d5ef03fa57af7a791cd7ac55546b54170772122753b19b9a875d65953f1b2195",
+      "sourceHash": "d5ef03fa57af7a791cd7ac55546b54170772122753b19b9a875d65953f1b2195"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus/relatorio-parcial-027-028.md",
+      "sha256": "785254cb1c53c1fce3c42a56a50735fb8f40ef4c52011c7bbca27f35bc9b430e",
+      "sourceHash": "785254cb1c53c1fce3c42a56a50735fb8f40ef4c52011c7bbca27f35bc9b430e"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus/hashes-parcial-027-028.sha256",
+      "sha256": "623eec486d2129018fbd25f657f036eeb51ebbb693c103180e269bec129e0398",
+      "sourceHash": "623eec486d2129018fbd25f657f036eeb51ebbb693c103180e269bec129e0398"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus/mateus-capitulo-26.md",
+      "sha256": "132aecdb5af1fc1fa3cbf12b2d93fae3505786ad3b31ccd9b87155e795d777ee",
+      "sourceHash": "132aecdb5af1fc1fa3cbf12b2d93fae3505786ad3b31ccd9b87155e795d777ee"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus/relatorio-parcial-026-026.md",
+      "sha256": "c4e8a4dc6f438540317b49ed426e6636ea332f9f7526146a541f748097349cd0",
+      "sourceHash": "c4e8a4dc6f438540317b49ed426e6636ea332f9f7526146a541f748097349cd0"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus/hashes-parcial-026-026.sha256",
+      "sha256": "d681a2330c95b1ad069a79bb63b5bd368adfd42dac9f941d784c4ba89b4197ba",
+      "sourceHash": "d681a2330c95b1ad069a79bb63b5bd368adfd42dac9f941d784c4ba89b4197ba"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/marcos-capitulo-01.md",
+      "sha256": "6ed6167a9314a78dcf7e5df5076f3ef17197b1e52518175d96be8be5f0d67a2f",
+      "sourceHash": "6ed6167a9314a78dcf7e5df5076f3ef17197b1e52518175d96be8be5f0d67a2f"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/marcos-capitulo-02.md",
+      "sha256": "c1cdff910353c8cfd56bfed563216af77afb1f30dd4c259024d96bcd24893b68",
+      "sourceHash": "c1cdff910353c8cfd56bfed563216af77afb1f30dd4c259024d96bcd24893b68"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/relatorio-parcial-001-002.md",
+      "sha256": "09a101cdfa6cf13e794785cbea305ad7489fde5033395c673c7e28d1ba7457aa",
+      "sourceHash": "09a101cdfa6cf13e794785cbea305ad7489fde5033395c673c7e28d1ba7457aa"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/hashes-parcial-001-002.sha256",
+      "sha256": "8494142829cbc12b9474736704987bdc2c618dfc1dcf52b5dfca5979dd084186",
+      "sourceHash": "8494142829cbc12b9474736704987bdc2c618dfc1dcf52b5dfca5979dd084186"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/marcos-capitulo-03-parcial.md",
+      "sha256": "513e32056db17f19353df1ea39647f063ea2098a6777eee1409dc1a0c7a767d0",
+      "sourceHash": "513e32056db17f19353df1ea39647f063ea2098a6777eee1409dc1a0c7a767d0"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/relatorio-parcial-003-003.md",
+      "sha256": "e2b5dcc2cbddcad4c79d0d5688a06871cd12bb04d1a437a0b041a881edaae525",
+      "sourceHash": "e2b5dcc2cbddcad4c79d0d5688a06871cd12bb04d1a437a0b041a881edaae525"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/hashes-parcial-003-003.sha256",
+      "sha256": "c2e95e1109e87e8dd840553b04cccbf970a04963c72a570f09cfdf1957e05cd3",
+      "sourceHash": "c2e95e1109e87e8dd840553b04cccbf970a04963c72a570f09cfdf1957e05cd3"
+    }
+  ],
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "officialUnchanged": true,
+  "manifestSHA256": "7819f704d48847a9e5dd09366d1ae9be334429c610374fecfeeb7143a9ee3c4e",
+  "reportSHA256": "e424c0aa22e9ee547d1e0f66d397a565187ca795dd513368a073b4400693716d",
+  "resumeSHA256": "0b275c318d87a1c5d37f06b2935f6b0b92efdb332a1bf5d8808772fffc13b515",
+  "correctionCandidates": [
+    {
+      "key": "39-25-46",
+      "path": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-46-prisao/titleStudies.v2.candidate.mjs",
+      "sha256": "09bec97977b286164d218a484e1ed5ad178ac449e43dacd295e65f86ddc3dd23"
+    },
+    {
+      "key": "39-25-56",
+      "path": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-56-julgamento-sumo-sacerdote/titleStudies.v2.candidate.mjs",
+      "sha256": "a100da9a328da92906b980dd42979f11356e086cd330a6cd9b5798d31028501d"
+    },
+    {
+      "key": "39-25-68",
+      "path": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-68-pedro-nega/titleStudies.v2.candidate.mjs",
+      "sha256": "888630cfc44a2c35217400e04ba2746fad9286a57cc5f4af0025d51239ce6d8d"
+    }
+  ],
+  "occurrence": "producao-estudos-20261113011230374/controle/ocorrencia-lote-0043-mapeamento-0001.json",
+  "editorialStatus": "pendente"
+}

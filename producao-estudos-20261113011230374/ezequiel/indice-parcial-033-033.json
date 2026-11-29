@@ -1,0 +1,65 @@
+{
+  "book": "Ezequiel",
+  "bookIndex": 25,
+  "first": 33,
+  "last": 33,
+  "expected": 62,
+  "producedSoFar": 40,
+  "pending": 22,
+  "exported": 1,
+  "editorialPending": 1,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/ezequiel/markdown-parcial-033-033",
+  "slug": "ezequiel",
+  "manifestName": "hashes-parcial-033-033.sha256",
+  "manifestSHA256": "266fa116668049242556863b3dbce6fbe3b68607f37ea1dee825aaf680350dcd",
+  "files": {
+    "ezequiel-capitulo-33.md": "a5abd549756fdd84b9458d5e5f7dabe2bae974d92f208f9479d81ab71da2629d",
+    "relatorio-parcial-033-033.md": "9b8f59db61ecad1158daf0927673a5485487ee56392be8f9b23c9f201f739c37"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "25-32-0",
+        "book": "Ezequiel",
+        "chapter": 33,
+        "start": 1,
+        "end": 20,
+        "title": "O Atalaia de Israel",
+        "identificacao": "Ezequiel 33:1–20 — O Atalaia de Israel",
+        "version": "acf",
+        "verses": [
+          "E veio a mim a palavra do SENHOR, dizendo:",
+          "Filho do homem, fala aos filhos do teu povo, e dize-lhes: Quando eu fizer vir a espada sobre a terra, e o povo da terra tomar um homem dos seus termos, e o constituir por seu atalaia;",
+          "E, vendo ele que a espada vem sobre a terra, tocar a trombeta e avisar o povo;",
+          "Se aquele que ouvir o som da trombeta, não se der por avisado, e vier a espada, e o alcançar, o seu sangue será sobre a sua cabeça.",
+          "Ele ouviu o som da trombeta, e não se deu por avisado, o seu sangue será sobre ele; mas o que se dá por avisado salvará a sua vida.",
+          "Mas, se quando o atalaia vir que vem a espada, e não tocar a trombeta, e não for avisado o povo, e a espada vier, e levar uma vida dentre eles, este tal foi levado na sua iniqüidade, porém o seu sangue requererei da mão do atalaia.",
+          "A ti, pois, ó filho do homem, te constituí por atalaia sobre a casa de Israel; tu, pois, ouvirás a palavra da minha boca, e lha anunciarás da minha parte.",
+          "Se eu disser ao ímpio: Ó ímpio, certamente morrerás; e tu não falares, para dissuadir ao ímpio do seu caminho, morrerá esse ímpio na sua iniqüidade, porém o seu sangue eu o requererei da tua mão.",
+          "Mas, se advertires o ímpio do seu caminho, para que dele se converta, e ele não se converter do seu caminho, ele morrerá na sua iniqüidade; mas tu livraste a tua alma.",
+          "Tu, pois, filho do homem, dize à casa de Israel: Assim falais vós, dizendo: Visto que as nossas transgressões e os nossos pecados estão sobre nós, e nós desfalecemos neles, como viveremos então?",
+          "Dize-lhes: Vivo eu, diz o Senhor DEUS, que não tenho prazer na morte do ímpio, mas em que o ímpio se converta do seu caminho, e viva. Convertei-vos, convertei-vos dos vossos maus caminhos; pois, por que razão morrereis, ó casa de Israel?",
+          "Tu, pois, filho do homem, dize aos filhos do teu povo: A justiça do justo não o livrará no dia da sua transgressão; e, quanto à impiedade do ímpio, não cairá por ela, no dia em que se converter da sua impiedade; nem o justo poderá viver pela sua justiça no dia em que pecar.",
+          "Quando eu disser ao justo que certamente viverá, e ele, confiando na sua justiça, praticar a iniqüidade, não virão à memória todas as suas justiças, mas na sua iniqüidade, que pratica, ele morrerá.",
+          "Quando eu também disser ao ímpio: Certamente morrerás; se ele se converter do seu pecado, e praticar juízo e justiça,",
+          "Restituindo esse ímpio o penhor, indenizando o que furtou, andando nos estatutos da vida, e não praticando iniqüidade, certamente viverá, não morrerá.",
+          "De todos os seus pecados que cometeu não se terá memória contra ele; juízo e justiça fez, certamente viverá.",
+          "Todavia os filhos do teu povo dizem: Não é justo o caminho do Senhor; mas o próprio caminho deles é que não é justo.",
+          "Desviando-se o justo da sua justiça, e praticando iniqüidade, morrerá nela.",
+          "E, convertendo-se o ímpio da sua impiedade, e praticando juízo e justiça, ele viverá por eles.",
+          "Todavia, vós dizeis: Não é justo o caminho do Senhor; julgar-vos-ei a cada um conforme os seus caminhos, ó casa de Israel."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/ezequiel/estudos/25-32-0__o-atalaia-de-israel/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "edfc4cccff2806d8e83acb350a3edd357ccaf231b290602f13837a79121e95d1",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "ezequiel-capitulo-33.md"
+    }
+  ],
+  "bookComplete": false,
+  "partialChapter": true
+}

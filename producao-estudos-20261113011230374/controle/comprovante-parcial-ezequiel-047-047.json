@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "047-047",
+  "studies": 2,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-47.md": "f0e725b86bc696b8fe3f5911a2ffc12baab97e7a33168e7483ca566eda67aab8",
+    "relatorio-parcial-047-047.md": "3d1b587095d33a685b5f152ed6646714a613fd8ea6d3cf55328d468e86bcd750",
+    "hashes-parcial-047-047.sha256": "2aabd3c742d375d3b5137ad4b3d7d120f0690a2b68988ef06a8ed22ae4d344e5"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

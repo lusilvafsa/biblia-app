@@ -1,0 +1,22 @@
+{
+  "book": "Marcos",
+  "range": "003-011",
+  "studies": 43,
+  "markdownFiles": 10,
+  "files": {
+    "marcos-capitulo-03.md": "b30cc16a2503ef0aa7747b30e63624bcfd752a04d165ab14ae9454c4cfad687f",
+    "marcos-capitulo-04.md": "d64e68775e767a8c903d7896b11c84e2ce11d0dcd347b1ef1d321dc451ddfcf2",
+    "marcos-capitulo-05.md": "db6e696b234a3dbb0444df56b482524275219a78f55f39f7f0dafbb11bfebe77",
+    "marcos-capitulo-06.md": "5a0960d9f8113bfbc65bdb4c03842871d2b26d70401841c1988e0c042d97e807",
+    "marcos-capitulo-07.md": "47ac46675cad8a78615359240c1807301b0ad413908b716ca6a3aff745c306e4",
+    "marcos-capitulo-08.md": "3a2fcae13d1414d9c8ffd22d76f1a81f07e2c578fd453d8e00db7dbf8460693b",
+    "marcos-capitulo-09.md": "e8e3e94b956f38827a22a3032f32bf3e171f7fe5a770f530af1cad0d75c47e12",
+    "marcos-capitulo-10.md": "d7ca1fd7a814d087a48cafd9d56cf699f4c1d1de0ab819fdefdb1877f60ddd20",
+    "marcos-capitulo-11.md": "baa2d129949428c77eb5b1728fdf286662d71599ddc44a3876df9a41bd7ba8db",
+    "relatorio-parcial-003-011.md": "904592bdb2a769a1a4f2776fbd0a35cbceff171cf95053cbb0d8800a3cd4a1a0",
+    "hashes-parcial-003-011.sha256": "56081056903c3821a655847206b005c719e6dada206ac2b729c7a3732b3cf1d1"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos",
+  "hashesVerified": true,
+  "bookComplete": false
+}

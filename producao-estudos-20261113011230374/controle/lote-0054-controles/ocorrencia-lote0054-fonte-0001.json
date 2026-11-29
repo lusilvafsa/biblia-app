@@ -1,0 +1,13 @@
+{
+  "id": "ocorrencia-lote0054-fonte-0001",
+  "batch": "0054",
+  "source": "ACF",
+  "status": "registrada",
+  "anomalies": [
+    {
+      "reference": "1 Coríntios 2:9",
+      "detail": "Junções de espaçamento na transcrição local: “escrito:As” e “ouviu,e”; a fonte foi preservada, sem normalização."
+    }
+  ],
+  "resolution": "Documentada; não altera a redação editorial."
+}

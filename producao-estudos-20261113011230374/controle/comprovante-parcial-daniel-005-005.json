@@ -1,0 +1,14 @@
+{
+  "book": "Daniel",
+  "range": "005-005",
+  "studies": 1,
+  "markdownFiles": 2,
+  "files": {
+    "daniel-capitulo-05.md": "1e85e4e57c047ae1fb50f2c56ded84630f706f262b8df130c686ea87291a886e",
+    "relatorio-parcial-005-005.md": "6a7679410ab5ddf404a3ab127c1e512170a10e150bf1ee5819d82f126f27d396",
+    "hashes-parcial-005-005.sha256": "d90124288cd03063c038bc258bfa02a32c9dbfc044c9218d7e1350607a6cfd93"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/daniel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

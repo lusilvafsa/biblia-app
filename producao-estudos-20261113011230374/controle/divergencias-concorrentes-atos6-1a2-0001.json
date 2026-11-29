@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-13T22:19:15.136Z",
+  "classification": "Alterações concorrentes observadas nos comentários de Atos 6:1–2. Não escritas pela produção de estudos. Preservadas, sem restauração e sem presumir confirmação editorial específica.",
+  "chain": [
+    {
+      "before": "www/data/verseCommentaryExtra.js.backup.atos6.1.20261113-1907",
+      "beforeSHA256": "98ae9fa170996be09ac4a73b9830144f756274f05c577c54df867fb9a80e9b14",
+      "after": "www/data/verseCommentaryExtra.js.backup.atos6.2.20261113-1912",
+      "afterSHA256": "6db50f1f3b917617636fbc655874cada0d28191fc94e6cc25417f0cc013415e6",
+      "changed": [
+        "43-5-0"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "before": "www/data/verseCommentaryExtra.js.backup.atos6.2.20261113-1912",
+      "beforeSHA256": "6db50f1f3b917617636fbc655874cada0d28191fc94e6cc25417f0cc013415e6",
+      "after": "www/data/verseCommentaryExtra.js",
+      "afterSHA256": "efe8ead80bd238e3e016416a25d21f55f82a31524647e6719b4cbfb1ae9326f0",
+      "changed": [
+        "43-5-1"
+      ],
+      "added": [],
+      "removed": []
+    }
+  ]
+}

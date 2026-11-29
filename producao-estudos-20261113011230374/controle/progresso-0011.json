@@ -1,0 +1,19 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 11,
+      "expected": 81
+    }
+  ],
+  "produced": 11,
+  "validated": 11,
+  "pending": 2005,
+  "next": {
+    "book": "Êxodo",
+    "key": "1-6-7",
+    "identificacao": "Êxodo 7:8–13 — A Vara de Arão"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

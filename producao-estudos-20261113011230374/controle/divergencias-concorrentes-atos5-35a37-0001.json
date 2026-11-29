@@ -1,0 +1,38 @@
+{
+  "classification": "Alterações concorrentes observadas nos registros de Atos, com cadeia de backups disponível. A confirmação explícita recebida alcança 5:34; os registros seguintes ficam documentados como divergência concorrente ainda não classificada editorialmente nesta produção. Nenhuma restauração ou escrita em dados oficiais.",
+  "chain": [
+    {
+      "previousFile": "www/data/verseCommentaryExtra.js.backup.atos5.35.20261113-145201",
+      "previousSHA256": "4f00aaee3ca036a62afcd29a62c9b68a4637496190b735e4bb53fd556dfa1271",
+      "currentFile": "www/data/verseCommentaryExtra.js.backup.atos5.36.20261113-145951",
+      "currentSHA256": "e95efd8d545d35d33e5c73f8aaadc14c01ad3d5ff06666765fc79cebced5e9cc",
+      "changed": [
+        "43-4-34"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "previousFile": "www/data/verseCommentaryExtra.js.backup.atos5.36.20261113-145951",
+      "previousSHA256": "e95efd8d545d35d33e5c73f8aaadc14c01ad3d5ff06666765fc79cebced5e9cc",
+      "currentFile": "www/data/verseCommentaryExtra.js.backup.atos5.37.20261113-151723",
+      "currentSHA256": "105003f21f1f439951e4c403433337805cfc6a93801a4450104379f8d7b9388e",
+      "changed": [
+        "43-4-35"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "previousFile": "www/data/verseCommentaryExtra.js.backup.atos5.37.20261113-151723",
+      "previousSHA256": "105003f21f1f439951e4c403433337805cfc6a93801a4450104379f8d7b9388e",
+      "currentFile": "www/data/verseCommentaryExtra.js",
+      "currentSHA256": "6eb5ba4ac5f7fe2a3b0b36e583a2e0613b585e0fa829102d0afe244264c4edc1",
+      "changed": [
+        "43-4-36"
+      ],
+      "added": [],
+      "removed": []
+    }
+  ]
+}

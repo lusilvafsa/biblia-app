@@ -1,0 +1,209 @@
+{
+  "partialIndices": [
+    {
+      "book": "Isaías",
+      "first": 1,
+      "last": 6,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Isaías",
+      "first": 7,
+      "last": 12,
+      "studies": 11,
+      "hashesVerified": true
+    },
+    {
+      "book": "Isaías",
+      "first": 13,
+      "last": 20,
+      "studies": 8,
+      "hashesVerified": true
+    },
+    {
+      "book": "Isaías",
+      "first": 21,
+      "last": 27,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Isaías",
+      "first": 28,
+      "last": 35,
+      "studies": 8,
+      "hashesVerified": true
+    },
+    {
+      "book": "Isaías",
+      "first": 36,
+      "last": 41,
+      "studies": 8,
+      "hashesVerified": true
+    },
+    {
+      "book": "Isaías",
+      "first": 42,
+      "last": 48,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Isaías",
+      "first": 49,
+      "last": 55,
+      "studies": 8,
+      "hashesVerified": true
+    },
+    {
+      "book": "Isaías",
+      "first": 56,
+      "last": 61,
+      "studies": 8,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 1,
+      "last": 10,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 11,
+      "last": 12,
+      "studies": 2,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 13,
+      "last": 20,
+      "studies": 8,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 21,
+      "last": 30,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 31,
+      "last": 40,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 41,
+      "last": 50,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 51,
+      "last": 60,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 61,
+      "last": 70,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 71,
+      "last": 80,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 81,
+      "last": 90,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 91,
+      "last": 100,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 101,
+      "last": 110,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 111,
+      "last": 120,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 121,
+      "last": 130,
+      "studies": 10,
+      "hashesVerified": true
+    },
+    {
+      "book": "Salmos",
+      "first": 131,
+      "last": 140,
+      "studies": 10,
+      "hashesVerified": true
+    }
+  ],
+  "uniqueStudiesInPartialExports": 221,
+  "uniqueMarkdownInPartialExports": 225,
+  "notesVerified": [
+    {
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/1-cronicas/observacoes-fonte.v1.md",
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/1-cronicas/observacoes-fonte.v1.md",
+      "sha256": "1e5611c3130ab6ee8bc20b3cee3b69715c26c8782268c39a541ab804df3757b5"
+    },
+    {
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/eclesiastes/observacoes-fonte.v1.md",
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/eclesiastes/observacoes-fonte.v1.md",
+      "sha256": "72eb5b8e25864c2725ab3e5c59c87ac20d32e0f30a6106bb505ef529d902f3af"
+    },
+    {
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/ester/observacoes-fonte.v1.md",
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ester/observacoes-fonte.v1.md",
+      "sha256": "6bc203384ce958d175fdac2f07a16b4bba78b7467dee77ec5169144ffcc7ec34"
+    },
+    {
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/isaias/observacoes-fonte.v1.md",
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/isaias/observacoes-fonte.v1.md",
+      "sha256": "ba2a90a8445b51c71b1d4d32d4839ae79265405c6da15d8f42fa988187fc80e1"
+    },
+    {
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/jo/observacoes-delimitacao.v1.md",
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/jo/observacoes-delimitacao.v1.md",
+      "sha256": "2fa02e18928441228450a032c457c36e43c6320917cff80960d16a79aff8f7ec"
+    },
+    {
+      "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/salmos/observacoes-fonte.v1.md",
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/salmos/observacoes-fonte.v1.md",
+      "sha256": "8a3d3a8ab4965b2a7ef8010f8fadaf2cfa7f89edd7b0c03d7ac4656ab44c9cab"
+    }
+  ],
+  "noteCount": 6,
+  "failures": [],
+  "notice": "Índices parciais de Salmos se sobrepõem ao índice final; não somar novamente. Isaías permanece em produção."
+}

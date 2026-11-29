@@ -1,0 +1,20 @@
+{
+  "criadoEm": "2026-11-19",
+  "finalidade": "Candidatos editoriais; não integrados ao catálogo oficial.",
+  "origem": "Fragmentos históricos recuperados e propostas editoriais aprovadas pelo usuário.",
+  "ids": [
+    "0-7-19",
+    "0-9-0",
+    "0-10-9",
+    "0-20-0",
+    "0-21-19"
+  ],
+  "arquivosOficiaisAlterados": false,
+  "versao": "revisada",
+  "revisaoEditorial": [
+    {
+      "id": "0-20-0",
+      "alteracao": "Ajuste da descrição da reação de Sara em Gênesis 18."
+    }
+  ]
+}

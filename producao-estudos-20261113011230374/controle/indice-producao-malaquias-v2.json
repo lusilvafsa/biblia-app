@@ -1,0 +1,17 @@
+{
+  "book": "Malaquias",
+  "bookIndex": 38,
+  "produced": 10,
+  "expected": 10,
+  "validated": 10,
+  "errors": 0,
+  "warnings": 0,
+  "complete": true,
+  "markdownDirectory": "../malaquias/markdown",
+  "downloadsDirectory": "/storage/emulated/0/Download/estudos-titulos-biblia/malaquias",
+  "deliveryReceipt": "entrega-malaquias-0001.json",
+  "receiptHashesVerified": true,
+  "manifest": "../malaquias/markdown/hashes-markdown.sha256",
+  "manifestSHA256": "ad7d8a5fe813d573b47c39fbe878bd57d0008ea029b19376d492748f8d5b6546",
+  "editorialStatus": "pendente"
+}

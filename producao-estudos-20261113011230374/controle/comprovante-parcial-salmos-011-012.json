@@ -1,0 +1,15 @@
+{
+  "book": "Salmos",
+  "range": "011-012",
+  "studies": 2,
+  "markdownFiles": 3,
+  "files": {
+    "salmos-capitulo-11.md": "e85e5e34da8986ec0fe3d43f8758f38a3c1caac41ac93f96d083518fddd482a6",
+    "salmos-capitulo-12.md": "f69e37cc8e27f5b0b303d8ee6eeca48bea92559c1903dd04afca479853271c84",
+    "relatorio-parcial-011-012.md": "f027a8286fc6404237ba59d578a3c6b7e90f1ca920790b772e46ca55d8b80389",
+    "hashes-parcial-011-012.sha256": "c22c5106715ee8d3db5e3598f4f552d435dca561627fd91ca14c81c362c58f45"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/salmos",
+  "hashesVerified": true,
+  "bookComplete": false
+}

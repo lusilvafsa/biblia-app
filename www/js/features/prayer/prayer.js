@@ -21,7 +21,10 @@ function cartaoDeOracao(prayer) {
   });
 
   return el('div', { className: 'prayer-card' }, [
-    el('h4', { html: `${icons.prayer} ${prayer.title}` }),
+    el('h4', {}, [
+      el('span', { html: icons.prayer }),
+      prayer.title,
+    ]),
     el('p', {}, prayer.text),
     amenBtn,
   ]);

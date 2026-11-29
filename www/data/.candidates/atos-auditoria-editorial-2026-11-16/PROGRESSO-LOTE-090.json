@@ -1,0 +1,24 @@
+{
+  "batch": 90,
+  "range": "Atos 26:11–20",
+  "evaluatedCumulative": 898,
+  "total": 1007,
+  "classes": {
+    "A": 214,
+    "B": 610,
+    "C": 39,
+    "D": 35
+  },
+  "candidatesCumulative": 639,
+  "legacyDifference": 10,
+  "next": "Atos 26:21–30",
+  "lastBatch": {
+    "A": 8,
+    "B": 2,
+    "C": 0,
+    "D": 0
+  },
+  "lastBatchCandidates": 2,
+  "officialHashBefore": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "officialHashAfter": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b"
+}

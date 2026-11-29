@@ -1,0 +1,85 @@
+{
+  "id": "ocorrencia-lote0053-fonte-0001",
+  "batch": "0053",
+  "type": "anomalia-da-fonte-acf",
+  "version": "ACF",
+  "action": "registrada-sem-edicao",
+  "anomalies": [
+    {
+      "reference": "Romanos 8:36",
+      "exactSource": "Como está escrito:Por amor de ti somos entregues à morte todo o dia;Somos reputados como ovelhas para o matadouro.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 9:25",
+      "exactSource": "Como também diz em Oséias:Chamarei meu povo ao que não era meu povo;E amada à que não era amada.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 9:26",
+      "exactSource": "E sucederá que no lugar em que lhes foi dito:Vós não sois meu povo;Aí serão chamados filhos do Deus vivo.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 9:29",
+      "exactSource": "E como antes disse Isaías:Se o Senhor dos Exércitos nos não deixara descendência,Teríamos nos tornado como Sodoma, e teríamos sido feitos como Gomorra.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 9:33",
+      "exactSource": "Como está escrito:Eis que eu ponho em Sião uma pedra de tropeço, e uma rocha de escândalo;E todo aquele que crer nela não será confundido.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 10:18",
+      "exactSource": "Mas digo: Porventura não ouviram? Sim, por certo, pois Por toda a terra saiu a voz deles,E as suas palavras até aos confins do mundo.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 10:19",
+      "exactSource": "Mas digo: Porventura Israel não o soube? Primeiramente diz Moisés:Eu vos porei em ciúmes com aqueles que não são povo,Com gente insensata vos provocarei à ira.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 10:20",
+      "exactSource": "E Isaías ousadamente diz:Fui achado pelos que não me buscavam,Fui manifestado aos que por mim não perguntavam.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 10:21",
+      "exactSource": "Mas para Israel diz:Todo o dia estendi as minhas mãos a um povo rebelde e contradizente.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 14:11",
+      "exactSource": "Porque está escrito:Como eu vivo, diz o Senhor, que todo o joelho se dobrará a mim,E toda a língua confessará a Deus.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 15:9",
+      "exactSource": "E para que os gentios glorifiquem a Deus pela sua misericórdia, como está escrito:Portanto eu te louvarei entre os gentios,E cantarei ao teu nome.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 15:10",
+      "exactSource": "E outra vez diz:Alegrai-vos, gentios, com o seu povo.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 15:11",
+      "exactSource": "E outra vez:Louvai ao Senhor, todos os gentios,E celebrai-o todos os povos.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 15:12",
+      "exactSource": "Outra vez diz Isaías:Uma raiz em Jessé haverá,E naquele que se levantar para reger os gentios,Os gentios esperarão.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    },
+    {
+      "reference": "Romanos 15:21",
+      "exactSource": "Antes, como está escrito:Aqueles a quem não foi anunciado, o verão,E os que não ouviram o entenderão.",
+      "classification": "espaçamento compacto entre introdução de citação e texto citado na transcrição ACF; preservado sem correção"
+    }
+  ],
+  "note": "O texto-fonte foi mantido nos arquivos passagem.acf.json e Markdown. As explicações não dependem do espaçamento compacto."
+}

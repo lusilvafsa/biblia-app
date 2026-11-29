@@ -1,0 +1,7 @@
+    +  '0-5-8': {
+    +    ref: 'Gênesis 6:9',
+    +    explicacao: 'Noé é descrito como justo, íntegro entre seus contemporâneos e alguém que andava com Deus.',
+    +    contexto: 'A genealogia de Noé abre o relato da arca e apresenta seu caráter em contraste com a corrupção ao redor.',
+    +    aplicacao: 'A fidelidade pode ser vivida mesmo quando a sociedade ao redor segue outra direção.',
+    +    conceitos: 'Ser "perfeito" aqui pode significar íntegro ou completo em seu contexto; não exige interpretar Noé como alguém sem pecado.',
+    +  },

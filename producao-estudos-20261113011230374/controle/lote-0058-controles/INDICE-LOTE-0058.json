@@ -1,0 +1,518 @@
+{
+  "batch": "0058",
+  "produced": 40,
+  "validated": 40,
+  "errors": 0,
+  "warnings": 0,
+  "editorialStatus": "pendente",
+  "studies": [
+    {
+      "key": "52-0-4",
+      "identificacao": "2 Tessalonicenses 1:5–12 — O Justo Juízo de Deus",
+      "book": "2 Tessalonicenses",
+      "chapter": 1,
+      "start": 5,
+      "end": 12,
+      "candidate": "producao-estudos-20261113011230374/2-tessalonicenses/estudos/52-0-4__o-justo-juizo-de-deus/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-tessalonicenses/estudos/52-0-4__o-justo-juizo-de-deus/validacao.v1.json"
+    },
+    {
+      "key": "52-1-0",
+      "identificacao": "2 Tessalonicenses 2:1–12 — O Homem da Iniquidade",
+      "book": "2 Tessalonicenses",
+      "chapter": 2,
+      "start": 1,
+      "end": 12,
+      "candidate": "producao-estudos-20261113011230374/2-tessalonicenses/estudos/52-1-0__o-homem-da-iniquidade/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-tessalonicenses/estudos/52-1-0__o-homem-da-iniquidade/validacao.v1.json"
+    },
+    {
+      "key": "52-1-12",
+      "identificacao": "2 Tessalonicenses 2:13–17 — Firmes na Fé",
+      "book": "2 Tessalonicenses",
+      "chapter": 2,
+      "start": 13,
+      "end": 17,
+      "candidate": "producao-estudos-20261113011230374/2-tessalonicenses/estudos/52-1-12__firmes-na-fe/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-tessalonicenses/estudos/52-1-12__firmes-na-fe/validacao.v1.json"
+    },
+    {
+      "key": "52-2-0",
+      "identificacao": "2 Tessalonicenses 3:1–5 — Pedido de Oração",
+      "book": "2 Tessalonicenses",
+      "chapter": 3,
+      "start": 1,
+      "end": 5,
+      "candidate": "producao-estudos-20261113011230374/2-tessalonicenses/estudos/52-2-0__pedido-de-oracao/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-tessalonicenses/estudos/52-2-0__pedido-de-oracao/validacao.v1.json"
+    },
+    {
+      "key": "52-2-5",
+      "identificacao": "2 Tessalonicenses 3:6–15 — Advertência contra a Ociosidade",
+      "book": "2 Tessalonicenses",
+      "chapter": 3,
+      "start": 6,
+      "end": 15,
+      "candidate": "producao-estudos-20261113011230374/2-tessalonicenses/estudos/52-2-5__advertencia-contra-a-ociosidade/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-tessalonicenses/estudos/52-2-5__advertencia-contra-a-ociosidade/validacao.v1.json"
+    },
+    {
+      "key": "52-2-15",
+      "identificacao": "2 Tessalonicenses 3:16–18 — Bênção Final",
+      "book": "2 Tessalonicenses",
+      "chapter": 3,
+      "start": 16,
+      "end": 18,
+      "candidate": "producao-estudos-20261113011230374/2-tessalonicenses/estudos/52-2-15__bencao-final/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-tessalonicenses/estudos/52-2-15__bencao-final/validacao.v1.json"
+    },
+    {
+      "key": "53-0-0",
+      "identificacao": "1 Timóteo 1:1–2 — Saudação",
+      "book": "1 Timóteo",
+      "chapter": 1,
+      "start": 1,
+      "end": 2,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-0-0__saudacao/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-0-0__saudacao/validacao.v1.json"
+    },
+    {
+      "key": "53-0-2",
+      "identificacao": "1 Timóteo 1:3–11 — Advertência contra Falsos Mestres",
+      "book": "1 Timóteo",
+      "chapter": 1,
+      "start": 3,
+      "end": 11,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-0-2__advertencia-contra-falsos-mestres/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-0-2__advertencia-contra-falsos-mestres/validacao.v1.json"
+    },
+    {
+      "key": "53-0-11",
+      "identificacao": "1 Timóteo 1:12–17 — Gratidão de Paulo pela Graça",
+      "book": "1 Timóteo",
+      "chapter": 1,
+      "start": 12,
+      "end": 17,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-0-11__gratidao-de-paulo-pela-graca/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-0-11__gratidao-de-paulo-pela-graca/validacao.v1.json"
+    },
+    {
+      "key": "53-0-17",
+      "identificacao": "1 Timóteo 1:18–20 — O Encargo a Timóteo",
+      "book": "1 Timóteo",
+      "chapter": 1,
+      "start": 18,
+      "end": 20,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-0-17__o-encargo-a-timoteo/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-0-17__o-encargo-a-timoteo/validacao.v1.json"
+    },
+    {
+      "key": "53-1-0",
+      "identificacao": "1 Timóteo 2:1–7 — Orientações sobre a Oração",
+      "book": "1 Timóteo",
+      "chapter": 2,
+      "start": 1,
+      "end": 7,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-1-0__orientacoes-sobre-a-oracao/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-1-0__orientacoes-sobre-a-oracao/validacao.v1.json"
+    },
+    {
+      "key": "53-1-7",
+      "identificacao": "1 Timóteo 2:8–15 — Conduta no Culto",
+      "book": "1 Timóteo",
+      "chapter": 2,
+      "start": 8,
+      "end": 15,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-1-7__conduta-no-culto/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-1-7__conduta-no-culto/validacao.v1.json"
+    },
+    {
+      "key": "53-2-0",
+      "identificacao": "1 Timóteo 3:1–7 — Requisitos para Bispos",
+      "book": "1 Timóteo",
+      "chapter": 3,
+      "start": 1,
+      "end": 7,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-2-0__requisitos-para-bispos/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-2-0__requisitos-para-bispos/validacao.v1.json"
+    },
+    {
+      "key": "53-2-7",
+      "identificacao": "1 Timóteo 3:8–13 — Requisitos para Diáconos",
+      "book": "1 Timóteo",
+      "chapter": 3,
+      "start": 8,
+      "end": 13,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-2-7__requisitos-para-diaconos/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-2-7__requisitos-para-diaconos/validacao.v1.json"
+    },
+    {
+      "key": "53-2-13",
+      "identificacao": "1 Timóteo 3:14–16 — A Casa de Deus",
+      "book": "1 Timóteo",
+      "chapter": 3,
+      "start": 14,
+      "end": 16,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-2-13__a-casa-de-deus/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-2-13__a-casa-de-deus/validacao.v1.json"
+    },
+    {
+      "key": "53-3-0",
+      "identificacao": "1 Timóteo 4:1–5 — Falsos Ensinos",
+      "book": "1 Timóteo",
+      "chapter": 4,
+      "start": 1,
+      "end": 5,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-3-0__falsos-ensinos/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-3-0__falsos-ensinos/validacao.v1.json"
+    },
+    {
+      "key": "53-3-5",
+      "identificacao": "1 Timóteo 4:6–16 — Um Bom Ministro de Cristo",
+      "book": "1 Timóteo",
+      "chapter": 4,
+      "start": 6,
+      "end": 16,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-3-5__um-bom-ministro-de-cristo/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-3-5__um-bom-ministro-de-cristo/validacao.v1.json"
+    },
+    {
+      "key": "53-4-0",
+      "identificacao": "1 Timóteo 5:1–2 — Como Tratar Cada Grupo",
+      "book": "1 Timóteo",
+      "chapter": 5,
+      "start": 1,
+      "end": 2,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-4-0__como-tratar-cada-grupo/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-4-0__como-tratar-cada-grupo/validacao.v1.json"
+    },
+    {
+      "key": "53-4-2",
+      "identificacao": "1 Timóteo 5:3–16 — As Viúvas",
+      "book": "1 Timóteo",
+      "chapter": 5,
+      "start": 3,
+      "end": 16,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-4-2__as-viuvas/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-4-2__as-viuvas/validacao.v1.json"
+    },
+    {
+      "key": "53-4-16",
+      "identificacao": "1 Timóteo 5:17–25 — Os Presbíteros",
+      "book": "1 Timóteo",
+      "chapter": 5,
+      "start": 17,
+      "end": 25,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-4-16__os-presbiteros/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-4-16__os-presbiteros/validacao.v1.json"
+    },
+    {
+      "key": "53-5-0",
+      "identificacao": "1 Timóteo 6:1–2 — Servos e Senhores",
+      "book": "1 Timóteo",
+      "chapter": 6,
+      "start": 1,
+      "end": 2,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-5-0__servos-e-senhores/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-5-0__servos-e-senhores/validacao.v1.json"
+    },
+    {
+      "key": "53-5-2",
+      "identificacao": "1 Timóteo 6:3–10 — Falsos Mestres e o Amor ao Dinheiro",
+      "book": "1 Timóteo",
+      "chapter": 6,
+      "start": 3,
+      "end": 10,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-5-2__falsos-mestres-e-o-amor-ao-dinheiro/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-5-2__falsos-mestres-e-o-amor-ao-dinheiro/validacao.v1.json"
+    },
+    {
+      "key": "53-5-10",
+      "identificacao": "1 Timóteo 6:11–16 — O Bom Combate da Fé",
+      "book": "1 Timóteo",
+      "chapter": 6,
+      "start": 11,
+      "end": 16,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-5-10__o-bom-combate-da-fe/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-5-10__o-bom-combate-da-fe/validacao.v1.json"
+    },
+    {
+      "key": "53-5-16",
+      "identificacao": "1 Timóteo 6:17–21 — Instruções aos Ricos",
+      "book": "1 Timóteo",
+      "chapter": 6,
+      "start": 17,
+      "end": 21,
+      "candidate": "producao-estudos-20261113011230374/1-timoteo/estudos/53-5-16__instrucoes-aos-ricos/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/1-timoteo/estudos/53-5-16__instrucoes-aos-ricos/validacao.v1.json"
+    },
+    {
+      "key": "54-0-0",
+      "identificacao": "2 Timóteo 1:1–2 — Saudação",
+      "book": "2 Timóteo",
+      "chapter": 1,
+      "start": 1,
+      "end": 2,
+      "candidate": "producao-estudos-20261113011230374/2-timoteo/estudos/54-0-0__saudacao/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-timoteo/estudos/54-0-0__saudacao/validacao.v1.json"
+    },
+    {
+      "key": "54-0-2",
+      "identificacao": "2 Timóteo 1:3–14 — Gratidão e Encorajamento",
+      "book": "2 Timóteo",
+      "chapter": 1,
+      "start": 3,
+      "end": 14,
+      "candidate": "producao-estudos-20261113011230374/2-timoteo/estudos/54-0-2__gratidao-e-encorajamento/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-timoteo/estudos/54-0-2__gratidao-e-encorajamento/validacao.v1.json"
+    },
+    {
+      "key": "54-0-14",
+      "identificacao": "2 Timóteo 1:15–18 — Fiéis e Infiéis",
+      "book": "2 Timóteo",
+      "chapter": 1,
+      "start": 15,
+      "end": 18,
+      "candidate": "producao-estudos-20261113011230374/2-timoteo/estudos/54-0-14__fieis-e-infieis/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-timoteo/estudos/54-0-14__fieis-e-infieis/validacao.v1.json"
+    },
+    {
+      "key": "54-1-0",
+      "identificacao": "2 Timóteo 2:1–13 — Bom Soldado de Cristo",
+      "book": "2 Timóteo",
+      "chapter": 2,
+      "start": 1,
+      "end": 13,
+      "candidate": "producao-estudos-20261113011230374/2-timoteo/estudos/54-1-0__bom-soldado-de-cristo/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-timoteo/estudos/54-1-0__bom-soldado-de-cristo/validacao.v1.json"
+    },
+    {
+      "key": "54-1-13",
+      "identificacao": "2 Timóteo 2:14–21 — Aprovado por Deus",
+      "book": "2 Timóteo",
+      "chapter": 2,
+      "start": 14,
+      "end": 21,
+      "candidate": "producao-estudos-20261113011230374/2-timoteo/estudos/54-1-13__aprovado-por-deus/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-timoteo/estudos/54-1-13__aprovado-por-deus/validacao.v1.json"
+    },
+    {
+      "key": "54-1-21",
+      "identificacao": "2 Timóteo 2:22–26 — Fugi das Paixões da Juventude",
+      "book": "2 Timóteo",
+      "chapter": 2,
+      "start": 22,
+      "end": 26,
+      "candidate": "producao-estudos-20261113011230374/2-timoteo/estudos/54-1-21__fugi-das-paixoes-da-juventude/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-timoteo/estudos/54-1-21__fugi-das-paixoes-da-juventude/validacao.v1.json"
+    },
+    {
+      "key": "54-2-0",
+      "identificacao": "2 Timóteo 3:1–9 — Os Perigos dos Últimos Dias",
+      "book": "2 Timóteo",
+      "chapter": 3,
+      "start": 1,
+      "end": 9,
+      "candidate": "producao-estudos-20261113011230374/2-timoteo/estudos/54-2-0__os-perigos-dos-ultimos-dias/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-timoteo/estudos/54-2-0__os-perigos-dos-ultimos-dias/validacao.v1.json"
+    },
+    {
+      "key": "54-2-9",
+      "identificacao": "2 Timóteo 3:10–17 — Permanecer no que Aprendeste",
+      "book": "2 Timóteo",
+      "chapter": 3,
+      "start": 10,
+      "end": 17,
+      "candidate": "producao-estudos-20261113011230374/2-timoteo/estudos/54-2-9__permanecer-no-que-aprendeste/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-timoteo/estudos/54-2-9__permanecer-no-que-aprendeste/validacao.v1.json"
+    },
+    {
+      "key": "54-3-0",
+      "identificacao": "2 Timóteo 4:1–5 — Prega a Palavra",
+      "book": "2 Timóteo",
+      "chapter": 4,
+      "start": 1,
+      "end": 5,
+      "candidate": "producao-estudos-20261113011230374/2-timoteo/estudos/54-3-0__prega-a-palavra/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-timoteo/estudos/54-3-0__prega-a-palavra/validacao.v1.json"
+    },
+    {
+      "key": "54-3-5",
+      "identificacao": "2 Timóteo 4:6–8 — O Fim da Carreira de Paulo",
+      "book": "2 Timóteo",
+      "chapter": 4,
+      "start": 6,
+      "end": 8,
+      "candidate": "producao-estudos-20261113011230374/2-timoteo/estudos/54-3-5__o-fim-da-carreira-de-paulo/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-timoteo/estudos/54-3-5__o-fim-da-carreira-de-paulo/validacao.v1.json"
+    },
+    {
+      "key": "54-3-8",
+      "identificacao": "2 Timóteo 4:9–22 — Pedidos Pessoais e Saudações",
+      "book": "2 Timóteo",
+      "chapter": 4,
+      "start": 9,
+      "end": 22,
+      "candidate": "producao-estudos-20261113011230374/2-timoteo/estudos/54-3-8__pedidos-pessoais-e-saudacoes/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/2-timoteo/estudos/54-3-8__pedidos-pessoais-e-saudacoes/validacao.v1.json"
+    },
+    {
+      "key": "55-0-0",
+      "identificacao": "Tito 1:1–4 — Saudação",
+      "book": "Tito",
+      "chapter": 1,
+      "start": 1,
+      "end": 4,
+      "candidate": "producao-estudos-20261113011230374/tito/estudos/55-0-0__saudacao/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/tito/estudos/55-0-0__saudacao/validacao.v1.json"
+    },
+    {
+      "key": "55-0-4",
+      "identificacao": "Tito 1:5–9 — Requisitos para os Presbíteros",
+      "book": "Tito",
+      "chapter": 1,
+      "start": 5,
+      "end": 9,
+      "candidate": "producao-estudos-20261113011230374/tito/estudos/55-0-4__requisitos-para-os-presbiteros/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/tito/estudos/55-0-4__requisitos-para-os-presbiteros/validacao.v1.json"
+    },
+    {
+      "key": "55-0-9",
+      "identificacao": "Tito 1:10–16 — Falsos Mestres",
+      "book": "Tito",
+      "chapter": 1,
+      "start": 10,
+      "end": 16,
+      "candidate": "producao-estudos-20261113011230374/tito/estudos/55-0-9__falsos-mestres/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/tito/estudos/55-0-9__falsos-mestres/validacao.v1.json"
+    },
+    {
+      "key": "55-1-0",
+      "identificacao": "Tito 2:1–10 — Ensino Sadio",
+      "book": "Tito",
+      "chapter": 2,
+      "start": 1,
+      "end": 10,
+      "candidate": "producao-estudos-20261113011230374/tito/estudos/55-1-0__ensino-sadio/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/tito/estudos/55-1-0__ensino-sadio/validacao.v1.json"
+    },
+    {
+      "key": "55-1-10",
+      "identificacao": "Tito 2:11–15 — A Graça de Deus se Manifestou",
+      "book": "Tito",
+      "chapter": 2,
+      "start": 11,
+      "end": 15,
+      "candidate": "producao-estudos-20261113011230374/tito/estudos/55-1-10__a-graca-de-deus-se-manifestou/titleStudies.v1.candidate.mjs",
+      "validation": "producao-estudos-20261113011230374/tito/estudos/55-1-10__a-graca-de-deus-se-manifestou/validacao.v1.json"
+    }
+  ],
+  "chapters": [
+    {
+      "book": "2 Tessalonicenses",
+      "chapter": 1,
+      "titles": 3,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/2-tessalonicenses/markdown-lote-0058/2-tessalonicenses-capitulo-01.md"
+    },
+    {
+      "book": "2 Tessalonicenses",
+      "chapter": 2,
+      "titles": 2,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/2-tessalonicenses/markdown-lote-0058/2-tessalonicenses-capitulo-02.md"
+    },
+    {
+      "book": "2 Tessalonicenses",
+      "chapter": 3,
+      "titles": 3,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/2-tessalonicenses/markdown-lote-0058/2-tessalonicenses-capitulo-03.md"
+    },
+    {
+      "book": "1 Timóteo",
+      "chapter": 1,
+      "titles": 4,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/1-timoteo/markdown-lote-0058/1-timoteo-capitulo-01.md"
+    },
+    {
+      "book": "1 Timóteo",
+      "chapter": 2,
+      "titles": 2,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/1-timoteo/markdown-lote-0058/1-timoteo-capitulo-02.md"
+    },
+    {
+      "book": "1 Timóteo",
+      "chapter": 3,
+      "titles": 3,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/1-timoteo/markdown-lote-0058/1-timoteo-capitulo-03.md"
+    },
+    {
+      "book": "1 Timóteo",
+      "chapter": 4,
+      "titles": 2,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/1-timoteo/markdown-lote-0058/1-timoteo-capitulo-04.md"
+    },
+    {
+      "book": "1 Timóteo",
+      "chapter": 5,
+      "titles": 3,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/1-timoteo/markdown-lote-0058/1-timoteo-capitulo-05.md"
+    },
+    {
+      "book": "1 Timóteo",
+      "chapter": 6,
+      "titles": 4,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/1-timoteo/markdown-lote-0058/1-timoteo-capitulo-06.md"
+    },
+    {
+      "book": "2 Timóteo",
+      "chapter": 1,
+      "titles": 3,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/2-timoteo/markdown-lote-0058/2-timoteo-capitulo-01.md"
+    },
+    {
+      "book": "2 Timóteo",
+      "chapter": 2,
+      "titles": 3,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/2-timoteo/markdown-lote-0058/2-timoteo-capitulo-02.md"
+    },
+    {
+      "book": "2 Timóteo",
+      "chapter": 3,
+      "titles": 2,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/2-timoteo/markdown-lote-0058/2-timoteo-capitulo-03.md"
+    },
+    {
+      "book": "2 Timóteo",
+      "chapter": 4,
+      "titles": 3,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/2-timoteo/markdown-lote-0058/2-timoteo-capitulo-04.md"
+    },
+    {
+      "book": "Tito",
+      "chapter": 1,
+      "titles": 3,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/tito/markdown-lote-0058/tito-capitulo-01.md"
+    },
+    {
+      "book": "Tito",
+      "chapter": 2,
+      "titles": 2,
+      "state": "complete",
+      "markdown": "producao-estudos-20261113011230374/tito/markdown-lote-0058/tito-capitulo-02.md"
+    }
+  ],
+  "downloadsCopyRoot": "/storage/emulated/0/Download/estudos-titulos-biblia"
+}

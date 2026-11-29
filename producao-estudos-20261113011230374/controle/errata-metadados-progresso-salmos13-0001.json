@@ -1,0 +1,9 @@
+{
+  "event": "Correção de metadados derivados de progresso, sem sobrescrita",
+  "superseded": [
+    "progresso-0668.json: próxima chave calculada com sufixo de revisão para todos os registros",
+    "progresso-0675.json: próxima chave calculada sem reconhecer a revisão validada do Salmo 13"
+  ],
+  "effective": "Checkpoints posteriores produzidos por processar-lote.v3.cjs localizam diretórios validados pelo prefixo da chave e reconhecem a revisão 02. O registro de retomada mais recente é a referência operacional.",
+  "preservation": "Todos os checkpoints antigos, o diretório vazio da tentativa inicial e os logs da falha foram preservados; nenhum candidato aprovado foi sobrescrito."
+}

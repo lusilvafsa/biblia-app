@@ -1,0 +1,34 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 56,
+      "expected": 56
+    },
+    {
+      "book": "Deuteronômio",
+      "produced": 50,
+      "expected": 65
+    }
+  ],
+  "produced": 227,
+  "validated": 227,
+  "pending": 1789,
+  "next": {
+    "book": "Deuteronômio",
+    "key": "4-25-0",
+    "identificacao": "Deuteronômio 26:1–15 — As Primícias e os Dízimos"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

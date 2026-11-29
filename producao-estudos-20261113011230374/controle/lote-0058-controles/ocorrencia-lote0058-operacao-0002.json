@@ -1,0 +1,32 @@
+{
+  "id": "ocorrencia-lote0058-operacao-0002",
+  "type": "falhas-de-auditoria-recuperadas",
+  "scope": "Lote 0058; sem alteração de candidatos prévios ou arquivos oficiais",
+  "items": [
+    {
+      "failure": "O wrapper de auditoria tentou validar um objeto contendo apenas o estudo novo e apontou estudo protegido ausente (Gênesis 1:1–25).",
+      "cause": "A validação integral da ferramenta também protege os registros oficiais e requer o módulo completo gerado.",
+      "resolution": "A validação foi refeita sobre cada módulo completo do candidato; 40/40 com erros=0 e avisos=0. Nenhum arquivo foi escrito durante a tentativa inicial."
+    },
+    {
+      "failure": "O primeiro script temporário de auditoria terminou com ReferenceError: anomalies is not defined.",
+      "cause": "Nome local definido como anomaly, usado como anomalies na saída JSON.",
+      "resolution": "Corrigido no script temporário; a auditoria completa passou antes da geração de Markdown."
+    },
+    {
+      "failure": "Uma chamada sha256sum -c foi feita com diretório de trabalho incompatível com os caminhos relativos do manifesto e indicou arquivos não encontrados; outra tentativa de redirecionamento apontou para /tmp inexistente no ambiente.",
+      "cause": "Manifestos de Downloads usam caminhos relativos à raiz de Downloads e a área /tmp convencional não existe neste Termux.",
+      "resolution": "As verificações foram repetidas com o cwd correspondente e saída em /dev/null: candidatos 40/40, fonte Markdown 19/19, controles 11/11 e pacote Downloads 32/32 passaram."
+    },
+    {
+      "failure": "O processador rejeitou a referência temporária composta Atos 20:17, 28 (Livro desconhecido: Atos 20:17,).",
+      "cause": "O parser exige uma referência por item e não aceita abreviação por vírgula.",
+      "resolution": "A entrada temporária foi corrigida para referências distintas Atos 20:17 e Atos 20:28; grupo reprocessado com 10/10 estudos válidos e avisos=0."
+    }
+  ],
+  "preserved": {
+    "candidateOriginals": true,
+    "priorRecords": true,
+    "officialFiles": true
+  }
+}

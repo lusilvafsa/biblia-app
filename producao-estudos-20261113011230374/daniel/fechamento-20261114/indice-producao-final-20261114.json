@@ -1,0 +1,73 @@
+{
+  "book": "Daniel",
+  "bookIndex": 26,
+  "chapters": 12,
+  "expected": 13,
+  "produced": 13,
+  "validated": 13,
+  "pendingEditorial": 13,
+  "validReferences": 39,
+  "errors": 0,
+  "warnings": 0,
+  "downloadStatus": "prepared; waiting for copy verification",
+  "files": [
+    {
+      "name": "daniel-capitulo-01.md",
+      "sha256": "ce1f1dd886c282c79814b3681d3021df50e5e9c6c2e5653c1aeb7092577530bf"
+    },
+    {
+      "name": "daniel-capitulo-02.md",
+      "sha256": "f8b7d420b3b5c3c3955bc32a3d16edad3dbac3edf35f30cece34c9a477b490dc"
+    },
+    {
+      "name": "daniel-capitulo-03.md",
+      "sha256": "551845442464cd9d6f0149dd5187f81b45c89e729f985af8552f3be79373abcd"
+    },
+    {
+      "name": "daniel-capitulo-04.md",
+      "sha256": "99318966a625e73bbd43af26790d91d0872298fb884a1f3648037b6cbd18b0d8"
+    },
+    {
+      "name": "daniel-capitulo-05.md",
+      "sha256": "1e85e4e57c047ae1fb50f2c56ded84630f706f262b8df130c686ea87291a886e"
+    },
+    {
+      "name": "daniel-capitulo-06.md",
+      "sha256": "3acff3f9fbd53f984956950a73f66d234d47bdbf44dd014fce9fd878b9770880"
+    },
+    {
+      "name": "daniel-capitulo-07.md",
+      "sha256": "1f932fcdb28800256a307125667c2dd4b710b02ec110192078a2543ac68ddba4"
+    },
+    {
+      "name": "daniel-capitulo-08.md",
+      "sha256": "f5c86898291df8e46d60b6f4c442fdda72ddfb5a8a445e2690ea71e567b70616"
+    },
+    {
+      "name": "daniel-capitulo-09.md",
+      "sha256": "f0ad4d49d954a1204d9a972b6c10b02a6c480503ed1791fc0be604e860dc5e68"
+    },
+    {
+      "name": "daniel-capitulo-10.md",
+      "sha256": "0c829742be89b60f50bb32b303b7a379413770ca0eea81abecd998d39b428661"
+    },
+    {
+      "name": "daniel-capitulo-11.md",
+      "sha256": "2233413e6343d6fd529548f014bdd26f90c703a3bc5e029026c2fbb3648e7b91"
+    },
+    {
+      "name": "daniel-capitulo-12.md",
+      "sha256": "451df1d2b9488e9b69adae1ba100aff4910ff36d5bdb22797581208922b30017"
+    }
+  ],
+  "report": {
+    "name": "relatorio-producao-daniel-final-20261114.md",
+    "sha256": "5bb9d8f8f570c51c8f70a9ed825be01fa6354d014fff19d1927aaaa36d03386f"
+  },
+  "manifest": {
+    "name": "hashes-daniel-final-20261114.sha256",
+    "sha256": "c97ac5425283a1f06560d84b45165bfbaa2844c2401d0f4471eb65d1d35181f2"
+  },
+  "technicalDirectory": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/daniel/fechamento-20261114",
+  "downloadsDirectory": "/storage/emulated/0/Download/estudos-titulos-biblia/daniel"
+}

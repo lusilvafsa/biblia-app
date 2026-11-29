@@ -1,0 +1,18 @@
+{
+  "book": "Atos",
+  "batch": 1,
+  "range": "Atos 1:1–10",
+  "evaluated": 10,
+  "total": 1007,
+  "classification": {
+    "A": 5,
+    "B": 5,
+    "C": 0,
+    "D": 0
+  },
+  "candidates": 5,
+  "next": "Atos 1:11–20",
+  "officialHashAtStart": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "complete": false,
+  "humanApproval": "pending"
+}

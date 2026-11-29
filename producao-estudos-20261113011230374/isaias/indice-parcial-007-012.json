@@ -1,0 +1,373 @@
+{
+  "book": "Isaías",
+  "bookIndex": 22,
+  "first": 7,
+  "last": 12,
+  "expected": 88,
+  "producedSoFar": 21,
+  "exported": 11,
+  "pending": 67,
+  "editorialPending": 11,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/isaias/markdown-parcial-007-012",
+  "slug": "isaias",
+  "manifestName": "hashes-parcial-007-012.sha256",
+  "manifestSHA256": "818cb7a4391ac0c863435cefcf2f773f72653a8d1e0dc829dec304db5e829d50",
+  "files": {
+    "isaias-capitulo-07.md": "769ef96286005f8b2a352e23f86d142a8811344d44f5a002ed510201ee6ce013",
+    "isaias-capitulo-08.md": "093435c380c34b0cd8f98d402f45f405a33ff07b29304cfa01addf8de2b8beed",
+    "isaias-capitulo-09.md": "e3e3b93e9d76bd2d06b375aefbece690991f40c10d70c2e86c68fdc58b96e843",
+    "isaias-capitulo-10.md": "0649c83b9d3a56370b87ccd9780d879763bff05acb5a6d1067ae34b3ce3b6c2a",
+    "isaias-capitulo-11.md": "d771adadea4507603ada9d162dc59162b596eaf7c9183f438abb15c995bc2191",
+    "isaias-capitulo-12.md": "0bc8b86a186aae546b731ca1fc93281b05e1b373a5abd9963d31a5781ecf7772",
+    "relatorio-parcial-007-012.md": "34807e6eb83814235f235567af3d10cf1fc0d1af537f1c6eacaa0698cebed84f"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "22-6-0",
+        "book": "Isaías",
+        "chapter": 7,
+        "start": 1,
+        "end": 25,
+        "title": "O Sinal de Emanuel",
+        "identificacao": "Isaías 7:1–25 — O Sinal de Emanuel",
+        "version": "acf",
+        "verses": [
+          "Sucedeu, pois, nos dias de Acaz, filho de Jotão, filho de Uzias, rei de Judá, que Rezim, rei da Síria, e Peca, filho de Remalias, rei de Israel, subiram a Jerusalém, para pelejarem contra ela, mas nada puderam contra ela.",
+          "E deram aviso à casa de Davi, dizendo: A Síria fez aliança com Efraim. Então se moveu o seu coração, e o coração do seu povo, como se movem as árvores do bosque com o vento.",
+          "Então disse o Senhor a Isaías: Agora, tu e teu filho Sear-Jasube, saí ao encontro de Acaz, ao fim do canal do tanque superior, no caminho do campo do lavandeiro.",
+          "E dize-lhe: Acautela-te, e aquieta-te; não temas, nem se desanime o teu coração por causa destes dois pedaços de tições fumegantes; por causa do ardor da ira de Rezim, e da Síria, e do filho de Remalias.",
+          "Porquanto a Síria teve contra ti maligno conselho, com Efraim, e com o filho de Remalias, dizendo:",
+          "Vamos subir contra Judá, e molestemo-lo e repartamo-lo entre nós, e façamos reinar no meio dele o filho de Tabeal.",
+          "Assim diz o Senhor DEUS: Isto não subsistirá, nem tampouco acontecerá.",
+          "Porém a cabeça da Síria será Damasco, e a cabeça de Damasco Rezim; e dentro de sessenta e cinco anos Efraim será destruído, e deixará de ser povo.",
+          "Entretanto a cabeça de Efraim será Samaria, e a cabeça de Samaria o filho de Remalias; se não o crerdes, certamente não haveis de permanecer.",
+          "E continuou o Senhor a falar com Acaz, dizendo:",
+          "Pede para ti ao Senhor teu Deus um sinal; pede-o, ou em baixo nas profundezas, ou em cima nas alturas.",
+          "Acaz, porém, disse: Não pedirei, nem tentarei ao Senhor.",
+          "Então ele disse: Ouvi agora, ó casa de Davi: Pouco vos é afadigardes os homens, senão que também afadigareis ao meu Deus?",
+          "Portanto o mesmo Senhor vos dará um sinal: Eis que a virgem conceberá, e dará à luz um filho, e chamará o seu nome Emanuel.",
+          "Manteiga e mel comerá, quando ele souber rejeitar o mal e escolher o bem.",
+          "Na verdade, antes que este menino saiba rejeitar o mal e escolher o bem, a terra, de que te enfadas, será desamparada dos seus dois reis.",
+          "Porém o Senhor fará vir sobre ti, e sobre o teu povo, e sobre a casa de teu pai, pelo rei da Assíria, dias tais, quais nunca vieram, desde o dia em que Efraim se separou de Judá.",
+          "Porque há de acontecer que naquele dia assobiará o Senhor às moscas, que há no extremo dos rios do Egito, e às abelhas que estão na terra da Assíria;",
+          "E todas elas virão, e pousarão nos vales desertos e nas fendas das rochas, e em todos os espinheiros e em todos os arbustos.",
+          "Naquele mesmo dia rapará o Senhor com uma navalha alugada, que está além do rio, isto é, com o rei da Assíria, a cabeça e os cabelos dos pés; e até a barba totalmente tirará.",
+          "E sucederá naquele dia que um homem criará uma novilha e duas ovelhas.",
+          "E acontecerá que por causa da abundância do leite que elas hão de dar, comerá manteiga; e manteiga e mel comerá todo aquele que restar no meio da terra.",
+          "Sucederá também naquele dia que todo o lugar, em que houver mil vides, do valor de mil siclos de prata, será para as sarças e para os espinheiros.",
+          "Com arco e flecha se entrará ali, porque toda a terra será sarças e espinheiros.",
+          "E quanto a todos os montes, que costumavam cavar com enxadas, para ali não irás por causa do temor das sarças e dos espinheiros; porém servirão para se mandarem para lá os bois e para serem pisados pelas ovelhas."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/isaias/estudos/22-6-0__o-sinal-de-emanuel/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8bc05d26952bc6555a98c1d58409e1c9ab3924cfc26addbcf0cd622cc547eb7c",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "isaias-capitulo-07.md"
+    },
+    {
+      "p": {
+        "key": "22-7-0",
+        "book": "Isaías",
+        "chapter": 8,
+        "start": 1,
+        "end": 10,
+        "title": "O Filho de Isaías",
+        "identificacao": "Isaías 8:1–10 — O Filho de Isaías",
+        "version": "acf",
+        "verses": [
+          "Disse-me também o SENHOR: Toma um grande rolo, e escreve nele com caneta de homem: Apressando-se ao despojo, apressurou-se à presa.",
+          "Então tomei comigo fiéis testemunhas, a Urias sacerdote, e a Zacarias, filho de Jeberequias,",
+          "E fui ter com a profetisa, e ela concebeu, e deu à luz um filho; e o Senhor me disse: Põe-lhe o nome de Maer-Salal-Has-Baz.",
+          "Porque antes que o menino saiba dizer meu pai, ou minha mãe, se levarão as riquezas de Damasco, e os despojos de Samaria, diante do rei da Assíria.",
+          "E continuou o Senhor a falar ainda comigo, dizendo:",
+          "Porquanto este povo desprezou as águas de Siloé que correm brandamente, e alegrou-se com Rezim e com o filho de Remalias,",
+          "Portanto eis que o Senhor fará subir sobre eles as águas do rio, fortes e impetuosas, isto é, o rei da Assíria, com toda a sua glória; e subirá sobre todos os seus leitos, e transbordará por todas as suas ribanceiras.",
+          "E passará a Judá, inundando-o, e irá passando por ele e chegará até ao pescoço; e a extensão de suas asas encherá a largura da tua terra, ó Emanuel.",
+          "Ajuntai-vos, ó povos, e sereis quebrantados; dai ouvidos, todos os que sois de terras longínquas; cingi-vos e sereis feitos em pedaços, cingi-vos e sereis feitos em pedaços.",
+          "Tomai juntamente conselho, e ele será frustrado; dizei uma palavra, e ela não subsistirá, porque Deus é conosco."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/isaias/estudos/22-7-0__o-filho-de-isaias/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1da7b2a32f9c0cea7cadae508b503d9b6d8f3bcbe3ef65d5b2d02c3ff906c767",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "isaias-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "22-7-10",
+        "book": "Isaías",
+        "chapter": 8,
+        "start": 11,
+        "end": 22,
+        "title": "Temei ao Senhor",
+        "identificacao": "Isaías 8:11–22 — Temei ao Senhor",
+        "version": "acf",
+        "verses": [
+          "Porque assim o Senhor me disse com mão forte, e me ensinou que não andasse pelo caminho deste povo, dizendo:",
+          "Não chameis conjuração, a tudo quanto este povo chama conjuração; e não temais o que ele teme, nem tampouco vos assombreis.",
+          "Ao Senhor dos Exércitos, a ele santificai; e seja ele o vosso temor e seja ele o vosso assombro.",
+          "Então ele vos será por santuário; mas servirá de pedra de tropeço, e rocha de escândalo, às duas casas de Israel; por armadilha e laço aos moradores de Jerusalém.",
+          "E muitos entre eles tropeçarão, e cairão, e serão quebrantados, e enlaçados, e presos.",
+          "Liga o testemunho, sela a lei entre os meus discípulos.",
+          "E esperarei ao Senhor, que esconde o seu rosto da casa de Jacó, e a ele aguardarei.",
+          "Eis-me aqui, com os filhos que me deu o Senhor, por sinais e por maravilhas em Israel, da parte do Senhor dos Exércitos, que habita no monte de Sião.",
+          "Quando, pois, vos disserem: Consultai os que têm espíritos familiares e os adivinhos, que chilreiam e murmuram: Porventura não consultará o povo a seu Deus? A favor dos vivos consultar-se-á aos mortos?",
+          "À lei e ao testemunho! Se eles não falarem segundo esta palavra, é porque não há luz neles.",
+          "E passarão pela terra duramente oprimidos e famintos; e será que, tendo fome, e enfurecendo-se, então amaldiçoarão ao seu rei e ao seu Deus, olhando para cima.",
+          "E, olhando para a terra, eis que haverá angústia e escuridão, e sombras de ansiedade, e serão empurrados para as trevas."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/isaias/estudos/22-7-10__temei-ao-senhor/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "36761e71f2f9b3da196a0823915405f683cd854ffb5da6046fba2e6390386655",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "isaias-capitulo-08.md"
+    },
+    {
+      "p": {
+        "key": "22-8-0",
+        "book": "Isaías",
+        "chapter": 9,
+        "start": 1,
+        "end": 7,
+        "title": "A Luz Nasce nas Trevas",
+        "identificacao": "Isaías 9:1–7 — A Luz Nasce nas Trevas",
+        "version": "acf",
+        "verses": [
+          "Mas a terra, que foi angustiada, não será entenebrecida; envileceu nos primeiros tempos, a terra de Zebulom, e a terra de Naftali; mas nos últimos tempos a enobreceu junto ao caminho do mar, além do Jordão, na Galiléia das nações.",
+          "O povo que andava em trevas, viu uma grande luz, e sobre os que habitavam na região da sombra da morte resplandeceu a luz.",
+          "Tu multiplicaste a nação, a alegria lhe aumentaste; todos se alegrarão perante ti, como se alegram na ceifa, e como exultam quando se repartem os despojos.",
+          "Porque tu quebraste o jugo da sua carga, e o bordão do seu ombro, e a vara do seu opressor, como no dia dos midianitas.",
+          "Porque todo calçado que levava o guerreiro no tumulto da batalha, e todo o manto revolvido em sangue, serão queimados, servindo de combustível ao fogo.",
+          "Porque um menino nos nasceu, um filho se nos deu, e o principado está sobre os seus ombros, e se chamará o seu nome: Maravilhoso, Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz.",
+          "Do aumento deste principado e da paz não haverá fim, sobre o trono de Davi e no seu reino, para o firmar e o fortificar com juízo e com justiça, desde agora e para sempre; o zelo do Senhor dos Exércitos fará isto."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/isaias/estudos/22-8-0__a-luz-nasce-nas-trevas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "52103b112bfdbd50aade09bc3aa5eddc1609cd6e8f7ae9ecce345b01b431f485",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "isaias-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "22-8-7",
+        "book": "Isaías",
+        "chapter": 9,
+        "start": 8,
+        "end": 21,
+        "title": "A Ira do Senhor contra Israel",
+        "identificacao": "Isaías 9:8–21 — A Ira do Senhor contra Israel",
+        "version": "acf",
+        "verses": [
+          "O Senhor enviou uma palavra a Jacó, e ela caiu em Israel.",
+          "E todo este povo o saberá, Efraim e os moradores de Samaria, que em soberba e altivez de coração, dizem:",
+          "Os tijolos caíram, mas com cantaria tornaremos a edificar; cortaram-se os sicômoros, mas em cedros as mudaremos.",
+          "Portanto o Senhor suscitará, contra ele, os adversários de Rezim, e juntará os seus inimigos.",
+          "Pela frente virão os sírios, e por detrás os filisteus, e devorarão a Israel à boca escancarada; e nem com tudo isto cessou a sua ira, mas ainda está estendida a sua mão.",
+          "Todavia este povo não se voltou para quem o feria, nem buscou ao Senhor dos Exércitos.",
+          "Assim o Senhor cortará de Israel a cabeça e a cauda, o ramo e o junco, num mesmo dia",
+          "(O ancião e o homem de respeito é a cabeça; e o profeta que ensina a falsidade é a cauda).",
+          "Porque os guias deste povo são enganadores, e os que por eles são guiados são destruídos.",
+          "Por isso o Senhor não se regozija nos seus jovens, e não se compadecerá dos seus órfãos e das suas viúvas, porque todos eles são hipócritas e malfazejos, e toda a boca profere doidices; e nem com tudo isto cessou a sua ira, mas ainda está estendida a sua mão.",
+          "Porque a impiedade lavra como um fogo, ela devora as sarças e os espinheiros; e ela se ateará no emaranhado da floresta; e subirão em espessas nuvens de fumaça.",
+          "Por causa da ira do Senhor dos Exércitos a terra se escurecerá, e será o povo como combustível para o fogo; ninguém poupará ao seu irmão.",
+          "Se colher à direita, ainda terá fome, e se comer à esquerda, ainda não se fartará; cada um comerá a carne de seu braço.",
+          "Manassés a Efraim, e Efraim a Manassés, e ambos serão contra Judá. Com tudo isto não cessou a sua ira, mas ainda está estendida a sua mão."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/isaias/estudos/22-8-7__a-ira-do-senhor-contra-israel/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ffc0ba79c8d63a101824ac894c98cc2ce2e37cbdef24004aa8fe477ba7ac98ea",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "isaias-capitulo-09.md"
+    },
+    {
+      "p": {
+        "key": "22-9-0",
+        "book": "Isaías",
+        "chapter": 10,
+        "start": 1,
+        "end": 4,
+        "title": "Ais sobre os Opressores",
+        "identificacao": "Isaías 10:1–4 — Ais sobre os Opressores",
+        "version": "acf",
+        "verses": [
+          "Ai dos que decretam leis injustas, e dos escrivães que prescrevem opressão.",
+          "Para desviarem os pobres do seu direito, e para arrebatarem o direito dos aflitos do meu povo; para despojarem as viúvas e roubarem os órfãos!",
+          "Mas que fareis vós no dia da visitação, e na desolação, que há de vir de longe? A quem recorrereis para obter socorro, e onde deixareis a vossa glória,",
+          "Sem que cada um se abata entre os presos, e caia entre mortos? Com tudo isto a sua ira não cessou, mas ainda está estendida a sua mão."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/isaias/estudos/22-9-0__ais-sobre-os-opressores/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "2b0041ff1f77c0c57d9a0f4a590806940937b883c243c6b5daedf5f7fbd2f1db",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "isaias-capitulo-10.md"
+    },
+    {
+      "p": {
+        "key": "22-9-4",
+        "book": "Isaías",
+        "chapter": 10,
+        "start": 5,
+        "end": 19,
+        "title": "O Castigo da Assíria",
+        "identificacao": "Isaías 10:5–19 — O Castigo da Assíria",
+        "version": "acf",
+        "verses": [
+          "Ai da Assíria, a vara da minha ira, porque a minha indignação é como bordão nas suas mãos.",
+          "Enviá-la-ei contra uma nação hipócrita, e contra o povo do meu furor lhe darei ordem, para que lhe roube a presa, e lhe tome o despojo, e o ponha para ser pisado aos pés, como a lama das ruas.",
+          "Ainda que ele não cuide assim, nem o seu coração assim o imagine; antes no seu coração intenta destruir e desarraigar não poucas nações.",
+          "Porque diz: Não são meus príncipes todos eles reis?",
+          "Não é Calno como Carquemis? Não é Hamate como Arpade? E Samaria como Damasco?",
+          "Como a minha mão alcançou os reinos dos ídolos, cujas imagens esculpidas eram melhores do que as de Jerusalém e do que as de Samaria,",
+          "Porventura como fiz a Samaria e aos seus ídolos, não o faria igualmente a Jerusalém e aos seus ídolos?",
+          "Por isso acontecerá que, havendo o Senhor acabado toda a sua obra no monte Sião e em Jerusalém, então castigarei o fruto da arrogante grandeza do coração do rei da Assíria e a pompa da altivez dos seus olhos.",
+          "Porquanto disse: Com a força da minha mão o fiz, e com a minha sabedoria, porque sou prudente; e removi os limites dos povos, e roubei os seus tesouros, e como valente abati aos habitantes.",
+          "E achou a minha mão as riquezas dos povos como a um ninho, e como se ajuntam os ovos abandonados, assim eu ajuntei a toda a terra, e não houve quem movesse a asa, ou abrisse a boca, ou murmurasse.",
+          "Porventura gloriar-se-á o machado contra o que corta com ele, ou presumirá a serra contra o que puxa por ela, como se o bordão movesse aos que o levantam, ou a vara levantasse como não sendo pau?",
+          "Por isso o Senhor, o Senhor dos Exércitos, fará definhar os que entre eles são gordos, e debaixo da sua glória ateará um incêndio, como incêndio de fogo.",
+          "Porque a Luz de Israel virá a ser como fogo e o seu Santo por labareda, que abrase e consuma os seus espinheiros e as suas sarças num só dia.",
+          "Também consumirá a glória da sua floresta, e do seu campo fértil, desde a alma até à carne, e será como quando desmaia o porta-bandeira.",
+          "E o resto das árvores da sua floresta será tão pouco em número, que um menino poderá contá-las."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/isaias/estudos/22-9-4__o-castigo-da-assiria/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "762ebe20b1f2c1cac55b61636efa42d9d274fde2671cd9685edf9476e5f01572",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "isaias-capitulo-10.md"
+    },
+    {
+      "p": {
+        "key": "22-9-19",
+        "book": "Isaías",
+        "chapter": 10,
+        "start": 20,
+        "end": 34,
+        "title": "O Remanescente de Israel",
+        "identificacao": "Isaías 10:20–34 — O Remanescente de Israel",
+        "version": "acf",
+        "verses": [
+          "E acontecerá naquele dia que os restantes de Israel, e os que tiverem escapado da casa de Jacó, nunca mais se estribarão sobre aquele que os feriu; antes estribar-se-ão verdadeiramente sobre o Senhor, o Santo de Israel.",
+          "Os restantes se converterão ao Deus forte, sim, os restantes de Jacó.",
+          "Porque ainda que o teu povo, ó Israel, seja como a areia do mar, só um remanescente dele se converterá; uma destruição está determinada, transbordando em justiça.",
+          "Porque determinada já a destruição, o Senhor DEUS dos Exércitos a executará no meio de toda esta terra.",
+          "Por isso assim diz o Senhor DEUS dos Exércitos: Povo meu, que habitas em Sião, não temas à Assíria, quando te ferir com a vara, e contra ti levantar o seu bordão à maneira dos egípcios.",
+          "Porque daqui a bem pouco se cumprirá a minha indignação e a minha ira, para a consumir.",
+          "Porque o Senhor dos Exércitos suscitará contra ela um flagelo, como na matança de Midiã junto à rocha de Orebe; e a sua vara estará sobre o mar, e ele a levantará como sucedeu aos egípcios.",
+          "E acontecerá, naquele dia, que a sua carga será tirada do teu ombro, e o seu jugo do teu pescoço; e o jugo será despedaçado por causa da unção.",
+          "Já vem chegando a Aiate, já vai passando por Migrom, e em Micmás deixa a sua bagagem.",
+          "Já passaram o desfiladeiro, já se alojam em Geba; já Ramá treme, e Gibeá de Saul vai fugindo.",
+          "Clama alto com a tua voz, ó filha de Galim! Ouve, ó Laís! Ó tu pobre Anatote!",
+          "Madmena já se foi; os moradores de Gebim vão fugindo em bandos.",
+          "Ainda um dia parará em Nobe; acenará com a sua mão contra o monte da filha de Sião, o outeiro de Jerusalém.",
+          "Mas eis que o Senhor, o Senhor dos Exércitos, cortará os ramos com violência, e os de alta estatura serão cortados, e os altivos serão abatidos.",
+          "E cortará com ferro a espessura da floresta, e o Líbano cairá à mão de um poderoso."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/isaias/estudos/22-9-19__o-remanescente-de-israel/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "794bc3674dcf9fa7218bb1c50eae3b2066a125c99bd4b368ca17e92d4f64a95d",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "isaias-capitulo-10.md"
+    },
+    {
+      "p": {
+        "key": "22-10-0",
+        "book": "Isaías",
+        "chapter": 11,
+        "start": 1,
+        "end": 5,
+        "title": "O Renovo de Jessé",
+        "identificacao": "Isaías 11:1–5 — O Renovo de Jessé",
+        "version": "acf",
+        "verses": [
+          "Porque brotará um rebento do tronco de Jessé, e das suas raízes um renovo frutificará.",
+          "E repousará sobre ele o Espírito do Senhor, o espírito de sabedoria e de entendimento, o espírito de conselho e de fortaleza, o espírito de conhecimento e de temor do Senhor.",
+          "E deleitar-se-á no temor do Senhor; e não julgará segundo a vista dos seus olhos, nem repreenderá segundo o ouvir dos seus ouvidos.",
+          "Mas julgará com justiça aos pobres, e repreenderá com eqüidade aos mansos da terra; e ferirá a terra com a vara de sua boca, e com o sopro dos seus lábios matará ao ímpio,",
+          "E a justiça será o cinto dos seus lombos, e a fidelidade o cinto dos seus rins."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/isaias/estudos/22-10-0__o-renovo-de-jesse/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8bbd093c3ffde8b56883d03cd3bf246106d942c3dc9f4bc51a2d686a7c843f8d",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "isaias-capitulo-11.md"
+    },
+    {
+      "p": {
+        "key": "22-10-5",
+        "book": "Isaías",
+        "chapter": 11,
+        "start": 6,
+        "end": 16,
+        "title": "O Reino de Paz",
+        "identificacao": "Isaías 11:6–16 — O Reino de Paz",
+        "version": "acf",
+        "verses": [
+          "E morará o lobo com o cordeiro, e o leopardo com o cabrito se deitará, e o bezerro, e o filho de leão e o animal cevado andarão juntos, e um menino pequeno os guiará.",
+          "A vaca e a ursa pastarão juntas, seus filhos se deitarão juntos, e o leão comerá palha como o boi.",
+          "E brincará a criança de peito sobre a toca da áspide, e a desmamada colocará a sua mão na cova do basilisco.",
+          "Não se fará mal nem dano algum em todo o meu santo monte, porque a terra se encherá do conhecimento do Senhor, como as águas cobrem o mar.",
+          "E acontecerá naquele dia que a raiz de Jessé, a qual estará posta por estandarte dos povos, será buscada pelos gentios; e o lugar do seu repouso será glorioso.",
+          "E há de ser que naquele dia o Senhor tornará a pôr a sua mão para adquirir outra vez o remanescente do seu povo, que for deixado, da Assíria, e do Egito, e de Patros, e da Etiópia, e de Elã, e de Sinar, e de Hamate, e das ilhas do mar.",
+          "E levantará um estandarte entre as nações, e ajuntará os desterrados de Israel, e os dispersos de Judá congregará desde os quatro confins da terra.",
+          "E afastar-se-á a inveja de Efraim, e os adversários de Judá serão desarraigados; Efraim não invejará a Judá, e Judá não oprimirá a Efraim.",
+          "Antes voarão sobre os ombros dos filisteus ao ocidente; juntos despojarão aos do oriente; em Edom e Moabe porão as suas mãos, e os filhos de Amom lhes obedecerão.",
+          "E o Senhor destruirá totalmente a língua do mar do Egito, e moverá a sua mão contra o rio com a força do seu vento e, ferindo-o, dividi-lo-á em sete correntes e fará que por ele passem com sapatos secos.",
+          "E haverá caminho plano para o remanescente do seu povo, que for deixado da Assíria, como sucedeu a Israel no dia em que subiu da terra do Egito."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/isaias/estudos/22-10-5__o-reino-de-paz/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "dfe73b4462f3883da23b3d82876610f69fe12e1ca0f8a15b61a10bd1bfb19ef6",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "isaias-capitulo-11.md"
+    },
+    {
+      "p": {
+        "key": "22-11-0",
+        "book": "Isaías",
+        "chapter": 12,
+        "start": 1,
+        "end": 6,
+        "title": "Cântico de Louvor",
+        "identificacao": "Isaías 12:1–6 — Cântico de Louvor",
+        "version": "acf",
+        "verses": [
+          "E dirás naquele dia: Graças te dou, ó SENHOR, porque, ainda que te iraste contra mim, a tua ira se retirou, e tu me consolas.",
+          "Eis que Deus é a minha salvação; nele confiarei, e não temerei, porque o SENHOR DEUS é a minha força e o meu cântico, e se tornou a minha salvação.",
+          "E vós com alegria tirareis águas das fontes da salvação.",
+          "E direis naquele dia: Dai graças ao Senhor, invocai o seu nome, fazei notório os seus feitos entre os povos, contai quão excelso é o seu nome.",
+          "Cantai ao Senhor, porque fez coisas grandiosas; saiba-se isto em toda a terra.",
+          "Exulta e jubila, ó habitante de Sião, porque grande é o Santo de Israel no meio de ti."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/isaias/estudos/22-11-0__cantico-de-louvor/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c7e69ea93fd78234e322d5080ed3e4963135fc342c974d89db6074d82f2fa970",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "isaias-capitulo-12.md"
+    }
+  ],
+  "bookComplete": false
+}

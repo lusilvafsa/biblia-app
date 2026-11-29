@@ -1,0 +1,35 @@
+{
+  "batch": "0059",
+  "producedThisExecution": 40,
+  "producedTotal": 1921,
+  "totalExpected": 2016,
+  "pending": 95,
+  "completedProductionBooks": 57,
+  "booksCompletedThisExecution": [
+    "Tito",
+    "Filemom",
+    "Hebreus"
+  ],
+  "currentBook": {
+    "name": "Tiago",
+    "produced": 6,
+    "expected": 14,
+    "pending": 8,
+    "chapterMarkdownDelivered": [
+      1,
+      2
+    ]
+  },
+  "chapterMarkdownCompleteThisExecution": 17,
+  "partialMarkdownThisExecution": 0,
+  "validated": 40,
+  "errors": 0,
+  "warnings": 0,
+  "editorialReview": "pendente",
+  "legacyDownloadFilesVerified": 37,
+  "next": {
+    "book": "Tiago",
+    "key": "58-2-0",
+    "identificacao": "Tiago 3:1–12 — A Língua"
+  }
+}

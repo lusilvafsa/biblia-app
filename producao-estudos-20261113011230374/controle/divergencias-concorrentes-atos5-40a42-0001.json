@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-11-13T21:47:25.771Z",
+  "classification": "Alterações concorrentes observadas em Atos 5:40–42; não escritas pela produção de títulos. Preservadas integralmente. A confirmação editorial específica destas alterações não foi presumida.",
+  "chain": [
+    {
+      "before": "www/data/verseCommentaryExtra.js.backup.atos5.40.20261113-182840",
+      "beforeSHA256": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+      "after": "www/data/verseCommentaryExtra.js.backup.atos5.41.20261113-183453",
+      "afterSHA256": "4d9dec70bcc95ad8ed7e80677c897f4e3e0cb2b16e748d49ba6ab5eff31d2069",
+      "changed": [
+        "43-4-39"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "before": "www/data/verseCommentaryExtra.js.backup.atos5.41.20261113-183453",
+      "beforeSHA256": "4d9dec70bcc95ad8ed7e80677c897f4e3e0cb2b16e748d49ba6ab5eff31d2069",
+      "after": "www/data/verseCommentaryExtra.js.backup.atos5.42.20261113-184200",
+      "afterSHA256": "0923302ef9f49f05996279a18064f55dfd89a0f7fcfc101a9faa3582f979e3ad",
+      "changed": [
+        "43-4-40"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "before": "www/data/verseCommentaryExtra.js.backup.atos5.42.20261113-184200",
+      "beforeSHA256": "0923302ef9f49f05996279a18064f55dfd89a0f7fcfc101a9faa3582f979e3ad",
+      "after": "www/data/verseCommentaryExtra.js",
+      "afterSHA256": "98ae9fa170996be09ac4a73b9830144f756274f05c577c54df867fb9a80e9b14",
+      "changed": [
+        "43-4-41"
+      ],
+      "added": [],
+      "removed": []
+    }
+  ]
+}

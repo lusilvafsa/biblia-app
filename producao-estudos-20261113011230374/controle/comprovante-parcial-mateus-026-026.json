@@ -1,0 +1,14 @@
+{
+  "book": "Mateus",
+  "range": "026-026",
+  "studies": 9,
+  "markdownFiles": 2,
+  "files": {
+    "mateus-capitulo-26.md": "132aecdb5af1fc1fa3cbf12b2d93fae3505786ad3b31ccd9b87155e795d777ee",
+    "relatorio-parcial-026-026.md": "c4e8a4dc6f438540317b49ed426e6636ea332f9f7526146a541f748097349cd0",
+    "hashes-parcial-026-026.sha256": "d681a2330c95b1ad069a79bb63b5bd368adfd42dac9f941d784c4ba89b4197ba"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus",
+  "hashesVerified": true,
+  "bookComplete": false
+}

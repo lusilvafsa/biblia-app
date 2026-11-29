@@ -1,0 +1,15 @@
+{
+  "id": "lote0051-entrada-0003",
+  "date": "2026-11-14",
+  "type": "correcao-de-delimitacao-de-candidato",
+  "finding": "A versão 04-v3 ainda separava Atos 16:16–18 da prisão, do carcereiro e da soltura dos missionários, embora o inventário defina um único título Atos 16:16–40. Também manteve uma linha duplicada em Atos 17:1–9.",
+  "supersededInputs": [
+    "controle/atos-lote0051-04.json",
+    "controle/atos-lote0051-04-v2.json",
+    "controle/atos-lote0051-04-v3.json"
+  ],
+  "finalInput": "controle/atos-lote0051-04-v4.json",
+  "correction": "A entrada final tem dez estudos únicos em sequência; Atos 16:16–40 é tratado integralmente num único candidato e Atos 17:1–9 conserva a chave 43-16-0.",
+  "candidatesGeneratedFromSupersededInputs": 0,
+  "allDraftsPreserved": true
+}

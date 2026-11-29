@@ -1,0 +1,328 @@
+{
+  "timestampUTC": "2026-11-14T14:58:17.278Z",
+  "scope": "Todos os títulos de Êxodo a Apocalipse, em ordem canônica; autorização de continuidade mantida.",
+  "collectionComplete": false,
+  "completedProductionBooks": 39,
+  "deliveredFullBookStudies": 1315,
+  "currentBook": "Marcos",
+  "currentBookExpected": 87,
+  "currentBookProduced": 55,
+  "currentBookPending": 32,
+  "currentBookChapterMarkdownDelivered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "producedTotal": 1370,
+  "structurallyValidatedTotal": 1370,
+  "pendingToProduce": 646,
+  "pendingEditorial": 1370,
+  "chapterMarkdownDelivered": 973,
+  "next": {
+    "book": "Marcos",
+    "key": "40-11-0",
+    "identificacao": "Marcos 12:1–12 — Os Lavradores Maus"
+  },
+  "technicalRoot": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374",
+  "temporaryRoot": "/data/data/com.termux/files/usr/tmp/title-studies-lbMoqx",
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "fullAudit": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/auditoria-retomada-20261113T221840418678Z.json",
+  "partialAudit": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/auditoria-parciais-20261113T221846482929Z.json",
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa",
+    "scripts/title-studies/core.cjs": "8917076c6ee73c53d3b337ecfc91996996d1d848575f6e37981d6ab6060a4141",
+    "tests/fixtures/title-studies/existing.json": "1d8d68d568c12f87c7395cedb36b1379be75481fdb450d7d6acf625d41a5f29e"
+  },
+  "preexistingFilesChecked": 19522,
+  "sourcePending": [
+    "1 Crônicas 3:12: omissão local de Azarias na sequência genealógica, já documentada.",
+    "Salmos 119:127: versículo local truncado; ACF externa conferida e lacuna registrada, sem corrigir o original.",
+    "Eclesiastes 12:5: grafia local pranteadore, preservada e documentada.",
+    "Isaías: formas superficiais de grafia/concordância em 26:21, 34:17 e 64:7 preservadas e registradas na nota de fonte; revisão humana pendente.",
+    "Jeremias 52:31: Jeoiaquim na ACF local e Joaquim no título e no paralelo 2 Reis 25:27; preservar e conferir a fonte. Nota também documenta 27:1,3,12 e diferenças superficiais.",
+    "Ezequiel 24:14: forma local viva isso; nota de fonte registra esta pendência e outras formas preservadas."
+  ],
+  "concurrentAtos": "Atos 5:38–39 confirmados pelo usuário como alterações paralelas autorizadas. Arquivo e backups preservados. Qualquer diferença nova permanece separadamente documentada, sem restauração.",
+  "leviticusManifest": "Original vazio preservado; manifesto adicional verificado mantido.",
+  "resumePolicy": "Continuar exatamente em next, sem repetir candidatos ou sobrescrever arquivos. Concluir e conferir todos os Markdown do livro antes de marcar entrega integral; seguir até Apocalipse.",
+  "executed": "Gerador e validador originais ACF por candidato; comparação integral dos quatro registros protegidos; sintaxe ES Module; correspondência dos campos Markdown; hashes de candidatos, cópias temporárias e Downloads.",
+  "restrictions": "Somente arquivos novos de produção e controle. Sem edição de originais, incorporação, Git, publicação, build ou APK.",
+  "stage": "lote-0044-marcos-3-a-11",
+  "progressSource": "producao-estudos-20261113011230374/controle/PROGRESSO-ETAPA-0043.json",
+  "officialChangesSinceResume0003": [
+    {
+      "file": "www/data/verseCommentaryExtra.js",
+      "previous": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+      "current": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2"
+    }
+  ],
+  "integrityThisStage": "40 estudos de Marcos 3:20–30 a 11:27–33 validados; ACF, correspondência chave/título/intervalo, referências e sintaxe conferidos. Nove Markdown completos (capítulos 3–11) entregues com hashes verificados. Ocorrência de campo de referências malformado resolvida por candidato sucessor; originais preservados.",
+  "editorialApproval": "pendente para todos os novos candidatos",
+  "executionIntegrityManifest": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/integridade-execucao-20261113T212213193960Z.json",
+  "executionIntegrityAudit": null,
+  "preexistingBackupsChecked": 166,
+  "allPreviousBackupsIdentical": true,
+  "officialTitleStudiesUnchanged": true,
+  "newStudiesThisExecution": 40,
+  "newChapterMarkdownThisExecution": 9,
+  "technicalErrorsThisExecution": 0,
+  "technicalWarningsThisExecution": 0,
+  "concurrentEvidence": [
+    "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/esclarecimento-atos5-38a39-0001.json",
+    "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/divergencias-concorrentes-atos5-40a42-0001.json",
+    "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/divergencias-concorrentes-atos6-1a2-0001.json"
+  ],
+  "currentBookComplete": false,
+  "currentBookChaptersCompleted": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "currentBookRemainingChapters": [
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "technicalAuditLimitations": "O campo nextBook da auditoria integral ignora livros parciais; a referência válida de continuidade é next neste registro. O aviso fixo antigo do auditor de parciais menciona Isaías em produção; o inventário e as entregas atuais comprovam Isaías concluído. Aprovação editorial, precisão histórica e questões interpretativas exigem revisão humana.",
+  "generalReport": "producao-estudos-20261113011230374/controle/LOTE-0044.md",
+  "generalReportDownloads": "/storage/emulated/0/Download/estudos-titulos-biblia/relatorio-geral-retomada-0005.md",
+  "deliveryHashManifest": "producao-estudos-20261113011230374/controle/HASHES-LOTE-0044.sha256",
+  "officialChangesSinceResume0006": [
+    {
+      "file": "www/data/verseCommentaryExtra.js",
+      "before": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+      "after": "efe8ead80bd238e3e016416a25d21f55f82a31524647e6719b4cbfb1ae9326f0",
+      "classification": "concorrência documentada; preservada; não escrita pela produção"
+    }
+  ],
+  "generalReportSHA256": "007498274515cdb277bd184317b911d90f0b40778797ae4b2ebd18e42b853f78",
+  "deliveryHashManifestSHA256": "464f9ecee32bfa0f68faa1402d6f9999ffbc61417a776c595d0cfc2c17738620",
+  "deliveryHashManifestMarkdownCount": 900,
+  "authorizedConcurrentHashUpdates": [
+    {
+      "file": "www/data/verseCommentaryExtra.js",
+      "previousHash": "bd0d186bd236bff196f6908a791c3ae89a0d6c53c351a8e716f83b1d6e356d29",
+      "authorizedCurrentHash": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+      "cause": "Incorporação autorizada de Atos 6:8 no fluxo editorial paralelo.",
+      "backupEvidence": "Backup de Atos 6:9 informado como criado e conferido pelo usuário; arquivo oficial preservado."
+    }
+  ],
+  "metadataCorrection": {
+    "sourceResume": "RETOMADA-0038.json",
+    "priorRecordsPreserved": true,
+    "actualNewStudiesThisBatch": 40,
+    "actualCompleteChapterMarkdownThisBatch": 30,
+    "partialMarkdownThisBatch": 1,
+    "existingMarkdownVerifiedIdentical": 2,
+    "errorRecord": "ocorrencia-lote-malaquias-exportacao-0001.json"
+  },
+  "exportOccurrence": "ocorrencia-lote-malaquias-exportacao-0001.json",
+  "pendingChapterMarkdown": {
+    "book": "Malaquias",
+    "chapter": 1,
+    "keyAlreadyProduced": "38-0-0",
+    "keyStillPending": "38-0-5",
+    "resolution": "Exportar a passagem completa após produzir 38-0-5, sem sobrescrever ou remover o diretório vazio criado pela tentativa."
+  },
+  "newCompleteChapterMarkdownThisExecution": 9,
+  "newPartialChapterMarkdownThisExecution": 0,
+  "verifiedPreexistingChapterMarkdownThisExecution": 2,
+  "currentBookPartialChapterMarkdownDelivered": [],
+  "partialDelivery": {
+    "book": "Malaquias",
+    "chapter": 1,
+    "key": "38-0-0",
+    "file": "malaquias-capitulo-01-parcial-lote-0037.md",
+    "sha256": "541c6745c308b83b9bfbcdb200b1ef9a6ba8e042afa5224f737fd2d6735cdbe5",
+    "nextTitleSameChapter": "38-0-5",
+    "completeChapter": false
+  },
+  "validationErrorsThisExecution": 0,
+  "prevalidationOccurrencesThisExecution": 1,
+  "deliveryHashManifestFileCount": 73,
+  "chapterMarkdownCountReconciliation": {
+    "previousRecorded": 946,
+    "actualObserved": 956,
+    "difference": 10,
+    "method": "contagem direta em Downloads após as entregas deste lote"
+  },
+  "malaquiasDelivery": {
+    "receipt": "producao-estudos-20261113011230374/controle/entrega-malaquias-0001.json",
+    "studies": 10,
+    "chapters": 4,
+    "manifestSHA256": "ad7d8a5fe813d573b47c39fbe878bd57d0008ea029b19376d492748f8d5b6546",
+    "hashesVerified": true
+  },
+  "mateusPartialDelivery": {
+    "receipt": "producao-estudos-20261113011230374/controle/comprovante-parcial-mateus-001-007.json",
+    "studies": 30,
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "manifestSHA256": "182b72db55b0a39540f5c40f6e425e83e6482613675894892f0964027add2a2d",
+    "hashesVerified": true
+  },
+  "occurrence": "ocorrencia-lote-0040-referencia-0001.json",
+  "metadataCorrectionsThisExecution": 1,
+  "mateusDelivery008014": {
+    "receipt": "comprovante-parcial-mateus-008-014.json",
+    "studies": 38,
+    "chapterMarkdown": 7,
+    "manifestSHA256": "6a113e9c3c8d68ba86a8bdec8576e7a5e95b868e185f78c263c29477cb167782",
+    "hashesVerified": true
+  },
+  "mateusPartialChapter15": {
+    "receipt": "comprovante-parcial-mateus-015-015.json",
+    "studies": 3,
+    "chapterMarkdown": 1,
+    "chapterTitlesExpected": 4,
+    "nextTitle": "Mateus 15:32–39 — A Alimentação dos Quatro Mil",
+    "nextKey": "39-14-31",
+    "manifestSHA256": "e3aab09e1a9b85ed0d62dd11d1be0f680778e8cd4a8260778e5e1da8428a6b8e",
+    "hashesVerified": true,
+    "correctedIndex": "mateus/indice-parcial-015-015-v3.json"
+  },
+  "occurrences": [
+    "correcao-indice-mateus-015-lote-0041.json"
+  ],
+  "deliveryFilesThisExecution": 14,
+  "mateusDelivery015023": {
+    "receipt": "comprovante-parcial-mateus-015-023.json",
+    "studies": 38,
+    "chapterMarkdown": 9,
+    "manifestSHA256": "dd9aba41bb30e526b8ddaae575c8b23ceb04e8f4749ac553e2ee7fa164fb06fc",
+    "hashesVerified": true
+  },
+  "mateusPartialChapter24": {
+    "receipt": "comprovante-parcial-mateus-024-024.json",
+    "studies": 5,
+    "chapterMarkdown": 1,
+    "chapterTitlesExpected": 7,
+    "chapterTitlesPending": 2,
+    "nextTitle": "Mateus 24:36–44 — Vigiai",
+    "nextKey": "39-23-35",
+    "manifestSHA256": "140b88776b573e873fdc787a2949b8b9f917ce635b5f2221ae1fbb5f31b0f3c1",
+    "hashesVerified": true,
+    "correctedIndex": "mateus/indice-parcial-024-024-v2.json"
+  },
+  "productionOccurrence": "producao-estudos-20261113011230374/controle/ocorrencia-lote-0044-entrada-0001.json",
+  "productionCorrectionCandidates": [
+    {
+      "key": "39-25-46",
+      "path": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-46-prisao/titleStudies.v2.candidate.mjs",
+      "sha256": "09bec97977b286164d218a484e1ed5ad178ac449e43dacd295e65f86ddc3dd23"
+    },
+    {
+      "key": "39-25-56",
+      "path": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-56-julgamento-sumo-sacerdote/titleStudies.v2.candidate.mjs",
+      "sha256": "a100da9a328da92906b980dd42979f11356e086cd330a6cd9b5798d31028501d"
+    },
+    {
+      "key": "39-25-68",
+      "path": "producao-estudos-20261113011230374/mateus/correcoes/lote-0043-v3/39-25-68-pedro-nega/titleStudies.v2.candidate.mjs",
+      "sha256": "888630cfc44a2c35217400e04ba2746fad9286a57cc5f4af0025d51239ce6d8d"
+    }
+  ],
+  "batchDeliveryReceipts": [
+    {
+      "path": "producao-estudos-20261113011230374/controle/comprovante-parcial-mateus-024-025.json",
+      "manifestSHA256": "52cf0b044a2b95bddf9c7802ddeae0251953f1bb1f17bed28d200866a07b6382",
+      "filesVerified": true
+    },
+    {
+      "path": "producao-estudos-20261113011230374/controle/comprovante-parcial-mateus-027-028.json",
+      "manifestSHA256": "623eec486d2129018fbd25f657f036eeb51ebbb693c103180e269bec129e0398",
+      "filesVerified": true
+    },
+    {
+      "path": "producao-estudos-20261113011230374/controle/comprovante-parcial-mateus-026-026.json",
+      "manifestSHA256": "d681a2330c95b1ad069a79bb63b5bd368adfd42dac9f941d784c4ba89b4197ba",
+      "filesVerified": true
+    },
+    {
+      "path": "producao-estudos-20261113011230374/controle/comprovante-parcial-marcos-001-002.json",
+      "manifestSHA256": "8494142829cbc12b9474736704987bdc2c618dfc1dcf52b5dfca5979dd084186",
+      "filesVerified": true
+    },
+    {
+      "path": "producao-estudos-20261113011230374/controle/comprovante-parcial-marcos-003-003.json",
+      "manifestSHA256": "c2e95e1109e87e8dd840553b04cccbf970a04963c72a570f09cfdf1957e05cd3",
+      "filesVerified": true
+    }
+  ],
+  "chapterMarkdownDownloads": [
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/marcos-capitulo-03.md",
+      "sha256": "b30cc16a2503ef0aa7747b30e63624bcfd752a04d165ab14ae9454c4cfad687f"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/marcos-capitulo-04.md",
+      "sha256": "d64e68775e767a8c903d7896b11c84e2ce11d0dcd347b1ef1d321dc451ddfcf2"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/marcos-capitulo-05.md",
+      "sha256": "db6e696b234a3dbb0444df56b482524275219a78f55f39f7f0dafbb11bfebe77"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/marcos-capitulo-06.md",
+      "sha256": "5a0960d9f8113bfbc65bdb4c03842871d2b26d70401841c1988e0c042d97e807"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/marcos-capitulo-07.md",
+      "sha256": "47ac46675cad8a78615359240c1807301b0ad413908b716ca6a3aff745c306e4"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/marcos-capitulo-08.md",
+      "sha256": "3a2fcae13d1414d9c8ffd22d76f1a81f07e2c578fd453d8e00db7dbf8460693b"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/marcos-capitulo-09.md",
+      "sha256": "e8e3e94b956f38827a22a3032f32bf3e171f7fe5a770f530af1cad0d75c47e12"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/marcos-capitulo-10.md",
+      "sha256": "d7ca1fd7a814d087a48cafd9d56cf699f4c1d1de0ab819fdefdb1877f60ddd20"
+    },
+    {
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos/marcos-capitulo-11.md",
+      "sha256": "baa2d129949428c77eb5b1728fdf286662d71599ddc44a3876df9a41bd7ba8db"
+    }
+  ],
+  "officialIntegrityConfirmed": true,
+  "correctionCandidates": [
+    {
+      "key": "40-4-0",
+      "path": "producao-estudos-20261113011230374/marcos/estudos/40-4-0__a-cura-geraseno-sucessor/titleStudies.v1.candidate.mjs",
+      "sha256": "8d1f81e4dd72c07a006a27c2e7d356874baacb45e7e6737ad38ef2b73b561e4e"
+    }
+  ],
+  "batchDeliveryReceipt": "producao-estudos-20261113011230374/controle/comprovante-parcial-marcos-003-011.json",
+  "batchDeliveryManifestSHA256": "56081056903c3821a655847206b005c719e6dada206ac2b729c7a3732b3cf1d1",
+  "previousRecordsPreserved": true
+}

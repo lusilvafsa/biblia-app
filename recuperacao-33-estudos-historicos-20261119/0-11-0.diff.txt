@@ -1,0 +1,7 @@
+    +  '0-11-0': {
+    +    ref: 'Gênesis 12:1',
+    +    explicacao: 'Deus chama Abrão a deixar sua terra e família e seguir para um lugar que ainda lhe será indicado.',
+    +    contexto: 'A chamada dá início à jornada de Abrão e à história da aliança que se desenvolverá nos capítulos seguintes.',
+    +    aplicacao: 'Mudanças importantes podem exigir confiança e disposição para avançar sem conhecer todos os detalhes do caminho.',
+    +    conceitos: 'A ordem menciona vínculos e lugar de origem, mas a narrativa também mostra que Abrão leva sua família e Ló consigo.',
+    +  },

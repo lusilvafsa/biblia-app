@@ -1,0 +1,14 @@
+{
+  "book": "Mateus",
+  "range": "015-015",
+  "studies": 3,
+  "markdownFiles": 2,
+  "files": {
+    "mateus-capitulo-15-parcial-lote-0041.md": "ed7d8e85122f6a290f388d18a97e2d3a6f5d291b66e60bfadec41358e078d3cd",
+    "relatorio-parcial-015-015.md": "b9f19259cb103de1f30ce85836a2d78a33d2934524e01985a5cc1751c08667c2",
+    "hashes-parcial-015-015.sha256": "e3aab09e1a9b85ed0d62dd11d1be0f680778e8cd4a8260778e5e1da8428a6b8e"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus",
+  "hashesVerified": true,
+  "bookComplete": false
+}

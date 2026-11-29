@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "040-040",
+  "studies": 1,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-40.md": "f60d6ea13206fd1aeb68dc86e97e9154cd3d59064cb588b52049169bb5b30fe1",
+    "relatorio-parcial-040-040.md": "6a4be62f8047fb10924aa7a97a355f0778f7dca40ea269e4ffd3c5a4ba286ecd",
+    "hashes-parcial-040-040.sha256": "74cff7cca447895ee3614ac7204bd2330f78eaf801331cd03bd2eab25e416976"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

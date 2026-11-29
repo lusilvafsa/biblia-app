@@ -1,0 +1,634 @@
+{
+  "origem": "codex-session-01a1989d-aec3-7c33-a0d8-277b7d6effff.md",
+  "sha256_origem": "a54d0c0cc91fd060914e42cf3fa679b8c3373d1b1d10b6d4671889e523496918",
+  "total_registros": 33,
+  "registros": [
+    {
+      "id": "0-1-17",
+      "titulo": "A Criação da Mulher",
+      "arquivo": "0-1-17.diff.txt",
+      "linha_inicio": 2997,
+      "linha_fim": 3003,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-2-0",
+      "titulo": "A Queda do Homem",
+      "arquivo": "0-2-0.diff.txt",
+      "linha_inicio": 3233,
+      "linha_fim": 3239,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-3-24",
+      "titulo": "Sete e Enos",
+      "arquivo": "0-3-24.diff.txt",
+      "linha_inicio": 3698,
+      "linha_fim": 3704,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-4-0",
+      "titulo": "De Adão a Noé",
+      "arquivo": "0-4-0.diff.txt",
+      "linha_inicio": 3880,
+      "linha_fim": 3886,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-5-0",
+      "titulo": "A Maldade dos Homens",
+      "arquivo": "0-5-0.diff.txt",
+      "linha_inicio": 4300,
+      "linha_fim": 4306,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-5-8",
+      "titulo": "Noé e a Arca",
+      "arquivo": "0-5-8.diff.txt",
+      "linha_inicio": 4356,
+      "linha_fim": 4362,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-6-0",
+      "titulo": "O Dilúvio",
+      "arquivo": "0-6-0.diff.txt",
+      "linha_inicio": 4585,
+      "linha_fim": 4591,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-7-0",
+      "titulo": "O Fim do Dilúvio",
+      "arquivo": "0-7-0.diff.txt",
+      "linha_inicio": 4900,
+      "linha_fim": 4906,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-7-19",
+      "titulo": "O Altar de Noé",
+      "arquivo": "0-7-19.diff.txt",
+      "linha_inicio": 5033,
+      "linha_fim": 5039,
+      "classificacao_anterior": "Recuperável com complementação",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-8-0",
+      "titulo": "A Aliança com Noé",
+      "arquivo": "0-8-0.diff.txt",
+      "linha_inicio": 5217,
+      "linha_fim": 5223,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-8-17",
+      "titulo": "Noé e Seus Filhos",
+      "arquivo": "0-8-17.diff.txt",
+      "linha_inicio": 5336,
+      "linha_fim": 5342,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-9-0",
+      "titulo": "A Tabela das Nações",
+      "arquivo": "0-9-0.diff.txt",
+      "linha_inicio": 5587,
+      "linha_fim": 5593,
+      "classificacao_anterior": "Recuperável com complementação",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-10-0",
+      "titulo": "A Torre de Babel",
+      "arquivo": "0-10-0.diff.txt",
+      "linha_inicio": 5952,
+      "linha_fim": 5958,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-10-9",
+      "titulo": "De Sem a Abrão",
+      "arquivo": "0-10-9.diff.txt",
+      "linha_inicio": 6015,
+      "linha_fim": 6021,
+      "classificacao_anterior": "Recuperável com complementação",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-11-0",
+      "titulo": "O Chamado de Abrão",
+      "arquivo": "0-11-0.diff.txt",
+      "linha_inicio": 6335,
+      "linha_fim": 6341,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-11-9",
+      "titulo": "Abrão no Egito",
+      "arquivo": "0-11-9.diff.txt",
+      "linha_inicio": 6398,
+      "linha_fim": 6404,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-12-0",
+      "titulo": "Abrão e Ló se Separam",
+      "arquivo": "0-12-0.diff.txt",
+      "linha_inicio": 6596,
+      "linha_fim": 6602,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-13-0",
+      "titulo": "Abrão Liberta Ló",
+      "arquivo": "0-13-0.diff.txt",
+      "linha_inicio": 6838,
+      "linha_fim": 6844,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-13-17",
+      "titulo": "Melquisedeque",
+      "arquivo": "0-13-17.diff.txt",
+      "linha_inicio": 6957,
+      "linha_fim": 6963,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-14-0",
+      "titulo": "A Aliança de Deus com Abrão",
+      "arquivo": "0-14-0.diff.txt",
+      "linha_inicio": 7151,
+      "linha_fim": 7157,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-15-0",
+      "titulo": "Agar e Ismael",
+      "arquivo": "0-15-0.diff.txt",
+      "linha_inicio": 7416,
+      "linha_fim": 7422,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-16-0",
+      "titulo": "A Aliança da Circuncisão",
+      "arquivo": "0-16-0.diff.txt",
+      "linha_inicio": 7655,
+      "linha_fim": 7661,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-17-0",
+      "titulo": "Os Três Visitantes",
+      "arquivo": "0-17-0.diff.txt",
+      "linha_inicio": 7987,
+      "linha_fim": 7993,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-17-15",
+      "titulo": "Abraão Intercede por Sodoma",
+      "arquivo": "0-17-15.diff.txt",
+      "linha_inicio": 8092,
+      "linha_fim": 8098,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-18-0",
+      "titulo": "A Destruição de Sodoma",
+      "arquivo": "0-18-0.diff.txt",
+      "linha_inicio": 8385,
+      "linha_fim": 8391,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-18-29",
+      "titulo": "Ló e Suas Filhas",
+      "arquivo": "0-18-29.diff.txt",
+      "linha_inicio": 8588,
+      "linha_fim": 8594,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-19-0",
+      "titulo": "Abraão e Abimeleque",
+      "arquivo": "0-19-0.diff.txt",
+      "linha_inicio": 9936,
+      "linha_fim": 9942,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-20-0",
+      "titulo": "O Nascimento de Isaque",
+      "arquivo": "0-20-0.diff.txt",
+      "linha_inicio": 10220,
+      "linha_fim": 10226,
+      "classificacao_anterior": "Recuperável com complementação",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-20-7",
+      "titulo": "Agar e Ismael São Expulsos",
+      "arquivo": "0-20-7.diff.txt",
+      "linha_inicio": 10269,
+      "linha_fim": 10275,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-20-21",
+      "titulo": "A Aliança com Abimeleque",
+      "arquivo": "0-20-21.diff.txt",
+      "linha_inicio": 10367,
+      "linha_fim": 10373,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-21-0",
+      "titulo": "O Sacrifício de Isaque",
+      "arquivo": "0-21-0.diff.txt",
+      "linha_inicio": 10588,
+      "linha_fim": 10594,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-21-19",
+      "titulo": "Os Descendentes de Naor",
+      "arquivo": "0-21-19.diff.txt",
+      "linha_inicio": 10721,
+      "linha_fim": 10727,
+      "classificacao_anterior": "Recuperável com complementação",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    },
+    {
+      "id": "0-22-0",
+      "titulo": "A Morte e o Sepultamento de Sara",
+      "arquivo": "0-22-0.diff.txt",
+      "linha_inicio": 10880,
+      "linha_fim": 10886,
+      "classificacao_anterior": "Parcial",
+      "campos_preservados": [
+        "ref",
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "campos_ausentes": [
+        "identificacao",
+        "referencias"
+      ]
+    }
+  ]
+}

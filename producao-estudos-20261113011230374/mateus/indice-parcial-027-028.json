@@ -1,0 +1,331 @@
+{
+  "book": "Mateus",
+  "bookIndex": 39,
+  "first": 27,
+  "last": 28,
+  "expected": 136,
+  "producedSoFar": 136,
+  "exported": 11,
+  "pending": 0,
+  "editorialPending": 11,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/markdown-parcial-027-028",
+  "slug": "mateus",
+  "manifestName": "hashes-parcial-027-028.sha256",
+  "manifestSHA256": "623eec486d2129018fbd25f657f036eeb51ebbb693c103180e269bec129e0398",
+  "files": {
+    "mateus-capitulo-27.md": "1bac38092fb0bc802e6f944cb7b593011ebb4939f940e9a82df99be95cf27e3a",
+    "mateus-capitulo-28.md": "d5ef03fa57af7a791cd7ac55546b54170772122753b19b9a875d65953f1b2195",
+    "relatorio-parcial-027-028.md": "785254cb1c53c1fce3c42a56a50735fb8f40ef4c52011c7bbca27f35bc9b430e"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "39-26-0",
+        "book": "Mateus",
+        "chapter": 27,
+        "start": 1,
+        "end": 2,
+        "title": "Jesus Entregue a Pilatos",
+        "identificacao": "Mateus 27:1–2 — Jesus Entregue a Pilatos",
+        "version": "acf",
+        "verses": [
+          "E, chegando a manhã, todos os príncipes dos sacerdotes, e os anciãos do povo, formavam juntamente conselho contra Jesus, para o matarem;",
+          "E maniatando-o, o levaram e entregaram ao presidente Pôncio Pilatos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-26-0__jesus-entregue-a-pilatos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "9e227178fcdd75f2b868c98d4e3f0b2f30d8b0f4fe79cdf15344805495c1b530",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-27.md"
+    },
+    {
+      "p": {
+        "key": "39-26-2",
+        "book": "Mateus",
+        "chapter": 27,
+        "start": 3,
+        "end": 10,
+        "title": "A Morte de Judas",
+        "identificacao": "Mateus 27:3–10 — A Morte de Judas",
+        "version": "acf",
+        "verses": [
+          "Então Judas, o que o traíra, vendo que fora condenado, trouxe, arrependido, as trinta moedas de prata aos príncipes dos sacerdotes e aos anciãos,",
+          "Dizendo: Pequei, traindo o sangue inocente. Eles, porém, disseram: Que nos importa? Isso é contigo.",
+          "E ele, atirando para o templo as moedas de prata, retirou-se e foi-se enforcar.",
+          "E os príncipes dos sacerdotes, tomando as moedas de prata, disseram: Não é lícito colocá-las no cofre das ofertas, porque são preço de sangue.",
+          "E, tendo deliberado em conselho, compraram com elas o campo de um oleiro, para sepultura dos estrangeiros.",
+          "Por isso foi chamado aquele campo, até ao dia de hoje, Campo de Sangue.",
+          "Então se realizou o que vaticinara o profeta Jeremias: Tomaram as trinta moedas de prata, preço do que foi avaliado, que certos filhos de Israel avaliaram,",
+          "E deram-nas pelo campo do oleiro, segundo o que o Senhor me determinou."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-26-2__a-morte-de-judas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "30e5fab9471cb5039f35d878e53d95fe3e4fa00f6770fd4bd2f75848aedf1b90",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-27.md"
+    },
+    {
+      "p": {
+        "key": "39-26-10",
+        "book": "Mateus",
+        "chapter": 27,
+        "start": 11,
+        "end": 26,
+        "title": "Jesus Diante de Pilatos",
+        "identificacao": "Mateus 27:11–26 — Jesus Diante de Pilatos",
+        "version": "acf",
+        "verses": [
+          "E foi Jesus apresentado ao presidente, e o presidente o interrogou, dizendo: És tu o Rei dos Judeus? E disse-lhe Jesus: Tu o dizes.",
+          "E, sendo acusado pelos príncipes dos sacerdotes e pelos anciãos, nada respondeu.",
+          "Disse-lhe então Pilatos: Não ouves quanto testificam contra ti?",
+          "E nem uma palavra lhe respondeu, de sorte que o presidente estava muito maravilhado.",
+          "Ora, por ocasião da festa, costumava o presidente soltar um preso, escolhendo o povo aquele que quisesse.",
+          "E tinham então um preso bem conhecido, chamado Barrabás.",
+          "Portanto, estando eles reunidos, disse-lhes Pilatos: Qual quereis que vos solte? Barrabás, ou Jesus, chamado Cristo?",
+          "Porque sabia que por inveja o haviam entregado.",
+          "E, estando ele assentado no tribunal, sua mulher mandou-lhe dizer: Não entres na questão desse justo, porque num sonho muito sofri por causa dele.",
+          "Mas os príncipes dos sacerdotes e os anciãos persuadiram à multidão que pedisse Barrabás e matasse Jesus.",
+          "E, respondendo o presidente, disse-lhes: Qual desses dois quereis vós que eu solte? E eles disseram: Barrabás.",
+          "Disse-lhes Pilatos: Que farei então de Jesus, chamado Cristo? Disseram-lhe todos: Seja crucificado.",
+          "O presidente, porém, disse: Mas que mal fez ele? E eles mais clamavam, dizendo: Seja crucificado.",
+          "Então Pilatos, vendo que nada aproveitava, antes o tumulto crescia, tomando água, lavou as mãos diante da multidão, dizendo: Estou inocente do sangue deste justo. Considerai isso.",
+          "E, respondendo todo o povo, disse: O seu sangue caia sobre nós e sobre nossos filhos.",
+          "Então soltou-lhes Barrabás, e, tendo mandado açoitar a Jesus, entregou-o para ser crucificado."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-26-10__jesus-diante-de-pilatos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ddf012417603c376218ab42d232837317d426d29e3e3abf0fa4e8643ef3cb0ff",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-27.md"
+    },
+    {
+      "p": {
+        "key": "39-26-26",
+        "book": "Mateus",
+        "chapter": 27,
+        "start": 27,
+        "end": 31,
+        "title": "Os Soldados Zombam de Jesus",
+        "identificacao": "Mateus 27:27–31 — Os Soldados Zombam de Jesus",
+        "version": "acf",
+        "verses": [
+          "E logo os soldados do presidente, conduzindo Jesus à audiência, reuniram junto dele toda a coorte.",
+          "E, despindo-o, o cobriram com uma capa de escarlate;",
+          "E, tecendo uma coroa de espinhos, puseram-lha na cabeça, e em sua mão direita uma cana; e, ajoelhando diante dele, o escarneciam, dizendo: Salve, Rei dos judeus.",
+          "E, cuspindo nele, tiraram-lhe a cana, e batiam-lhe com ela na cabeça.",
+          "E, depois de o haverem escarnecido, tiraram-lhe a capa, vestiram-lhe as suas vestes e o levaram para ser crucificado."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-26-26__os-soldados-zombam-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ce95ec12557f410494c6ecc60c4acde4aaa83d6f5a4a85b67602f73705bf0a44",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-27.md"
+    },
+    {
+      "p": {
+        "key": "39-26-31",
+        "book": "Mateus",
+        "chapter": 27,
+        "start": 32,
+        "end": 44,
+        "title": "A Crucificação",
+        "identificacao": "Mateus 27:32–44 — A Crucificação",
+        "version": "acf",
+        "verses": [
+          "E, quando saíam, encontraram um homem cireneu, chamado Simão, a quem constrangeram a levar a sua cruz.",
+          "E, chegando ao lugar chamado Gólgota, que se diz: Lugar da Caveira,",
+          "Deram-lhe a beber vinagre misturado com fel; mas ele, provando-o, não quis beber.",
+          "E, havendo-o crucificado, repartiram as suas vestes, lançando sortes, para que se cumprisse o que foi dito pelo profeta: Repartiram entre si as minhas vestes, e sobre a minha túnica lançaram sortes.",
+          "E, assentados, o guardavam ali.",
+          "E por cima da sua cabeça puseram escrita a sua acusação: este e³ jesus, o rei dos judeus.",
+          "E foram crucificados com ele dois salteadores, um à direita, e outro à esquerda.",
+          "E os que passavam blasfemavam dele, meneando as cabeças,",
+          "E dizendo: Tu, que destróis o templo, e em três dias o reedificas, salva-te a ti mesmo. Se és Filho de Deus, desce da cruz.",
+          "E da mesma maneira também os príncipes dos sacerdotes, com os escribas, e anciãos, e fariseus, escarnecendo, diziam:",
+          "Salvou os outros, e a si mesmo não pode salvar-se. Se é o Rei de Israel, desça agora da cruz, e creremos nele.",
+          "Confiou em Deus; livre-o agora, se o ama; porque disse: Sou Filho de Deus.",
+          "E o mesmo lhe lançaram também em rosto os salteadores que com ele estavam crucificados."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-26-31__a-crucificacao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "13f93077c4138c247bfd846768ad915f525aac9744764e2e61284c982072cfa7",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-27.md"
+    },
+    {
+      "p": {
+        "key": "39-26-44",
+        "book": "Mateus",
+        "chapter": 27,
+        "start": 45,
+        "end": 56,
+        "title": "A Morte de Jesus",
+        "identificacao": "Mateus 27:45–56 — A Morte de Jesus",
+        "version": "acf",
+        "verses": [
+          "E desde a hora sexta houve trevas sobre toda a terra, até à hora nona.",
+          "E perto da hora nona exclamou Jesus em alta voz, dizendo: Eli, Eli, lamá sabactâni; isto é, Deus meu, Deus meu, por que me desamparaste?",
+          "E alguns dos que ali estavam, ouvindo isto, diziam: Este chama por Elias,",
+          "E logo um deles, correndo, tomou uma esponja, e embebeu-a em vinagre, e, pondo-a numa cana, dava-lhe de beber.",
+          "Os outros, porém, diziam: Deixa, vejamos se Elias vem livrá-lo.",
+          "E Jesus, clamando outra vez com grande voz, rendeu o espírito.",
+          "E eis que o véu do templo se rasgou em dois, de alto a baixo; e tremeu a terra, e fenderam-se as pedras;",
+          "E abriram-se os sepulcros, e muitos corpos de santos que dormiam foram ressuscitados;",
+          "E, saindo dos sepulcros, depois da ressurreição dele, entraram na cidade santa, e apareceram a muitos.",
+          "E o centurião e os que com ele guardavam a Jesus, vendo o terremoto, e as coisas que haviam sucedido, tiveram grande temor, e disseram: Verdadeiramente este era o Filho de Deus.",
+          "E estavam ali, olhando de longe, muitas mulheres que tinham seguido Jesus desde a Galiléia, para o servir;",
+          "Entre as quais estavam Maria Madalena, e Maria, mãe de Tiago e de José, e a mãe dos filhos de Zebedeu."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-26-44__a-morte-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "15ff8ea5ccaf7b6f24ab28a166faffcdb562ea685e3146d4f219e23652df420f",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-27.md"
+    },
+    {
+      "p": {
+        "key": "39-26-56",
+        "book": "Mateus",
+        "chapter": 27,
+        "start": 57,
+        "end": 61,
+        "title": "O Sepultamento",
+        "identificacao": "Mateus 27:57–61 — O Sepultamento",
+        "version": "acf",
+        "verses": [
+          "E, vinda já a tarde, chegou um homem rico, de Arimatéia, por nome José, que também era discípulo de Jesus.",
+          "Este foi ter com Pilatos, e pediu-lhe o corpo de Jesus. Então Pilatos mandou que o corpo lhe fosse dado.",
+          "E José, tomando o corpo, envolveu-o num fino e limpo lençol,",
+          "E o pôs no seu sepulcro novo, que havia aberto em rocha, e, rodando uma grande pedra para a porta do sepulcro, retirou-se.",
+          "E estavam ali Maria Madalena e a outra Maria, assentadas defronte do sepulcro."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-26-56__o-sepultamento/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "588e3c9de79f36ab55c1e009b3507803bcb08310d126c94aae4f11a8f760a9e5",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-27.md"
+    },
+    {
+      "p": {
+        "key": "39-26-61",
+        "book": "Mateus",
+        "chapter": 27,
+        "start": 62,
+        "end": 66,
+        "title": "A Guarda do Sepulcro",
+        "identificacao": "Mateus 27:62–66 — A Guarda do Sepulcro",
+        "version": "acf",
+        "verses": [
+          "E no dia seguinte, que é o dia depois da Preparação, reuniram-se os príncipes dos sacerdotes e os fariseus em casa de Pilatos,",
+          "Dizendo: Senhor, lembramo-nos de que aquele enganador, vivendo ainda, disse: Depois de três dias ressuscitarei.",
+          "Manda, pois, que o sepulcro seja guardado com segurança até ao terceiro dia, não se dê o caso que os seus discípulos vão de noite, e o furtem, e digam ao povo: Ressuscitou dentre os mortos; e assim o último erro será pior do que o primeiro.",
+          "E disse-lhes Pilatos: Tendes a guarda; ide, guardai-o como entenderdes.",
+          "E, indo eles, seguraram o sepulcro com a guarda, selando a pedra."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-26-61__a-guarda-do-sepulcro/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f3dfd234652bc700e3bfef7443258f38adfa8495a4d605b58b0b9889f2bd9201",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-27.md"
+    },
+    {
+      "p": {
+        "key": "39-27-0",
+        "book": "Mateus",
+        "chapter": 28,
+        "start": 1,
+        "end": 10,
+        "title": "A Ressurreição",
+        "identificacao": "Mateus 28:1–10 — A Ressurreição",
+        "version": "acf",
+        "verses": [
+          "E, no fim do sábado, quando já despontava o primeiro dia da semana, Maria Madalena e a outra Maria foram ver o sepulcro.",
+          "E eis que houvera um grande terremoto, porque um anjo do Senhor, descendo do céu, chegou, removendo a pedra da porta, e sentou-se sobre ela.",
+          "E o seu aspecto era como um relâmpago, e as suas vestes brancas como neve.",
+          "E os guardas, com medo dele, ficaram muito assombrados, e como mortos.",
+          "Mas o anjo, respondendo, disse às mulheres: Não tenhais medo; pois eu sei que buscais a Jesus, que foi crucificado.",
+          "Ele não está aqui, porque já ressuscitou, como havia dito. Vinde, vede o lugar onde o Senhor jazia.",
+          "Ide pois, imediatamente, e dizei aos seus discípulos que já ressuscitou dentre os mortos. E eis que ele vai adiante de vós para a Galiléia; ali o vereis. Eis que eu vo-lo tenho dito.",
+          "E, saindo elas pressurosamente do sepulcro, com temor e grande alegria, correram a anunciá-lo aos seus discípulos.",
+          "E, indo elas a dar as novas aos seus discípulos, eis que Jesus lhes sai ao encontro, dizendo: Eu vos saúdo. E elas, chegando, abraçaram os seus pés, e o adoraram.",
+          "Então Jesus disse-lhes: Não temais; ide dizer a meus irmãos que vão à Galiléia, e lá me verão."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-27-0__a-ressurreicao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f70f5992f0423ce8f9fc537cd3f20827dabd1a52591bd450500977596d6220c9",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-28.md"
+    },
+    {
+      "p": {
+        "key": "39-27-10",
+        "book": "Mateus",
+        "chapter": 28,
+        "start": 11,
+        "end": 15,
+        "title": "O Suborno dos Guardas",
+        "identificacao": "Mateus 28:11–15 — O Suborno dos Guardas",
+        "version": "acf",
+        "verses": [
+          "E, quando iam, eis que alguns da guarda, chegando à cidade, anunciaram aos príncipes dos sacerdotes todas as coisas que haviam acontecido.",
+          "E, congregados eles com os anciãos, e tomando conselho entre si, deram muito dinheiro aos soldados,",
+          "Dizendo: Dizei: Vieram de noite os seus discípulos e, dormindo nós, o furtaram.",
+          "E, se isto chegar a ser ouvido pelo presidente, nós o persuadiremos, e vos poremos em segurança.",
+          "E eles, recebendo o dinheiro, fizeram como estavam instruídos. E foi divulgado este dito entre os judeus, até ao dia de hoje."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-27-10__o-suborno-dos-guardas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "884bd65f412ed25002570ddf221d56bab879fff687026dde1c494ac460a638ed",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-28.md"
+    },
+    {
+      "p": {
+        "key": "39-27-15",
+        "book": "Mateus",
+        "chapter": 28,
+        "start": 16,
+        "end": 20,
+        "title": "A Grande Comissão",
+        "identificacao": "Mateus 28:16–20 — A Grande Comissão",
+        "version": "acf",
+        "verses": [
+          "E os onze discípulos partiram para a Galiléia, para o monte que Jesus lhes tinha designado.",
+          "E, quando o viram, o adoraram; mas alguns duvidaram.",
+          "E, chegando-se Jesus, falou-lhes, dizendo: É-me dado todo o poder no céu e na terra.",
+          "Portanto ide, fazei discípulos de todas as nações, batizando-os em nome do Pai, e do Filho, e do Espírito Santo;",
+          "Ensinando-os a guardar todas as coisas que eu vos tenho mandado; e eis que eu estou convosco todos os dias, até a consumação dos séculos. Amém."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-27-15__a-grande-comissao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a9acc094bcac44a61e64393ba8e9ca1e4a370e1fe354bdb67ac391dc638622ad",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-28.md"
+    }
+  ],
+  "bookComplete": false
+}

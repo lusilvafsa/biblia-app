@@ -1,0 +1,11 @@
+{
+  "id": "lote0051-entrada-0002",
+  "date": "2026-11-14",
+  "type": "correcao-sucessora-de-indice-na-entrada",
+  "finding": "A primeira sucessora 04-v2 removeu, por engano, a linha legítima Atos 17:1–9 ao tentar eliminar a chave duplicada. Nenhum candidato foi gerado com essa entrada.",
+  "supersededInput": "controle/atos-lote0051-04-v2.json",
+  "finalInput": "controle/atos-lote0051-04-v3.json",
+  "correction": "Preservadas as dez linhas do lote; a chave duplicada da linha Atos 17:10–15 foi corrigida para 43-16-9, mantendo Atos 17:1–9 em 43-16-0.",
+  "candidatesGeneratedFromSupersededInputs": 0,
+  "priorInputsPreserved": true
+}

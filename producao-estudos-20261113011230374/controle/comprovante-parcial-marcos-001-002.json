@@ -1,0 +1,15 @@
+{
+  "book": "Marcos",
+  "range": "001-002",
+  "studies": 12,
+  "markdownFiles": 3,
+  "files": {
+    "marcos-capitulo-01.md": "6ed6167a9314a78dcf7e5df5076f3ef17197b1e52518175d96be8be5f0d67a2f",
+    "marcos-capitulo-02.md": "c1cdff910353c8cfd56bfed563216af77afb1f30dd4c259024d96bcd24893b68",
+    "relatorio-parcial-001-002.md": "09a101cdfa6cf13e794785cbea305ad7489fde5033395c673c7e28d1ba7457aa",
+    "hashes-parcial-001-002.sha256": "8494142829cbc12b9474736704987bdc2c618dfc1dcf52b5dfca5979dd084186"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/marcos",
+  "hashesVerified": true,
+  "bookComplete": false
+}

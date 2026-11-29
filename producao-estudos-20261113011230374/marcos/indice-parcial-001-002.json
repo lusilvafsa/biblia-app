@@ -1,0 +1,338 @@
+{
+  "book": "Marcos",
+  "bookIndex": 40,
+  "first": 1,
+  "last": 2,
+  "expected": 87,
+  "producedSoFar": 15,
+  "exported": 12,
+  "pending": 72,
+  "editorialPending": 12,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/markdown-parcial-001-002",
+  "slug": "marcos",
+  "manifestName": "hashes-parcial-001-002.sha256",
+  "manifestSHA256": "8494142829cbc12b9474736704987bdc2c618dfc1dcf52b5dfca5979dd084186",
+  "files": {
+    "marcos-capitulo-01.md": "6ed6167a9314a78dcf7e5df5076f3ef17197b1e52518175d96be8be5f0d67a2f",
+    "marcos-capitulo-02.md": "c1cdff910353c8cfd56bfed563216af77afb1f30dd4c259024d96bcd24893b68",
+    "relatorio-parcial-001-002.md": "09a101cdfa6cf13e794785cbea305ad7489fde5033395c673c7e28d1ba7457aa"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "40-0-0",
+        "book": "Marcos",
+        "chapter": 1,
+        "start": 1,
+        "end": 8,
+        "title": "A Pregação de João Batista",
+        "identificacao": "Marcos 1:1–8 — A Pregação de João Batista",
+        "version": "acf",
+        "verses": [
+          "Princípio do Evangelho de Jesus Cristo, Filho de Deus;",
+          "Como está escrito nos profetas: Eis que eu envio o meu anjo ante a tua face, o qual preparará o teu caminho diante de ti.",
+          "Voz do que clama no deserto: Preparai o caminho do Senhor, Endireitai as suas veredas.",
+          "Apareceu João batizando no deserto, e pregando o batismo de arrependimento, para remissão dos pecados.",
+          "E toda a província da Judéia e os de Jerusalém iam ter com ele; e todos eram batizados por ele no rio Jordão, confessando os seus pecados.",
+          "E João andava vestido de pêlos de camelo, e com um cinto de couro em redor de seus lombos, e comia gafanhotos e mel silvestre.",
+          "E pregava, dizendo: Após mim vem aquele que é mais forte do que eu, do qual não sou digno de, abaixando-me, desatar a correia das suas alparcas.",
+          "Eu, em verdade, tenho-vos batizado com água; ele, porém, vos batizará com o Espírito Santo."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-0-0__a-pregacao-de-joao-batista/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "21b3c7e47592d207339e30f359519d7fe6ba7213bd4e214417912d09e09dc5f1",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-01.md"
+    },
+    {
+      "p": {
+        "key": "40-0-8",
+        "book": "Marcos",
+        "chapter": 1,
+        "start": 9,
+        "end": 13,
+        "title": "O Batismo e a Tentação de Jesus",
+        "identificacao": "Marcos 1:9–13 — O Batismo e a Tentação de Jesus",
+        "version": "acf",
+        "verses": [
+          "E aconteceu naqueles dias que Jesus, tendo ido de Nazaré da Galiléia, foi batizado por João, no Jordão.",
+          "E, logo que saiu da água, viu os céus abertos, e o Espírito, que como pomba descia sobre ele.",
+          "E ouviu-se uma voz dos céus, que dizia: Tu és o meu Filho amado em quem me comprazo.",
+          "E logo o Espírito o impeliu para o deserto.",
+          "E ali esteve no deserto quarenta dias, tentado por Satanás. E vivia entre as feras, e os anjos o serviam."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-0-8__o-batismo-e-a-tentacao-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "738eefe08ecbb9126b0fd436f063162f8fcb975d672d0b1f9eb417d7e7f21db3",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-01.md"
+    },
+    {
+      "p": {
+        "key": "40-0-13",
+        "book": "Marcos",
+        "chapter": 1,
+        "start": 14,
+        "end": 15,
+        "title": "Jesus Começa a Pregar na Galileia",
+        "identificacao": "Marcos 1:14–15 — Jesus Começa a Pregar na Galileia",
+        "version": "acf",
+        "verses": [
+          "E, depois que João foi entregue à prisão, veio Jesus para a Galiléia, pregando o evangelho do reino de Deus,",
+          "E dizendo: O tempo está cumprido, e o reino de Deus está próximo. Arrependei-vos, e crede no evangelho."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-0-13__jesus-comeca-a-pregar-na-galileia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "931fa594523afd0276173567ede4db2a49935dc76f0b28bad9ed26120f90f492",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-01.md"
+    },
+    {
+      "p": {
+        "key": "40-0-15",
+        "book": "Marcos",
+        "chapter": 1,
+        "start": 16,
+        "end": 20,
+        "title": "O Chamado dos Primeiros Discípulos",
+        "identificacao": "Marcos 1:16–20 — O Chamado dos Primeiros Discípulos",
+        "version": "acf",
+        "verses": [
+          "E, andando junto do mar da Galiléia, viu Simão, e André, seu irmão, que lançavam a rede ao mar, pois eram pescadores.",
+          "E Jesus lhes disse: Vinde após mim, e eu farei que sejais pescadores de homens.",
+          "E, deixando logo as suas redes, o seguiram.",
+          "E, passando dali um pouco mais adiante, viu Tiago, filho de Zebedeu, e João, seu irmão, que estavam no barco consertando as redes,",
+          "E logo os chamou. E eles, deixando o seu pai Zebedeu no barco com os jornaleiros, foram após ele."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-0-15__o-chamado-dos-primeiros-discipulos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7ab64d1484fb13c6c8eec71f2cc29c864960b42634ea01eea4042b08c561cbc9",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-01.md"
+    },
+    {
+      "p": {
+        "key": "40-0-20",
+        "book": "Marcos",
+        "chapter": 1,
+        "start": 21,
+        "end": 28,
+        "title": "O Homem com Espírito Impuro",
+        "identificacao": "Marcos 1:21–28 — O Homem com Espírito Impuro",
+        "version": "acf",
+        "verses": [
+          "Entraram em Cafarnaum e, logo no sábado, indo ele à sinagoga, ali ensinava.",
+          "E maravilharam-se da sua doutrina, porque os ensinava como tendo autoridade, e não como os escribas.",
+          "E estava na sinagoga deles um homem com um espírito imundo, o qual exclamou,",
+          "Dizendo: Ah! que temos contigo, Jesus Nazareno? Vieste destruir-nos? Bem sei quem és: o Santo de Deus.",
+          "E repreendeu-o Jesus, dizendo: Cala-te, e sai dele.",
+          "Então o espírito imundo, convulsionando-o, e clamando com grande voz, saiu dele.",
+          "E todos se admiraram, a ponto de perguntarem entre si, dizendo: Que é isto? Que nova doutrina é esta? Pois com autoridade ordena aos espíritos imundos, e eles lhe obedecem!",
+          "E logo correu a sua fama por toda a província da Galiléia."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-0-20__o-homem-com-espirito-impuro/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d8e72c61cdbd9d0bbed755144f681d5eeed7ca51451cbb2ec2f1ed75a6da9956",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-01.md"
+    },
+    {
+      "p": {
+        "key": "40-0-28",
+        "book": "Marcos",
+        "chapter": 1,
+        "start": 29,
+        "end": 34,
+        "title": "A Sogra de Pedro e Muitos Enfermos",
+        "identificacao": "Marcos 1:29–34 — A Sogra de Pedro e Muitos Enfermos",
+        "version": "acf",
+        "verses": [
+          "E logo, saindo da sinagoga, foram à casa de Simão e de André com Tiago e João.",
+          "E a sogra de Simão estava deitada com febre; e logo lhe falaram dela.",
+          "Então, chegando-se a ela, tomou-a pela mão, e levantou-a; e imediatamente a febre a deixou, e servia-os.",
+          "E, tendo chegado a tarde, quando já se estava pondo o sol, trouxeram-lhe todos os que se achavam enfermos, e os endemoninhados.",
+          "E toda a cidade se ajuntou à porta.",
+          "E curou muitos que se achavam enfermos de diversas enfermidades, e expulsou muitos demônios, porém não deixava falar os demônios, porque o conheciam."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-0-28__a-sogra-de-pedro-e-muitos-enfermos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "046a9fd0e331e536b3d0d3837d3ade3360becc2efd93ea9a0eec5dfc2944d25a",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-01.md"
+    },
+    {
+      "p": {
+        "key": "40-0-34",
+        "book": "Marcos",
+        "chapter": 1,
+        "start": 35,
+        "end": 39,
+        "title": "Jesus Ora e Prega pela Galileia",
+        "identificacao": "Marcos 1:35–39 — Jesus Ora e Prega pela Galileia",
+        "version": "acf",
+        "verses": [
+          "E, levantando-se de manhã, muito cedo, fazendo ainda escuro, saiu, e foi para um lugar deserto, e ali orava.",
+          "E seguiram-no Simão e os que com ele estavam.",
+          "E, achando-o, lhe disseram: Todos te buscam.",
+          "E ele lhes disse: Vamos às aldeias vizinhas, para que eu ali também pregue; porque para isso vim.",
+          "E pregava nas sinagogas deles, por toda a Galiléia, e expulsava os demônios."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-0-34__jesus-ora-e-prega-pela-galileia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "39954d73acd0ff8883a4dacbac59ef64adc05320e4970307ac1f7b0ed5b522ee",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-01.md"
+    },
+    {
+      "p": {
+        "key": "40-0-39",
+        "book": "Marcos",
+        "chapter": 1,
+        "start": 40,
+        "end": 45,
+        "title": "A Cura de um Leproso",
+        "identificacao": "Marcos 1:40–45 — A Cura de um Leproso",
+        "version": "acf",
+        "verses": [
+          "E aproximou-se dele um leproso que, rogando-lhe, e pondo-se de joelhos diante dele, lhe dizia: Se queres, bem podes limpar-me.",
+          "E Jesus, movido de grande compaixão, estendeu a mão, e tocou-o, e disse-lhe: Quero, sê limpo.",
+          "E, tendo ele dito isto, logo a lepra desapareceu, e ficou limpo.",
+          "E, advertindo-o severamente, logo o despediu.",
+          "E disse-lhe: Olha, não digas nada a ninguém; porém vai, mostra-te ao sacerdote, e oferece pela tua purificação o que Moisés determinou, para lhes servir de testemunho.",
+          "Mas, tendo ele saído, começou a apregoar muitas coisas, e a divulgar o que acontecera; de sorte que Jesus já não podia entrar publicamente na cidade, mas conservava-se fora em lugares desertos; e de todas as partes iam ter com ele."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-0-39__a-cura-de-um-leproso/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f6bf0c079017b626ce23836d0c3a5568645b64d2d9067bf2e5b79681d1e5a575",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-01.md"
+    },
+    {
+      "p": {
+        "key": "40-1-0",
+        "book": "Marcos",
+        "chapter": 2,
+        "start": 1,
+        "end": 12,
+        "title": "A Cura de um Paralítico",
+        "identificacao": "Marcos 2:1–12 — A Cura de um Paralítico",
+        "version": "acf",
+        "verses": [
+          "E alguns dias depois entrou outra vez em Cafarnaum, e soube-se que estava em casa.",
+          "E logo se ajuntaram tantos, que nem ainda nos lugares junto à porta cabiam; e anunciava-lhes a palavra.",
+          "E vieram ter com ele conduzindo um paralítico, trazido por quatro.",
+          "E, não podendo aproximar-se dele, por causa da multidão, descobriram o telhado onde estava, e, fazendo um buraco, baixaram o leito em que jazia o paralítico.",
+          "E Jesus, vendo a fé deles, disse ao paralítico: Filho, perdoados estão os teus pecados.",
+          "E estavam ali assentados alguns dos escribas, que arrazoavam em seus corações, dizendo:",
+          "Por que diz este assim blasfêmias? Quem pode perdoar pecados, senão Deus?",
+          "E Jesus, conhecendo logo em seu espírito que assim arrazoavam entre si, lhes disse: Por que arrazoais sobre estas coisas em vossos corações?",
+          "Qual é mais fácil? dizer ao paralítico: Estão perdoados os teus pecados; ou dizer-lhe: Levanta-te, e toma o teu leito, e anda?",
+          "Ora, para que saibais que o Filho do homem tem na terra poder para perdoar pecados (disse ao paralítico),",
+          "A ti te digo: Levanta-te, toma o teu leito, e vai para tua casa.",
+          "E levantou-se e, tomando logo o leito, saiu em presença de todos, de sorte que todos se admiraram e glorificaram a Deus, dizendo: Nunca tal vimos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-1-0__a-cura-de-um-paralitico/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "2e73c2d19e2b56db3cce7379894f5e188bc951f911625ca56539e15d08768688",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-02.md"
+    },
+    {
+      "p": {
+        "key": "40-1-12",
+        "book": "Marcos",
+        "chapter": 2,
+        "start": 13,
+        "end": 17,
+        "title": "O Chamado de Levi",
+        "identificacao": "Marcos 2:13–17 — O Chamado de Levi",
+        "version": "acf",
+        "verses": [
+          "E tornou a sair para o mar, e toda a multidão ia ter com ele, e ele os ensinava.",
+          "E, passando, viu Levi, filho de Alfeu, sentado na alfândega, e disse-lhe: Segue-me. E, levantando-se, o seguiu.",
+          "E aconteceu que, estando sentado à mesa em casa deste, também estavam sentados à mesa com Jesus e seus discípulos muitos publicanos e pecadores; porque eram muitos, e o tinham seguido.",
+          "E os escribas e fariseus, vendo-o comer com os publicanos e pecadores, disseram aos seus discípulos: Por que come e bebe ele com os publicanos e pecadores?",
+          "E Jesus, tendo ouvido isto, disse-lhes: Os sãos não necessitam de médico, mas, sim, os que estão doentes; eu não vim chamar os justos, mas, sim, os pecadores ao arrependimento."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-1-12__o-chamado-de-levi/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1763a1007c7a5014ee071cd669356d3af553bf2c775fd1e4b00aa0003b66a8cd",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-02.md"
+    },
+    {
+      "p": {
+        "key": "40-1-17",
+        "book": "Marcos",
+        "chapter": 2,
+        "start": 18,
+        "end": 22,
+        "title": "A Questão do Jejum",
+        "identificacao": "Marcos 2:18–22 — A Questão do Jejum",
+        "version": "acf",
+        "verses": [
+          "Ora, os discípulos de João e os fariseus jejuavam; e foram e disseram-lhe: Por que jejuam os discípulos de João e os dos fariseus, e não jejuam os teus discípulos?",
+          "E Jesus disse-lhes: Podem porventura os filhos das bodas jejuar enquanto está com eles o esposo? Enquanto têm consigo o esposo, não podem jejuar;",
+          "Mas dias virão em que lhes será tirado o esposo, e então jejuarão naqueles dias.",
+          "Ninguém deita remendo de pano novo em roupa velha; doutra sorte o mesmo remendo novo rompe o velho, e a rotura fica maior.",
+          "E ninguém deita vinho novo em odres velhos; doutra sorte, o vinho novo rompe os odres e entorna-se o vinho, e os odres estragam-se; o vinho novo deve ser deitado em odres novos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-1-17__a-questao-do-jejum/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "243c7ab5f1282089bbabfec295b296d3d1bbcfad9639146c9e2cf929ef87ac99",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-02.md"
+    },
+    {
+      "p": {
+        "key": "40-1-22",
+        "book": "Marcos",
+        "chapter": 2,
+        "start": 23,
+        "end": 28,
+        "title": "O Senhor do Sábado",
+        "identificacao": "Marcos 2:23–28 — O Senhor do Sábado",
+        "version": "acf",
+        "verses": [
+          "E aconteceu que, passando ele num sábado pelas searas, os seus discípulos, caminhando, começaram a colher espigas.",
+          "E os fariseus lhe disseram: Vês? Por que fazem no sábado o que não é lícito?",
+          "Mas ele disse-lhes: Nunca lestes o que fez Davi, quando estava em necessidade e teve fome, ele e os que com ele estavam?",
+          "Como entrou na casa de Deus, no tempo de Abiatar, sumo sacerdote, e comeu os pães da proposição, dos quais não era lícito comer senão aos sacerdotes, dando também aos que com ele estavam?",
+          "E disse-lhes: O sábado foi feito por causa do homem, e não o homem por causa do sábado.",
+          "Assim o Filho do homem até do sábado é Senhor."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-1-22__o-senhor-do-sabado/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "5490a51a1f5c4024c89f1253d0364948247913f240a947f04826d9b4c874eaed",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "marcos-capitulo-02.md"
+    }
+  ],
+  "bookComplete": false
+}

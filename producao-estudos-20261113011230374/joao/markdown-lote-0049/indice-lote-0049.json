@@ -1,0 +1,202 @@
+{
+  "batch": "0049",
+  "book": "João",
+  "bookIndex": 42,
+  "newStudies": 40,
+  "chapters": [
+    {
+      "chapter": 1,
+      "file": "joao-capitulo-01.md",
+      "complete": true,
+      "studies": 7,
+      "expectedTitles": 7,
+      "sha256": "a7a9326e3e512e56f01690de75717b4a6b989dcbc694ed3f0f572c1ebbb62ead",
+      "newStudies": 3,
+      "keys": [
+        "42-0-0",
+        "42-0-5",
+        "42-0-13",
+        "42-0-18",
+        "42-0-28",
+        "42-0-34",
+        "42-0-42"
+      ]
+    },
+    {
+      "chapter": 2,
+      "file": "joao-capitulo-02.md",
+      "complete": true,
+      "studies": 2,
+      "expectedTitles": 2,
+      "sha256": "d48c4dd15c8fa0d5f6f0e2d9e3bd2b92dab4a5c7550169d321b9c24958e97254",
+      "newStudies": 2,
+      "keys": [
+        "42-1-0",
+        "42-1-12"
+      ]
+    },
+    {
+      "chapter": 3,
+      "file": "joao-capitulo-03.md",
+      "complete": true,
+      "studies": 2,
+      "expectedTitles": 2,
+      "sha256": "81949a78af9f28cc3fa91a85ab40c9e8f399736bfe8cd57c5b37717a8985bf8c",
+      "newStudies": 2,
+      "keys": [
+        "42-2-0",
+        "42-2-21"
+      ]
+    },
+    {
+      "chapter": 4,
+      "file": "joao-capitulo-04.md",
+      "complete": true,
+      "studies": 2,
+      "expectedTitles": 2,
+      "sha256": "154d52c3e5b1eeaef03aea0f9ffc8130d4c99ee14f092e1cc1d6184756b4b742",
+      "newStudies": 2,
+      "keys": [
+        "42-3-0",
+        "42-3-42"
+      ]
+    },
+    {
+      "chapter": 5,
+      "file": "joao-capitulo-05.md",
+      "complete": true,
+      "studies": 3,
+      "expectedTitles": 3,
+      "sha256": "76f88a155086fa7a8c6a03dac74048e77b30526f8ee5c9a231daa17c2ec1fed7",
+      "newStudies": 3,
+      "keys": [
+        "42-4-0",
+        "42-4-18",
+        "42-4-30"
+      ]
+    },
+    {
+      "chapter": 6,
+      "file": "joao-capitulo-06.md",
+      "complete": true,
+      "studies": 4,
+      "expectedTitles": 4,
+      "sha256": "37bb6ae59e66295e1e0781b598372f44d068e2c02cb4e7fc46bba7836ae93a02",
+      "newStudies": 4,
+      "keys": [
+        "42-5-0",
+        "42-5-15",
+        "42-5-21",
+        "42-5-59"
+      ]
+    },
+    {
+      "chapter": 7,
+      "file": "joao-capitulo-07.md",
+      "complete": true,
+      "studies": 4,
+      "expectedTitles": 4,
+      "sha256": "829ef424a431d2036e4ab4bd5de082bb374af00282470d2c59f80134d9fa7728",
+      "newStudies": 4,
+      "keys": [
+        "42-6-0",
+        "42-6-9",
+        "42-6-36",
+        "42-6-39"
+      ]
+    },
+    {
+      "chapter": 8,
+      "file": "joao-capitulo-08.md",
+      "complete": true,
+      "studies": 4,
+      "expectedTitles": 4,
+      "sha256": "f2974a6e4ab4f4fa5e71dc60e9821f0fb6d90e92fce3b40d2d9099294c7a8f16",
+      "newStudies": 4,
+      "keys": [
+        "42-7-0",
+        "42-7-11",
+        "42-7-30",
+        "42-7-47"
+      ]
+    },
+    {
+      "chapter": 9,
+      "file": "joao-capitulo-09.md",
+      "complete": true,
+      "studies": 3,
+      "expectedTitles": 3,
+      "sha256": "8a96e89936e7e9beb9ffed69155d17a0f00ca14e67ac26e0774cfddc78e1d0d7",
+      "newStudies": 3,
+      "keys": [
+        "42-8-0",
+        "42-8-12",
+        "42-8-34"
+      ]
+    },
+    {
+      "chapter": 10,
+      "file": "joao-capitulo-10.md",
+      "complete": true,
+      "studies": 2,
+      "expectedTitles": 2,
+      "sha256": "b330a9244fc03cbd70c26b763177b466f663e3315c83f1a58f1a3249507ce967",
+      "newStudies": 2,
+      "keys": [
+        "42-9-0",
+        "42-9-21"
+      ]
+    },
+    {
+      "chapter": 11,
+      "file": "joao-capitulo-11.md",
+      "complete": true,
+      "studies": 4,
+      "expectedTitles": 4,
+      "sha256": "698d39bf758e5e5c3ead3f5305cc0c688ba467e8818bbc4a2366dac71c38a7ad",
+      "newStudies": 4,
+      "keys": [
+        "42-10-0",
+        "42-10-16",
+        "42-10-37",
+        "42-10-44"
+      ]
+    },
+    {
+      "chapter": 12,
+      "file": "joao-capitulo-12.md",
+      "complete": true,
+      "studies": 4,
+      "expectedTitles": 4,
+      "sha256": "5b265828e2f00cb6a3a4e9a93226fbbac71a469a3a83ca7f8fb59e20e085134d",
+      "newStudies": 4,
+      "keys": [
+        "42-11-0",
+        "42-11-11",
+        "42-11-19",
+        "42-11-36"
+      ]
+    },
+    {
+      "chapter": 13,
+      "file": "joao-capitulo-13-parcial.md",
+      "complete": false,
+      "studies": 3,
+      "expectedTitles": 4,
+      "sha256": "9db60e67c35995d7ff144ef77c1b620b13c6935be925016032f0dcd500e6c0d9",
+      "newStudies": 3,
+      "keys": [
+        "42-12-0",
+        "42-12-20",
+        "42-12-30"
+      ]
+    }
+  ],
+  "errors": 0,
+  "warnings": 0,
+  "editorialStatus": "pendente",
+  "sourceOccurrences": [
+    "controle/ocorrencia-lote0049-fonte-0001.json"
+  ],
+  "previousBatchesPreserved": true
+}

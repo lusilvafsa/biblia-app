@@ -1,0 +1,150 @@
+{
+  "batch": "0052",
+  "readOnlyAuditOfPreviousBatch": {
+    "resume": "controle/RETOMADA-0051.json",
+    "resumeProduced": 1650,
+    "resumePending": 366,
+    "next": {
+      "book": "Atos",
+      "key": "43-16-21",
+      "identificacao": "Atos 17:22–34 — O Discurso no Areópago"
+    },
+    "mainManifest": "controle/HASHES-LOTE-0051.sha256",
+    "mainManifestItems": 333,
+    "mainManifestVerified": true,
+    "packageManifest": "controle/PACOTE-LOTE-0051.sha256",
+    "packageItems": 27,
+    "packageVerified": true,
+    "downloadsControlsManifest": "controle/HASHES-CONTROLES-LOTE-0051.sha256",
+    "downloadsControlsItems": 29,
+    "downloadsControlsVerified": true,
+    "previousReport": "controle/LOTE-0051.md",
+    "occurrences": [
+      {
+        "file": "controle/ocorrencia-lote0051-entrada-0001.json",
+        "preserved": true
+      },
+      {
+        "file": "controle/ocorrencia-lote0051-entrada-0002.json",
+        "preserved": true
+      },
+      {
+        "file": "controle/ocorrencia-lote0051-entrada-0003.json",
+        "preserved": true
+      },
+      {
+        "file": "controle/ocorrencia-lote0051-fonte-0001.json",
+        "preserved": true
+      }
+    ],
+    "priorCandidateMarkdownPreserved": true
+  },
+  "countReconciliation": {
+    "userPromptClaim": {
+      "produced": 1610,
+      "pending": 406
+    },
+    "authoritativeResume": {
+      "produced": 1650,
+      "pending": 366
+    },
+    "progressFile": "controle/progresso-1650.json",
+    "inventoryTitles": 2016,
+    "decision": "Usado o total 1.650 do registro de retomada e do progresso verificados; nenhuma entrega anterior foi recontada ou repetida."
+  },
+  "newStudies": {
+    "count": 40,
+    "keys": [
+      "43-16-21",
+      "43-17-0",
+      "43-17-17",
+      "43-17-23",
+      "43-18-0",
+      "43-18-22",
+      "43-19-0",
+      "43-19-6",
+      "43-19-16",
+      "43-20-0",
+      "43-20-16",
+      "43-20-26",
+      "43-21-0",
+      "43-21-21",
+      "43-22-0",
+      "43-22-11",
+      "43-23-0",
+      "43-24-0",
+      "43-24-12",
+      "43-25-0",
+      "43-26-0",
+      "43-26-12",
+      "43-26-26",
+      "43-27-0",
+      "43-27-10",
+      "43-27-16",
+      "44-0-0",
+      "44-0-7",
+      "44-0-15",
+      "44-0-17",
+      "44-1-0",
+      "44-1-16",
+      "44-2-0",
+      "44-2-8",
+      "44-2-20",
+      "44-3-0",
+      "44-4-0",
+      "44-4-11",
+      "44-5-0",
+      "44-5-14"
+    ],
+    "validationErrors": 0,
+    "validationWarnings": 0,
+    "nodeCheckPassed": 40,
+    "acfPassageExact": 40,
+    "editorialApproval": "pendente"
+  },
+  "deliverables": {
+    "completeMarkdown": 18,
+    "partialMarkdown": 0,
+    "books": [
+      "Atos",
+      "Romanos"
+    ],
+    "chapters": {
+      "Atos": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "Romanos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  },
+  "officialFilesBeforeAndAfter": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "officialFilesUnchanged": true,
+  "issues": [
+    "Lote 0052: entrada 01 rejeitada por referência atravessando capítulos; nenhuma geração naquela tentativa; sucessora v2 usada.",
+    "Lote 0052: pré-checagem da entrada 02 usou caminho relativo incorreto e não gravou candidatos; entrada original continha referências como texto; sucessora corrigida usada.",
+    "Lote 0052: pré-checagem da entrada 03 detectou referências serializadas como texto; sucessora corrigida.",
+    "Lote 0052: sucessora v2 da entrada 03 tinha caractere Unicode espúrio numa referência; sucessora v3 corrigida."
+  ],
+  "officialFilesModified": false
+}

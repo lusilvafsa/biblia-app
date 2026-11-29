@@ -1,0 +1,7 @@
+    +  '0-2-0': {
+    +    ref: 'Gênesis 3:1',
+    +    explicacao: 'A serpente inicia o diálogo questionando a ordem de Deus e distorcendo a permissão dada ao casal.',
+    +    contexto: 'O capítulo começa após a descrição da confiança e da ausência de vergonha no jardim, introduzindo o conflito da desobediência.',
+    +    aplicacao: 'Examine com cuidado vozes que apresentam de forma enganosa aquilo que Deus disse ou que colocam a confiança em dúvida.',
+    +    conceitos: 'A serpente é descrita como astuta; o texto não a identifica aqui diretamente com Satanás, identificação feita em outras tradições e passagens.',
+    +  },

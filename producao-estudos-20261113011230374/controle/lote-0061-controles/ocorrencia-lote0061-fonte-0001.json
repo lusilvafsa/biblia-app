@@ -1,0 +1,13 @@
+{
+  "id": "ocorrencia-lote0061-fonte-0001",
+  "type": "anomalia-textual-ACF",
+  "source": "ACF local preservada sem alteração",
+  "items": [
+    {
+      "reference": "Apocalipse 10:4",
+      "key": "65-9-0",
+      "sourceText": "E, quando os sete trovões acabaram de emitir as suas vozes, eu ia escrever; mas ouvi uma voz do céu, que me dizia: Sela o que os sete trovões emitiram, e nào o escrevas.",
+      "handling": "Grafia da fonte preservada literalmente no Markdown; não propagada sem necessidade à explicação."
+    }
+  ]
+}

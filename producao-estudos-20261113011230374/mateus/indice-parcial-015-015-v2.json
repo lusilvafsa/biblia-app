@@ -1,0 +1,52 @@
+{
+  "book": "Mateus",
+  "bookIndex": 39,
+  "first": 15,
+  "last": 15,
+  "expected": 136,
+  "producedSoFar": 71,
+  "exported": 3,
+  "pending": 65,
+  "editorialPending": 3,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/markdown-parcial-015-015",
+  "slug": "mateus",
+  "manifestName": "hashes-parcial-015-015.sha256",
+  "manifestSHA256": "e3aab09e1a9b85ed0d62dd11d1be0f680778e8cd4a8260778e5e1da8428a6b8e",
+  "files": {
+    "mateus-capitulo-15-parcial-lote-0041.md": "ed7d8e85122f6a290f388d18a97e2d3a6f5d291b66e60bfadec41358e078d3cd",
+    "relatorio-parcial-015-015.md": "b9f19259cb103de1f30ce85836a2d78a33d2934524e01985a5cc1751c08667c2"
+  },
+  "entries": [
+    {
+      "key": "39-14-0",
+      "identificacao": "Mateus 15:1–20 — A Tradição dos Anciãos",
+      "candidate": "producao-estudos-20261113011230374/mateus/estudos/39-14-0__a-tradicao-dos-anciaos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "fc90e4878cf2573d303d2080b680feda83fa4d211df2baaee4df53c652110fd7"
+    },
+    {
+      "key": "39-14-20",
+      "identificacao": "Mateus 15:21–28 — A Fé da Mulher Cananeia",
+      "candidate": "producao-estudos-20261113011230374/mateus/estudos/39-14-20__a-fe-da-mulher-cananeia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "5c63758790414d6296b09bbaa18a7b8e47b33a7ff33366704b8968d00a83a521"
+    },
+    {
+      "key": "39-14-28",
+      "identificacao": "Mateus 15:29–31 — Jesus Cura Muitos",
+      "candidate": "producao-estudos-20261113011230374/mateus/estudos/39-14-28__jesus-cura-muitos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3eb8f9e9fbe0667741956f0b4eac416aceb756041a7dfa80ce06af31eba7bc38"
+    }
+  ],
+  "bookComplete": false,
+  "chapterComplete": false,
+  "partial": true,
+  "remainingChapterTitles": [
+    {
+      "key": "39-14-31",
+      "identificacao": "Mateus 15:32–39 — A Alimentação dos Quatro Mil"
+    }
+  ],
+  "supersedesIndex": "indice-parcial-015-015.json",
+  "correctionNote": "O índice inicial do lote registrou 74 candidatos acumulados por erro de soma. O total correto após o lote é 71 (31 anteriores + 40 novos); o registro inicial foi preservado."
+}

@@ -1,0 +1,35 @@
+{
+  "book": "Atos",
+  "batch": 27,
+  "range": "Atos 8:8–17",
+  "evaluatedCumulative": 270,
+  "total": 1007,
+  "classificationCumulative": {
+    "A": 116,
+    "B": 129,
+    "C": 9,
+    "D": 16
+  },
+  "candidatesCumulative": 140,
+  "humanReview": [
+    "Atos 1:18",
+    "Atos 1:25",
+    "Atos 2:20",
+    "Atos 2:38",
+    "Atos 3:19",
+    "Atos 3:26",
+    "Atos 5:31",
+    "Atos 5:32",
+    "Atos 5:39",
+    "Atos 7:14",
+    "Atos 7:16",
+    "Atos 7:43",
+    "Atos 7:60",
+    "Atos 8:15",
+    "Atos 8:16",
+    "Atos 8:17"
+  ],
+  "next": "Atos 8:18–27",
+  "officialHashAtStart": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "complete": false
+}

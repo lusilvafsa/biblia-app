@@ -1,0 +1,19 @@
+{
+  "id": "ocorrencia-lote0057-operacao-0001",
+  "stage": "0057",
+  "events": [
+    {
+      "error": "AssertionError: 50-3-0; chave ausente no inventário",
+      "cause": "A entrada temporária inicial atribuía a Colossenses 4:2–6 a chave 50-3-0, mas a chave oficial é 50-3-1.",
+      "impact": "O processador validou e gravou os sete primeiros estudos desse grupo e parou antes de criar a pasta/candidato da chave errada. Os sete foram preservados.",
+      "resolution": "Preservado lote0057-rows-03.json e criado sucessor temporário lote0057-rows-03-v2.json com somente os três estudos restantes e a chave correta. Todos passaram."
+    },
+    {
+      "error": "TypeError: c.sha256 is not a function durante auditoria somente de leitura",
+      "cause": "A API core.cjs não exporta sha256.",
+      "impact": "A listagem do estado não foi exibida; nenhum arquivo foi gravado por essa consulta.",
+      "resolution": "Repetida consulta usando node:crypto."
+    }
+  ],
+  "editorialStatus": "pendente"
+}

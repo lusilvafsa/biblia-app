@@ -1,0 +1,421 @@
+{
+  "completedBooks": [
+    {
+      "book": "1 Samuel",
+      "studies": 38,
+      "chapters": 31,
+      "markdownFiles": 32,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/1-samuel",
+      "hashesVerified": true,
+      "editorialPending": 38,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "2 Samuel",
+      "studies": 33,
+      "chapters": 24,
+      "markdownFiles": 25,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/2-samuel",
+      "hashesVerified": true,
+      "editorialPending": 33,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "Deuteronômio",
+      "studies": 65,
+      "chapters": 34,
+      "markdownFiles": 35,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/deuteronomio",
+      "hashesVerified": true,
+      "editorialPending": 65,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "Êxodo",
+      "studies": 81,
+      "chapters": 40,
+      "markdownFiles": 41,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/exodo",
+      "hashesVerified": true,
+      "editorialPending": 81,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "Josué",
+      "studies": 34,
+      "chapters": 24,
+      "markdownFiles": 25,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/josue",
+      "hashesVerified": true,
+      "editorialPending": 34,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "Juízes",
+      "studies": 32,
+      "chapters": 21,
+      "markdownFiles": 22,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/juizes",
+      "hashesVerified": true,
+      "editorialPending": 32,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "Levítico",
+      "studies": 40,
+      "chapters": 27,
+      "markdownFiles": 28,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/levitico",
+      "hashesVerified": true,
+      "editorialPending": 40,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "Números",
+      "studies": 56,
+      "chapters": 36,
+      "markdownFiles": 37,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/numeros",
+      "hashesVerified": true,
+      "editorialPending": 56,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "book": "Rute",
+      "studies": 6,
+      "chapters": 4,
+      "markdownFiles": 5,
+      "hashFile": 1,
+      "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/rute",
+      "hashesVerified": true,
+      "editorialPending": 6,
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "produced": 385,
+  "validated": 385,
+  "pendingEditorial": 385,
+  "chapterMarkdown": 241,
+  "downloadFilesVerified": 258,
+  "candidateHashesVerified": 385,
+  "artifactIssues": [
+    {
+      "type": "download",
+      "path": "/storage/emulated/0/Download/estudos-titulos-biblia/levitico/hashes-markdown.sha256"
+    }
+  ],
+  "scopeBooks": 65,
+  "scopeStudies": 2016,
+  "remainingBooks": 56,
+  "remainingStudies": 1631,
+  "nextBook": "1 Reis",
+  "nextKey": "10-0-0",
+  "preexistingFilesChecked": 2727,
+  "preexistingChanges": [
+    {
+      "file": "www/data/verseCommentaryExtra.js",
+      "before": "532aa8017093930f09b0ba85fedeb1d3bca3d51f26c3b4568e6290508a9f3266",
+      "after": "36e09f7ea2db3c6fbf24fd46af10fda49b9c435afafa0c7d34c44612b041ea7f"
+    }
+  ],
+  "preexistingMissing": [],
+  "genesis": {
+    "candidateHashesVerified": 83,
+    "expectedCandidates": 83,
+    "markdownDirectory": "/storage/emulated/0/Download/estudos-titulos-biblia/genesis",
+    "markdownFiles": 50,
+    "zip": "/storage/emulated/0/Download/estudos-genesis.zip",
+    "zipSHA256": "ed92de97e805c13f288023d443d301d03bee9f8fd8cb6cae7959425061b4f0ef",
+    "zipComparisons": [
+      {
+        "file": "genesis-capitulo-02.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-03.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-04.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-05.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-06.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-07.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-08.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-09.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-10.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-11.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-12.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-13.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-14.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-15.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-16.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-17.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-18.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-19.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-20.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-21.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-22.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-23.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-24.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-25.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-26.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-27.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-28.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-29.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-30.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-31.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-32.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-33.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-34.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-35.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-36.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-37.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-38.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-39.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-40.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-41.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-42.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-43.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-44.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-45.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-46.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-47.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-48.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-49.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "genesis-capitulo-50.md",
+        "exists": true,
+        "sameAsZip": true
+      },
+      {
+        "file": "relatorio-producao.md",
+        "exists": true,
+        "sameAsZip": true
+      }
+    ]
+  },
+  "safety": "Nenhum comando desta produção escreveu nos arquivos preexistentes. Não houve Git, incorporação, build, APK ou publicação. A divergência de verseCommentaryExtra.js exige confirmação de sua origem; não foi restaurada.",
+  "editorialNotes": [
+    {
+      "key": "6-0-0",
+      "field": "contexto",
+      "note": "Revisar o lapso recapitulan para recapitulam numa futura versão nova; candidato v1 preservado."
+    },
+    {
+      "keys": [
+        "6-4-0",
+        "8-5-0",
+        "8-20-0",
+        "9-16-0"
+      ],
+      "note": "Revisar a separação das notas sobre dados, numeração e títulos do texto editorial antes da aprovação; nenhuma versão anterior foi sobrescrita."
+    }
+  ],
+  "toolTests": {
+    "passed": 17,
+    "failed": 0,
+    "log": "producao-estudos-20261113011230374/controle/testes-ferramenta-0001.log"
+  }
+}

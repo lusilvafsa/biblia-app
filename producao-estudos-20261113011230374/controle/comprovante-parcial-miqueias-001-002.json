@@ -1,0 +1,15 @@
+{
+  "book": "Miquéias",
+  "range": "001-002",
+  "studies": 2,
+  "markdownFiles": 3,
+  "files": {
+    "miqueias-capitulo-01.md": "f9d2c8d24398c69c90a90604736d2f2b6d9fc5e23885e0fea687a4c3847174aa",
+    "miqueias-capitulo-02.md": "37c21c5cfd00bbeca3a9426c9ab31e4081c62b53af88fac36b1acd83beba9848",
+    "relatorio-parcial-001-002.md": "bae5930939c028edafab7050f8d595198bd62672d0944807deeff5e1cfb2b5af",
+    "hashes-parcial-001-002.sha256": "b3dd77b7d0ff3f77ec07800590f202d8093672f23f134cf8477d343706fb4457"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/miqueias",
+  "hashesVerified": true,
+  "bookComplete": false
+}

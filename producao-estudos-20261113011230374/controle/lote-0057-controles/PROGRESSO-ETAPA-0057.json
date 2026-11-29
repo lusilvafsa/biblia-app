@@ -1,0 +1,80 @@
+{
+  "stage": "0057",
+  "producedThisExecution": 40,
+  "validatedThisExecution": 40,
+  "cumulativeProduced": 1841,
+  "totalTitles": 2016,
+  "pending": 175,
+  "completedBooks": 51,
+  "books": {
+    "Efésios": {
+      "produced": 15,
+      "expected": 15,
+      "complete": true
+    },
+    "Filipenses": {
+      "produced": 14,
+      "expected": 14,
+      "complete": true
+    },
+    "Colossenses": {
+      "produced": 12,
+      "expected": 12,
+      "complete": true
+    },
+    "1 Tessalonicenses": {
+      "produced": 9,
+      "expected": 9,
+      "complete": true
+    },
+    "2 Tessalonicenses": {
+      "produced": 2,
+      "expected": 8,
+      "complete": false
+    }
+  },
+  "completeChapters": {
+    "Efésios": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "Filipenses": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Colossenses": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "1 Tessalonicenses": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "partialChapters": {
+    "2 Tessalonicenses": [
+      1
+    ]
+  },
+  "previousMetadataCorrection": "ocorrencia-lote0057-metadados-0001.json",
+  "operationalOccurrence": "ocorrencia-lote0057-operacao-0001.json",
+  "downloadFilesVerified": 37,
+  "legacyCountDivergencePreserved": true,
+  "next": {
+    "book": "2 Tessalonicenses",
+    "key": "52-0-4",
+    "identificacao": "2 Tessalonicenses 1:5–12 — O Justo Juízo de Deus"
+  },
+  "editorialStatus": "pendente"
+}

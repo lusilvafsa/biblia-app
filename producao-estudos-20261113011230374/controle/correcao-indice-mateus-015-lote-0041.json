@@ -1,0 +1,10 @@
+{
+  "original": "mateus/indice-parcial-015-015.json",
+  "successor": "mateus/indice-parcial-015-015-v2.json",
+  "field": "producedSoFar",
+  "originalValue": 74,
+  "correctValue": 71,
+  "pendingCorrect": 65,
+  "cause": "Erro de soma ao gerar o índice manual do Markdown parcial; os 40 candidatos e o conteúdo Markdown não foram afetados.",
+  "historyPreserved": true
+}

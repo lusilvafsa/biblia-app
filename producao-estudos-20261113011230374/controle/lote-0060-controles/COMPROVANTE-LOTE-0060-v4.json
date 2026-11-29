@@ -1,0 +1,24 @@
+{
+  "batch": "0060",
+  "resume": "RETOMADA-0060-v4.json",
+  "resumeContentHash": "a17ad5e4d585300dd3a5b050609913587c075cdf27b55e0f6ab20effc568ffd1",
+  "packageManifest": "lote-0060-controles/HASHES-ENTREGAS-LOTE-0060-v4.sha256",
+  "packageManifestSHA256": "19920ae986ed7aaa31205f1768d3f3aa68454ac6590e739ce69af4808b1a3c3c",
+  "packageEntries": 45,
+  "controlsManifest": "lote-0060-controles/HASHES-CONTROLES-LOTE-0060-v4.sha256",
+  "controlsManifestSHA256": "3d7b02a46e3797b106228fc7be380f11ab3647d830b9543d0954f6d1f008e94e",
+  "checks": {
+    "candidates": 40,
+    "markdownSource": 19,
+    "progress": 4,
+    "controls": 23,
+    "package": 43
+  },
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "downloadsCopiedOrVerified": 43,
+  "editorialReview": "pendente"
+}

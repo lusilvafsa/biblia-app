@@ -1,0 +1,11 @@
+{
+  "id": "lote0052-entrada-0003",
+  "date": "2026-11-14",
+  "type": "referencias-serializadas-como-texto-e-caractere-espurio",
+  "finding": "A entrada preservada continha referências serializadas como texto; uma referência também trazia caractere espúrio. A pré-validação impediu geração.",
+  "sourceInput": "controle/atos-romanos-lote0052-03.json",
+  "successorInput": "controle/atos-romanos-lote0052-03-v2.json",
+  "correctedReferences": [],
+  "candidatesGeneratedFromSource": 0,
+  "sourceInputPreserved": true
+}

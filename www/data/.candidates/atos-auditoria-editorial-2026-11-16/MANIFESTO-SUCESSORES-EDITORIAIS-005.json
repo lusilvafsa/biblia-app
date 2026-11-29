@@ -1,0 +1,55 @@
+{
+  "group": "005",
+  "status": "aprovado_editorialmente_pendente_de_incorporacao_oficial",
+  "officialFile": "www/data/verseCommentaryExtra.js",
+  "officialHashBefore": "cf75ad647448e6011f452c5e2714ed69bfb7b546a692ab9cf799fabc71905942",
+  "officialFileModified": false,
+  "historicalCandidatesPreserved": true,
+  "recordsCount": 5,
+  "modules": [
+    {
+      "path": "atos15/lote-005-v2.mjs",
+      "hash": "de10e19a675bca04029a65ec2b02384f68b077b39cb5ecbd4d2dc531c500de12",
+      "sourcePath": "atos15/lote-005.mjs",
+      "sourceHash": "518a49b488d6a803fe41dbfa1c1075616b585c55f1e4530b1700a9b6f70b998f",
+      "records": [
+        {
+          "key": "43-14-23",
+          "ref": "Atos 15:24"
+        }
+      ]
+    },
+    {
+      "path": "atos16/lote-003-v2.mjs",
+      "hash": "86717f00ba1351ebb5fe8c0a4cecf73d9dfa75037c63a4fb77a8a0a95cdbcbfe",
+      "sourcePath": "atos16/lote-003.mjs",
+      "sourceHash": "efdee5c1a4e8bf91deec336adc7ac3e0b41bb4643915159de2a49696ec2961d2",
+      "records": [
+        {
+          "key": "43-15-24",
+          "ref": "Atos 16:25"
+        },
+        {
+          "key": "43-15-30",
+          "ref": "Atos 16:31"
+        }
+      ]
+    },
+    {
+      "path": "atos16/lote-004-v2.mjs",
+      "hash": "bfbfa81bbd7c957c1c9e3b77a669c70d16fc86176b8c00362a6ce459e4caaec2",
+      "sourcePath": "atos16/lote-004.mjs",
+      "sourceHash": "c8ca973d23738ea052aa0e77adaaeb082955167293fe834daf4ac37616eba7d5",
+      "records": [
+        {
+          "key": "43-15-36",
+          "ref": "Atos 16:37"
+        },
+        {
+          "key": "43-15-38",
+          "ref": "Atos 16:39"
+        }
+      ]
+    }
+  ]
+}

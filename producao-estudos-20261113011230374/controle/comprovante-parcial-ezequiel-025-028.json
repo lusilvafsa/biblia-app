@@ -1,0 +1,17 @@
+{
+  "book": "Ezequiel",
+  "range": "025-028",
+  "studies": 6,
+  "markdownFiles": 5,
+  "files": {
+    "ezequiel-capitulo-25.md": "fd614de67a58eb4c20228758789024a025b0e543424e30b0b21ec89b5625fb33",
+    "ezequiel-capitulo-26.md": "b77fa83a99e4d2fdea6d26c7996892768a01aac41916d7e67de48036b45cb66c",
+    "ezequiel-capitulo-27.md": "70cedf58218b13d6807dbb30124ef13429cbb42ac932b551fdc10f0fa7ada848",
+    "ezequiel-capitulo-28.md": "c3f481c1fecf7334b512a4ba80dde1f06d32e9b93cb2e69fbf4fec7f595d3856",
+    "relatorio-parcial-025-028.md": "8e1d86b3c51933d7c72d6c2df8fdea69b3dcfbe4eeebe51594ea908b02791a6a",
+    "hashes-parcial-025-028.sha256": "f427f9ff918ea474c10685f14dfa6d875a7bf62bc308d6897e7acb49a11f8a0c"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

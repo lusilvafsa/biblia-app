@@ -1,0 +1,12 @@
+{
+  "stage": "lote 0037",
+  "operation": "exportar-capitulos-parciais.v2.cjs 38 1 1",
+  "target": "Malaquias 1, que contém as chaves 38-0-0 e 38-0-5",
+  "keyAvailableAtTime": "38-0-0",
+  "nextKeyPendingInSameChapter": "38-0-5",
+  "error": "TypeError [ERR_INVALID_ARG_TYPE]: The \"path\" argument must be of type string. Received undefined at path.join (node:path:1336:7), exportar-capitulos-parciais.v2.cjs:3:41.",
+  "cause": "O exportador seleciona todos os títulos do capítulo, mas o lote continha apenas o primeiro candidato. Ao procurar o diretório do título 38-0-5, ainda pendente, recebeu undefined e falhou antes de gravar Markdown.",
+  "impact": "Nenhum Markdown de Malaquias foi exportado nesta tentativa. Um diretório vazio markdown-parcial-001-001 foi criado pela inicialização do exportador; foi preservado. O candidato 38-0-0 continua válido e preservado.",
+  "recovery": "Não alterar a ferramenta nem sobrescrever artefatos. Concluir os títulos restantes de Malaquias e exportar o livro completo por diretório separado no fechamento.",
+  "candidateValidation": "38-0-0 VALIDADO; 0 erros; 0 avisos."
+}

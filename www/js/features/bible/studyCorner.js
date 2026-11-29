@@ -34,8 +34,8 @@ function formatarRespostaIa(texto) {
 function sectionHtml(icon, title, text) {
   return `
     <div class="verse-explain-section">
-      <h4>${icon} ${title}</h4>
-      <p>${text}</p>
+      <h4>${escaparHtml(icon)} ${escaparHtml(title)}</h4>
+      <p>${escaparHtml(text ?? '')}</p>
     </div>
   `;
 }
@@ -86,8 +86,8 @@ export const studyCornerPage = {
 
     container.innerHTML = `
       <div class="study-corner">
-        <div class="verse-explain-ref">📖 ${ref}</div>
-        <blockquote class="verse-explain-text">"${verseText}"</blockquote>
+        <div class="verse-explain-ref">📖 ${escaparHtml(ref)}</div>
+        <blockquote class="verse-explain-text">"${escaparHtml(verseText)}"</blockquote>
 
         <div class="read-controls" style="margin-bottom:18px;">
           <button class="read-btn" id="btnStudyPrev" ${verseIndex === 0 ? 'disabled' : ''}>◀ Anterior</button>
@@ -127,9 +127,22 @@ export const studyCornerPage = {
       if (!relacionados.length) {
         crossRefsEl.innerHTML = '<p class="verse-explain-fallback">Nenhuma referência cruzada catalogada para este versículo.</p>';
       } else {
-        crossRefsEl.innerHTML = relacionados
-          .map((r) => `<button type="button" class="ref-chip" data-book="${r.bookIndex}" data-chapter="${r.chapter}" data-verse="${r.verse}">${r.ref}</button>`)
-          .join('');
+        const chips = relacionados.map((r) => {
+          const book = Number(r.bookIndex);
+          const chapter = Number(r.chapter);
+          const verse = Number(r.verse);
+
+          if (![book, chapter, verse].every(Number.isSafeInteger) ||
+              book < 0 || chapter < 0 || verse < 0) {
+            return '';
+          }
+
+          return `<button type="button" class="ref-chip" data-book="${book}" data-chapter="${chapter}" data-verse="${verse}">${escaparHtml(r.ref ?? '')}</button>`;
+        }).join('');
+
+        crossRefsEl.innerHTML = chips ||
+          '<p class="verse-explain-fallback">Nenhuma referência cruzada válida para este versículo.</p>';
+
         crossRefsEl.querySelectorAll('.ref-chip').forEach((btn) => {
           btn.addEventListener('click', () => {
             navigateTo(`/estudo/${btn.dataset.book}/${btn.dataset.chapter}/${btn.dataset.verse}`);
@@ -158,7 +171,7 @@ export const studyCornerPage = {
       );
       if (!isCurrent()) return;
       compareResult.innerHTML = textos
-        .map(({ label, texto }) => sectionHtml('📖', label, texto ? escaparHtml(texto) : 'Não disponível nesta versão.'))
+        .map(({ label, texto }) => sectionHtml('📖', label, texto || 'Não disponível nesta versão.'))
         .join('');
     } catch (_e) {
       if (!isCurrent()) return;

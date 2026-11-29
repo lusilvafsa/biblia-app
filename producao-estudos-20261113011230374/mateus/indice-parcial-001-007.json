@@ -1,0 +1,831 @@
+{
+  "book": "Mateus",
+  "bookIndex": 39,
+  "first": 1,
+  "last": 7,
+  "expected": 136,
+  "producedSoFar": 31,
+  "exported": 30,
+  "pending": 105,
+  "editorialPending": 30,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/markdown-parcial-001-007",
+  "slug": "mateus",
+  "manifestName": "hashes-parcial-001-007.sha256",
+  "manifestSHA256": "182b72db55b0a39540f5c40f6e425e83e6482613675894892f0964027add2a2d",
+  "files": {
+    "mateus-capitulo-01.md": "79e014cdc1e3e7677dbc13625a548efa398119fc94130e77a33f382965b61caa",
+    "mateus-capitulo-02.md": "b08a4cb003d1fa0c0a725c96a2a49db2d64e3349fa576007b6941852ca5e7051",
+    "mateus-capitulo-03.md": "ea1d3598c5f754e1f02324de8854709788e1e690f6164b8d84aa49e217e26b98",
+    "mateus-capitulo-04.md": "370a91bc190e8048127d883a013a83334c2662137fa481c008ab31642cd76e76",
+    "mateus-capitulo-05.md": "c6a32b4e900bd528b71be9c151f4166cad26cf11852c885f156e522b970af4f2",
+    "mateus-capitulo-06.md": "2ad7c91bff46af95764e309d44bf08f1af5fb1d3d16bdada8c13cb18988197e7",
+    "mateus-capitulo-07.md": "4339a30ccc86ccf89b59ccef36c7cc6551d626c029b2972520e80362a3c347e6",
+    "relatorio-parcial-001-007.md": "5775e35509dda94f48d01fe22cc79786ae114616bbcc3f58bae5f53dc3aa57ee"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "39-0-0",
+        "book": "Mateus",
+        "chapter": 1,
+        "start": 1,
+        "end": 17,
+        "title": "A Genealogia de Jesus Cristo",
+        "identificacao": "Mateus 1:1–17 — A Genealogia de Jesus Cristo",
+        "version": "acf",
+        "verses": [
+          "Livro da geração de Jesus Cristo, filho de Davi, filho de Abraão.",
+          "Abraão gerou a Isaque; e Isaque gerou a Jacó; e Jacó gerou a Judá e a seus irmãos;",
+          "E Judá gerou, de Tamar, a Perez e a Zerá; e Perez gerou a Esrom; e Esrom gerou a Arão;",
+          "E Arão gerou a Aminadabe; e Aminadabe gerou a Naassom; e Naassom gerou a Salmom;",
+          "E Salmom gerou, de Raabe, a Boaz; e Boaz gerou de Rute a Obede; e Obede gerou a Jessé;",
+          "E Jessé gerou ao rei Davi; e o rei Davi gerou a Salomão da que foi mulher de Urias.",
+          "E Salomão gerou a Roboão; e Roboão gerou a Abias; e Abias gerou a Asa;",
+          "E Asa gerou a Josafá; e Josafá gerou a Jorão; e Jorão gerou a Uzias;",
+          "E Uzias gerou a Jotão; e Jotão gerou a Acaz; e Acaz gerou a Ezequias;",
+          "E Ezequias gerou a Manassés; e Manassés gerou a Amom; e Amom gerou a Josias;",
+          "E Josias gerou a Jeconias e a seus irmãos na deportação para babilônia.",
+          "E, depois da deportação para a babilônia, Jeconias gerou a Salatiel; e Salatiel gerou a Zorobabel;",
+          "E Zorobabel gerou a Abiúde; e Abiúde gerou a Eliaquim; e Eliaquim gerou a Azor;",
+          "E Azor gerou a Sadoque; e Sadoque gerou a Aquim; e Aquim gerou a Eliúde;",
+          "E Eliúde gerou a Eleazar; e Eleazar gerou a Matã; e Matã gerou a Jacó;",
+          "E Jacó gerou a José, marido de Maria, da qual nasceu JESUS, que se chama o Cristo.",
+          "De sorte que todas as gerações, desde Abraão até Davi, são catorze gerações; e desde Davi até a deportação para a babilônia, catorze gerações; e desde a deportação para a babilônia até Cristo, catorze gerações."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-0-0__a-genealogia-de-jesus-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "61706cd45ba2ee98db134f683b48d6c5844d2b0e9af501679d3eef3154a95e15",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-01.md"
+    },
+    {
+      "p": {
+        "key": "39-0-17",
+        "book": "Mateus",
+        "chapter": 1,
+        "start": 18,
+        "end": 25,
+        "title": "O Nascimento de Jesus",
+        "identificacao": "Mateus 1:18–25 — O Nascimento de Jesus",
+        "version": "acf",
+        "verses": [
+          "Ora, o nascimento de Jesus Cristo foi assim: Que estando Maria, sua mãe, desposada com José, antes de se ajuntarem, achou-se ter concebido do Espírito Santo.",
+          "Então José, seu marido, como era justo, e a não queria infamar, intentou deixá-la secretamente.",
+          "E, projetando ele isto, eis que em sonho lhe apareceu um anjo do Senhor, dizendo: José, filho de Davi, não temas receber a Maria, tua mulher, porque o que nela está gerado é do Espírito Santo;",
+          "E dará à luz um filho e chamarás o seu nome JESUS; porque ele salvará o seu povo dos seus pecados.",
+          "Tudo isto aconteceu para que se cumprisse o que foi dito da parte do Senhor, pelo profeta, que diz;",
+          "Eis que a virgem conceberá, e dará à luz um filho, E chamá-lo-ão pelo nome de EMANUEL, Que traduzido é: Deus conosco.",
+          "E José, despertando do sono, fez como o anjo do Senhor lhe ordenara, e recebeu a sua mulher;",
+          "E não a conheceu até que deu à luz seu filho, o primogênito; e pôs-lhe por nome Jesus."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-0-17__o-nascimento-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1a7e4180daa2d2c205928038d5ce3b216a717d26723458a584919d6a655b7545",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-01.md"
+    },
+    {
+      "p": {
+        "key": "39-1-0",
+        "book": "Mateus",
+        "chapter": 2,
+        "start": 1,
+        "end": 12,
+        "title": "A Visita dos Magos",
+        "identificacao": "Mateus 2:1–12 — A Visita dos Magos",
+        "version": "acf",
+        "verses": [
+          "E, tendo nascido Jesus em Belém de Judéia, no tempo do rei Herodes, eis que uns magos vieram do oriente a Jerusalém,",
+          "Dizendo: Onde está aquele que é nascido rei dos judeus? porque vimos a sua estrela no oriente, e viemos a adorá-lo.",
+          "E o rei Herodes, ouvindo isto, perturbou-se, e toda Jerusalém com ele.",
+          "E, congregados todos os príncipes dos sacerdotes, e os escribas do povo, perguntou-lhes onde havia de nascer o Cristo.",
+          "E eles lhe disseram: Em Belém de Judéia; porque assim está escrito pelo profeta:",
+          "E tu, Belém, terra de Judá,De modo nenhum és a menor entre as capitais de Judá;porque de ti sairá o Guia que há de apascentar o meu povo Israel.",
+          "Então Herodes, chamando secretamente os magos, inquiriu exatamente deles acerca do tempo em que a estrela lhes aparecera.",
+          "E, enviando-os a Belém, disse: Ide, e perguntai diligentemente pelo menino e, quando o achardes, participai-mo, para que também eu vá e o adore.",
+          "E, tendo eles ouvido o rei, partiram; e eis que a estrela, que tinham visto no oriente, ia adiante deles, até que, chegando, se deteve sobre o lugar onde estava o menino.",
+          "E, vendo eles a estrela, regoziram-se muito com grande alegria.",
+          "E, entrando na casa, acharam o menino com Maria sua mãe e, prostrando-se, o adoraram; e abrindo os seus tesouros, ofertaram-lhe dádivas: ouro, incenso e mirra.",
+          "E, sendo por divina revelação avisados num sonho para que não voltassem para junto de Herodes, partiram para a sua terra por outro caminho."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-1-0__a-visita-dos-magos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7b1cb2dfc18db9c3fdd2072ee3c17c7f07b31c50c8b975d18c27adee86b2c59e",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-02.md"
+    },
+    {
+      "p": {
+        "key": "39-1-12",
+        "book": "Mateus",
+        "chapter": 2,
+        "start": 13,
+        "end": 18,
+        "title": "A Fuga para o Egito",
+        "identificacao": "Mateus 2:13–18 — A Fuga para o Egito",
+        "version": "acf",
+        "verses": [
+          "E, tendo eles se retirado, eis que o anjo do Senhor apareceu a José num sonho, dizendo: Levanta-te, e toma o menino e sua mãe, e foge para o Egito, e demora-te lá até que eu te diga; porque Herodes há de procurar o menino para o matar.",
+          "E, levantando-se ele, tomou o menino e sua mãe, de noite, e foi para o Egito.",
+          "E esteve lá, até à morte de Herodes, para que se cumprisse o que foi dito da parte do Senhor pelo profeta, que diz: Do Egito chamei o meu Filho.",
+          "Então Herodes, vendo que tinha sido iludido pelos magos, irritou-se muito, e mandou matar todos os meninos que havia em Belém, e em todos os seus contornos, de dois anos para baixo, segundo o tempo que diligentemente inquirira dos magos.",
+          "Então se cumpriu o que foi dito pelo profeta Jeremias, que diz:",
+          "Em Ramá se ouviu uma voz, Lamentação, choro e grande pranto: Raquel chorando os seus filhos, E não quer ser consolada, porque já não existem."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-1-12__a-fuga-para-o-egito/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8d959605488b6b42b81724dac169c595df8f34768fe0e96622c1748d0e3abd66",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-02.md"
+    },
+    {
+      "p": {
+        "key": "39-1-18",
+        "book": "Mateus",
+        "chapter": 2,
+        "start": 19,
+        "end": 23,
+        "title": "O Retorno a Nazaré",
+        "identificacao": "Mateus 2:19–23 — O Retorno a Nazaré",
+        "version": "acf",
+        "verses": [
+          "Morto, porém, Herodes, eis que o anjo do Senhor apareceu num sonho a José no Egito,",
+          "Dizendo: Levanta-te, e toma o menino e sua mãe, e vai para a terra de Israel; porque já estão mortos os que procuravam a morte do menino.",
+          "Então ele se levantou, e tomou o menino e sua mãe, e foi para a terra de Israel.",
+          "E, ouvindo que Arquelau reinava na Judéia em lugar de Herodes, seu pai, receou ir para lá; mas avisado num sonho, por divina revelação, foi para as partes da Galiléia.",
+          "E chegou, e habitou numa cidade chamada Nazaré, para que se cumprisse o que fora dito pelos profetas: Ele será chamado Nazareno."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-1-18__o-retorno-a-nazare/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7bc254ed5c086cfa849d5d7e29128adfcef6141e4a96261ffcb8dfd218a3595e",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-02.md"
+    },
+    {
+      "p": {
+        "key": "39-2-0",
+        "book": "Mateus",
+        "chapter": 3,
+        "start": 1,
+        "end": 12,
+        "title": "A Pregação de João Batista",
+        "identificacao": "Mateus 3:1–12 — A Pregação de João Batista",
+        "version": "acf",
+        "verses": [
+          "E, naqueles dias, apareceu João o Batista pregando no deserto da Judéia,",
+          "E dizendo: Arrependei-vos, porque é chegado o reino dos céus.",
+          "Porque este é o anunciado pelo profeta Isaías, que disse:Voz do que clama no deserto:Preparai o caminho do Senhor,Endireitai as suas veredas.",
+          "E este João tinha as suas vestes de pelos de camelo, e um cinto de couro em torno de seus lombos; e alimentava-se de gafanhotos e de mel silvestre.",
+          "Então ia ter com ele Jerusalém, e toda a Judéia, e toda a província adjacente ao Jordão;",
+          "E eram por ele batizados no rio Jordão, confessando os seus pecados.",
+          "E, vendo ele muitos dos fariseus e dos saduceus, que vinham ao seu batismo, dizia-lhes: Raça de víboras, quem vos ensinou a fugir da ira futura?",
+          "Produzi, pois, frutos dignos de arrependimento;",
+          "E não presumais, de vós mesmos, dizendo: Temos por pai a Abraão; porque eu vos digo que, mesmo destas pedras, Deus pode suscitar filhos a Abraão.",
+          "E também agora está posto o machado à raiz das árvores; toda a árvore, pois, que não produz bom fruto, é cortada e lançada no fogo.",
+          "E eu, em verdade, vos batizo com água, para o arrependimento; mas aquele que vem após mim é mais poderoso do que eu; cujas alparcas não sou digno de levar; ele vos batizará com o Espírito Santo, e com fogo.",
+          "Em sua mão tem a pá, e limpará a sua eira, e recolherá no celeiro o seu trigo, e queimará a palha com fogo que nunca se apagará."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-2-0__a-pregacao-de-joao-batista/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "342381a44b8541d747d6ba52a2af7db3f999a0dc39a8523bb4d9901cab3f40ee",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-03.md"
+    },
+    {
+      "p": {
+        "key": "39-2-12",
+        "book": "Mateus",
+        "chapter": 3,
+        "start": 13,
+        "end": 17,
+        "title": "O Batismo de Jesus",
+        "identificacao": "Mateus 3:13–17 — O Batismo de Jesus",
+        "version": "acf",
+        "verses": [
+          "Então veio Jesus da Galiléia ter com João, junto do Jordão, para ser batizado por ele.",
+          "Mas João opunha-se-lhe, dizendo: Eu careço de ser batizado por ti, e vens tu a mim?",
+          "Jesus, porém, respondendo, disse-lhe: Deixa por agora, porque assim nos convém cumprir toda a justiça. Então ele o permitiu.",
+          "E, sendo Jesus batizado, saiu logo da água, e eis que se lhe abriram os céus, e viu o Espírito de Deus descendo como pomba e vindo sobre ele.",
+          "E eis que uma voz dos céus dizia: Este é o meu Filho amado, em quem me comprazo."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-2-12__o-batismo-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "21659fed209b1c175770743115c41abfb6343cb5b6072ea2e14d5910fb9dab0d",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-03.md"
+    },
+    {
+      "p": {
+        "key": "39-3-0",
+        "book": "Mateus",
+        "chapter": 4,
+        "start": 1,
+        "end": 11,
+        "title": "A Tentação de Jesus",
+        "identificacao": "Mateus 4:1–11 — A Tentação de Jesus",
+        "version": "acf",
+        "verses": [
+          "Então foi conduzido Jesus pelo Espírito ao deserto, para ser tentado pelo diabo.",
+          "E, tendo jejuado quarenta dias e quarenta noites, depois teve fome;",
+          "E, chegando-se a ele o tentador, disse: Se tu és o Filho de Deus, manda que estas pedras se tornem em pães.",
+          "Ele, porém, respondendo, disse: Está escrito: Nem só de pão viverá o homem, mas de toda a palavra que sai da boca de Deus.",
+          "Então o diabo o transportou à cidade santa, e colocou-o sobre o pináculo do templo,",
+          "E disse-lhe: Se tu és o Filho de Deus, lança-te de aqui abaixo; porque está escrito: Que aos seus anjos dará ordens a teu respeito, E tomar-te-ão nas mãos, Para que nunca tropeces com o teu pé em alguma pedra.",
+          "Disse-lhe Jesus: Também está escrito: Não tentarás o Senhor teu Deus.",
+          "Novamente o transportou o diabo a um monte muito alto; e mostrou-lhe todos os reinos do mundo, e a glória deles.",
+          "E disse-lhe: Tudo isto te darei se, prostrado, me adorares.",
+          "Então disse-lhe Jesus: Vai-te, Satanás, porque está escrito: Ao Senhor teu Deus adorarás, e só a ele servirás.",
+          "Então o diabo o deixou; e, eis que chegaram os anjos, e o serviam."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-3-0__a-tentacao-de-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "af99931407d1560bb03db6321a0ede94032024fa131d81bc79fa15a713c59bb8",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-04.md"
+    },
+    {
+      "p": {
+        "key": "39-3-11",
+        "book": "Mateus",
+        "chapter": 4,
+        "start": 12,
+        "end": 17,
+        "title": "Jesus Começa Seu Ministério na Galileia",
+        "identificacao": "Mateus 4:12–17 — Jesus Começa Seu Ministério na Galileia",
+        "version": "acf",
+        "verses": [
+          "Jesus, porém, ouvindo que João estava preso, voltou para a Galiléia;",
+          "E, deixando Nazaré, foi habitar em Cafarnaum, cidade marítima, nos confins de Zebulom e Naftali;",
+          "Para que se cumprisse o que foi dito pelo profeta Isaías, que diz:",
+          "A terra de Zebulom, e a terra de Naftali, Junto ao caminho do mar, além do Jordão, A Galiléia das nações;",
+          "O povo, que estava assentado em trevas, Viu uma grande luz; aos que estavam assentados na região e sombra da morte,A luz raiou.",
+          "Desde então começou Jesus a pregar, e a dizer: Arrependei-vos, porque é chegado o reino dos céus."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-3-11__jesus-comeca-seu-ministerio-na-galileia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b907f46c7c017d66a3332addcdbb7973f1f31ccf7de351a2b83fe4eeca28f407",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-04.md"
+    },
+    {
+      "p": {
+        "key": "39-3-17",
+        "book": "Mateus",
+        "chapter": 4,
+        "start": 18,
+        "end": 22,
+        "title": "O Chamado dos Primeiros Discípulos",
+        "identificacao": "Mateus 4:18–22 — O Chamado dos Primeiros Discípulos",
+        "version": "acf",
+        "verses": [
+          "E Jesus, andando junto ao mar da Galiléia, viu a dois irmãos, Simão, chamado Pedro, e André, seu irmão, os quais lançavam as redes ao mar, porque eram pescadores;",
+          "E disse-lhes: Vinde após mim, e eu vos farei pescadores de homens.",
+          "Então eles, deixando logo as redes, seguiram-no.",
+          "E, adiantando-se dali, viu outros dois irmãos, Tiago, filho de Zebedeu, e João, seu irmão, num barco com seu pai, Zebedeu, consertando as redes;",
+          "E chamou-os; eles, deixando imediatamente o barco e seu pai, seguiram-no."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-3-17__o-chamado-dos-primeiros-discipulos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "35507f348f02ea843640f52dfadd6422dbf1d81b7ffb8bf76c858b3e9541fd4e",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-04.md"
+    },
+    {
+      "p": {
+        "key": "39-3-22",
+        "book": "Mateus",
+        "chapter": 4,
+        "start": 23,
+        "end": 25,
+        "title": "Jesus Ensina e Cura Multidões",
+        "identificacao": "Mateus 4:23–25 — Jesus Ensina e Cura Multidões",
+        "version": "acf",
+        "verses": [
+          "E percorria Jesus toda a Galiléia, ensinando nas suas sinagogas e pregando o evangelho do reino, e curando todas as enfermidades e moléstias entre o povo.",
+          "E a sua fama correu por toda a Síria, e traziam-lhe todos os que padeciam, acometidos de várias enfermidades e tormentos, os endemoninhados, os lunáticos, e os paralíticos, e ele os curava.",
+          "E seguia-o uma grande multidão da Galiléia, de Decápolis, de Jerusalém, da Judéia, e de além do Jordão."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-3-22__jesus-ensina-e-cura-multidoes/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4aa0b9d76a119df1324adebf40b244d9b3f6ff606e3bd557cee0eaccb6cebe7b",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-04.md"
+    },
+    {
+      "p": {
+        "key": "39-4-0",
+        "book": "Mateus",
+        "chapter": 5,
+        "start": 1,
+        "end": 12,
+        "title": "O Sermão do Monte: As Bem-Aventuranças",
+        "identificacao": "Mateus 5:1–12 — O Sermão do Monte: As Bem-Aventuranças",
+        "version": "acf",
+        "verses": [
+          "E Jesus, vendo a multidão, subiu a um monte, e, assentando-se, aproximaram-se dele os seus discípulos;",
+          "E, abrindo a sua boca, os ensinava, dizendo:",
+          "Bem-aventurados os pobres de espírito, porque deles é o reino dos céus;",
+          "Bem-aventurados os que choram, porque eles serão consolados;",
+          "Bem-aventurados os mansos, porque eles herdarão a terra;",
+          "Bem-aventurados os que têm fome e sede de justiça, porque eles serão fartos;",
+          "Bem-aventurados os misericordiosos, porque eles alcançarão misericórdia;",
+          "Bem-aventurados os limpos de coração, porque eles verão a Deus;",
+          "Bem-aventurados os pacificadores, porque eles serão chamados filhos de Deus;",
+          "Bem-aventurados os que sofrem perseguição por causa da justiça, porque deles é o reino dos céus;",
+          "Bem-aventurados sois vós, quando vos injuriarem e perseguirem e, mentindo, disserem todo o mal contra vós por minha causa.",
+          "Exultai e alegrai-vos, porque é grande o vosso galardão nos céus; porque assim perseguiram os profetas que foram antes de vós."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-4-0__o-sermao-do-monte-as-bem-aventurancas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c43a78e103f851c3c80e4c5183eecd931660a355c064b813dbc60178517f994e",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-05.md"
+    },
+    {
+      "p": {
+        "key": "39-4-12",
+        "book": "Mateus",
+        "chapter": 5,
+        "start": 13,
+        "end": 16,
+        "title": "Sal da Terra e Luz do Mundo",
+        "identificacao": "Mateus 5:13–16 — Sal da Terra e Luz do Mundo",
+        "version": "acf",
+        "verses": [
+          "Vós sois o sal da terra; e se o sal for insípido, com que se há de salgar? Para nada mais presta senão para se lançar fora, e ser pisado pelos homens.",
+          "Vós sois a luz do mundo; não se pode esconder uma cidade edificada sobre um monte;",
+          "Nem se acende a candeia e se coloca debaixo do alqueire, mas no velador, e dá luz a todos que estão na casa.",
+          "Assim resplandeça a vossa luz diante dos homens, para que vejam as vossas boas obras e glorifiquem a vosso Pai, que está nos céus."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-4-12__sal-da-terra-e-luz-do-mundo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a9b733b38092e7a6f4ef37b6dab32bb9e53d8110150dd5e62f391a56f2a9eb54",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-05.md"
+    },
+    {
+      "p": {
+        "key": "39-4-16",
+        "book": "Mateus",
+        "chapter": 5,
+        "start": 17,
+        "end": 20,
+        "title": "Jesus e a Lei",
+        "identificacao": "Mateus 5:17–20 — Jesus e a Lei",
+        "version": "acf",
+        "verses": [
+          "Não cuideis que vim destruir a lei ou os profetas: não vim abrogar, mas cumprir.",
+          "Porque em verdade vos digo que, até que o céu e a terra passem, nem um jota ou um til jamais passará da lei, sem que tudo seja cumprido.",
+          "Qualquer, pois, que violar um destes mandamentos, por menor que seja, e assim ensinar aos homens, será chamado o menor no reino dos céus; aquele, porém, que os cumprir e ensinar será chamado grande no reino dos céus.",
+          "Porque vos digo que, se a vossa justiça não exceder a dos escribas e fariseus, de modo nenhum entrareis no reino dos céus."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-4-16__jesus-e-a-lei/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f788b01f9e947372ff13f72f826221148425f4b835c63bbfb39f1a66c3f97f5c",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-05.md"
+    },
+    {
+      "p": {
+        "key": "39-4-20",
+        "book": "Mateus",
+        "chapter": 5,
+        "start": 21,
+        "end": 26,
+        "title": "Sobre a Ira",
+        "identificacao": "Mateus 5:21–26 — Sobre a Ira",
+        "version": "acf",
+        "verses": [
+          "Ouvistes que foi dito aos antigos: Não matarás; mas qualquer que matar será réu de juízo.",
+          "Eu, porém, vos digo que qualquer que, sem motivo, se encolerizar contra seu irmão, será réu de juízo; e qualquer que disser a seu irmão: Raca, será réu do sinédrio; e qualquer que lhe disser: Louco, será réu do fogo do inferno.",
+          "Portanto, se trouxeres a tua oferta ao altar, e aí te lembrares de que teu irmão tem alguma coisa contra ti,",
+          "Deixa ali diante do altar a tua oferta, e vai reconciliar-te primeiro com teu irmão e, depois, vem e apresenta a tua oferta.",
+          "Concilia-te depressa com o teu adversário, enquanto estás no caminho com ele, para que não aconteça que o adversário te entregue ao juiz, e o juiz te entregue ao oficial, e te encerrem na prisão.",
+          "Em verdade te digo que de maneira nenhuma sairás dali enquanto não pagares o último ceitil."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-4-20__sobre-a-ira/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d8a12ad012b7f9882e677c2d76c3cf85eb909a9989f03137dfeab630c70b8471",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-05.md"
+    },
+    {
+      "p": {
+        "key": "39-4-26",
+        "book": "Mateus",
+        "chapter": 5,
+        "start": 27,
+        "end": 30,
+        "title": "Sobre o Adultério",
+        "identificacao": "Mateus 5:27–30 — Sobre o Adultério",
+        "version": "acf",
+        "verses": [
+          "Ouvistes que foi dito aos antigos: Não cometerás adultério.",
+          "Eu, porém, vos digo, que qualquer que atentar numa mulher para a cobiçar, já em seu coração cometeu adultério com ela.",
+          "Portanto, se o teu olho direito te escandalizar, arranca-o e atira-o para longe de ti; pois te é melhor que se perca um dos teus membros do que seja todo o teu corpo lançado no inferno.",
+          "E, se a tua mão direita te escandalizar, corta-a e atira-a para longe de ti, porque te é melhor que um dos teus membros se perca do que seja todo o teu corpo lançado no inferno."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-4-26__sobre-o-adulterio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a4623708351e671fed5aa3a992676c9a0f37af96a940d5bed765f17bc09156a1",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-05.md"
+    },
+    {
+      "p": {
+        "key": "39-4-30",
+        "book": "Mateus",
+        "chapter": 5,
+        "start": 31,
+        "end": 32,
+        "title": "Sobre o Divórcio",
+        "identificacao": "Mateus 5:31–32 — Sobre o Divórcio",
+        "version": "acf",
+        "verses": [
+          "Também foi dito: Qualquer que deixar sua mulher, dê-lhe carta de divórcio.",
+          "Eu, porém, vos digo que qualquer que repudiar sua mulher, a não ser por causa de fornicação, faz que ela cometa adultério, e qualquer que casar com a repudiada comete adultério."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-4-30__sobre-o-divorcio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "228353da2755cfdc03a81fcc5ea5221d79bfa40c410b840d32d8c0df81765fc9",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-05.md"
+    },
+    {
+      "p": {
+        "key": "39-4-32",
+        "book": "Mateus",
+        "chapter": 5,
+        "start": 33,
+        "end": 37,
+        "title": "Sobre os Juramentos",
+        "identificacao": "Mateus 5:33–37 — Sobre os Juramentos",
+        "version": "acf",
+        "verses": [
+          "Outrossim, ouvistes que foi dito aos antigos: Não perjurarás, mas cumprirás os teus juramentos ao Senhor.",
+          "Eu, porém, vos digo que de maneira nenhuma jureis; nem pelo céu, porque é o trono de Deus;",
+          "Nem pela terra, porque é o escabelo de seus pés; nem por Jerusalém, porque é a cidade do grande Rei;",
+          "Nem jurarás pela tua cabeça, porque não podes tornar um cabelo branco ou preto.",
+          "Seja, porém, o vosso falar: Sim, sim; Não, não; porque o que passa disto é de procedência maligna."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-4-32__sobre-os-juramentos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f2b590004d5b91c61b8f4ec5004e31c3f2c6e26b01e090dd42f867df1cf2f922",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-05.md"
+    },
+    {
+      "p": {
+        "key": "39-4-37",
+        "book": "Mateus",
+        "chapter": 5,
+        "start": 38,
+        "end": 42,
+        "title": "Olho por Olho",
+        "identificacao": "Mateus 5:38–42 — Olho por Olho",
+        "version": "acf",
+        "verses": [
+          "Ouvistes que foi dito: Olho por olho, e dente por dente.",
+          "Eu, porém, vos digo que não resistais ao mau; mas, se qualquer te bater na face direita, oferece-lhe também a outra;",
+          "E, ao que quiser pleitear contigo, e tirar-te a túnica, larga-lhe também a capa;",
+          "E, se qualquer te obrigar a caminhar uma milha, vai com ele duas.",
+          "Dá a quem te pedir, e não te desvies daquele que quiser que lhe emprestes."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-4-37__olho-por-olho/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b887dcb68c877c2c2f5a6a00daf0104bdcb118a9e85c59283838dfe3b9754927",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-05.md"
+    },
+    {
+      "p": {
+        "key": "39-4-42",
+        "book": "Mateus",
+        "chapter": 5,
+        "start": 43,
+        "end": 48,
+        "title": "Amai os Vossos Inimigos",
+        "identificacao": "Mateus 5:43–48 — Amai os Vossos Inimigos",
+        "version": "acf",
+        "verses": [
+          "Ouvistes que foi dito: Amarás o teu próximo, e odiarás o teu inimigo.",
+          "Eu, porém, vos digo: Amai a vossos inimigos, bendizei os que vos maldizem, fazei bem aos que vos odeiam, e orai pelos que vos maltratam e vos perseguem; para que sejais filhos do vosso Pai que está nos céus;",
+          "Porque faz que o seu sol se levante sobre maus e bons, e a chuva desça sobre justos e injustos.",
+          "Pois, se amardes os que vos amam, que galardão tereis? Não fazem os publicanos também o mesmo?",
+          "E, se saudardes unicamente os vossos irmãos, que fazeis de mais? Não fazem os publicanos também assim?",
+          "Sede vós pois perfeitos, como é perfeito o vosso Pai que está nos céus."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-4-42__amai-os-vossos-inimigos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ed57509ff58e073e642a74392c6dbfd10a7bfef1d420bf59d6f6cd302938b786",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-05.md"
+    },
+    {
+      "p": {
+        "key": "39-5-0",
+        "book": "Mateus",
+        "chapter": 6,
+        "start": 1,
+        "end": 4,
+        "title": "Dar aos Necessitados",
+        "identificacao": "Mateus 6:1–4 — Dar aos Necessitados",
+        "version": "acf",
+        "verses": [
+          "Guardai-vos de fazer a vossa esmola diante dos homens, para serdes vistos por eles; aliás, não tereis galardão junto de vosso Pai, que está nos céus.",
+          "Quando, pois, deres esmola, não faças tocar trombeta diante de ti, como fazem os hipócritas nas sinagogas e nas ruas, para serem glorificados pelos homens. Em verdade vos digo que já receberam o seu galardão.",
+          "Mas, quando tu deres esmola, não saiba a tua mão esquerda o que faz a tua direita;",
+          "Para que a tua esmola seja dada em secreto; e teu Pai, que vê em secreto, ele mesmo te recompensará publicamente."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-5-0__dar-aos-necessitados/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d591de2d9d798d9d5c57bf0ba18e3dc62675963818b876136f78d8ba158933b8",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-06.md"
+    },
+    {
+      "p": {
+        "key": "39-5-4",
+        "book": "Mateus",
+        "chapter": 6,
+        "start": 5,
+        "end": 15,
+        "title": "A Oração",
+        "identificacao": "Mateus 6:5–15 — A Oração",
+        "version": "acf",
+        "verses": [
+          "E, quando orares, não sejas como os hipócritas; pois se comprazem em orar em pé nas sinagogas, e às esquinas das ruas, para serem vistos pelos homens. Em verdade vos digo que já receberam o seu galardão.",
+          "Mas tu, quando orares, entra no teu aposento e, fechando a tua porta, ora a teu Pai que está em secreto; e teu Pai, que vê em secreto, te recompensará publicamente.",
+          "E, orando, não useis de vãs repetições, como os gentios, que pensam que por muito falarem serão ouvidos.",
+          "Não vos assemelheis, pois, a eles; porque vosso Pai sabe o que vos é necessário, antes de vós lho pedirdes.",
+          "Portanto, vós orareis assim: Pai nosso, que estás nos céus, santificado seja o teu nome;",
+          "Venha o teu reino, seja feita a tua vontade, assim na terra como no céu;",
+          "O pão nosso de cada dia nos dá hoje;",
+          "E perdoa-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores;",
+          "E não nos conduzas à tentação; mas livra-nos do mal; porque teu é o reino, e o poder, e a glória, para sempre. Amém.",
+          "Porque, se perdoardes aos homens as suas ofensas, também vosso Pai celestial vos perdoará a vós;",
+          "Se, porém, não perdoardes aos homens as suas ofensas, também vosso Pai vos não perdoará as vossas ofensas."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-5-4__a-oracao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b777b9352c9dcb7d801134fcc6b19e9f20809f6069afccd51d884f21ddd256f5",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-06.md"
+    },
+    {
+      "p": {
+        "key": "39-5-15",
+        "book": "Mateus",
+        "chapter": 6,
+        "start": 16,
+        "end": 18,
+        "title": "O Jejum",
+        "identificacao": "Mateus 6:16–18 — O Jejum",
+        "version": "acf",
+        "verses": [
+          "E, quando jejuardes, não vos mostreis contristados como os hipócritas; porque desfiguram os seus rostos, para que aos homens pareça que jejuam. Em verdade vos digo que já receberam o seu galardão.",
+          "Tu, porém, quando jejuares, unge a tua cabeça, e lava o teu rosto,",
+          "Para não pareceres aos homens que jejuas, mas a teu Pai, que está em secreto; e teu Pai, que vê em secreto, te recompensará publicamente."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-5-15__o-jejum/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "47a8546daadc1196e8664101dbc5eebe4cb47b76daa0ee4e38e1a7dfc1017762",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-06.md"
+    },
+    {
+      "p": {
+        "key": "39-5-18",
+        "book": "Mateus",
+        "chapter": 6,
+        "start": 19,
+        "end": 24,
+        "title": "Tesouros no Céu",
+        "identificacao": "Mateus 6:19–24 — Tesouros no Céu",
+        "version": "acf",
+        "verses": [
+          "Não ajunteis tesouros na terra, onde a traça e a ferrugem tudo consomem, e onde os ladrões minam e roubam;",
+          "Mas ajuntai tesouros no céu, onde nem a traça nem a ferrugem consomem, e onde os ladrões não minam nem roubam.",
+          "Porque onde estiver o vosso tesouro, aí estará também o vosso coração.",
+          "A candeia do corpo são os olhos; de sorte que, se os teus olhos forem bons, todo o teu corpo terá luz;",
+          "Se, porém, os teus olhos forem maus, o teu corpo será tenebroso. Se, portanto, a luz que em ti há são trevas, quão grandes serão tais trevas!",
+          "Ninguém pode servir a dois senhores; porque ou há de odiar um e amar o outro, ou se dedicará a um e desprezará o outro. Não podeis servir a Deus e a Mamom."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-5-18__tesouros-no-ceu/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "06f81ee9fdf9b1d0a5b75ede7ee24bc4cb782b7e1f27c5b9b51125597d2244bd",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-06.md"
+    },
+    {
+      "p": {
+        "key": "39-5-24",
+        "book": "Mateus",
+        "chapter": 6,
+        "start": 25,
+        "end": 34,
+        "title": "Não Andeis Ansiosos",
+        "identificacao": "Mateus 6:25–34 — Não Andeis Ansiosos",
+        "version": "acf",
+        "verses": [
+          "Por isso vos digo: Não andeis cuidadosos quanto à vossa vida, pelo que haveis de comer ou pelo que haveis de beber; nem quanto ao vosso corpo, pelo que haveis de vestir. Não é a vida mais do que o mantimento, e o corpo mais do que o vestuário?",
+          "Olhai para as aves do céu, que nem semeiam, nem segam, nem ajuntam em celeiros; e vosso Pai celestial as alimenta. Não tendes vós muito mais valor do que elas?",
+          "E qual de vós poderá, com todos os seus cuidados, acrescentar um côvado à sua estatura?",
+          "E, quanto ao vestuário, por que andais solícitos? Olhai para os lírios do campo, como eles crescem; não trabalham nem fiam;",
+          "E eu vos digo que nem mesmo Salomão, em toda a sua glória, se vestiu como qualquer deles.",
+          "Pois, se Deus assim veste a erva do campo, que hoje existe, e amanhã é lançada no forno, não vos vestirá muito mais a vós, homens de pouca fé?",
+          "Não andeis, pois, inquietos, dizendo: Que comeremos, ou que beberemos, ou com que nos vestiremos?",
+          "Porque todas estas coisas os gentios procuram. Decerto vosso Pai celestial bem sabe que necessitais de todas estas coisas;",
+          "Mas, buscai primeiro o reino de Deus, e a sua justiça, e todas estas coisas vos serão acrescentadas.",
+          "Não vos inquieteis, pois, pelo dia de amanhã, porque o dia de amanhã cuidará de si mesmo. Basta a cada dia o seu mal."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-5-24__nao-andeis-ansiosos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ac311955e2d0aabd5c50f9129986bd77db66fc6dc24e0d46f9eadf7d1d388d58",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-06.md"
+    },
+    {
+      "p": {
+        "key": "39-6-0",
+        "book": "Mateus",
+        "chapter": 7,
+        "start": 1,
+        "end": 6,
+        "title": "Não Julgueis",
+        "identificacao": "Mateus 7:1–6 — Não Julgueis",
+        "version": "acf",
+        "verses": [
+          "Não julgueis, para que não sejais julgados.",
+          "Porque com o juízo com que julgardes sereis julgados, e com a medida com que tiverdes medido vos hão de medir a vós.",
+          "E por que reparas tu no argueiro que está no olho do teu irmão, e não vês a trave que está no teu olho?",
+          "Ou como dirás a teu irmão: Deixa-me tirar o argueiro do teu olho, estando uma trave no teu?",
+          "Hipócrita, tira primeiro a trave do teu olho, e então cuidarás em tirar o argueiro do olho do teu irmão.",
+          "Não deis aos cães as coisas santas, nem deiteis aos porcos as vossas pérolas, não aconteça que as pisem com os pés e, voltando-se, vos despedacem."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-6-0__nao-julgueis/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "6d9065d57557bf4c1c0ff10d56397caba41af2380eff9e7bcd3a50098af36cbe",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-07.md"
+    },
+    {
+      "p": {
+        "key": "39-6-6",
+        "book": "Mateus",
+        "chapter": 7,
+        "start": 7,
+        "end": 12,
+        "title": "Pedi, Buscai, Batei",
+        "identificacao": "Mateus 7:7–12 — Pedi, Buscai, Batei",
+        "version": "acf",
+        "verses": [
+          "Pedi, e dar-se-vos-á; buscai, e encontrareis; batei, e abrir-se-vos-á.",
+          "Porque, aquele que pede, recebe; e, o que busca, encontra; e, ao que bate, abrir-se-lhe-á.",
+          "E qual dentre vós é o homem que, pedindo-lhe pão o seu filho, lhe dará uma pedra?",
+          "E, pedindo-lhe peixe, lhe dará uma serpente?",
+          "Se vós, pois, sendo maus, sabeis dar boas coisas aos vossos filhos, quanto mais vosso Pai, que está nos céus, dará bens aos que lhe pedirem?",
+          "Portanto, tudo o que vós quereis que os homens vos façam, fazei-lho também vós, porque esta é a lei e os profetas."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-6-6__pedi-buscai-batei/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "68a1861eda96e66f97e980654cedc170605e905fe702fe3846600cc309f9a568",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-07.md"
+    },
+    {
+      "p": {
+        "key": "39-6-12",
+        "book": "Mateus",
+        "chapter": 7,
+        "start": 13,
+        "end": 14,
+        "title": "A Porta Estreita",
+        "identificacao": "Mateus 7:13–14 — A Porta Estreita",
+        "version": "acf",
+        "verses": [
+          "Entrai pela porta estreita; porque larga é a porta, e espaçoso o caminho que conduz à perdição, e muitos são os que entram por ela;",
+          "E porque estreita é a porta, e apertado o caminho que leva à vida, e poucos há que a encontrem."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-6-12__a-porta-estreita/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ccdb8bbb54c2533b5f130791ee0417b2c7569e1616c9e1a4060940c9c67c8fdd",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-07.md"
+    },
+    {
+      "p": {
+        "key": "39-6-14",
+        "book": "Mateus",
+        "chapter": 7,
+        "start": 15,
+        "end": 23,
+        "title": "Os Falsos Profetas",
+        "identificacao": "Mateus 7:15–23 — Os Falsos Profetas",
+        "version": "acf",
+        "verses": [
+          "Acautelai-vos, porém, dos falsos profetas, que vêm até vós vestidos como ovelhas, mas, interiormente, são lobos devoradores.",
+          "Por seus frutos os conhecereis. Porventura colhem-se uvas dos espinheiros, ou figos dos abrolhos?",
+          "Assim, toda a árvore boa produz bons frutos, e toda a árvore má produz frutos maus.",
+          "Não pode a árvore boa dar maus frutos; nem a árvore má dar frutos bons.",
+          "Toda a árvore que não dá bom fruto corta-se e lança-se no fogo.",
+          "Portanto, pelos seus frutos os conhecereis.",
+          "Nem todo o que me diz: Senhor, Senhor! entrará no reino dos céus, mas aquele que faz a vontade de meu Pai, que está nos céus.",
+          "Muitos me dirão naquele dia: Senhor, Senhor, não profetizamos nós em teu nome? e em teu nome não expulsamos demônios? e em teu nome não fizemos muitas maravilhas?",
+          "E então lhes direi abertamente: Nunca vos conheci; apartai-vos de mim, vós que praticais a iniqüidade."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-6-14__os-falsos-profetas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "73ff7cd8efd139fd69641adeaf63e776c3c5c147898d788ed1b9603796a160c4",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-07.md"
+    },
+    {
+      "p": {
+        "key": "39-6-23",
+        "book": "Mateus",
+        "chapter": 7,
+        "start": 24,
+        "end": 29,
+        "title": "Os Dois Alicerces",
+        "identificacao": "Mateus 7:24–29 — Os Dois Alicerces",
+        "version": "acf",
+        "verses": [
+          "Todo aquele, pois, que escuta estas minhas palavras, e as pratica, assemelhá-lo-ei ao homem prudente, que edificou a sua casa sobre a rocha;",
+          "E desceu a chuva, e correram rios, e assopraram ventos, e combateram aquela casa, e não caiu, porque estava edificada sobre a rocha.",
+          "E aquele que ouve estas minhas palavras, e não as cumpre, compará-lo-ei ao homem insensato, que edificou a sua casa sobre a areia;",
+          "E desceu a chuva, e correram rios, e assopraram ventos, e combateram aquela casa, e caiu, e foi grande a sua queda.",
+          "E aconteceu que, concluindo Jesus este discurso, a multidão se admirou da sua doutrina;",
+          "Porquanto os ensinava como tendo autoridade; e não como os escribas."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-6-23__os-dois-alicerces/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "cc1355baa63761e278a358c02fc2b81cb5ef0889ef6560478f66c87b101c4139",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-07.md"
+    }
+  ],
+  "bookComplete": false
+}

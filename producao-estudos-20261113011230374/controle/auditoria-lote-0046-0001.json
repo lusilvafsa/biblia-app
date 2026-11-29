@@ -1,0 +1,141 @@
+{
+  "batch": "0046",
+  "resume0045SHA256": "d467061332d3325a012f8e155997efda3f57d8c25418168fa51dbfdd570105ae",
+  "resume0045State": {
+    "produced": 1410,
+    "pending": 606,
+    "next": "41-1-7"
+  },
+  "files": {
+    "progress1450": "controle/progresso-1450.json",
+    "progress1450SHA256": "f0d8f8bd7f67d272e987644ec8ef4d6911d1b174b927a3015986da37c39dd3cc",
+    "progress1490Exists": false,
+    "markdownManifest": "lucas/markdown-lote-0046/hashes-markdown-lote-0046.sha256",
+    "markdownManifestSHA256": "2f049cec3f222913809417aed91e4cd0ab1106dc13f6da9a848cbd34f50dbba8",
+    "markdownManifestEntriesVerified": 9,
+    "localChapterMarkdown": 8,
+    "downloadedFiles": [
+      {
+        "name": "lucas-capitulo-02.md",
+        "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0046/lucas-capitulo-02.md",
+        "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0046/lucas-capitulo-02.md",
+        "sha256": "3ab4d6c5b0ed273745d1508389f239a9dd8b65554966ad865461adbcbfbdae68",
+        "identical": true
+      },
+      {
+        "name": "lucas-capitulo-03.md",
+        "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0046/lucas-capitulo-03.md",
+        "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0046/lucas-capitulo-03.md",
+        "sha256": "ae7bb9550cd1f2cb5dfff862ae266da37c2837f340c1a925e3d1cbd11b2f4ce4",
+        "identical": true
+      },
+      {
+        "name": "lucas-capitulo-04.md",
+        "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0046/lucas-capitulo-04.md",
+        "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0046/lucas-capitulo-04.md",
+        "sha256": "55f02fd4f24e494cd2cbd995219e2f64323c47b1c4d157c5178ffa05f77a8eb5",
+        "identical": true
+      },
+      {
+        "name": "lucas-capitulo-05.md",
+        "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0046/lucas-capitulo-05.md",
+        "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0046/lucas-capitulo-05.md",
+        "sha256": "f4dcb6cd229fb277eb11bcd603349d2a3ba8fd27ac92be8f9b14e248358d90eb",
+        "identical": true
+      },
+      {
+        "name": "lucas-capitulo-06.md",
+        "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0046/lucas-capitulo-06.md",
+        "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0046/lucas-capitulo-06.md",
+        "sha256": "a0b5652b57347e683e5403b13f6888fe2ce659af92eaa5d98cf6dc6f50246767",
+        "identical": true
+      },
+      {
+        "name": "lucas-capitulo-07.md",
+        "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0046/lucas-capitulo-07.md",
+        "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0046/lucas-capitulo-07.md",
+        "sha256": "d3a621ac1b19d10b96f2816507b408021c133be4774b5eadbbb9412c80513b18",
+        "identical": true
+      },
+      {
+        "name": "lucas-capitulo-08.md",
+        "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0046/lucas-capitulo-08.md",
+        "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0046/lucas-capitulo-08.md",
+        "sha256": "40fbdeca4c23ba550a97599ad0054bb467217cd21a23a95a4290bd71ed029c2f",
+        "identical": true
+      },
+      {
+        "name": "lucas-capitulo-09-parcial.md",
+        "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0046/lucas-capitulo-09-parcial.md",
+        "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0046/lucas-capitulo-09-parcial.md",
+        "sha256": "543e75cc9194690b4ea2345ef1a6d5c50d74d07202ead9df023b7a5323b216f9",
+        "identical": true
+      },
+      {
+        "name": "relatorio-lote-0046.md",
+        "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0046/relatorio-lote-0046.md",
+        "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0046/relatorio-lote-0046.md",
+        "sha256": "ae9d35a97dc3a211c0f631ee4b7ebd9dfd62a35cfcde5996853d9bbfa454fe4e",
+        "identical": true
+      },
+      {
+        "name": "hashes-markdown-lote-0046.sha256",
+        "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0046/hashes-markdown-lote-0046.sha256",
+        "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0046/hashes-markdown-lote-0046.sha256",
+        "sha256": "2f049cec3f222913809417aed91e4cd0ab1106dc13f6da9a848cbd34f50dbba8",
+        "identical": true
+      },
+      {
+        "name": "indice-lote-0046.json",
+        "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/lucas/markdown-lote-0046/indice-lote-0046.json",
+        "download": "/storage/emulated/0/Download/estudos-titulos-biblia/lucas/lote-0046/indice-lote-0046.json",
+        "sha256": "ff1c11bceecadc2fe2a60698e95cb2e159252596120d3343df38ccf398a2caf2",
+        "identical": true
+      }
+    ]
+  },
+  "candidateCount": 40,
+  "validatedCount": 40,
+  "uniqueKeys": 40,
+  "firstKey": "41-1-7",
+  "lastKey": "41-8-27",
+  "nextKey": "41-8-36",
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "81097e2936c3963459d51129fd261ff8db016321348064bfa98ad3c9385e86b2",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa"
+  },
+  "officialMatchResume0045": true,
+  "duplications": [],
+  "gaps": [],
+  "candidatesWithoutMarkdown": [],
+  "exportsMissingFromManifest": [],
+  "correctionCandidates": [],
+  "errors": [
+    {
+      "operation": "sha256sum ../../www/data/{titleStudies.js,verseCommentaryExtra.js,js/features/bible/reader.js}",
+      "cause": "cwd era a raiz da pasta de produção; ../../www resolvia para /data/data/com.termux/files/home/www, fora da raiz real do projeto.",
+      "exactShellError": "sha256sum: ../../www/data/titleStudies.js: No such file or directory\nsha256sum: ../../www/data/verseCommentaryExtra.js: No such file or directory\nsha256sum: ../../www/js/features/bible/reader.js: No such file or directory",
+      "correction": "Executado da raiz do projeto, usando caminhos project-relative; hashes conferidos contra RETOMADA-0045."
+    },
+    {
+      "operation": "markdown export Node, tentativa inicial",
+      "cause": "require relativo incorreto para cwd da raiz de produção: ../../scripts deveria ser ../scripts.",
+      "exactError": "Error: Cannot find module '../../scripts/title-studies/core.cjs'\nRequire stack:\n- /data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/[stdin]\n    at [stdin]:1:132 { code: 'MODULE_NOT_FOUND' }",
+      "correction": "A chamada posterior corrigiu o require para ../scripts/title-studies/core.cjs; exportação criada."
+    },
+    {
+      "operation": "primeiro Node da auditoria de entrada",
+      "cause": "cwd estava em controle, mas os nomes passados já começavam com controle/, duplicando o segmento.",
+      "exactError": "Error: ENOENT: no such file or directory, open 'controle/marcos-lote0045-01.json'\n    at Object.readFileSync (node:fs:624:20)\n    at [stdin]:3:189",
+      "correction": "A tentativa subsequente usou nomes relativos ao cwd; no lote 0046, a auditoria final passou com 40 chaves únicas e zero falhas."
+    },
+    {
+      "operation": "Bad Request final",
+      "cause": "Não há mensagem capturada no stderr dos comandos, arquivo de execução ou logs do lote. A resposta exata parece ter ocorrido fora do processo de shell; sua origem e payload não podem ser determinados pelas evidências disponíveis.",
+      "effect": "A auditoria do filesystem confirma que os 40 candidatos e os 8 Markdown locais já estavam gravados; faltavam cópias Downloads e controles finais. Não atribuir uma causa técnica especulativa."
+    }
+  ],
+  "allCandidateRecordsPreserved": true,
+  "officialFilesModified": false
+}

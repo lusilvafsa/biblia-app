@@ -1,0 +1,221 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "bookIndex": 1,
+      "studies": 81,
+      "chapters": 40,
+      "markdownFiles": 41,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "Levítico",
+      "bookIndex": 2,
+      "studies": 40,
+      "chapters": 27,
+      "markdownFiles": 28,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "Números",
+      "bookIndex": 3,
+      "studies": 56,
+      "chapters": 36,
+      "markdownFiles": 37,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "Deuteronômio",
+      "bookIndex": 4,
+      "studies": 65,
+      "chapters": 34,
+      "markdownFiles": 35,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "Josué",
+      "bookIndex": 5,
+      "studies": 34,
+      "chapters": 24,
+      "markdownFiles": 25,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "Juízes",
+      "bookIndex": 6,
+      "studies": 32,
+      "chapters": 21,
+      "markdownFiles": 22,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "Rute",
+      "bookIndex": 7,
+      "studies": 6,
+      "chapters": 4,
+      "markdownFiles": 5,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "1 Samuel",
+      "bookIndex": 8,
+      "studies": 38,
+      "chapters": 31,
+      "markdownFiles": 32,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "2 Samuel",
+      "bookIndex": 9,
+      "studies": 33,
+      "chapters": 24,
+      "markdownFiles": 25,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "1 Reis",
+      "bookIndex": 10,
+      "studies": 47,
+      "chapters": 22,
+      "markdownFiles": 23,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "2 Reis",
+      "bookIndex": 11,
+      "studies": 51,
+      "chapters": 25,
+      "markdownFiles": 26,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "1 Crônicas",
+      "bookIndex": 12,
+      "studies": 38,
+      "chapters": 29,
+      "markdownFiles": 30,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "2 Crônicas",
+      "bookIndex": 13,
+      "studies": 47,
+      "chapters": 36,
+      "markdownFiles": 37,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "Esdras",
+      "bookIndex": 14,
+      "studies": 15,
+      "chapters": 10,
+      "markdownFiles": 11,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "Neemias",
+      "bookIndex": 15,
+      "studies": 21,
+      "chapters": 13,
+      "markdownFiles": 14,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "Ester",
+      "bookIndex": 16,
+      "studies": 14,
+      "chapters": 10,
+      "markdownFiles": 11,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    },
+    {
+      "book": "Jó",
+      "bookIndex": 17,
+      "studies": 37,
+      "chapters": 42,
+      "markdownFiles": 43,
+      "errors": 0,
+      "warnings": 0,
+      "hashesVerified": true
+    }
+  ],
+  "producedFinalized": 655,
+  "validatedFinalized": 655,
+  "chapterMarkdown": 428,
+  "bookReports": 17,
+  "markdownVerified": 445,
+  "additionalSourceNotes": {
+    "path": "/storage/emulated/0/Download/estudos-titulos-biblia/1-cronicas/observacoes-fonte.v1.md",
+    "sha256": "1e5611c3130ab6ee8bc20b3cee3b69715c26c8782268c39a541ab804df3757b5",
+    "verified": true,
+    "sourcePending": 1
+  },
+  "pendingToProduce": 1361,
+  "pendingEditorial": 655,
+  "nextBook": {
+    "book": "Salmos",
+    "key": "18-0-0",
+    "expected": 150
+  },
+  "preexistingFilesChecked": 2727,
+  "concurrentChanges": [
+    {
+      "path": "www/data/verseCommentaryExtra.js",
+      "initial": "532aa8017093930f09b0ba85fedeb1d3bca3d51f26c3b4568e6290508a9f3266",
+      "observed": "4f00aaee3ca036a62afcd29a62c9b68a4637496190b735e4bb53fd556dfa1271",
+      "authorized": false
+    }
+  ],
+  "failures": [
+    {
+      "path": "www/data/verseCommentaryExtra.js",
+      "initial": "532aa8017093930f09b0ba85fedeb1d3bca3d51f26c3b4568e6290508a9f3266",
+      "observed": "4f00aaee3ca036a62afcd29a62c9b68a4637496190b735e4bb53fd556dfa1271",
+      "authorized": false
+    }
+  ],
+  "genesisReference": {
+    "candidatesVerified": 83,
+    "markdownVerified": 50,
+    "archiveSHA256": "ed92de97e805c13f288023d443d301d03bee9f8fd8cb6cae7959425061b4f0ef"
+  },
+  "officialTitleStudiesSHA256": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+  "officialVerseCommentarySHA256": "4f00aaee3ca036a62afcd29a62c9b68a4637496190b735e4bb53fd556dfa1271",
+  "leviticus": "Manifesto original vazio preservado e adicional verificado; divergência documentada e autorizada.",
+  "sourcePending": [
+    "1 Crônicas 3:12: sequência local Amazias–Jotão sem Azarias; observação adicional entregue."
+  ],
+  "policy": "Somente arquivos novos de produção; sem incorporações, Git, publicação, build ou APK."
+}

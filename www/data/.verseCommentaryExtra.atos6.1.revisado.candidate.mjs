@@ -1,0 +1,9 @@
+export const VERSE_COMMENTARY_EXTRA = {
+  "43-5-0": {
+    ref: "Atos 6:1",
+    explicacao: "O crescimento da comunidade cristã trouxe novos desafios à organização do cuidado entre os irmãos. Os judeus de língua grega começaram a reclamar porque suas viúvas estavam sendo negligenciadas na distribuição diária de assistência. O problema revela que, mesmo em uma comunidade marcada pela fé e pela comunhão, poderiam surgir desigualdades no atendimento às pessoas necessitadas. A reclamação não deve ser vista apenas como uma disputa entre grupos, mas como um alerta sobre a responsabilidade de cuidar de todos com justiça e consideração.",
+    contexto: "A igreja em Jerusalém estava crescendo, e os discípulos compartilhavam recursos para atender às necessidades dos mais vulneráveis. Entre eles estavam as viúvas, que dependiam especialmente da assistência comunitária. Os judeus de língua grega perceberam que suas viúvas não recebiam o mesmo cuidado que as viúvas dos hebreus. Essa situação prepara o cenário para a decisão dos apóstolos no restante do capítulo: organizar melhor o serviço para que a assistência fosse realizada de maneira justa, sem abandonar a dedicação à oração e ao ministério da Palavra.",
+    aplicacao: "O crescimento de uma igreja ou comunidade precisa ser acompanhado por responsabilidade, organização e atenção às necessidades de cada pessoa. Não basta demonstrar união em palavras; é necessário agir com justiça, evitando favoritismos e reconhecendo aqueles que podem estar sendo esquecidos. O exemplo também nos ensina a ouvir reclamações legítimas com seriedade e buscar soluções que preservem a comunhão e a dignidade de todos.",
+    conceitos: "Crescimento da igreja; Discípulos; Judeus de língua grega; Hebreus; Viúvas; Assistência aos necessitados; Distribuição diária; Justiça; Igualdade; Comunhão; Organização da igreja"
+  }
+};

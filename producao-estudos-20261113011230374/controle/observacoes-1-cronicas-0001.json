@@ -1,0 +1,11 @@
+{
+  "book": "1 Crônicas",
+  "sourceReview": [
+    {
+      "passage": "1 Crônicas 3:12",
+      "observed": "De quem foi filho Amazias; de quem foi filho Jotão;",
+      "note": "O dado ACF local apresenta a sequência Amazias–Jotão, sem Azarias; 2 Reis 15:1–7 identifica Azarias como filho de Amazias e pai de Jotão. Registrar para auditoria da fonte; não corrigir o arquivo oficial nem completar o texto-base silenciosamente."
+    }
+  ],
+  "scope": "Observação dos dados de origem, distinta dos resultados do validador estrutural."
+}

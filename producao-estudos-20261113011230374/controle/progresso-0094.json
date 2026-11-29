@@ -1,0 +1,24 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 13,
+      "expected": 40
+    }
+  ],
+  "produced": 94,
+  "validated": 94,
+  "pending": 1922,
+  "next": {
+    "book": "Levítico",
+    "key": "2-7-0",
+    "identificacao": "Levítico 8:1–36 — A Consagração de Arão e Seus Filhos"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

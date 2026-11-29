@@ -1,0 +1,24 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    }
+  ],
+  "produced": 121,
+  "validated": 121,
+  "pending": 1895,
+  "next": {
+    "book": "Números",
+    "key": "3-0-0",
+    "identificacao": "Números 1:1–54 — O Primeiro Recenseamento"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

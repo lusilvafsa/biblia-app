@@ -4742,3 +4742,161 @@ img.icon-glyph {
     min-height: 40px;
   }
 }
+
+
+/* Marcadores: fundo colorido com melhor espaçamento interno */
+.favorite-verse-highlighted {
+  background-color: var(--highlight-color);
+  color: #17243a;
+  border: 0;
+  border-radius: 12px;
+  padding: 10px 12px;
+  line-height: 1.5;
+}
+
+.favorite-verse.favorite-verse-highlighted strong,
+.favorite-verse.favorite-verse-highlighted span {
+  color: #17243a;
+  font-weight: 600;
+}
+
+/* Marcadores: bloco de anotação com melhor leitura */
+.favorite-note {
+  margin: 8px 0 4px;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #17243a;
+  line-height: 1.6;
+}
+
+.favorite-note p {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+
+/* Marcadores: favoritos com espaçamento e cantos arredondados */
+.favorites-page .favorite-verse:not(.favorite-verse-highlighted) {
+  background: var(--navy-light);
+  color: var(--text-primary);
+  border: 0;
+  border-radius: 12px;
+  padding: 10px 12px;
+  line-height: 1.5;
+}
+
+
+/* Marcadores: cores próprias para favoritos e anotações */
+.favorite-card-tags .tag-chip-favorite {
+  background: #f8d7df;
+  border-color: #e9aeba;
+  color: #76283b;
+}
+
+.favorite-card-tags .tag-chip-note {
+  background: #f6e6b8;
+  border-color: #dfc47d;
+  color: #705116;
+}
+
+/* Histórico: livro e totalizador alinhados na mesma linha */
+.read-history-book-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 16px 0 10px;
+}
+
+.read-history-book-heading h3 {
+  margin: 0;
+}
+
+.read-history-book-total {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+
+/* Marcadores: fundo do versículo conforme o tipo */
+.favorites-page .favorite-verse.favorite-verse-favorite {
+  background: #f8d7df;
+  color: #76283b;
+}
+
+.favorites-page .favorite-verse.favorite-verse-note {
+  background: #f6e6b8;
+  color: #705116;
+}
+
+.favorites-page .favorite-verse.favorite-verse-favorite-note {
+  background: #e9def5;
+  color: #49345f;
+}
+
+.favorites-page .favorite-verse.favorite-verse-favorite strong,
+.favorites-page .favorite-verse.favorite-verse-favorite span {
+  color: #76283b;
+}
+
+.favorites-page .favorite-verse.favorite-verse-note strong,
+.favorites-page .favorite-verse.favorite-verse-note span {
+  color: #705116;
+}
+
+.favorites-page .favorite-verse.favorite-verse-favorite-note strong,
+.favorites-page .favorite-verse.favorite-verse-favorite-note span {
+  color: #49345f;
+}
+
+/* Histórico: separação entre referência e botões dos versículos */
+.read-history-card h3 {
+  margin: 0 0 12px;
+}
+
+.read-history-verses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.read-history-verse {
+  margin: 0;
+}
+
+
+/* Imagem do anjo no cartão Assistente Bíblico */
+#perfilUsoAssistente .streak-flame .assistant-angel-image {
+  display: block;
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Padronização das iniciais dos títulos dos cartões */
+.menu-item .menu-title,
+.plan-info h4,
+.prayer-card h4,
+.streak-info h4,
+.read-history-page .section-heading h2,
+.read-history-book-heading h3,
+.read-history-card h3,
+.favorites-page h2,
+.favorites-page h3 {
+  text-transform: capitalize;
+}
+
+
+/* Histórico: separação visual entre capítulos registrados */
+.read-history-card {
+  margin-bottom: 14px;
+}
+
+.read-history-card:last-child {
+  margin-bottom: 0;
+}

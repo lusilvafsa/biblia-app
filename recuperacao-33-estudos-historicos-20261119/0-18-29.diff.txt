@@ -1,0 +1,7 @@
+    +  '0-18-29': {
+    +    ref: 'Gênesis 19:30',
+    +    explicacao: 'Ló deixa Zoar e sobe para as montanhas com as duas filhas, passando a viver numa caverna.',
+    +    contexto: 'Embora Zoar tenha sido poupada a pedido de Ló, ele ainda teme permanecer ali.',
+    +    aplicacao: 'Sobreviver a uma catástrofe não elimina o medo nem os efeitos duradouros do trauma.',
+    +    conceitos: 'A caverna é apresentada como abrigo isolado; o texto não informa quanto tempo a família ficou ali.',
+    +  },

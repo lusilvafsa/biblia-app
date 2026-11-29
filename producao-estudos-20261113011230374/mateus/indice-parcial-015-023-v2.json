@@ -1,0 +1,1121 @@
+{
+  "book": "Mateus",
+  "bookIndex": 39,
+  "first": 15,
+  "last": 23,
+  "expected": 136,
+  "producedSoFar": 111,
+  "exported": 38,
+  "pending": 25,
+  "editorialPending": 38,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/markdown-parcial-015-023",
+  "slug": "mateus",
+  "manifestName": "hashes-parcial-015-023.sha256",
+  "manifestSHA256": "dd9aba41bb30e526b8ddaae575c8b23ceb04e8f4749ac553e2ee7fa164fb06fc",
+  "files": {
+    "mateus-capitulo-15.md": "44710f5557ab6b57603aa2f4979cb2581eba727ce1b0bdcfdf41438fc43ea9c3",
+    "mateus-capitulo-16.md": "b7ad726937e19447059383f843a9fe891efd7602e78bd47da8478205b1bcb134",
+    "mateus-capitulo-17.md": "7e12108bdc9df6042f1f8bd3c9592ef7d12c1195e3b39174a331ecea0c72cf88",
+    "mateus-capitulo-18.md": "6cb27372fe063848528e473c63487d681f6ea9f04e7b3293a1455b7bce860162",
+    "mateus-capitulo-19.md": "bb724325dd6d6eb2b773a7b1e32e7917f95bea54bda6ef987ce23cd7662f18cc",
+    "mateus-capitulo-20.md": "8b6a1ca7411d03af15e674a3f9dfb511b0cae3ff7f4e56cc0bf15654f021c381",
+    "mateus-capitulo-21.md": "99e46a80bf07af9c05b265c206045d4becdde5a8fd1b37486a4a91dba8627452",
+    "mateus-capitulo-22.md": "b575626ff233464045d6ebdf803fa167f32ccfa8bb1fd30ac1765286db6be9c9",
+    "mateus-capitulo-23.md": "efdb68210cc52a4b61a2b1d47f50b63ccc32590b1a58e2061207bdde742b0797",
+    "relatorio-parcial-015-023.md": "81672abc9847a02e2271da1af4b863a624daa595cb5dfec1c4463a4036849efc"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "39-14-0",
+        "book": "Mateus",
+        "chapter": 15,
+        "start": 1,
+        "end": 20,
+        "title": "A Tradição dos Anciãos",
+        "identificacao": "Mateus 15:1–20 — A Tradição dos Anciãos",
+        "version": "acf",
+        "verses": [
+          "Então chegaram ao pé de Jesus uns escribas e fariseus de Jerusalém, dizendo:",
+          "Por que transgridem os teus discípulos a tradição dos anciãos? pois não lavam as mãos quando comem pão.",
+          "Ele, porém, respondendo, disse-lhes: Por que transgredis vós, também, o mandamento de Deus pela vossa tradição?",
+          "Porque Deus ordenou, dizendo: Honra a teu pai e a tua mãe; e: Quem maldisser ao pai ou à mãe, certamente morrerá.",
+          "Mas vós dizeis: Qualquer que disser ao pai ou à mãe: É oferta ao Senhor o que poderias aproveitar de mim; esse não precisa honrar nem a seu pai nem a sua mãe,",
+          "E assim invalidastes, pela vossa tradição, o mandamento de Deus.",
+          "Hipócritas, bem profetizou Isaías a vosso respeito, dizendo:",
+          "Este povo se aproxima de mim com a sua boca e me honra com os seus lábios, mas o seu coração está longe de mim.",
+          "Mas, em vão me adoram, ensinando doutrinas que são preceitos dos homens.",
+          "E, chamando a si a multidão, disse-lhes: Ouvi, e entendei:",
+          "O que contamina o homem não é o que entra na boca, mas o que sai da boca, isso é o que contamina o homem.",
+          "Então, acercando-se dele os seus discípulos, disseram-lhe: Sabes que os fariseus, ouvindo essas palavras, se escandalizaram?",
+          "Ele, porém, respondendo, disse: Toda a planta, que meu Pai celestial não plantou, será arrancada.",
+          "Deixai-os; são cegos condutores de cegos. Ora, se um cego guiar outro cego, ambos cairão na cova.",
+          "E Pedro, tomando a palavra, disse-lhe: Explica-nos essa parábola.",
+          "Jesus, porém, disse: Até vós mesmos estais ainda sem entender?",
+          "Ainda não compreendeis que tudo o que entra pela boca desce para o ventre, e é lançado fora?",
+          "Mas, o que sai da boca, procede do coração, e isso contamina o homem.",
+          "Porque do coração procedem os maus pensamentos, mortes, adultérios, fornicação, furtos, falsos testemunhos e blasfêmias.",
+          "São estas coisas que contaminam o homem; mas comer sem lavar as mãos, isso não contamina o homem."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-14-0__a-tradicao-dos-anciaos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "fc90e4878cf2573d303d2080b680feda83fa4d211df2baaee4df53c652110fd7",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-15.md"
+    },
+    {
+      "p": {
+        "key": "39-14-20",
+        "book": "Mateus",
+        "chapter": 15,
+        "start": 21,
+        "end": 28,
+        "title": "A Fé da Mulher Cananeia",
+        "identificacao": "Mateus 15:21–28 — A Fé da Mulher Cananeia",
+        "version": "acf",
+        "verses": [
+          "E, partindo Jesus dali, foi para as partes de Tiro e de Sidom.",
+          "E eis que uma mulher cananéia, que saíra daquelas cercanias, clamou, dizendo: Senhor, Filho de Davi, tem misericórdia de mim, que minha filha está miseravelmente endemoninhada.",
+          "Mas ele não lhe respondeu palavra. E os seus discípulos, chegando ao pé dele, rogaram-lhe, dizendo: Despede-a, que vem gritando atrás de nós.",
+          "E ele, respondendo, disse: Eu não fui enviado senão às ovelhas perdidas da casa de Israel.",
+          "Então chegou ela, e adorou-o, dizendo: Senhor, socorre-me!",
+          "Ele, porém, respondendo, disse: Não é bom pegar no pão dos filhos e deitá-lo aos cachorrinhos.",
+          "E ela disse: Sim, Senhor, mas também os cachorrinhos comem das migalhas que caem da mesa dos seus senhores.",
+          "Então respondeu Jesus, e disse-lhe: Ó mulher, grande é a tua fé! Seja isso feito para contigo como tu desejas. E desde aquela hora a sua filha ficou sã."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-14-20__a-fe-da-mulher-cananeia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "5c63758790414d6296b09bbaa18a7b8e47b33a7ff33366704b8968d00a83a521",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-15.md"
+    },
+    {
+      "p": {
+        "key": "39-14-28",
+        "book": "Mateus",
+        "chapter": 15,
+        "start": 29,
+        "end": 31,
+        "title": "Jesus Cura Muitos",
+        "identificacao": "Mateus 15:29–31 — Jesus Cura Muitos",
+        "version": "acf",
+        "verses": [
+          "Partindo Jesus dali, chegou ao pé do mar da Galiléia, e, subindo a um monte, assentou-se lá.",
+          "E veio ter com ele grandes multidões, que traziam coxos, cegos, mudos, aleijados, e outros muitos, e os puseram aos pés de Jesus, e ele os sarou,",
+          "De tal sorte, que a multidão se maravilhou vendo os mudos a falar, os aleijados sãos, os coxos a andar, e os cegos a ver; e glorificava o Deus de Israel."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-14-28__jesus-cura-muitos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3eb8f9e9fbe0667741956f0b4eac416aceb756041a7dfa80ce06af31eba7bc38",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-15.md"
+    },
+    {
+      "p": {
+        "key": "39-14-31",
+        "book": "Mateus",
+        "chapter": 15,
+        "start": 32,
+        "end": 39,
+        "title": "A Alimentação dos Quatro Mil",
+        "identificacao": "Mateus 15:32–39 — A Alimentação dos Quatro Mil",
+        "version": "acf",
+        "verses": [
+          "E Jesus, chamando os seus discípulos, disse: Tenho compaixão da multidão, porque já está comigo há três dias, e não tem o que comer; e não quero despedi-la em jejum, para que não desfaleça no caminho.",
+          "E os seus discípulos disseram-lhe: De onde nos viriam, num deserto, tantos pães, para saciar tal multidão?",
+          "E Jesus disse-lhes: Quantos pães tendes? E eles disseram: Sete, e uns poucos de peixinhos.",
+          "Então mandou à multidão que se assentasse no chão,",
+          "E, tomando os sete pães e os peixes, e dando graças, partiu-os, e deu-os aos seus discípulos, e os discípulos à multidão.",
+          "E todos comeram e se saciaram; e levantaram, do que sobejou, sete cestos cheios de pedaços.",
+          "Ora, os que tinham comido eram quatro mil homens, além de mulheres e crianças.",
+          "E, tendo despedido a multidão, entrou no barco, e dirigiu-se ao território de Magadã."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-14-31__a-alimentacao-dos-quatro-mil/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "bb5f4f87533fc839a1ded1f556322b0c867330df0b9d18663865dbb02253d35f",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-15.md"
+    },
+    {
+      "p": {
+        "key": "39-15-0",
+        "book": "Mateus",
+        "chapter": 16,
+        "start": 1,
+        "end": 4,
+        "title": "O Pedido de um Sinal",
+        "identificacao": "Mateus 16:1–4 — O Pedido de um Sinal",
+        "version": "acf",
+        "verses": [
+          "E, chegando-se os fariseus e os saduceus, para o tentarem, pediram-lhe que lhes mostrasse algum sinal do céu.",
+          "Mas ele, respondendo, disse-lhes: Quando é chegada a tarde, dizeis: Haverá bom tempo, porque o céu está rubro.",
+          "E, pela manhã: Hoje haverá tempestade, porque o céu está de um vermelho sombrio. Hipócritas, sabeis discernir a face do céu, e não conheceis os sinais dos tempos?",
+          "Uma geração má e adúltera pede um sinal, e nenhum sinal lhe será dado, senão o sinal do profeta Jonas. E, deixando-os, retirou-se."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-15-0__o-pedido-de-um-sinal/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "cf84e12f802bb2753b96055b246773115f8c237380a363637390be71787e6d9e",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-16.md"
+    },
+    {
+      "p": {
+        "key": "39-15-4",
+        "book": "Mateus",
+        "chapter": 16,
+        "start": 5,
+        "end": 12,
+        "title": "O Fermento dos Fariseus",
+        "identificacao": "Mateus 16:5–12 — O Fermento dos Fariseus",
+        "version": "acf",
+        "verses": [
+          "E, passando seus discípulos para o outro lado, tinham-se esquecido de trazer pão.",
+          "E Jesus disse-lhes: Adverti, e acautelai-vos do fermento dos fariseus e saduceus.",
+          "E eles arrazoavam entre si, dizendo: É porque não trouxemos pão.",
+          "E Jesus, percebendo isso, disse: Por que arrazoais entre vós, homens de pouca fé, sobre o não terdes trazido pão?",
+          "Não compreendeis ainda, nem vos lembrais dos cinco pães para cinco mil homens, e de quantas alcofas levantastes?",
+          "Nem dos sete pães para quatro mil, e de quantos cestos levantastes?",
+          "Como não compreendestes que não vos falei a respeito do pão, mas que vos guardásseis do fermento dos fariseus e saduceus?",
+          "Então compreenderam que não dissera que se guardassem do fermento do pão, mas da doutrina dos fariseus."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-15-4__o-fermento-dos-fariseus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "28ef0d68dc9af0c31528943a5314642fa29e7ab2348e399612ca27b78bf058dc",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-16.md"
+    },
+    {
+      "p": {
+        "key": "39-15-12",
+        "book": "Mateus",
+        "chapter": 16,
+        "start": 13,
+        "end": 20,
+        "title": "A Confissão de Pedro",
+        "identificacao": "Mateus 16:13–20 — A Confissão de Pedro",
+        "version": "acf",
+        "verses": [
+          "E, chegando Jesus às partes de Cesaréia de Filipe, interrogou os seus discípulos, dizendo: Quem dizem os homens ser o Filho do homem?",
+          "E eles disseram: Uns, João o Batista; outros, Elias; e outros, Jeremias, ou um dos profetas.",
+          "Disse-lhes ele: E vós, quem dizeis que eu sou?",
+          "E Simão Pedro, respondendo, disse: Tu és o Cristo, o Filho do Deus vivo.",
+          "E Jesus, respondendo, disse-lhe: Bem-aventurado és tu, Simão Barjonas, porque to não revelou a carne e o sangue, mas meu Pai, que está nos céus.",
+          "Pois também eu te digo que tu és Pedro, e sobre esta pedra edificarei a minha igreja, e as portas do inferno não prevalecerão contra ela;",
+          "E eu te darei as chaves do reino dos céus; e tudo o que ligares na terra será ligado nos céus, e tudo o que desligares na terra será desligado nos céus.",
+          "Então mandou aos seus discípulos que a ninguém dissessem que ele era Jesus o Cristo."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-15-12__a-confissao-de-pedro/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3ea9938783c41d375da2536f26c553bbecdc263a38bf131a759dafdd3fede248",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-16.md"
+    },
+    {
+      "p": {
+        "key": "39-15-20",
+        "book": "Mateus",
+        "chapter": 16,
+        "start": 21,
+        "end": 28,
+        "title": "Jesus Anuncia Sua Morte",
+        "identificacao": "Mateus 16:21–28 — Jesus Anuncia Sua Morte",
+        "version": "acf",
+        "verses": [
+          "Desde então começou Jesus a mostrar aos seus discípulos que convinha ir a Jerusalém, e padecer muitas coisas dos anciãos, e dos principais dos sacerdotes, e dos escribas, e ser morto, e ressuscitar ao terceiro dia.",
+          "E Pedro, tomando-o de parte, começou a repreendê-lo, dizendo: Senhor, tem compaixão de ti; de modo nenhum te acontecerá isso.",
+          "Ele, porém, voltando-se, disse a Pedro: Para trás de mim, Satanás, que me serves de escândalo; porque não compreendes as coisas que são de Deus, mas só as que são dos homens.",
+          "Então disse Jesus aos seus discípulos: Se alguém quiser vir após mim, renuncie-se a si mesmo, tome sobre si a sua cruz, e siga-me;",
+          "Porque aquele que quiser salvar a sua vida, perdê-la-á, e quem perder a sua vida por amor de mim, achá-la-á.",
+          "Pois que aproveita ao homem ganhar o mundo inteiro, se perder a sua alma? Ou que dará o homem em recompensa da sua alma?",
+          "Porque o Filho do homem virá na glória de seu Pai, com os seus anjos; e então dará a cada um segundo as suas obras.",
+          "Em verdade vos digo que alguns há, dos que aqui estão, que não provarão a morte até que vejam vir o Filho do homem no seu reino."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-15-20__jesus-anuncia-sua-morte/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "1002b8a289e1e06bbeed551ad97a90f9a0814431d8aed2b380914fc46a90f01e",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-16.md"
+    },
+    {
+      "p": {
+        "key": "39-16-0",
+        "book": "Mateus",
+        "chapter": 17,
+        "start": 1,
+        "end": 13,
+        "title": "A Transfiguração",
+        "identificacao": "Mateus 17:1–13 — A Transfiguração",
+        "version": "acf",
+        "verses": [
+          "Seis dias depois, tomou Jesus consigo a Pedro, e a Tiago, e a João, seu irmão, e os conduziu em particular a um alto monte,",
+          "E transfigurou-se diante deles; e o seu rosto resplandeceu como o sol, e as suas vestes se tornaram brancas como a luz.",
+          "E eis que lhes apareceram Moisés e Elias, falando com ele.",
+          "E Pedro, tomando a palavra, disse a Jesus: Senhor, bom é estarmos aqui; se queres, façamos aqui três tabernáculos, um para ti, um para Moisés, e um para Elias.",
+          "E, estando ele ainda a falar, eis que uma nuvem luminosa os cobriu. E da nuvem saiu uma voz que dizia: Este é o meu amado Filho, em quem me comprazo; escutai-o.",
+          "E os discípulos, ouvindo isto, caíram sobre os seus rostos, e tiveram grande medo.",
+          "E, aproximando-se Jesus, tocou-lhes, e disse: Levantai-vos, e não tenhais medo.",
+          "E, erguendo eles os olhos, ninguém viram senão unicamente a Jesus.",
+          "E, descendo eles do monte, Jesus lhes ordenou, dizendo: A ninguém conteis a visão, até que o Filho do homem seja ressuscitado dentre os mortos.",
+          "E os seus discípulos o interrogaram, dizendo: Por que dizem então os escribas que é mister que Elias venha primeiro?",
+          "E Jesus, respondendo, disse-lhes: Em verdade Elias virá primeiro, e restaurará todas as coisas;",
+          "Mas digo-vos que Elias já veio, e não o conheceram, mas fizeram-lhe tudo o que quiseram. Assim farão eles também padecer o Filho do homem.",
+          "Então entenderam os discípulos que lhes falara de João o Batista."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-16-0__a-transfiguracao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "5acbcd47b3b72dc8a93c7d4b880daca50083b740b06fc995a9fe56e84277e052",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-17.md"
+    },
+    {
+      "p": {
+        "key": "39-16-13",
+        "book": "Mateus",
+        "chapter": 17,
+        "start": 14,
+        "end": 21,
+        "title": "A Cura de um Menino Endemoninhado",
+        "identificacao": "Mateus 17:14–21 — A Cura de um Menino Endemoninhado",
+        "version": "acf",
+        "verses": [
+          "E, quando chegaram à multidão, aproximou-se-lhe um homem, pondo-se de joelhos diante dele, e dizendo:",
+          "Senhor, tem misericórdia de meu filho, que é lunático e sofre muito; pois muitas vezes cai no fogo, e muitas vezes na água;",
+          "E trouxe-o aos teus discípulos; e não puderam curá-lo.",
+          "E Jesus, respondendo, disse: Ó geração incrédula e perversa! até quando estarei eu convosco, e até quando vos sofrerei? Trazeimo aqui.",
+          "E, repreendeu Jesus o demônio, que saiu dele, e desde aquela hora o menino sarou.",
+          "Então os discípulos, aproximando-se de Jesus em particular, disseram: Por que não pudemos nós expulsá-lo?",
+          "E Jesus lhes disse: Por causa de vossa incredulidade; porque em verdade vos digo que, se tiverdes fé como um grão de mostarda, direis a este monte: Passa daqui para acolá, e há de passar; e nada vos será impossível.",
+          "Mas esta casta de demônios não se expulsa senão pela oração e pelo jejum."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-16-13__a-cura-de-um-menino-endemoninhado/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0603f96e098962383202dacd9b8a882ff46b14d5eda7fbeeb7ef13300ef52dee",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-17.md"
+    },
+    {
+      "p": {
+        "key": "39-16-21",
+        "book": "Mateus",
+        "chapter": 17,
+        "start": 22,
+        "end": 23,
+        "title": "Segundo Anúncio da Paixão",
+        "identificacao": "Mateus 17:22–23 — Segundo Anúncio da Paixão",
+        "version": "acf",
+        "verses": [
+          "Ora, achando-se eles na Galiléia, disse-lhes Jesus: O Filho do homem será entregue nas mãos dos homens;",
+          "E matá-lo-ão, e ao terceiro dia ressuscitará. E eles se entristeceram muito."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-16-21__segundo-anuncio-da-paixao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8f2036aeea515b9a1473ca860bd4d00ca6881bfc5586b7bd0e3fee49bc913bf1",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-17.md"
+    },
+    {
+      "p": {
+        "key": "39-16-23",
+        "book": "Mateus",
+        "chapter": 17,
+        "start": 24,
+        "end": 27,
+        "title": "O Imposto do Templo",
+        "identificacao": "Mateus 17:24–27 — O Imposto do Templo",
+        "version": "acf",
+        "verses": [
+          "E, chegando eles a Cafarnaum, aproximaram-se de Pedro os que cobravam as dracmas, e disseram: O vosso mestre não paga as dracmas?",
+          "Disse ele: Sim. E, entrando em casa, Jesus se lhe antecipou, dizendo: Que te parece, Simão? De quem cobram os reis da terra os tributos, ou o censo? Dos seus filhos, ou dos alheios?",
+          "Disse-lhe Pedro: Dos alheios. Disse-lhe Jesus: Logo, estão livres os filhos.",
+          "Mas, para que os não escandalizemos, vai ao mar, lança o anzol, tira o primeiro peixe que subir, e abrindo-lhe a boca, encontrarás um estáter; toma-o, e dá-o por mim e por ti."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-16-23__o-imposto-do-templo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "833d32417e05add4d4f736a758ebd689813795f9833f306f70e6d64c00e48df2",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-17.md"
+    },
+    {
+      "p": {
+        "key": "39-17-0",
+        "book": "Mateus",
+        "chapter": 18,
+        "start": 1,
+        "end": 9,
+        "title": "O Maior no Reino",
+        "identificacao": "Mateus 18:1–9 — O Maior no Reino",
+        "version": "acf",
+        "verses": [
+          "Naquela mesma hora chegaram os discípulos ao pé de Jesus, dizendo: Quem é o maior no reino dos céus?",
+          "E Jesus, chamando um menino, o pôs no meio deles,",
+          "E disse: Em verdade vos digo que, se não vos converterdes e não vos fizerdes como meninos, de modo algum entrareis no reino dos céus.",
+          "Portanto, aquele que se tornar humilde como este menino, esse é o maior no reino dos céus.",
+          "E qualquer que receber em meu nome um menino, tal como este, a mim me recebe.",
+          "Mas, qualquer que escandalizar um destes pequeninos, que crêem em mim, melhor lhe fora que se lhe pendurasse ao pescoço uma mó de azenha, e se submergisse na profundeza do mar.",
+          "Ai do mundo, por causa dos escândalos; porque é mister que venham escândalos, mas ai daquele homem por quem o escândalo vem!",
+          "Portanto, se a tua mão ou o teu pé te escandalizar, corta-o, e atira-o para longe de ti; melhor te é entrar na vida coxo, ou aleijado, do que, tendo duas mãos ou dois pés, seres lançado no fogo eterno.",
+          "E, se o teu olho te escandalizar, arranca-o, e atira-o para longe de ti; melhor te é entrar na vida com um só olho, do que, tendo dois olhos, seres lançado no fogo do inferno."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-17-0__o-maior-no-reino/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ec9aaea3281897b3b766e84c440d63b46e9576d7df8fe2c5cb844662d2b69f2e",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-18.md"
+    },
+    {
+      "p": {
+        "key": "39-17-9",
+        "book": "Mateus",
+        "chapter": 18,
+        "start": 10,
+        "end": 14,
+        "title": "A Ovelha Perdida",
+        "identificacao": "Mateus 18:10–14 — A Ovelha Perdida",
+        "version": "acf",
+        "verses": [
+          "Vede, não desprezeis algum destes pequeninos, porque eu vos digo que os seus anjos nos céus sempre vêem a face de meu Pai que está nos céus.",
+          "Porque o Filho do homem veio salvar o que se tinha perdido.",
+          "Que vos parece? Se algum homem tiver cem ovelhas, e uma delas se desgarrar, não irá pelos montes, deixando as noventa e nove, em busca da que se desgarrou?",
+          "E, se porventura achá-la, em verdade vos digo que maior prazer tem por aquela do que pelas noventa e nove que se não desgarraram.",
+          "Assim, também, não é vontade de vosso Pai, que está nos céus, que um destes pequeninos se perca."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-17-9__a-ovelha-perdida/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "7a4e2f675dc4e27e18e02a9ff291ece84ae59f4b5e6a34a1cf0f7d93e5eedc92",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-18.md"
+    },
+    {
+      "p": {
+        "key": "39-17-14",
+        "book": "Mateus",
+        "chapter": 18,
+        "start": 15,
+        "end": 20,
+        "title": "Como Tratar o Irmão que Peca",
+        "identificacao": "Mateus 18:15–20 — Como Tratar o Irmão que Peca",
+        "version": "acf",
+        "verses": [
+          "Ora, se teu irmão pecar contra ti, vai, e repreende-o entre ti e ele só; se te ouvir, ganhaste a teu irmão;",
+          "Mas, se não te ouvir, leva ainda contigo um ou dois, para que pela boca de duas ou três testemunhas toda a palavra seja confirmada.",
+          "E, se não as escutar, dize-o à igreja; e, se também não escutar a igreja, considera-o como um gentio e publicano.",
+          "Em verdade vos digo que tudo o que ligardes na terra será ligado no céu, e tudo o que desligardes na terra será desligado no céu.",
+          "Também vos digo que, se dois de vós concordarem na terra acerca de qualquer coisa que pedirem, isso lhes será feito por meu Pai, que está nos céus.",
+          "Porque, onde estiverem dois ou três reunidos em meu nome, aí estou eu no meio deles."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-17-14__como-tratar-o-irmao-que-peca/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "5ddfc4befd7a7c32c228ae4a526121c0559c0fdec0e26826c080866b9ab14286",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-18.md"
+    },
+    {
+      "p": {
+        "key": "39-17-20",
+        "book": "Mateus",
+        "chapter": 18,
+        "start": 21,
+        "end": 35,
+        "title": "A Parábola do Servo sem Misericórdia",
+        "identificacao": "Mateus 18:21–35 — A Parábola do Servo sem Misericórdia",
+        "version": "acf",
+        "verses": [
+          "Então Pedro, aproximando-se dele, disse: Senhor, até quantas vezes pecará meu irmão contra mim, e eu lhe perdoarei? Até sete?",
+          "Jesus lhe disse: Não te digo que até sete; mas, até setenta vezes sete.",
+          "Por isso o reino dos céus pode comparar-se a um certo rei que quis fazer contas com os seus servos;",
+          "E, começando a fazer contas, foi-lhe apresentado um que lhe devia dez mil talentos;",
+          "E, não tendo ele com que pagar, o seu senhor mandou que ele, e sua mulher e seus filhos fossem vendidos, com tudo quanto tinha, para que a dívida se lhe pagasse.",
+          "Então aquele servo, prostrando-se, o reverenciava, dizendo: Senhor, sê generoso para comigo, e tudo te pagarei.",
+          "Então o Senhor daquele servo, movido de íntima compaixão, soltou-o e perdoou-lhe a dívida.",
+          "Saindo, porém, aquele servo, encontrou um dos seus conservos, que lhe devia cem dinheiros, e, lançando mão dele, sufocava-o, dizendo: Paga-me o que me deves.",
+          "Então o seu companheiro, prostrando-se a seus pés, rogava-lhe, dizendo: Sê generoso para comigo, e tudo te pagarei.",
+          "Ele, porém, não quis, antes foi encerrá-lo na prisão, até que pagasse a dívida.",
+          "Vendo, pois, os seus conservos o que acontecia, contristaram-se muito, e foram declarar ao seu senhor tudo o que se passara.",
+          "Então o seu senhor, chamando-o à sua presença, disse-lhe: Servo malvado, perdoei-te toda aquela dívida, porque me suplicaste.",
+          "Não devias tu, igualmente, ter compaixão do teu companheiro, como eu também tive misericórdia de ti?",
+          "E, indignado, o seu senhor o entregou aos atormentadores, até que pagasse tudo o que lhe devia.",
+          "Assim vos fará, também, meu Pai celestial, se do coração não perdoardes, cada um a seu irmão, as suas ofensas."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-17-20__a-parabola-do-servo-sem-misericordia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "59fc2968114fefeece74b976d200efea895ae2fd62cfb86664b777f4637ec5d1",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-18.md"
+    },
+    {
+      "p": {
+        "key": "39-18-0",
+        "book": "Mateus",
+        "chapter": 19,
+        "start": 1,
+        "end": 12,
+        "title": "O Ensino sobre o Divórcio",
+        "identificacao": "Mateus 19:1–12 — O Ensino sobre o Divórcio",
+        "version": "acf",
+        "verses": [
+          "E aconteceu que, concluindo Jesus estes discursos, saiu da Galiléia, e dirigiu- se aos confins da Judéia, além do Jordão;",
+          "E seguiram-no grandes multidões, e curou-as ali.",
+          "Então chegaram ao pé dele os fariseus, tentando-o, e dizendo-lhe: É lícito ao homem repudiar sua mulher por qualquer motivo?",
+          "Ele, porém, respondendo, disse-lhes: Não tendes lido que aquele que os fez no princípio macho e fêmea os fez,",
+          "E disse: Portanto, deixará o homem pai e mãe, e se unirá a sua mulher, e serão dois numa só carne?",
+          "Assim não são mais dois, mas uma só carne. Portanto, o que Deus ajuntou não o separe o homem.",
+          "Disseram-lhe eles: Então, por que mandou Moisés dar-lhe carta de divórcio, e repudiá-la?",
+          "Disse-lhes ele: Moisés, por causa da dureza dos vossos corações, vos permitiu repudiar vossas mulheres; mas ao princípio não foi assim.",
+          "Eu vos digo, porém, que qualquer que repudiar sua mulher, não sendo por causa de fornicação, e casar com outra, comete adultério; e o que casar com a repudiada também comete adultério.",
+          "Disseram-lhe seus discípulos: Se assim é a condição do homem relativamente à mulher, não convém casar.",
+          "Ele, porém, lhes disse: Nem todos podem receber esta palavra, mas só aqueles a quem foi concedido.",
+          "Porque há eunucos que assim nasceram do ventre da mãe; e há eunucos que foram castrados pelos homens; e há eunucos que se castraram a si mesmos, por causa do reino dos céus. Quem pode receber isto, receba-o."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-18-0__o-ensino-sobre-o-divorcio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c177949d8f2a30adda0fd5fd4ae47d3585ec5b056b9ff9e2d9cc3d8d6f4024e5",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-19.md"
+    },
+    {
+      "p": {
+        "key": "39-18-12",
+        "book": "Mateus",
+        "chapter": 19,
+        "start": 13,
+        "end": 15,
+        "title": "Jesus e as Crianças",
+        "identificacao": "Mateus 19:13–15 — Jesus e as Crianças",
+        "version": "acf",
+        "verses": [
+          "Trouxeram-lhe, então, alguns meninos, para que sobre eles pusesse as mãos, e orasse; mas os discípulos os repreendiam.",
+          "Jesus, porém, disse: Deixai os meninos, e não os estorveis de vir a mim; porque dos tais é o reino dos céus.",
+          "E, tendo-lhes imposto as mãos, partiu dali."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-18-12__jesus-e-as-criancas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3f5c2560f84f607fe7aff8d675bc254b9ad5309d6ee3bf5910c38b610d176291",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-19.md"
+    },
+    {
+      "p": {
+        "key": "39-18-15",
+        "book": "Mateus",
+        "chapter": 19,
+        "start": 16,
+        "end": 26,
+        "title": "O Jovem Rico",
+        "identificacao": "Mateus 19:16–26 — O Jovem Rico",
+        "version": "acf",
+        "verses": [
+          "E eis que, aproximando-se dele um jovem, disse-lhe: Bom Mestre, que bem farei para conseguir a vida eterna?",
+          "E ele disse-lhe: Por que me chamas bom? Não há bom senão um só, que é Deus. Se queres, porém, entrar na vida, guarda os mandamentos.",
+          "Disse-lhe ele: Quais? E Jesus disse: Não matarás, não cometerás adultério, não furtarás, não dirás falso testemunho;",
+          "Honra teu pai e tua mãe, e amarás o teu próximo como a ti mesmo.",
+          "Disse-lhe o jovem: Tudo isso tenho guardado desde a minha mocidade; que me falta ainda?",
+          "Disse-lhe Jesus: Se queres ser perfeito, vai, vende tudo o que tens e dá-o aos pobres, e terás um tesouro no céu; e vem, e segue-me.",
+          "E o jovem, ouvindo esta palavra, retirou-se triste, porque possuía muitas propriedades.",
+          "Disse então Jesus aos seus discípulos: Em verdade vos digo que é difícil entrar um rico no reino dos céus.",
+          "E, outra vez vos digo que é mais fácil passar um camelo pelo fundo de uma agulha do que entrar um rico no reino de Deus.",
+          "Os seus discípulos, ouvindo isto, admiraram-se muito, dizendo: Quem poderá pois salvar-se?",
+          "E Jesus, olhando para eles, disse-lhes: Aos homens é isso impossível, mas a Deus tudo é possível."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-18-15__o-jovem-rico/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "38b55314604d488828c3688c363226571079cb78f95faef65ef9e7e5667c7e4d",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-19.md"
+    },
+    {
+      "p": {
+        "key": "39-18-26",
+        "book": "Mateus",
+        "chapter": 19,
+        "start": 27,
+        "end": 30,
+        "title": "A Recompensa de Seguir Jesus",
+        "identificacao": "Mateus 19:27–30 — A Recompensa de Seguir Jesus",
+        "version": "acf",
+        "verses": [
+          "Então Pedro, tomando a palavra, disse-lhe: Eis que nós deixamos tudo, e te seguimos; que receberemos?",
+          "E Jesus disse-lhes: Em verdade vos digo que vós, que me seguistes, quando, na regeneração, o Filho do homem se assentar no trono da sua glória, também vos assentareis sobre doze tronos, para julgar as doze tribos de Israel.",
+          "E todo aquele que tiver deixado casas, ou irmãos, ou irmãs, ou pai, ou mãe, ou mulher, ou filhos, ou terras, por amor de meu nome, receberá cem vezes tanto, e herdará a vida eterna.",
+          "Porém, muitos primeiros serão os derradeiros, e muitos derradeiros serão os primeiros."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-18-26__a-recompensa-de-seguir-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d76d32c5f2a9463b1429da3e9dc16f9a4c8506c1e164aaa77afb8787f2979f50",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-19.md"
+    },
+    {
+      "p": {
+        "key": "39-19-0",
+        "book": "Mateus",
+        "chapter": 20,
+        "start": 1,
+        "end": 16,
+        "title": "Os Trabalhadores da Vinha",
+        "identificacao": "Mateus 20:1–16 — Os Trabalhadores da Vinha",
+        "version": "acf",
+        "verses": [
+          "Porque o reino dos céus é semelhante a um homem, pai de família, que saiu de madrugada a assalariar trabalhadores para a sua vinha.",
+          "E, ajustando com os trabalhadores a um dinheiro por dia, mandou-os para a sua vinha.",
+          "E, saindo perto da hora terceira, viu outros que estavam ociosos na praça,",
+          "E disse-lhes: Ide vós também para a vinha, e dar-vos-ei o que for justo. E eles foram.",
+          "Saindo outra vez, perto da hora sexta e nona, fez o mesmo.",
+          "E, saindo perto da hora undécima, encontrou outros que estavam ociosos, e perguntou- lhes: Por que estais ociosos todo o dia?",
+          "Disseram-lhe eles: Porque ninguém nos assalariou. Diz-lhes ele: Ide vós também para a vinha, e recebereis o que for justo.",
+          "E, aproximando-se a noite, diz o senhor da vinha ao seu mordomo: Chama os trabalhadores, e paga-lhes o jornal, começando pelos derradeiros, até aos primeiros.",
+          "E, chegando os que tinham ido perto da hora undécima, receberam um dinheiro cada um.",
+          "Vindo, porém, os primeiros, cuidaram que haviam de receber mais; mas do mesmo modo receberam um dinheiro cada um.",
+          "E, recebendo-o, murmuravam contra o pai de família,",
+          "Dizendo: Estes derradeiros trabalharam só uma hora, e tu os igualaste conosco, que suportamos a fadiga e a calma do dia.",
+          "Mas ele, respondendo, disse a um deles: Amigo, não te faço agravo; não ajustaste tu comigo um dinheiro?",
+          "Toma o que é teu, e retira-te; eu quero dar a este derradeiro tanto como a ti.",
+          "Ou não me é lícito fazer o que quiser do que é meu? Ou é mau o teu olho porque eu sou bom?",
+          "Assim os derradeiros serão primeiros, e os primeiros derradeiros; porque muitos são chamados, mas poucos escolhidos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-19-0__os-trabalhadores-da-vinha/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3fccbc89f9bd5f686d14f7bef1108de9587a66a0c2b0545b7a3d17d63e4f90df",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-20.md"
+    },
+    {
+      "p": {
+        "key": "39-19-16",
+        "book": "Mateus",
+        "chapter": 20,
+        "start": 17,
+        "end": 19,
+        "title": "Terceiro Anúncio da Paixão",
+        "identificacao": "Mateus 20:17–19 — Terceiro Anúncio da Paixão",
+        "version": "acf",
+        "verses": [
+          "E, subindo Jesus a Jerusalém, chamou à parte os seus doze discípulos, e no caminho disse-lhes:",
+          "Eis que vamos para Jerusalém, e o Filho do homem será entregue aos príncipes dos sacerdotes, e aos escribas, e condená-lo-ão à morte.",
+          "E o entregarão aos gentios para que dele escarneçam, e o açoitem e crucifiquem, e ao terceiro dia ressuscitará."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-19-16__terceiro-anuncio-da-paixao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ba97e042798c3c5a8ba749ba986aa2843948b464c2f17a65c09e4ae2db610a3c",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-20.md"
+    },
+    {
+      "p": {
+        "key": "39-19-19",
+        "book": "Mateus",
+        "chapter": 20,
+        "start": 20,
+        "end": 28,
+        "title": "O Pedido da Mãe de Tiago e João",
+        "identificacao": "Mateus 20:20–28 — O Pedido da Mãe de Tiago e João",
+        "version": "acf",
+        "verses": [
+          "Então se aproximou dele a mãe dos filhos de Zebedeu, com seus filhos, adorando-o, e fazendo-lhe um pedido.",
+          "E ele diz-lhe: Que queres? Ela respondeu: Dize que estes meus dois filhos se assentem, um à tua direita e outro à tua esquerda, no teu reino.",
+          "Jesus, porém, respondendo, disse: Não sabeis o que pedis. Podeis vós beber o cálice que eu hei de beber, e ser batizados com o batismo com que eu sou batizado? Dizem-lhe eles: Podemos.",
+          "E diz-lhes ele: Na verdade bebereis o meu cálice e sereis batizados com o batismo com que eu sou batizado, mas o assentar-se à minha direita ou à minha esquerda não me pertence dá-lo, mas é para aqueles para quem meu Pai o tem preparado.",
+          "E, quando os dez ouviram isto, indignaram-se contra os dois irmãos.",
+          "Então Jesus, chamando-os para junto de si, disse: Bem sabeis que pelos príncipes dos gentios são estes dominados, e que os grandes exercem autoridade sobre eles.",
+          "Não será assim entre vós; mas todo aquele que quiser entre vós fazer-se grande seja vosso serviçal;",
+          "E, qualquer que entre vós quiser ser o primeiro, seja vosso servo;",
+          "Bem como o Filho do homem não veio para ser servido, mas para servir, e para dar a sua vida em resgate de muitos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-19-19__o-pedido-da-mae-de-tiago-e-joao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "48ae37c6c0289607275121273fc8d50de4ba7f1b38e15f75e271d40e7c7672f7",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-20.md"
+    },
+    {
+      "p": {
+        "key": "39-19-28",
+        "book": "Mateus",
+        "chapter": 20,
+        "start": 29,
+        "end": 34,
+        "title": "A Cura de Dois Cegos em Jericó",
+        "identificacao": "Mateus 20:29–34 — A Cura de Dois Cegos em Jericó",
+        "version": "acf",
+        "verses": [
+          "E, saindo eles de Jericó, seguiu-o grande multidão.",
+          "E eis que dois cegos, assentados junto do caminho, ouvindo que Jesus passava, clamaram, dizendo: Senhor, Filho de Davi, tem misericórdia de nós!",
+          "E a multidão os repreendia, para que se calassem; eles, porém, cada vez clamavam mais, dizendo: Senhor, Filho de Davi, tem misericórdia de nós!",
+          "E Jesus, parando, chamou-os, e disse: Que quereis que vos faça?",
+          "Disseram-lhe eles: Senhor, que os nossos olhos sejam abertos.",
+          "Então Jesus, movido de íntima compaixão, tocou-lhes nos olhos, e logo seus olhos viram; e eles o seguiram."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-19-28__a-cura-de-dois-cegos-em-jerico/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e89abbf633083a385168aa8eb85388e369c05f6b8b836d41352982f320f983e1",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-20.md"
+    },
+    {
+      "p": {
+        "key": "39-20-0",
+        "book": "Mateus",
+        "chapter": 21,
+        "start": 1,
+        "end": 11,
+        "title": "A Entrada Triunfal",
+        "identificacao": "Mateus 21:1–11 — A Entrada Triunfal",
+        "version": "acf",
+        "verses": [
+          "E, quando se aproximaram de Jerusalém, e chegaram a Betfagé, ao Monte das Oliveiras, enviou, então, Jesus dois discípulos, dizendo-lhes:",
+          "Ide à aldeia que está defronte de vós, e logo encontrareis uma jumenta presa, e um jumentinho com ela; desprendei-a, e trazei-mos.",
+          "E, se alguém vos disser alguma coisa, direis que o Senhor os há de mister; e logo os enviará.",
+          "Ora, tudo isto aconteceu para que se cumprisse o que foi dito pelo profeta, que diz:",
+          "Dizei à filha de Sião: Eis que o teu Rei aí te vem,Manso, e assentado sobre uma jumenta,E sobre um jumentinho, filho de animal de carga.",
+          "E, indo os discípulos, e fazendo como Jesus lhes ordenara,",
+          "Trouxeram a jumenta e o jumentinho, e sobre eles puseram as suas vestes, e fizeram-no assentar em cima.",
+          "E muitíssima gente estendia as suas vestes pelo caminho, e outros cortavam ramos de árvores, e os espalhavam pelo caminho.",
+          "E a multidão que ia adiante, e a que seguia, clamava, dizendo: Hosana ao Filho de Davi; bendito o que vem em nome do Senhor. Hosana nas alturas!",
+          "E, entrando ele em Jerusalém, toda a cidade se alvoroçou, dizendo: Quem é este?",
+          "E a multidão dizia: Este é Jesus, o profeta de Nazaré da Galiléia."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-20-0__a-entrada-triunfal/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "96737c2092aa70566c927299b7d09b03addbef450d2f36ee2e85a57ef39f1048",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-21.md"
+    },
+    {
+      "p": {
+        "key": "39-20-11",
+        "book": "Mateus",
+        "chapter": 21,
+        "start": 12,
+        "end": 17,
+        "title": "Jesus Purifica o Templo",
+        "identificacao": "Mateus 21:12–17 — Jesus Purifica o Templo",
+        "version": "acf",
+        "verses": [
+          "E entrou Jesus no templo de Deus, e expulsou todos os que vendiam e compravam no templo, e derribou as mesas dos cambistas e as cadeiras dos que vendiam pombas;",
+          "E disse-lhes: Está escrito: A minha casa será chamada casa de oração; mas vós a tendes convertido em covil de ladrões.",
+          "E foram ter com ele no templo cegos e coxos, e curou-os.",
+          "Vendo, então, os principais dos sacerdotes e os escribas as maravilhas que fazia, e os meninos clamando no templo: Hosana ao Filho de Davi, indignaram-se,",
+          "E disseram-lhe: Ouves o que estes dizem? E Jesus lhes disse: Sim; nunca lestes: Pela boca dos meninos e das criancinhas de peito tiraste o perfeito louvor?",
+          "E, deixando-os, saiu da cidade para Betânia, e ali passou a noite."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-20-11__jesus-purifica-o-templo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "2073c5637311317ed50863752cc26a8e7649ea44649832e6b8c1f72fb588a86b",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-21.md"
+    },
+    {
+      "p": {
+        "key": "39-20-17",
+        "book": "Mateus",
+        "chapter": 21,
+        "start": 18,
+        "end": 22,
+        "title": "A Figueira sem Frutos",
+        "identificacao": "Mateus 21:18–22 — A Figueira sem Frutos",
+        "version": "acf",
+        "verses": [
+          "E, de manhã, voltando para a cidade, teve fome;",
+          "E, avistando uma figueira perto do caminho, dirigiu-se a ela, e não achou nela senão folhas. E disse-lhe: Nunca mais nasça fruto de ti! E a figueira secou imediatamente.",
+          "E os discípulos, vendo isto, maravilharam-se, dizendo: Como secou imediatamente a figueira?",
+          "Jesus, porém, respondendo, disse-lhes: Em verdade vos digo que, se tiverdes fé e não duvidardes, não só fareis o que foi feito à figueira, mas até se a este monte disserdes: Ergue-te, e precipita-te no mar, assim será feito;",
+          "E, tudo o que pedirdes em oração, crendo, o recebereis."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-20-17__a-figueira-sem-frutos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "bf3b5b9d18eeab32f583536772fc9709d71a4c77e91ff82675f51ef6f9d036ca",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-21.md"
+    },
+    {
+      "p": {
+        "key": "39-20-22",
+        "book": "Mateus",
+        "chapter": 21,
+        "start": 23,
+        "end": 27,
+        "title": "A Autoridade de Jesus Questionada",
+        "identificacao": "Mateus 21:23–27 — A Autoridade de Jesus Questionada",
+        "version": "acf",
+        "verses": [
+          "E, chegando ao templo, acercaram-se dele, estando já ensinando, os príncipes dos sacerdotes e os anciãos do povo, dizendo: Com que autoridade fazes isto? e quem te deu tal autoridade?",
+          "E Jesus, respondendo, disse-lhes: Eu também vos perguntarei uma coisa; se ma disserdes, também eu vos direi com que autoridade faço isto.",
+          "O batismo de João, de onde era? Do céu, ou dos homens? E pensavam entre si, dizendo: Se dissermos: Do céu, ele nos dirá: Então por que não o crestes?",
+          "E, se dissermos: Dos homens, tememos o povo, porque todos consideram João como profeta.",
+          "E, respondendo a Jesus, disseram: Não sabemos. Ele disse-lhes: Nem eu vos digo com que autoridade faço isto."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-20-22__a-autoridade-de-jesus-questionada/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b2964972486dd49c6e2debfb0fd4ddf051535627bbc2d984f751fa336a24ef2d",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-21.md"
+    },
+    {
+      "p": {
+        "key": "39-20-27",
+        "book": "Mateus",
+        "chapter": 21,
+        "start": 28,
+        "end": 32,
+        "title": "Os Dois Filhos",
+        "identificacao": "Mateus 21:28–32 — Os Dois Filhos",
+        "version": "acf",
+        "verses": [
+          "Mas, que vos parece? Um homem tinha dois filhos, e, dirigindo-se ao primeiro, disse: Filho, vai trabalhar hoje na minha vinha.",
+          "Ele, porém, respondendo, disse: Não quero. Mas depois, arrependendo-se, foi.",
+          "E, dirigindo-se ao segundo, falou-lhe de igual modo; e, respondendo ele, disse: Eu vou, senhor; e não foi.",
+          "Qual dos dois fez a vontade do pai? Disseram-lhe eles: O primeiro. Disse-lhes Jesus: Em verdade vos digo que os publicanos e as meretrizes entram adiante de vós no reino de Deus.",
+          "Porque João veio a vós no caminho da justiça, e não o crestes, mas os publicanos e as meretrizes o creram; vós, porém, vendo isto, nem depois vos arrependestes para o crer."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-20-27__os-dois-filhos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f00954686717774c081b33dc6375da7f47b90f4229bae706c44e67a84d25f0b6",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-21.md"
+    },
+    {
+      "p": {
+        "key": "39-20-32",
+        "book": "Mateus",
+        "chapter": 21,
+        "start": 33,
+        "end": 46,
+        "title": "Os Lavradores Maus",
+        "identificacao": "Mateus 21:33–46 — Os Lavradores Maus",
+        "version": "acf",
+        "verses": [
+          "Ouvi, ainda, outra parábola: Houve um homem, pai de família, que plantou uma vinha, e circundou-a de um valado, e construiu nela um lagar, e edificou uma torre, e arrendou-a a uns lavradores, e ausentou-se para longe.",
+          "E, chegando o tempo dos frutos, enviou os seus servos aos lavradores, para receber os seus frutos.",
+          "E os lavradores, apoderando-se dos servos, feriram um, mataram outro, e apedrejaram outro.",
+          "Depois enviou outros servos, em maior número do que os primeiros; e eles fizeram-lhes o mesmo.",
+          "E, por último, enviou-lhes seu filho, dizendo: Terão respeito a meu filho.",
+          "Mas os lavradores, vendo o filho, disseram entre si: Este é o herdeiro; vinde, matemo-lo, e apoderemo-nos da sua herança.",
+          "E, lançando mão dele, o arrastaram para fora da vinha, e o mataram.",
+          "Quando, pois, vier o senhor da vinha, que fará àqueles lavradores?",
+          "Dizem-lhe eles: Dará afrontosa morte aos maus, e arrendará a vinha a outros lavradores, que a seu tempo lhe dêem os frutos.",
+          "Diz-lhes Jesus: Nunca lestes nas Escrituras:A pedra, que os edificadores rejeitaram,essa foi posta por cabeça do ângulo;pelo Senhor foi feito isto,E é maravilhoso aos nossos olhos?",
+          "Portanto, eu vos digo que o reino de Deus vos será tirado, e será dado a uma nação que dê os seus frutos.",
+          "E, quem cair sobre esta pedra, despedaçar-se-á; e aquele sobre quem ela cair ficará reduzido a pó.",
+          "E os príncipes dos sacerdotes e os fariseus, ouvindo estas palavras, entenderam que falava deles;",
+          "E, pretendendo prendê-lo, recearam o povo, porquanto o tinham por profeta."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-20-32__os-lavradores-maus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8e24e6c4731b77b12d4adc6cc98e004e7245e972558180c96a99a0fa2447a653",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-21.md"
+    },
+    {
+      "p": {
+        "key": "39-21-0",
+        "book": "Mateus",
+        "chapter": 22,
+        "start": 1,
+        "end": 14,
+        "title": "A Festa de Casamento",
+        "identificacao": "Mateus 22:1–14 — A Festa de Casamento",
+        "version": "acf",
+        "verses": [
+          "Então Jesus, tomando a palavra, tornou a falar-lhes em parábolas, dizendo:",
+          "O reino dos céus é semelhante a um certo rei que celebrou as bodas de seu filho;",
+          "E enviou os seus servos a chamar os convidados para as bodas, e estes não quiseram vir.",
+          "Depois, enviou outros servos, dizendo: Dizei aos convidados: Eis que tenho o meu jantar preparado, os meus bois e cevados já mortos, e tudo já pronto; vinde às bodas.",
+          "Eles, porém, não fazendo caso, foram, um para o seu campo, outro para o seu negócio;",
+          "E os outros, apoderando-se dos servos, os ultrajaram e mataram.",
+          "E o rei, tendo notícia disto, encolerizou-se e, enviando os seus exércitos, destruiu aqueles homicidas, e incendiou a sua cidade.",
+          "Então diz aos servos: As bodas, na verdade, estão preparadas, mas os convidados não eram dignos.",
+          "Ide, pois, às saídas dos caminhos, e convidai para as bodas a todos os que encontrardes.",
+          "E os servos, saindo pelos caminhos, ajuntaram todos quantos encontraram, tanto maus como bons; e a festa nupcial foi cheia de convidados.",
+          "E o rei, entrando para ver os convidados, viu ali um homem que não estava trajado com veste de núpcias.",
+          "E disse-lhe: Amigo, como entraste aqui, não tendo veste nupcial? E ele emudeceu.",
+          "Disse, então, o rei aos servos: Amarrai-o de pés e mãos, levai-o, e lançai-o nas trevas exteriores; ali haverá pranto e ranger de dentes.",
+          "Porque muitos são chamados, mas poucos escolhidos."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-21-0__a-festa-de-casamento/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0e4bb6dbdb29177291195d3df9b9f40de1b298b1fe28bb27ec1f8a8d70ca95ce",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-22.md"
+    },
+    {
+      "p": {
+        "key": "39-21-14",
+        "book": "Mateus",
+        "chapter": 22,
+        "start": 15,
+        "end": 22,
+        "title": "O Imposto a César",
+        "identificacao": "Mateus 22:15–22 — O Imposto a César",
+        "version": "acf",
+        "verses": [
+          "Então, retirando-se os fariseus, consultaram entre si como o surpreenderiam nalguma palavra;",
+          "E enviaram-lhe os seus discípulos, com os herodianos, dizendo: Mestre, bem sabemos que és verdadeiro, e ensinas o caminho de Deus segundo a verdade, e de ninguém se te dá, porque não olhas a aparência dos homens.",
+          "Dize-nos, pois, que te parece? É lícito pagar o tributo a César, ou não?",
+          "Jesus, porém, conhecendo a sua malícia, disse: Por que me experimentais, hipócritas?",
+          "Mostrai-me a moeda do tributo. E eles lhe apresentaram um dinheiro.",
+          "E ele diz-lhes: De quem é esta efígie e esta inscrição?",
+          "Dizem-lhe eles: De César. Então ele lhes disse: Dai pois a César o que é de César, e a Deus o que é de Deus.",
+          "E eles, ouvindo isto, maravilharam-se, e, deixando-o, se retiraram."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-21-14__o-imposto-a-cesar/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "675ebd195925af591332ec4edad62dc054bd9ccfc09490b2507ce6bbc240ab97",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-22.md"
+    },
+    {
+      "p": {
+        "key": "39-21-22",
+        "book": "Mateus",
+        "chapter": 22,
+        "start": 23,
+        "end": 33,
+        "title": "A Pergunta sobre a Ressurreição",
+        "identificacao": "Mateus 22:23–33 — A Pergunta sobre a Ressurreição",
+        "version": "acf",
+        "verses": [
+          "No mesmo dia chegaram junto dele os saduceus, que dizem não haver ressurreição, e o interrogaram,",
+          "Dizendo: Mestre, Moisés disse: Se morrer alguém, não tendo filhos, casará o seu irmão com a mulher dele, e suscitará descendência a seu irmão.",
+          "Ora, houve entre nós sete irmãos; e o primeiro, tendo casado, morreu e, não tendo descendência, deixou sua mulher a seu irmão.",
+          "Da mesma sorte o segundo, e o terceiro, até ao sétimo;",
+          "Por fim, depois de todos, morreu também a mulher.",
+          "Portanto, na ressurreição, de qual dos sete será a mulher, visto que todos a possuíram?",
+          "Jesus, porém, respondendo, disse-lhes: Errais, não conhecendo as Escrituras, nem o poder de Deus.",
+          "Porque na ressurreição nem casam nem são dados em casamento; mas serão como os anjos de Deus no céu.",
+          "E, acerca da ressurreição dos mortos, não tendes lido o que Deus vos declarou, dizendo:",
+          "Eu sou o Deus de Abraão, o Deus de Isaque, e o Deus de Jacó? Ora, Deus não é Deus dos mortos, mas dos vivos.",
+          "E, as turbas, ouvindo isto, ficaram maravilhadas da sua doutrina."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-21-22__a-pergunta-sobre-a-ressurreicao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3de4e83fb4337722bed378e127eb29762d670a87853217e588431b2abd4707b5",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-22.md"
+    },
+    {
+      "p": {
+        "key": "39-21-33",
+        "book": "Mateus",
+        "chapter": 22,
+        "start": 34,
+        "end": 40,
+        "title": "O Maior Mandamento",
+        "identificacao": "Mateus 22:34–40 — O Maior Mandamento",
+        "version": "acf",
+        "verses": [
+          "E os fariseus, ouvindo que ele fizera emudecer os saduceus, reuniram-se no mesmo lugar.",
+          "E um deles, doutor da lei, interrogou-o para o experimentar, dizendo:",
+          "Mestre, qual é o grande mandamento na lei?",
+          "E Jesus disse-lhe: Amarás o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu pensamento.",
+          "Este é o primeiro e grande mandamento.",
+          "E o segundo, semelhante a este, é: Amarás o teu próximo como a ti mesmo.",
+          "Destes dois mandamentos dependem toda a lei e os profetas."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-21-33__o-maior-mandamento/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "51dc806860fc1661393037acb78ca35b55d304f433cf5f23f83acd4f764c83eb",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-22.md"
+    },
+    {
+      "p": {
+        "key": "39-21-40",
+        "book": "Mateus",
+        "chapter": 22,
+        "start": 41,
+        "end": 46,
+        "title": "De Quem É Filho o Cristo?",
+        "identificacao": "Mateus 22:41–46 — De Quem É Filho o Cristo?",
+        "version": "acf",
+        "verses": [
+          "E, estando reunidos os fariseus, interrogou-os Jesus,",
+          "Dizendo: Que pensais vós do Cristo? De quem é filho? Eles disseram-lhe: De Davi.",
+          "Disse-lhes ele: Como é então que Davi, em espírito, lhe chama Senhor, dizendo:",
+          "Disse o Senhor ao meu Senhor:Assenta-te à minha direita,Até que eu ponha os teus inimigos por escabelo de teus pés?",
+          "Se Davi, pois, lhe chama Senhor, como é seu filho?",
+          "E ninguém podia responder-lhe uma palavra; nem desde aquele dia ousou mais alguém interrogá-lo."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-21-40__de-quem-e-filho-o-cristo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "dd21f00535696286fc05840726426b0c109f21fc5318cd12ff97d1256d4b9878",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-22.md"
+    },
+    {
+      "p": {
+        "key": "39-22-0",
+        "book": "Mateus",
+        "chapter": 23,
+        "start": 1,
+        "end": 12,
+        "title": "Jesus Condena a Hipocrisia",
+        "identificacao": "Mateus 23:1–12 — Jesus Condena a Hipocrisia",
+        "version": "acf",
+        "verses": [
+          "Então falou Jesus à multidão, e aos seus discípulos,",
+          "Dizendo: Na cadeira de Moisés estão assentados os escribas e fariseus.",
+          "Todas as coisas, pois, que vos disserem que observeis, observai-as e fazei-as; mas não procedais em conformidade com as suas obras, porque dizem e não fazem;",
+          "Pois atam fardos pesados e difíceis de suportar, e os põem aos ombros dos homens; eles, porém, nem com seu dedo querem movê-los;",
+          "E fazem todas as obras a fim de serem vistos pelos homens; pois trazem largos filactérios, e alargam as franjas das suas vestes,",
+          "E amam os primeiros lugares nas ceias e as primeiras cadeiras nas sinagogas,",
+          "E as saudações nas praças, e o serem chamados pelos homens; Rabi, Rabi.",
+          "Vós, porém, não queirais ser chamados Rabi, porque um só é o vosso Mestre, a saber, o Cristo, e todos vós sois irmãos.",
+          "E a ninguém na terra chameis vosso pai, porque um só é o vosso Pai, o qual está nos céus.",
+          "Nem vos chameis mestres, porque um só é o vosso Mestre, que é o Cristo.",
+          "O maior dentre vós será vosso servo.",
+          "E o que a si mesmo se exaltar será humilhado; e o que a si mesmo se humilhar será exaltado."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-22-0__jesus-condena-a-hipocrisia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "176840e97d58f6099655e9099638eda909ff219d1bf45c817927d65127eae697",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-23.md"
+    },
+    {
+      "p": {
+        "key": "39-22-12",
+        "book": "Mateus",
+        "chapter": 23,
+        "start": 13,
+        "end": 36,
+        "title": "Ais sobre os Escribas e Fariseus",
+        "identificacao": "Mateus 23:13–36 — Ais sobre os Escribas e Fariseus",
+        "version": "acf",
+        "verses": [
+          "Mas ai de vós, escribas e fariseus, hipócritas! pois que fechais aos homens o reino dos céus; e nem vós entrais nem deixais entrar aos que estão entrando.",
+          "Ai de vós, escribas e fariseus, hipócritas! pois que devorais as casas das viúvas, sob pretexto de prolongadas orações; por isso sofrereis mais rigoroso juízo.",
+          "Ai de vós, escribas e fariseus, hipócritas! pois que percorreis o mar e a terra para fazer um prosélito; e, depois de o terdes feito, o fazeis filho do inferno duas vezes mais do que vós.",
+          "Ai de vós, condutores cegos! pois que dizeis: Qualquer que jurar pelo templo, isso nada é; mas o que jurar pelo ouro do templo, esse é devedor.",
+          "Insensatos e cegos! Pois qual é maior: o ouro, ou o templo, que santifica o ouro?",
+          "E aquele que jurar pelo altar isso nada é; mas aquele que jurar pela oferta que está sobre o altar, esse é devedor.",
+          "Insensatos e cegos! Pois qual é maior: a oferta, ou o altar, que santifica a oferta?",
+          "Portanto, o que jurar pelo altar, jura por ele e por tudo o que sobre ele está;",
+          "E, o que jurar pelo templo, jura por ele e por aquele que nele habita;",
+          "E, o que jurar pelo céu, jura pelo trono de Deus e por aquele que está assentado nele.",
+          "Ai de vós, escribas e fariseus, hipócritas! pois que dizimais a hortelã, o endro e o cominho, e desprezais o mais importante da lei, o juízo, a misericórdia e a fé; deveis, porém, fazer estas coisas, e não omitir aquelas.",
+          "Condutores cegos! que coais um mosquito e engulis um camelo.",
+          "Ai de vós, escribas e fariseus, hipócritas! pois que limpais o exterior do copo e do prato, mas o interior está cheio de rapina e de intemperança.",
+          "Fariseu cego! limpa primeiro o interior do copo e do prato, para que também o exterior fique limpo.",
+          "Ai de vós, escribas e fariseus, hipócritas! pois que sois semelhantes aos sepulcros caiados, que por fora realmente parecem formosos, mas interiormente estão cheios de ossos de mortos e de toda a imundícia.",
+          "Assim também vós exteriormente pareceis justos aos homens, mas interiormente estais cheios de hipocrisia e de iniqüidade.",
+          "Ai de vós, escribas e fariseus, hipócritas! pois que edificais os sepulcros dos profetas e adornais os monumentos dos justos,",
+          "E dizeis: Se existíssemos no tempo de nossos pais, nunca nos associaríamos com eles para derramar o sangue dos profetas.",
+          "Assim, vós mesmos testificais que sois filhos dos que mataram os profetas.",
+          "Enchei vós, pois, a medida de vossos pais.",
+          "Serpentes, raça de víboras! como escapareis da condenação do inferno?",
+          "Portanto, eis que eu vos envio profetas, sábios e escribas; a uns deles matareis e crucificareis; e a outros deles açoitareis nas vossas sinagogas e os perseguireis de cidade em cidade;",
+          "Para que sobre vós caia todo o sangue justo, que foi derramado sobre a terra, desde o sangue de Abel, o justo, até ao sangue de Zacarias, filho de Baraquias, que matastes entre o santuário e o altar.",
+          "Em verdade vos digo que todas estas coisas hão de vir sobre esta geração."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-22-12__ais-sobre-os-escribas-e-fariseus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4ee013bae6028bc0046dc6941f49c5dea9effb2a5e45ed48ed0f92328f3577e4",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-23.md"
+    },
+    {
+      "p": {
+        "key": "39-22-36",
+        "book": "Mateus",
+        "chapter": 23,
+        "start": 37,
+        "end": 39,
+        "title": "O Lamento sobre Jerusalém",
+        "identificacao": "Mateus 23:37–39 — O Lamento sobre Jerusalém",
+        "version": "acf",
+        "verses": [
+          "Jerusalém, Jerusalém, que matas os profetas, e apedrejas os que te são enviados! quantas vezes quis eu ajuntar os teus filhos, como a galinha ajunta os seus pintos debaixo das asas, e tu não quiseste!",
+          "Eis que a vossa casa vai ficar-vos deserta;",
+          "Porque eu vos digo que desde agora me não vereis mais, até que digais: Bendito o que vem em nome do Senhor."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/estudos/39-22-36__o-lamento-sobre-jerusalem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0a98aa9ab1a199ee47364728f12bab7fcc374dfe4fb965c097309e3c15c1ecd3",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "mateus-capitulo-23.md"
+    }
+  ],
+  "bookComplete": false,
+  "downloadStatus": "conferido por SHA-256",
+  "deliveryReceipt": "controle/comprovante-parcial-mateus-015-023.json",
+  "hashesVerified": true,
+  "deliveryFileCount": 11,
+  "deliveryDestination": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus"
+}

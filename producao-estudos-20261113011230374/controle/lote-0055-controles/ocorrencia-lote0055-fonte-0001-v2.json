@@ -1,0 +1,38 @@
+{
+  "id": "ocorrencia-lote0055-fonte-0001-v2",
+  "supersedes": "ocorrencia-lote0055-fonte-0001.json",
+  "batch": "0055",
+  "source": "ACF",
+  "status": "referencias-corrigidas-no-registro-sem-alterar-fonte",
+  "anomalies": [
+    {
+      "book": "2 Coríntios",
+      "chapter": 1,
+      "verse": 9,
+      "key": "46-0-2",
+      "excerpt": "tinha- mos"
+    },
+    {
+      "book": "2 Coríntios",
+      "chapter": 6,
+      "verse": 2,
+      "key": "46-5-0",
+      "excerpt": "diz:Ouvi-te ... salvação;eis"
+    },
+    {
+      "book": "2 Coríntios",
+      "chapter": 6,
+      "verse": 17,
+      "key": "46-5-13",
+      "excerpt": "diz o Senhor;E ... imundo,E"
+    },
+    {
+      "book": "2 Coríntios",
+      "chapter": 6,
+      "verse": 18,
+      "key": "46-5-13",
+      "excerpt": "Pai,E vós"
+    }
+  ],
+  "resolution": "A localização de cada anomalia foi normalizada para referência bíblica e chave. O arquivo-fonte ACF foi preservado."
+}

@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "043-043",
+  "studies": 2,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-43.md": "f3c5718a23363e2d33f7bc76404b48a775431541a7aae37e3db7ba662aba7c47",
+    "relatorio-parcial-043-043.md": "c92af206e2cd8ab831de206e4fea5d03db91bc376967b48ab4862b3db53c518b",
+    "hashes-parcial-043-043.sha256": "03f7166ca7daee5628fb152e69d9f8c3341a84433884c97719cc114e417020e8"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

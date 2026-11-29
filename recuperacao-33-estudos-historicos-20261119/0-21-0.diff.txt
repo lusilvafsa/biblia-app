@@ -1,0 +1,7 @@
+    +  '0-21-0': {
+    +    ref: 'Gênesis 22:1',
+    +    explicacao: 'O narrador informa que Deus põe Abraão à prova e o chama; Abraão responde que está ouvindo.',
+    +    contexto: 'A frase inicial identifica o episódio como uma prova e prepara uma ordem extrema que será interrompida.',
+    +    aplicacao: 'O relato não autoriza pessoas a exigir violência em nome de Deus; a prova narrada termina com a proibição de ferir Isaque.',
+    +    conceitos: '“Provar” descreve testar a fidelidade no contexto do relato, não tentar alguém ao mal.',
+    +  },

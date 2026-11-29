@@ -1,0 +1,160 @@
+// Visualização independente do texto bíblico e estudo associado ao título.
+import { el } from '../../utils/dom.js';
+import { navigateTo } from '../../router.js';
+import { getTitleEntry } from '../../data-access/titleRepository.js';
+import { getChapter } from '../../data-access/bibleRepository.js';
+
+function statusText(status) {
+  if (status === 'approved') return ['Aprovado editorialmente', 'approved'];
+  if (status === 'provisional') return ['Estudo provisório · pendente de revisão editorial', 'provisional'];
+  if (status === 'missing') return ['Estudo ainda não disponível', 'missing'];
+  return ['Situação editorial não verificada', 'unverified'];
+}
+
+function renderPassage(verses, entry) {
+  const section = el('section', {
+    className: 'title-detail-passage',
+    'aria-label': 'Texto bíblico da passagem',
+  });
+
+  section.appendChild(el('div', { className: 'title-detail-passage-heading' }, [
+    el('h2', {}, 'Texto bíblico'),
+    el('span', { className: 'title-detail-passage-reference' }, entry.reference),
+  ]));
+
+  const startIndex = entry.startVerseIndex;
+  const endIndex = Math.min(Number(entry.endVerse) || verses.length, verses.length);
+  const passageVerses = verses.slice(startIndex, endIndex);
+
+  if (!passageVerses.length) {
+    section.appendChild(el('p', { className: 'title-detail-passage-error' },
+      'Não foi possível localizar o texto desta passagem.'));
+    return section;
+  }
+
+  const content = el('div', { className: 'title-detail-passage-content' });
+
+  passageVerses.forEach((verse, index) => {
+    const verseNumber = startIndex + index + 1;
+    content.appendChild(el('p', { className: 'title-detail-passage-verse' }, [
+      el('span', { className: 'title-detail-verse-number' }, String(verseNumber)),
+      el('span', { className: 'title-detail-verse-text' }, verse),
+    ]));
+  });
+
+  section.appendChild(content);
+  return section;
+}
+
+function renderReferences(references) {
+  const section = el('section', { className: 'title-detail-section' });
+  section.appendChild(el('h2', {}, 'Referências bíblicas'));
+  const list = el('ul', { className: 'title-detail-references' });
+
+  references.forEach((item) => {
+    if (!item || !item.ref) return;
+    list.appendChild(el('li', {}, [
+      el('strong', {}, item.ref),
+      item.explicacao ? el('span', {}, ` — ${item.explicacao}`) : null,
+    ]));
+  });
+
+  section.appendChild(list);
+  return section;
+}
+
+export const titleStudyDetailPage = {
+  async render(container, params, isCurrent = () => true) {
+    container.innerHTML = '<p class="state-message">Carregando passagem e estudo…</p>';
+
+    let entry;
+    try {
+      entry = await getTitleEntry(params.book, params.chapter, params.verse);
+    } catch (error) {
+      if (!isCurrent()) return;
+      container.innerHTML = `<p class="state-message error">${error.message || 'Não foi possível abrir o estudo.'}</p>`;
+      return;
+    }
+
+    if (!isCurrent()) return;
+
+    if (!entry) {
+      container.innerHTML = '<p class="state-message error">Título não encontrado no índice.</p>';
+      return;
+    }
+
+    let verses = null;
+    let passageError = false;
+
+    try {
+      verses = await getChapter(entry.bookIndex, entry.chapterIndex);
+    } catch (_error) {
+      passageError = true;
+    }
+
+    if (!isCurrent()) return;
+
+    const [label, statusClass] = statusText(entry.status);
+    const article = el('article', { className: 'title-detail-page' });
+
+    article.appendChild(el('div', { className: 'title-detail-topline' }, [
+      el('span', { className: `title-index-status ${statusClass}` }, label),
+      el('span', { className: 'title-detail-reference' }, entry.reference),
+    ]));
+
+    article.appendChild(el('h1', { className: 'title-detail-heading' }, entry.title));
+
+    if (verses) {
+      article.appendChild(renderPassage(verses, entry));
+    } else if (passageError) {
+      article.appendChild(el('p', { className: 'title-detail-unavailable' },
+        'Não foi possível carregar o texto bíblico. Você ainda pode tentar abrir a passagem no leitor.'));
+    }
+
+    if (!entry.study) {
+      article.appendChild(el('p', { className: 'title-detail-unavailable' },
+        'O estudo desta passagem ainda não está disponível.'));
+    } else {
+      const study = entry.study;
+
+      if (study.identificacao) {
+        article.appendChild(el('p', { className: 'title-detail-identification' }, study.identificacao));
+      }
+
+      const fields = [
+        ['Explicação', study.explicacao],
+        ['Contexto', study.contexto],
+        ['Aplicação', study.aplicacao],
+        ['Conceitos', study.conceitos],
+      ];
+
+      fields.forEach(([heading, content]) => {
+        if (typeof content !== 'string' || !content.trim()) return;
+
+        article.appendChild(el('section', { className: 'title-detail-section' }, [
+          el('h2', {}, heading),
+          el('p', { className: 'title-detail-text' }, content),
+        ]));
+      });
+
+      if (Array.isArray(study.referencias) && study.referencias.length) {
+        article.appendChild(renderReferences(study.referencias));
+      }
+    }
+
+    article.appendChild(el('div', { className: 'title-detail-actions' }, [
+      el('button', {
+        type: 'button',
+        className: 'read-btn read-btn--primary',
+        onClick: () => navigateTo(`/biblia/${entry.bookIndex}/${entry.chapterIndex}/versiculo/${entry.startVerseIndex}`),
+      }, 'Abrir no leitor'),
+      el('button', {
+        type: 'button',
+        className: 'read-btn',
+        onClick: () => navigateTo('/indice-titulos'),
+      }, 'Voltar ao índice'),
+    ]));
+
+    container.replaceChildren(article);
+  },
+};

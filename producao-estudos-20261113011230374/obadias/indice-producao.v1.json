@@ -1,0 +1,107 @@
+{
+  "book": "Obadias",
+  "bookIndex": 30,
+  "chapters": 1,
+  "expected": 3,
+  "produced": 3,
+  "validated": 3,
+  "pendingEditorial": 3,
+  "sourcePending": 0,
+  "sourceNote": null,
+  "errors": 0,
+  "warnings": 0,
+  "referenceEntries": 9,
+  "chaptersAudited": [
+    1
+  ],
+  "titleGaps": [],
+  "files": {
+    "obadias-capitulo-01.md": "6642c6c6a44ef65d23ea462ecf8b9c62eb872a17fe3af1dfabd0d917489e2007",
+    "relatorio-producao.md": "0873f8a37deb4ba45dd813498e7fd0cc15a3aea84472f05423b3c3120c74246a"
+  },
+  "hashListSHA256": "030ade07ec08eabb7dc4a0950fc0a0097527d5b437bc8141f907bea1835fce86",
+  "downloadStatus": "aguardando cópia e conferência",
+  "entries": [
+    {
+      "p": {
+        "key": "30-0-0",
+        "book": "Obadias",
+        "chapter": 1,
+        "start": 1,
+        "end": 9,
+        "title": "A Visão contra Edom",
+        "identificacao": "Obadias 1:1–9 — A Visão contra Edom",
+        "version": "acf",
+        "verses": [
+          "Visão de Obadias: Assim diz o Senhor DEUS a respeito de Edom: Temos ouvido a pregação do SENHOR, e foi enviado aos gentios um emissário, dizendo: Levantai-vos, e levantemo-nos contra ela para a guerra.",
+          "Eis que te fiz pequeno entre os gentios; tu és muito desprezado.",
+          "A soberba do teu coração te enganou, como o que habita nas fendas das rochas, na sua alta morada, que diz no seu coração: Quem me derrubará em terra?",
+          "Se te elevares como águia, e puseres o teu ninho entre as estrelas, dali te derrubarei, diz o Senhor.",
+          "Se viessem a ti ladrões, ou assaltantes de noite (como estás destruído! ), não furtariam o que lhes bastasse? Se a ti viessem os vindimadores, não deixariam algumas uvas?",
+          "Como foram rebuscados os bens de Esaú! Como foram investigados os seus tesouros escondidos!",
+          "Todos os teus confederados te levaram até a fronteira; os que gozam da tua paz te enganaram, prevaleceram contra ti; os que comem o teu pão puseram debaixo de ti uma armadilha; não há nele entendimento.",
+          "Porventura não acontecerá naquele dia, diz o Senhor, que farei perecer os sábios de Edom, e o entendimento do monte de Esaú?",
+          "E os teus poderosos, ó Temã, estarão atemorizados, para que do monte de Esaú seja cada um exterminado pela matança."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/obadias/estudos/30-0-0__a-visao-contra-edom/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "64db4d45a03b9aadfb1aa049fc1fb52f065243ae7d86653d946778eaea80528b",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "obadias-capitulo-01.md"
+    },
+    {
+      "p": {
+        "key": "30-0-9",
+        "book": "Obadias",
+        "chapter": 1,
+        "start": 10,
+        "end": 14,
+        "title": "A Causa do Juízo",
+        "identificacao": "Obadias 1:10–14 — A Causa do Juízo",
+        "version": "acf",
+        "verses": [
+          "Por causa da violência feita a teu irmão Jacó, cobrir-te-á a confusão, e serás exterminado para sempre.",
+          "No dia em que o confrontaste, no dia em que estranhos levaram cativo o seu exército, e os estrangeiros entravam pelas suas portas, e lançaram sortes sobre Jerusalém, tu eras também como um deles.",
+          "Mas tu não devias olhar com prazer para o dia de teu irmão, no dia do seu infortúnio; nem alegrar-te sobre os filhos de Judá, no dia da sua ruína; nem alargar a tua boca, no dia da angústia;",
+          "Nem entrar pela porta do meu povo, no dia da sua calamidade; sim, tu não devias olhar satisfeito o seu mal, no dia da sua calamidade; nem lançar mão dos seus bens, no dia da sua calamidade;",
+          "Nem parar nas encruzilhadas, para exterminares os que escapassem; nem entregar os que lhe restassem, no dia da angústia."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/obadias/estudos/30-0-9__a-causa-do-juizo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8ec386113a99feec7caa72baf651cdf321341285e5ebe21d10e294808d0a5a1e",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "obadias-capitulo-01.md"
+    },
+    {
+      "p": {
+        "key": "30-0-14",
+        "book": "Obadias",
+        "chapter": 1,
+        "start": 15,
+        "end": 21,
+        "title": "O Dia do Senhor",
+        "identificacao": "Obadias 1:15–21 — O Dia do Senhor",
+        "version": "acf",
+        "verses": [
+          "Porque o dia do Senhor está perto, sobre todos os gentios; como tu fizeste, assim se fará contigo; a tua recompensa voltará sobre a tua cabeça.",
+          "Porque, como vós bebestes no meu santo monte, assim beberão também de contínuo todos os gentios; beberão, e sorverão, e serão como se nunca tivessem sido.",
+          "Mas no monte Sião haverá livramento, e ele será santo; e os da casa de Jacó possuirão as suas herdades.",
+          "E a casa de Jacó será fogo, e a casa de José uma chama, e a casa de Esaú palha; e se acenderão contra eles, e os consumirão; e ninguém mais restará da casa de Esaú, porque o Senhor o falou.",
+          "E os do sul possuirão o monte de Esaú, e os das planícies, os filisteus; possuirão também os campos de Efraim, e os campos de Samaria; e Benjamim possuirá a Gileade.",
+          "E os cativos deste exército, dos filhos de Israel, possuirão os cananeus, até Zarefate; e os cativos de Jerusalém, que estão em Sefarade, possuirão as cidades do sul.",
+          "E subirão salvadores ao monte Sião, para julgarem o monte de Esaú; e o reino será do Senhor."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/obadias/estudos/30-0-14__o-dia-do-senhor/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "4f33cafeb0115ac98a82c81bb87ee63bfcfd13ebf917de69eb1985862232d76b",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "obadias-capitulo-01.md"
+    }
+  ]
+}

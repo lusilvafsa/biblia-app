@@ -1,0 +1,12 @@
+{
+  "id": "ocorrencia-lote0057-fonte-0001",
+  "stage": "0057",
+  "source": "data.bible-acf.json / inventario-inicial.json",
+  "result": "Nenhuma nova anomalia tipográfica, de espaçamento ou caractere de controle foi detectada nos 40 intervalos ACF do lote. As passagens foram preservadas sem normalização. Ocorrências históricas de outros lotes permanecem inalteradas.",
+  "scan": {
+    "punctuationWithoutSpace": "nenhuma ocorrência",
+    "controlCharacters": "nenhuma ocorrência",
+    "splitWordPattern": "nenhuma ocorrência"
+  },
+  "editorialStatus": "pendente"
+}

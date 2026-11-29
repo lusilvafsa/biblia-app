@@ -1,0 +1,103 @@
+{
+  "book": "Marcos",
+  "bookIndex": 40,
+  "first": 3,
+  "last": 3,
+  "expected": 87,
+  "producedSoFar": 15,
+  "pending": 72,
+  "exported": 3,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/markdown-parcial-003-003-lote0043-v2",
+  "slug": "marcos",
+  "manifestName": "hashes-parcial-003-003.sha256",
+  "manifestSHA256": "c2e95e1109e87e8dd840553b04cccbf970a04963c72a570f09cfdf1957e05cd3",
+  "files": {
+    "marcos-capitulo-03-parcial.md": "513e32056db17f19353df1ea39647f063ea2098a6777eee1409dc1a0c7a767d0",
+    "relatorio-parcial-003-003.md": "e2b5dcc2cbddcad4c79d0d5688a06871cd12bb04d1a437a0b041a881edaae525"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "40-2-0",
+        "book": "Marcos",
+        "chapter": 3,
+        "start": 1,
+        "end": 6,
+        "title": "O Homem da Mão Ressequida",
+        "identificacao": "Marcos 3:1–6 — O Homem da Mão Ressequida",
+        "version": "acf",
+        "verses": [
+          "E outra vez entrou na sinagoga, e estava ali um homem que tinha uma das mãos mirrada.",
+          "E estavam observando-o securaria no sábado, para o acusarem.",
+          "E disse ao homem que tinha a mão mirrada: Levanta-te e vem para o meio.",
+          "E perguntou-lhes: É lícito no sábado fazer bem, ou fazer mal? salvar a vida, ou matar? E eles calaram-se.",
+          "E, olhando para eles em redor com indignação, condoendo-se da dureza do seu coração, disse ao homem: Estende a tua mão. E ele a estendeu, e foi-lhe restituída a sua mão, sã como a outra.",
+          "E, tendo saído os fariseus, tomaram logo conselho com os herodianos contra ele, procurando ver como o matariam."
+        ]
+      },
+      "candPath": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-2-0__o-homem-da-mao-ressequida/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "11cbbfd85507df2e06a672bebd2293995020f2bf17647f20358de316b92d6eba",
+      "errors": [],
+      "warnings": [],
+      "markdown": "marcos-capitulo-03-parcial.md",
+      "completeChapter": false
+    },
+    {
+      "p": {
+        "key": "40-2-6",
+        "book": "Marcos",
+        "chapter": 3,
+        "start": 7,
+        "end": 12,
+        "title": "Multidões Seguem Jesus",
+        "identificacao": "Marcos 3:7–12 — Multidões Seguem Jesus",
+        "version": "acf",
+        "verses": [
+          "E retirou-se Jesus com os seus discípulos para o mar, e seguia-o uma grande multidão da Galiléia e da Judéia,",
+          "E de Jerusalém, e da Iduméia, e de além do Jordão, e de perto de Tiro e de Sidom; uma grande multidão que, ouvindo quão grandes coisas fazia, vinha ter com ele.",
+          "E ele disse aos seus discípulos que lhe tivessem sempre pronto um barquinho junto dele, por causa da multidão, para que o não oprimisse,",
+          "Porque tinha curado a muitos, de tal maneira que todos quantos tinham algum mal se arrojavam sobre ele, para lhe tocarem.",
+          "E os espíritos imundos vendo-o, prostravam-se diante dele, e clamavam, dizendo: Tu és o Filho de Deus.",
+          "E ele os ameaçava muito, para que não o manifestassem."
+        ]
+      },
+      "candPath": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-2-6__multidoes-seguem-jesus/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "046ab3b504c37e81aabc427657eaef5846a0f99febe9fce2215f5a010d2d599d",
+      "errors": [],
+      "warnings": [],
+      "markdown": "marcos-capitulo-03-parcial.md",
+      "completeChapter": false
+    },
+    {
+      "p": {
+        "key": "40-2-12",
+        "book": "Marcos",
+        "chapter": 3,
+        "start": 13,
+        "end": 19,
+        "title": "A Escolha dos Doze",
+        "identificacao": "Marcos 3:13–19 — A Escolha dos Doze",
+        "version": "acf",
+        "verses": [
+          "E subiu ao monte, e chamou para si os que ele quis; e vieram a ele.",
+          "E nomeou doze para que estivessem com ele e os mandasse a pregar,",
+          "E para que tivessem o poderde curar as enfermidades e expulsar os demônios:",
+          "A Simão, a quem pôs o nome de Pedro,",
+          "E a Tiago, filho de Zebedeu, e a João, irmão de Tiago, aos quais pôs o nome de Boanerges, que significa: Filhos do trovão;",
+          "E a André, e a Filipe, e a Bartolomeu, e a Mateus, e a Tomé, e a Tiago, filho de Alfeu, e a Tadeu, e a Simão, o Cananita,",
+          "E a Judas Iscariotes, o que o entregou."
+        ]
+      },
+      "candPath": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/marcos/estudos/40-2-12__a-escolha-dos-doze/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3fc17542cfcbd99b8c85f8c1473973258b705863a59849aabf5c2fda2facfdf8",
+      "errors": [],
+      "warnings": [],
+      "markdown": "marcos-capitulo-03-parcial.md",
+      "completeChapter": false
+    }
+  ],
+  "bookComplete": false,
+  "chapterComplete": false
+}

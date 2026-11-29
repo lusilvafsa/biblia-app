@@ -1,0 +1,11 @@
+{
+  "confirmedByUser": true,
+  "record": "43-4-33",
+  "reference": "Atos 5:34",
+  "authorizedSHA256": "4f00aaee3ca036a62afcd29a62c9b68a4637496190b735e4bb53fd556dfa1271",
+  "observedSHA256": "4f00aaee3ca036a62afcd29a62c9b68a4637496190b735e4bb53fd556dfa1271",
+  "conceptsStringConversionApproved": true,
+  "classification": "Alteração concorrente autorizada; divergência esclarecida.",
+  "policy": "Preservar arquivo e backups; não restaurar ou sobrescrever.",
+  "resume": "Salmos 1:1–6, chave 18-0-0"
+}

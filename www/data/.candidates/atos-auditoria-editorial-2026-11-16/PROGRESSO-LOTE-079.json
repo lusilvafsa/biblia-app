@@ -1,0 +1,31 @@
+{
+  "book": "Atos",
+  "batch": 79,
+  "range": "Atos 22:22–30",
+  "versesInBatch": 9,
+  "evaluatedCumulative": 789,
+  "total": 1007,
+  "classificationCumulative": {
+    "A": 138,
+    "B": 580,
+    "C": 38,
+    "D": 33
+  },
+  "candidatesCumulative": 608,
+  "legacyDifference": 10,
+  "next": "Atos 23:1–10",
+  "officialHashAtStart": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "officialHashAfter": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "complete": false,
+  "candidateFiles": [
+    "atos22/lote-004.mjs"
+  ],
+  "lastBatchClassification": {
+    "A": 0,
+    "B": 9,
+    "C": 0,
+    "D": 0
+  },
+  "lastBatchCandidates": 9,
+  "editorialApproval": "pendente de revisão humana"
+}

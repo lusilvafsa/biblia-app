@@ -1,0 +1,7 @@
+    +  '0-10-9': {
+    +    ref: 'Gênesis 11:10',
+    +    explicacao: 'A genealogia de Sem recomeça com Arfaxade, nascido dois anos depois do dilúvio.',
+    +    contexto: 'Depois de Babel, o relato passa da dispersão dos povos à linhagem que conduzirá a Abrão.',
+    +    aplicacao: 'A sequência mostra como uma história ampla se estreita gradualmente para acompanhar uma família específica.',
+    +    conceitos: 'O cálculo temporal é o apresentado pela genealogia bíblica e se conecta ao registro de Sem em Gênesis 5.',
+    +  },

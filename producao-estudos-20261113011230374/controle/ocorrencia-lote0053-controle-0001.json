@@ -1,0 +1,31 @@
+{
+  "id": "ocorrencia-lote0053-controle-0001",
+  "batch": "0053",
+  "type": "correcao-de-contagem-em-relatorio",
+  "sourceFilesPreserved": [
+    "controle/LOTE-0053.md",
+    "controle/RETOMADA-0053.json"
+  ],
+  "issue": "Relatório v1 contou o lote como 9 Markdown e classificou Romanos 12 como parcial, embora o índice e os candidatos incluam as três chaves do capítulo 12.",
+  "verifiedFacts": {
+    "newStudies": 24,
+    "chapters": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "markdownFiles": 10,
+    "allChaptersComplete": true,
+    "chapter12StudyCount": 3,
+    "chapter12Expected": 3
+  },
+  "resolution": "Criados LOTE-0053-v2.md e RETOMADA-0053-v2.json; v1 preservados sem sobrescrita.",
+  "status": "corrigido-em-sucessor"
+}

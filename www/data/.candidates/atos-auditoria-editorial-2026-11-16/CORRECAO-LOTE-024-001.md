@@ -1,0 +1,3 @@
+# Ocorrência e correção — Lote 024
+
+A primeira geração do candidato atos7/lote-005.mjs atribuiu chaves sequenciais a uma lista que omitia Atos 7:43, encaminhado a D. Isso deslocou as chaves de Atos 7:44–47 em uma posição. A validação detectou a divergência antes de declarar o lote concluído. O arquivo original foi preservado sem alteração; o candidato sucessor lote-005-v2.mjs foi criado associando cada registro à referência, com as nove chaves corretas e sem candidato para Atos 7:43. Os relatórios e controles v1 também permanecem preservados; esta versão sucessora é a válida. Nenhum arquivo oficial foi alterado.

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "group": "010",
+  "status": "aprovado_editorialmente_pendente_de_incorporacao_oficial",
+  "officialFile": "www/data/verseCommentaryExtra.js",
+  "officialSha256Before": "cf75ad647448e6011f452c5e2714ed69bfb7b546a692ab9cf799fabc71905942",
+  "officialSha256After": "cf75ad647448e6011f452c5e2714ed69bfb7b546a692ab9cf799fabc71905942",
+  "officialFileModified": false,
+  "historicalCandidatesPreserved": true,
+  "decisions": [
+    {
+      "reference": "Atos 9:23",
+      "key": "43-8-22",
+      "decision": "original_mantido_aprovado",
+      "humanApproval": "Usuário aprovou expressamente manter o candidato canônico original; sem sucessora.",
+      "originalPath": "atos9/lote-003.mjs",
+      "originalSha256": "5b26b92c2bdcf25b8fe79ea1fe42d999578bb35174f46a982972fd10e42a8648",
+      "successorPath": null,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 12:11",
+      "key": "43-11-10",
+      "decision": "original_mantido_aprovado",
+      "humanApproval": "Usuário aprovou expressamente manter o candidato canônico original; sem sucessora.",
+      "originalPath": "atos12/lote-002.mjs",
+      "originalSha256": "80d265f80a19f89a599bb9f36a03356c07e25e15115467169081aadab8183a8d",
+      "successorPath": null,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 13:10",
+      "key": "43-12-9",
+      "decision": "proposta_sucessora_aprovada",
+      "humanApproval": "Usuário aprovou expressamente a proposta sucessora existente.",
+      "originalPath": "atos13/lote-002.mjs",
+      "originalSha256": "f2db09087427987d590556793949c919324fed5879300a65c94044b1e5b52abd",
+      "approvedProposalPath": "revisao-editorial-correcoes-2026-11-16/candidatos/atos13-10-revisao-sucessora-v1.mjs",
+      "approvedProposalSha256": "d93a54d0a085f10c498aad503571da4da4f6a500105bdc3cb873542c9c650d54",
+      "successorPath": "grupo-010/atos13-10-v1.mjs",
+      "successorSha256": "d93a54d0a085f10c498aad503571da4da4f6a500105bdc3cb873542c9c650d54",
+      "successorContentIdenticalToApprovedProposal": true,
+      "officialIncorporation": false
+    },
+    {
+      "reference": "Atos 19:41",
+      "key": "43-18-40",
+      "decision": "sucessora_criada_com_texto_aprovado",
+      "humanApproval": "Usuário aprovou expressamente os quatro campos textuais indicados.",
+      "originalPath": "atos19/lote-005.mjs",
+      "originalSha256": "81177433073bccd365582d8f3103a8a20a641c148ba713a9b8117ff59aa1db8a",
+      "successorPath": "grupo-010/atos19-41-v1.mjs",
+      "successorSha256": "88e9da6cf8dbb0a15a3bdae56249314fc0f9f159094200dd918957e2e353f8af",
+      "changedFields": [
+        "explicacao",
+        "contexto",
+        "aplicacao",
+        "conceitos"
+      ],
+      "officialIncorporation": false
+    }
+  ],
+  "validation": {
+    "successorSyntax": "2/2 node --input-type=module --check OK",
+    "successorImport": "2/2 OK",
+    "keyReferenceAndFields": "2/2 OK",
+    "approvedTexts": "Atos 13:10 idêntico à proposta; Atos 19:41 campos exatos",
+    "historicalSourcesBeforeCreation": "hashes conferidos",
+    "officialFileModified": false
+  }
+}

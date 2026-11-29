@@ -1,0 +1,24 @@
+{
+  "id": "ocorrencia-lote0053-entrada-0001",
+  "batch": "0053",
+  "type": "falha-prevalidacao-entrada",
+  "attempts": [
+    {
+      "input": "/data/data/com.termux/files/usr/tmp/title-studies-lbMoqx/lote0053-rows-02.json",
+      "sha256": "951ef794502160ec87cd5e5796272f58a4666483c5c712969c075d84a2227931",
+      "error": "Error: Referência não suportada: 1; core.cjs:131; processar-lote.v3.cjs:8. Referências estavam no formato de array de pares, mas distribuídas nas posições da linha, fora do sexto campo."
+    },
+    {
+      "input": "/data/data/com.termux/files/usr/tmp/title-studies-lbMoqx/lote0053-rows-02-v2.json",
+      "sha256": "a78586dadba1b1bfe73ce6ddb82f2c1a9c50da5c1e66621acd3c8c1cad410824",
+      "error": "Error: Referência não suportada: 1; estrutura corrigida parcialmente, mas os pares de referências ainda não estavam agrupados no sexto campo."
+    }
+  ],
+  "correction": {
+    "input": "/data/data/com.termux/files/usr/tmp/title-studies-lbMoqx/lote0053-rows-02-v3.json",
+    "sha256": "073c24632b2cac1772704e6538f7e01aee65c3f819ff71f5776a780484c11d97",
+    "result": "12 estudos gerados e validados depois da preflight completa"
+  },
+  "impact": "Nenhum candidato foi escrito pelas duas execuções falhas; o processador pré-valida todas as referências antes de criar diretórios de estudos.",
+  "status": "resolvido"
+}

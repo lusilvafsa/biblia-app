@@ -1,0 +1,54 @@
+{
+  "batch": "0045",
+  "newStudies": 40,
+  "accumulated": 1410,
+  "validated": 1410,
+  "pendingProduction": 606,
+  "booksCompletedTotal": 40,
+  "currentBook": {
+    "name": "Lucas",
+    "produced": 8,
+    "expected": 124,
+    "pending": 116
+  },
+  "completeChapters": [
+    {
+      "book": "Marcos",
+      "chapters": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "book": "Lucas",
+      "chapters": [
+        1
+      ]
+    }
+  ],
+  "partialChapters": [
+    {
+      "book": "Lucas",
+      "chapter": 2,
+      "produced": 1,
+      "expected": 4
+    }
+  ],
+  "markdownDownloadsChecked": 18,
+  "newChapterMarkdownFiles": 7,
+  "hashesVerified": true,
+  "next": {
+    "book": "Lucas",
+    "key": "41-1-7",
+    "identificacao": "Lucas 2:8–20 — Os Pastores e os Anjos"
+  },
+  "resume": "RETOMADA-0045.json",
+  "manifestSHA256": "73c0494aec12aa3d06b2921b9c6377452f329494f110b04846ff6204680ab35b",
+  "reportSHA256": "f63d2b920c6a222c78f951c533ad298e5c7ac187e197e588edc3617098c70c03",
+  "resumeSHA256": "d467061332d3325a012f8e155997efda3f57d8c25418168fa51dbfdd570105ae",
+  "editorialStatus": "pendente",
+  "allDownloadFilesChecked": 24
+}

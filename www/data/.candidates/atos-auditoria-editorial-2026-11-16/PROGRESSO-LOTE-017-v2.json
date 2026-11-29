@@ -1,0 +1,29 @@
+{
+  "book": "Atos",
+  "batch": 17,
+  "range": "Atos 5:25–34",
+  "evaluatedCumulative": 170,
+  "total": 1007,
+  "classificationCumulative": {
+    "A": 106,
+    "B": 49,
+    "C": 7,
+    "D": 8
+  },
+  "candidatesCumulative": 58,
+  "humanReview": [
+    "Atos 1:18",
+    "Atos 1:25",
+    "Atos 2:20",
+    "Atos 2:38",
+    "Atos 3:19",
+    "Atos 3:26",
+    "Atos 5:31",
+    "Atos 5:32"
+  ],
+  "next": "Atos 5:35–44",
+  "officialHashAtStart": "cfcec52a2e2a8fce98c9b5b43615e1150eb03fc16873a54dc09872e800033b2b",
+  "complete": false,
+  "successorTo": "PROGRESSO-LOTE-017.json",
+  "correction": "Ajustados candidatos acumulados para 58 (51 + 7) e percentual D para 4,71%; o arquivo PROGRESSO-LOTE-017.json permanece preservado."
+}

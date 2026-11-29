@@ -1,0 +1,350 @@
+{
+  "batch": "0051",
+  "book": "Atos",
+  "newStudies": 40,
+  "completeChapters": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "partialChapters": [
+    {
+      "chapter": 17,
+      "produced": 3,
+      "expected": 4,
+      "nextKey": "43-16-21"
+    }
+  ],
+  "studies": [
+    {
+      "key": "43-4-0",
+      "identificacao": "Atos 5:1–11 — Ananias e Safira",
+      "range": "Atos 5:1–11",
+      "candidate": "atos/estudos/43-4-0__ananias-e-safira/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "61715c8542319eb1e9968f89ed36eba5b9a5f2e95258733246413b2ea4614707",
+      "markdown": "atos-capitulo-05.md"
+    },
+    {
+      "key": "43-4-11",
+      "identificacao": "Atos 5:12–16 — Os Apóstolos Curam Muitos",
+      "range": "Atos 5:12–16",
+      "candidate": "atos/estudos/43-4-11__os-apostolos-curam-muitos/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "9cc721d561d23b5a02f35060baf7454d5f87254c06753f60acfd0f3cd56c5693",
+      "markdown": "atos-capitulo-05.md"
+    },
+    {
+      "key": "43-4-16",
+      "identificacao": "Atos 5:17–33 — Os Apóstolos São Presos e Libertados",
+      "range": "Atos 5:17–33",
+      "candidate": "atos/estudos/43-4-16__os-apostolos-sao-presos-e-libertados/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e4f72c24e2999279037c1698c148fe24afed55ff97a64300b690cdce7342dacc",
+      "markdown": "atos-capitulo-05.md"
+    },
+    {
+      "key": "43-4-33",
+      "identificacao": "Atos 5:34–42 — O Conselho de Gamaliel",
+      "range": "Atos 5:34–42",
+      "candidate": "atos/estudos/43-4-33__o-conselho-de-gamaliel/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f86d93ebdb96abbe06232d31ce11dfdc90867a05b9942aa2667376194be8fde8",
+      "markdown": "atos-capitulo-05.md"
+    },
+    {
+      "key": "43-5-0",
+      "identificacao": "Atos 6:1–7 — A Escolha dos Sete",
+      "range": "Atos 6:1–7",
+      "candidate": "atos/estudos/43-5-0__a-escolha-dos-sete/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "5bd401aa9c9eb5cee3b0a770398c5ef4222830ecc72de0302db0ef9a312819ab",
+      "markdown": "atos-capitulo-06.md"
+    },
+    {
+      "key": "43-5-7",
+      "identificacao": "Atos 6:8–15 — A Prisão de Estêvão",
+      "range": "Atos 6:8–15",
+      "candidate": "atos/estudos/43-5-7__a-prisao-de-estevao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "fe27957f84af0cd3d89ae80b9ccfcf52845d72dee82f05668d2c91f3e8fbf2f3",
+      "markdown": "atos-capitulo-06.md"
+    },
+    {
+      "key": "43-6-0",
+      "identificacao": "Atos 7:1–53 — O Discurso de Estêvão",
+      "range": "Atos 7:1–53",
+      "candidate": "atos/estudos/43-6-0__o-discurso-de-estevao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "91b24025158d17a449bd629b97dd9ec96b0e2d36d35bddc75152f0234c5c32ac",
+      "markdown": "atos-capitulo-07.md"
+    },
+    {
+      "key": "43-6-53",
+      "identificacao": "Atos 7:54–60 — O Martírio de Estêvão",
+      "range": "Atos 7:54–60",
+      "candidate": "atos/estudos/43-6-53__o-martirio-de-estevao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "45e81feb635579c1547c3c2d271e603e715e690555978d12fef13176d0f2fefe",
+      "markdown": "atos-capitulo-07.md"
+    },
+    {
+      "key": "43-7-0",
+      "identificacao": "Atos 8:1–3 — A Igreja Perseguida e Dispersa",
+      "range": "Atos 8:1–3",
+      "candidate": "atos/estudos/43-7-0__a-igreja-perseguida-e-dispersa/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c40e5a827917874d59970e50bb198ee290d4960b34fd356fb70c5599fa247870",
+      "markdown": "atos-capitulo-08.md"
+    },
+    {
+      "key": "43-7-3",
+      "identificacao": "Atos 8:4–25 — Filipe em Samaria",
+      "range": "Atos 8:4–25",
+      "candidate": "atos/estudos/43-7-3__filipe-em-samaria/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "cab2a7f3ec43d51620fb98f449728840eed42c9882c76aa015b3a7ad7793ca9a",
+      "markdown": "atos-capitulo-08.md"
+    },
+    {
+      "key": "43-7-25",
+      "identificacao": "Atos 8:26–40 — Filipe e o Eunuco Etíope",
+      "range": "Atos 8:26–40",
+      "candidate": "atos/estudos/43-7-25__filipe-e-o-eunuco-etiope/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "39ae005778c46c2818448e970e0f5b25865278c09c1a1fd2a83b7035f2ea0c37",
+      "markdown": "atos-capitulo-08.md"
+    },
+    {
+      "key": "43-8-0",
+      "identificacao": "Atos 9:1–18 — A Conversão de Saulo",
+      "range": "Atos 9:1–18",
+      "candidate": "atos/estudos/43-8-0__a-conversao-de-saulo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f4c670ecadda628516d53e755d05e8b9bf981633fb518bd6520454ce398bc9f9",
+      "markdown": "atos-capitulo-09.md"
+    },
+    {
+      "key": "43-8-18",
+      "identificacao": "Atos 9:19–25 — Saulo Prega em Damasco",
+      "range": "Atos 9:19–25",
+      "candidate": "atos/estudos/43-8-18__saulo-prega-em-damasco/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "981df6875933bf8b25dbc17ca94ec5e6f2e29a6cc272244f0153ecfe620c7e80",
+      "markdown": "atos-capitulo-09.md"
+    },
+    {
+      "key": "43-8-25",
+      "identificacao": "Atos 9:26–31 — Saulo em Jerusalém",
+      "range": "Atos 9:26–31",
+      "candidate": "atos/estudos/43-8-25__saulo-em-jerusalem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "77e24c3a8dd0989e5700938990a758c4b7a0002a62fc326fec383ea32ae4f737",
+      "markdown": "atos-capitulo-09.md"
+    },
+    {
+      "key": "43-8-31",
+      "identificacao": "Atos 9:32–35 — Pedro Cura Enéias",
+      "range": "Atos 9:32–35",
+      "candidate": "atos/estudos/43-8-31__pedro-cura-eneias/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "9fccee4aaf5e3cb2ce75604b7483ea6cc13e3dc99a794c7a201b5f998951f6df",
+      "markdown": "atos-capitulo-09.md"
+    },
+    {
+      "key": "43-8-35",
+      "identificacao": "Atos 9:36–43 — Pedro Ressuscita Dorcas",
+      "range": "Atos 9:36–43",
+      "candidate": "atos/estudos/43-8-35__pedro-ressuscita-dorcas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "8c5a526de128235b5e653f005e23fc8c2323f59a7a33ba135fe757a00b2844bc",
+      "markdown": "atos-capitulo-09.md"
+    },
+    {
+      "key": "43-9-0",
+      "identificacao": "Atos 10:1–8 — Cornélio Manda Chamar Pedro",
+      "range": "Atos 10:1–8",
+      "candidate": "atos/estudos/43-9-0__cornelio-manda-chamar-pedro/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "021396759583f59baa65424402a2de89b1916022d775d31ca9fa8435d94519fd",
+      "markdown": "atos-capitulo-10.md"
+    },
+    {
+      "key": "43-9-8",
+      "identificacao": "Atos 10:9–22 — A Visão de Pedro",
+      "range": "Atos 10:9–22",
+      "candidate": "atos/estudos/43-9-8__a-visao-de-pedro/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "435a54d03db8d544656c04d9f54b9eece3a3159a86df9442b35e2643de1ea7a6",
+      "markdown": "atos-capitulo-10.md"
+    },
+    {
+      "key": "43-9-22",
+      "identificacao": "Atos 10:23–43 — Pedro na Casa de Cornélio",
+      "range": "Atos 10:23–43",
+      "candidate": "atos/estudos/43-9-22__pedro-na-casa-de-cornelio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "85afe62dda986bdf2cc9ed8383414db07cc3711333343340567818efd0973fa5",
+      "markdown": "atos-capitulo-10.md"
+    },
+    {
+      "key": "43-9-43",
+      "identificacao": "Atos 10:44–48 — O Espírito Santo sobre os Gentios",
+      "range": "Atos 10:44–48",
+      "candidate": "atos/estudos/43-9-43__o-espirito-santo-sobre-os-gentios/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "f84f78f589793743a1b945a8d6006795b25d4a7fcf7d6589cb754899d75c984c",
+      "markdown": "atos-capitulo-10.md"
+    },
+    {
+      "key": "43-10-0",
+      "identificacao": "Atos 11:1–18 — Pedro Explica em Jerusalém",
+      "range": "Atos 11:1–18",
+      "candidate": "atos/estudos/43-10-0__pedro-explica-em-jerusalem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "b64ac3b87fc86c36e1cde695067cb30717b26fec153c28c4af4d03011037ec23",
+      "markdown": "atos-capitulo-11.md"
+    },
+    {
+      "key": "43-10-18",
+      "identificacao": "Atos 11:19–30 — A Igreja em Antioquia",
+      "range": "Atos 11:19–30",
+      "candidate": "atos/estudos/43-10-18__a-igreja-em-antioquia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "938da4819e3d4a488b0bb2aa3e602413208d77301def42456454fe2b5ebbe2cd",
+      "markdown": "atos-capitulo-11.md"
+    },
+    {
+      "key": "43-11-0",
+      "identificacao": "Atos 12:1–5 — Tiago Morto e Pedro Preso",
+      "range": "Atos 12:1–5",
+      "candidate": "atos/estudos/43-11-0__tiago-morto-e-pedro-preso/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "09f116abc7eca65b9a3ea855ff9de91831ec79202ca94a6e55ffb788e87f5fa8",
+      "markdown": "atos-capitulo-12.md"
+    },
+    {
+      "key": "43-11-5",
+      "identificacao": "Atos 12:6–19 — Pedro Libertado por um Anjo",
+      "range": "Atos 12:6–19",
+      "candidate": "atos/estudos/43-11-5__pedro-libertado-por-um-anjo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "d85af57fceb705298c7dbc83d789dc1dd7334dd38cae59a13e2d1e168b8ffc46",
+      "markdown": "atos-capitulo-12.md"
+    },
+    {
+      "key": "43-11-19",
+      "identificacao": "Atos 12:20–25 — A Morte de Herodes",
+      "range": "Atos 12:20–25",
+      "candidate": "atos/estudos/43-11-19__a-morte-de-herodes/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "ece3d3da40cc869cfc9e848ae9bae1c939607a80d698ea1d8f4391473f822333",
+      "markdown": "atos-capitulo-12.md"
+    },
+    {
+      "key": "43-12-0",
+      "identificacao": "Atos 13:1–12 — Barnabé e Saulo São Enviados",
+      "range": "Atos 13:1–12",
+      "candidate": "atos/estudos/43-12-0__barnabe-e-saulo-sao-enviados/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c982a31c1c94339c35a7bcb04e51e4807eea299219bd13bfbd1aea4ec3251cae",
+      "markdown": "atos-capitulo-13.md"
+    },
+    {
+      "key": "43-12-12",
+      "identificacao": "Atos 13:13–43 — Paulo em Antioquia da Pisídia",
+      "range": "Atos 13:13–43",
+      "candidate": "atos/estudos/43-12-12__paulo-em-antioquia-da-pisidia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "cb61d51e4a3377351ae98e5e4e9f7df49fd3ed6d189b4c32a6da59c1b23c1be4",
+      "markdown": "atos-capitulo-13.md"
+    },
+    {
+      "key": "43-12-43",
+      "identificacao": "Atos 13:44–52 — Os Judeus Rejeitam e Paulo se Volta aos Gentios",
+      "range": "Atos 13:44–52",
+      "candidate": "atos/estudos/43-12-43__os-judeus-rejeitam-e-paulo-se-volta-aos-gentios/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "55ce4a3c0e7f7b4e2ecd68631e0820bc796801031d68ba26fdc3ed3684268e29",
+      "markdown": "atos-capitulo-13.md"
+    },
+    {
+      "key": "43-13-0",
+      "identificacao": "Atos 14:1–7 — Paulo e Barnabé em Icônio",
+      "range": "Atos 14:1–7",
+      "candidate": "atos/estudos/43-13-0__paulo-e-barnabe-em-iconio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "02a76b265a923b7577a87ad8917f73c74e0d922043fae2002b6f5837d39e632a",
+      "markdown": "atos-capitulo-14.md"
+    },
+    {
+      "key": "43-13-7",
+      "identificacao": "Atos 14:8–20 — A Cura de um Coxo em Listra",
+      "range": "Atos 14:8–20",
+      "candidate": "atos/estudos/43-13-7__a-cura-de-um-coxo-em-listra/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "a292000012e4975893a392e4997ee9bda5b517cb80450d8965ff37919b5acda5",
+      "markdown": "atos-capitulo-14.md"
+    },
+    {
+      "key": "43-13-20",
+      "identificacao": "Atos 14:21–28 — A Volta a Antioquia da Síria",
+      "range": "Atos 14:21–28",
+      "candidate": "atos/estudos/43-13-20__a-volta-a-antioquia-da-siria/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e89fa6aa7b7aaa6c527ff8390f286720909df85196c7d40c7a659ad6e8148b9b",
+      "markdown": "atos-capitulo-14.md"
+    },
+    {
+      "key": "43-14-0",
+      "identificacao": "Atos 15:1–35 — O Concílio de Jerusalém",
+      "range": "Atos 15:1–35",
+      "candidate": "atos/estudos/43-14-0__o-concilio-de-jerusalem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "815edc170ab77b458f3e6cbed2f103c0c92ad9108f749449f80354b63d2afef7",
+      "markdown": "atos-capitulo-15.md"
+    },
+    {
+      "key": "43-14-35",
+      "identificacao": "Atos 15:36–41 — Paulo e Barnabé se Separam",
+      "range": "Atos 15:36–41",
+      "candidate": "atos/estudos/43-14-35__paulo-e-barnabe-se-separam/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c30d88eff9846f291513bddc80c58de8cd3185dcd9666db9c27e55cd4c140406",
+      "markdown": "atos-capitulo-15.md"
+    },
+    {
+      "key": "43-15-0",
+      "identificacao": "Atos 16:1–5 — Timóteo Acompanha Paulo",
+      "range": "Atos 16:1–5",
+      "candidate": "atos/estudos/43-15-0__timoteo-acompanha-paulo/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0cdb54bbe0b17f91d88c8fa2eb5a0bc4226a50b99f6104f434c8ee9122b63973",
+      "markdown": "atos-capitulo-16.md"
+    },
+    {
+      "key": "43-15-5",
+      "identificacao": "Atos 16:6–10 — A Visão do Macedônio",
+      "range": "Atos 16:6–10",
+      "candidate": "atos/estudos/43-15-5__a-visao-do-macedonio/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0240e3317efe4fa7ba178301510ec45fa892e2dedc5294f0608eb9a76cd3a9a5",
+      "markdown": "atos-capitulo-16.md"
+    },
+    {
+      "key": "43-15-10",
+      "identificacao": "Atos 16:11–15 — A Conversão de Lídia",
+      "range": "Atos 16:11–15",
+      "candidate": "atos/estudos/43-15-10__a-conversao-de-lidia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "dba05f3f051d4a2beaf4575b2b0480c9cd1035ef15c9f268d837af465a3c7421",
+      "markdown": "atos-capitulo-16.md"
+    },
+    {
+      "key": "43-15-15",
+      "identificacao": "Atos 16:16–40 — Paulo e Silas na Prisão",
+      "range": "Atos 16:16–40",
+      "candidate": "atos/estudos/43-15-15__paulo-e-silas-na-prisao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c39c944431a53656e4e7436f700de65819fd1adc760a8b99e62fc7893c3df327",
+      "markdown": "atos-capitulo-16.md"
+    },
+    {
+      "key": "43-16-0",
+      "identificacao": "Atos 17:1–9 — Paulo em Tessalônica",
+      "range": "Atos 17:1–9",
+      "candidate": "atos/estudos/43-16-0__paulo-em-tessalonica/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c074de993b68e32dc2efa41cad19f6c080cd81ea2033c45841e698e9d4894272",
+      "markdown": "atos-capitulo-17-parcial.md"
+    },
+    {
+      "key": "43-16-9",
+      "identificacao": "Atos 17:10–15 — Paulo em Bereia",
+      "range": "Atos 17:10–15",
+      "candidate": "atos/estudos/43-16-9__paulo-em-bereia/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "df3ef2da6a3cb3ebb80b9542c8e95ccad586acf188a378e17a95e8517ac36fbf",
+      "markdown": "atos-capitulo-17-parcial.md"
+    },
+    {
+      "key": "43-16-15",
+      "identificacao": "Atos 17:16–21 — Paulo em Atenas",
+      "range": "Atos 17:16–21",
+      "candidate": "atos/estudos/43-16-15__paulo-em-atenas/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "2f9835f1bf349bd04793ca5af4bd85038d10cb9f5de1b9bfef831eae321ce5db",
+      "markdown": "atos-capitulo-17-parcial.md"
+    }
+  ],
+  "editorialStatus": "pendente"
+}

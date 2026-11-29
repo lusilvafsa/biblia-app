@@ -1,0 +1,14 @@
+{
+  "book": "Ezequiel",
+  "range": "048-048",
+  "studies": 2,
+  "markdownFiles": 2,
+  "files": {
+    "ezequiel-capitulo-48.md": "822e12fff1e381b6f4a6f9e834f84cb741bac8a80a48b1d564a49f9766b0b9aa",
+    "relatorio-parcial-048-048.md": "93f63ba918ac0644e3b9767547b30664bb44f5f30c73b6354f179ba02220302a",
+    "hashes-parcial-048-048.sha256": "ae6214a485a6f0860a5a5b1997de51a516355eb8fb6998abd6157a604b5e1064"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/ezequiel",
+  "hashesVerified": true,
+  "bookComplete": false
+}

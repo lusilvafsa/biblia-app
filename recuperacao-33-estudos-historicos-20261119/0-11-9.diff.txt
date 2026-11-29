@@ -1,0 +1,7 @@
+    +  '0-11-9': {
+    +    ref: 'Gênesis 12:10',
+    +    explicacao: 'Uma fome severa leva Abrão a descer ao Egito e permanecer ali temporariamente.',
+    +    contexto: 'A escassez ameaça a sobrevivência do grupo logo após a chegada à terra prometida.',
+    +    aplicacao: 'Buscar refúgio durante uma crise pode ser necessário; a passagem também prepara uma decisão moralmente problemática de Abrão.',
+    +    conceitos: 'Descer ao Egito é expressão geográfica comum, pois a região fica em altitude mais baixa que Canaã.',
+    +  },

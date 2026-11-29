@@ -1,0 +1,22 @@
+{
+  "id": "ocorrencia-lote0057-metadados-0001",
+  "stage": "0057",
+  "sourceResume": "controle/lote-0056-controles/RETOMADA-0056-v3.json",
+  "issue": {
+    "field": "currentBookExpected/currentBookPending",
+    "recorded": {
+      "expected": 32,
+      "produced": 12,
+      "pending": 20
+    },
+    "inventory": {
+      "expected": 15,
+      "producedBeforeThisBatch": 12,
+      "pendingBeforeThisBatch": 3
+    },
+    "evidence": "inventario-inicial.json e progresso-1841.json registram Efésios expected=15; os 15 títulos do inventário possuem candidatos validados após o lote 0057."
+  },
+  "impact": "A contagem global de 1.801 no início e os totais do inventário não foram afetados; os metadados do livro corrente na retomada 0056-v3 estavam incorretos.",
+  "resolution": "Preservados a retomada e o relatório anteriores. Esta retomada sucessora classifica Efésios como concluído (15/15) e usa 2 Tessalonicenses (2/8) como livro corrente, com 6 títulos pendentes.",
+  "editorialStatus": "pendente"
+}

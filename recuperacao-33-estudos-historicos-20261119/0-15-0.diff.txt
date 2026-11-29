@@ -1,0 +1,7 @@
+    +  '0-15-0': {
+    +    ref: 'Gênesis 16:1',
+    +    explicacao: 'Sarai não tem filhos e possui uma serva egípcia chamada Agar, apresentada como parte de sua casa.',
+    +    contexto: 'A infertilidade de Sarai retoma a tensão de Gênesis 11:30 e prepara uma decisão que afetará as duas mulheres.',
+    +    aplicacao: 'Agar é uma mulher escravizada e vulnerável; sua situação exige uma leitura que não trate a desigualdade como normal ou desejável.',
+    +    conceitos: 'O termo "serva" traduz aqui uma condição de escravidão doméstica no mundo antigo, não uma relação de trabalho livre.',
+    +  },

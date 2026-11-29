@@ -1,0 +1,59 @@
+{
+  "book": "Ezequiel",
+  "bookIndex": 25,
+  "first": 35,
+  "last": 35,
+  "expected": 62,
+  "producedSoFar": 43,
+  "exported": 1,
+  "pending": 19,
+  "editorialPending": 1,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/ezequiel/markdown-parcial-035-035",
+  "slug": "ezequiel",
+  "manifestName": "hashes-parcial-035-035.sha256",
+  "manifestSHA256": "953a9ad1157f17763eb24dbbc5a16da4659733e731e02dcc6b34e0d826c82eea",
+  "files": {
+    "ezequiel-capitulo-35.md": "d3687815f5e745cb6db3d22f30291d364757f834819410387be75b523222969f",
+    "relatorio-parcial-035-035.md": "a142b44637d97627600ce497cd911ed187434e922981ad2463c3bcee30008c05"
+  },
+  "entries": [
+    {
+      "p": {
+        "key": "25-34-0",
+        "book": "Ezequiel",
+        "chapter": 35,
+        "start": 1,
+        "end": 15,
+        "title": "Profecia contra Edom",
+        "identificacao": "Ezequiel 35:1–15 — Profecia contra Edom",
+        "version": "acf",
+        "verses": [
+          "E veio a mim a palavra do SENHOR, dizendo:",
+          "Filho do homem, dirige o teu rosto contra o monte Seir, e profetiza contra ele.",
+          "E dize-lhe: Assim diz o Senhor DEUS: Eis que eu estou contra ti, ó monte Seir, e estenderei a minha mão contra ti, e te farei maior desolação.",
+          "As tuas cidades farei desertas, e tu serás desolado; e saberás que eu sou o Senhor.",
+          "Porquanto guardaste inimizade perpétua, e espalhaste os filhos de Israel pelo poder da espada no tempo da sua calamidade e no tempo da iniqüidade final.",
+          "Por isso vivo eu, diz o Senhor DEUS, que te preparei para sangue, e o sangue te perseguirá; visto que não odiaste o sangue, o sangue te perseguirá.",
+          "E farei do monte Seir uma extrema desolação, e exterminarei dele o que por ele passar, e o que por ele voltar.",
+          "E encherei os seus montes dos seus mortos; nos teus outeiros, e nos teus vales, e em todos os teus rios cairão os mortos à espada.",
+          "Em desolações perpétuas te porei, e as tuas cidades nunca mais serão habitadas; assim sabereis que eu sou o Senhor.",
+          "Porquanto disseste: As duas nações e as duas terras serão minhas, e as possuiremos, sendo que o Senhor se achava ali.",
+          "Portanto, vivo eu, diz o Senhor DEUS, que procederei conforme a tua ira, e conforme a tua inveja, de que usaste, no teu ódio contra eles; e me farei conhecer entre eles, quando te julgar.",
+          "E saberás que eu, o Senhor, ouvi todas as tuas blasfêmias, que proferiste contra os montes de Israel, dizendo: Já estão assolados, a nós nos são entregues por pasto.",
+          "Assim vos engrandecestes contra mim com a vossa boca, e multiplicastes as vossas palavras contra mim. Eu o ouvi.",
+          "Assim diz o Senhor DEUS: Quando toda a terra se alegrar eu te porei em desolação.",
+          "Como te alegraste da herança da casa de Israel, porque foi assolada, assim te farei a ti; assolado serás, ó monte Seir, e todo o Edom, sim, todo ele; e saberão que eu sou o Senhor."
+        ]
+      },
+      "candidate": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/ezequiel/estudos/25-34-0__profecia-contra-edom/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "e064773e84ae99254dae110ec9798219736fab47708a49da45ad00e5085c8cdb",
+      "errors": [],
+      "warnings": [],
+      "editorialStatus": "pendente",
+      "markdown": "ezequiel-capitulo-35.md"
+    }
+  ],
+  "bookComplete": false
+}

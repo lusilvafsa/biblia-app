@@ -1,0 +1,15 @@
+{
+  "id": "correcao-atos-13-42-sucessao-004",
+  "reference": "Atos 13:42",
+  "key": "43-12-41",
+  "status": "aprovado_editorialmente_pendente_de_incorporacao_oficial",
+  "source": "atos13/lote-005-v2.mjs",
+  "sourceSha256": "829d951df44f4f371b548eb93a3ddbfc13a6668f46b67d22fe534785b283f788",
+  "successor": "atos13/lote-005-v3.mjs",
+  "successorSha256": "00d0ccccb9c8431b1c5574e9c3956f4a959776203ec167785b4d1b78f3659f1d",
+  "change": "Correção do sujeito que sai da sinagoga, conforme a redação da ACF.",
+  "editorialApproval": true,
+  "officialFileModified": false,
+  "historicalVersionsPreserved": true,
+  "officialIncorporation": false
+}

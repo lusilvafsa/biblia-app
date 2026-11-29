@@ -1,0 +1,20 @@
+{
+  "key": "42-0-5",
+  "book": "João",
+  "chapter": 1,
+  "start": 6,
+  "end": 13,
+  "title": "João, a Testemunha da Luz",
+  "identificacao": "João 1:6–13 — João, a Testemunha da Luz",
+  "version": "acf",
+  "verses": [
+    "Houve um homem enviado de Deus, cujo nome era João.",
+    "Este veio para testemunho, para que testificasse da luz, para que todos cressem por ele.",
+    "Não era ele a luz, mas para que testificasse da luz.",
+    "Ali estava a luz verdadeira, que ilumina a todo o homem que vem ao mundo.",
+    "Estava no mundo, e o mundo foi feito por ele, e o mundo não o conheceu.",
+    "Veio para o que era seu, e os seus não o receberam.",
+    "Mas, a todos quantos o receberam, deu-lhes o poder de serem feitos filhos de Deus, aos que crêem no seu nome;",
+    "Os quais não nasceram do sangue, nem da vontade da carne, nem da vontade do homem, mas de Deus."
+  ]
+}

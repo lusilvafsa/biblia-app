@@ -1,0 +1,27 @@
+{
+  "id": "ocorrencia-lote0056-operacao-0001",
+  "stage": "0056",
+  "severity": "operacional recuperada; sem perda de candidatos",
+  "events": [
+    {
+      "attempt": "finalizador inicial",
+      "error": "SyntaxError: Unexpected token ' + ' na linha 17 do script temporário finalize-lote0056.cjs, durante node --check.",
+      "cause": "Concatenação inválida ao montar texto do estado do capítulo; a análise sintática falhou antes de executar o script e antes de qualquer gravação.",
+      "resolution": "Corrigida somente a sintaxe do script temporário."
+    },
+    {
+      "attempt": "empacotamento após geração e exportação",
+      "error": "TypeError [ERR_INVALID_ARG_TYPE]: The \"path\" argument must be of type string or an instance of Buffer or URL. Received undefined; textSha recebeu undefined na linha 39 do script temporário.",
+      "cause": "O objeto de manifesto de livro armazenava o caminho no campo downloads, mas o empacotador leu o campo inexistente download.",
+      "resolution": "A exportação Markdown, os candidatos e as cópias já tinham sido gravados. A produção não foi repetida; foram conferidos hashes das 18 cópias. Apenas a etapa de pacote/controles finais foi retomada."
+    },
+    {
+      "attempt": "pré-checagem das referências",
+      "error": "Referência não suportada: Judas 24–25.",
+      "cause": "O validador exige capítulo explícito para todos os livros.",
+      "resolution": "Corrigido somente o arquivo temporário de entrada para Judas 1:24–25 antes da geração; nenhum candidato foi gravado nessa tentativa."
+    }
+  ],
+  "integrity": "40 candidatos únicos preservados; nenhum sobrescrito ou recriado durante a recuperação. Não houve alteração em arquivos oficiais.",
+  "editorialStatus": "pendente"
+}

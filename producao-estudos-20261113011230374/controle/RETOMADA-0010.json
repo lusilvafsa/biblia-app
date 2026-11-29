@@ -1,0 +1,66 @@
+{
+  "timestampUTC": "2026-11-13T22:02:52.030307+00:00",
+  "scope": "Todos os títulos de Êxodo a Apocalipse, em ordem canônica; autorização de continuidade mantida.",
+  "collectionComplete": false,
+  "completedProductionBooks": 24,
+  "deliveredFullBookStudies": 1015,
+  "currentBook": "Ezequiel",
+  "currentBookExpected": 62,
+  "currentBookProduced": 7,
+  "currentBookPending": 55,
+  "currentBookChapterMarkdownDelivered": [],
+  "producedTotal": 1022,
+  "structurallyValidatedTotal": 1022,
+  "pendingToProduce": 994,
+  "pendingEditorial": 1022,
+  "chapterMarkdownDelivered": 752,
+  "next": {
+    "book": "Ezequiel",
+    "key": "25-6-0",
+    "identificacao": "Ezequiel 7:1–27 — O Fim Chegou"
+  },
+  "technicalRoot": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374",
+  "temporaryRoot": "/data/data/com.termux/files/usr/tmp/title-studies-lbMoqx",
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "fullAudit": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/auditoria-retomada-20261113T210426507001Z.json",
+  "partialAudit": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/auditoria-parciais-20261113T210954800371Z.json",
+  "officialHashes": {
+    "www/data/titleStudies.js": "d0b374424a9138f76fd897190fc47bd34574df271ec3a5454fee5b0ee82b44d7",
+    "www/data/verseCommentaryExtra.js": "98ae9fa170996be09ac4a73b9830144f756274f05c577c54df867fb9a80e9b14",
+    "www/js/features/bible/reader.js": "6fdafcf5abe8a37d9f41fdf44d7fdf8c5f217af64f469ef14c1de74839419daa",
+    "scripts/title-studies/core.cjs": "8917076c6ee73c53d3b337ecfc91996996d1d848575f6e37981d6ab6060a4141",
+    "tests/fixtures/title-studies/existing.json": "1d8d68d568c12f87c7395cedb36b1379be75481fdb450d7d6acf625d41a5f29e"
+  },
+  "preexistingFilesChecked": 19522,
+  "sourcePending": [
+    "1 Crônicas 3:12: omissão local de Azarias na sequência genealógica, já documentada.",
+    "Salmos 119:127: versículo local truncado; ACF externa conferida e lacuna registrada, sem corrigir o original.",
+    "Eclesiastes 12:5: grafia local pranteadore, preservada e documentada.",
+    "Isaías: formas superficiais de grafia/concordância em 26:21, 34:17 e 64:7 preservadas e registradas na nota de fonte; revisão humana pendente."
+  ],
+  "concurrentAtos": "Atos 5:38–39 confirmados pelo usuário como alterações paralelas autorizadas. Arquivo e backups preservados. Qualquer diferença nova permanece separadamente documentada, sem restauração.",
+  "leviticusManifest": "Original vazio preservado; manifesto adicional verificado mantido.",
+  "resumePolicy": "Continuar exatamente em next, sem repetir candidatos ou sobrescrever arquivos. Concluir e conferir todos os Markdown do livro antes de marcar entrega integral; seguir até Apocalipse.",
+  "executed": "Gerador e validador originais ACF por candidato; comparação integral dos quatro registros protegidos; sintaxe ES Module; correspondência dos campos Markdown; hashes de candidatos, cópias temporárias e Downloads.",
+  "restrictions": "Somente arquivos novos de produção e controle. Sem edição de originais, incorporação, Git, publicação, build ou APK.",
+  "stage": "Ezequiel-em-producao",
+  "progressSource": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/progresso-1022.json",
+  "officialChangesSinceResume0003": [
+    {
+      "file": "www/data/verseCommentaryExtra.js",
+      "previous": "2a67f1cc7d609eed2acc43fc76ae40c32b19110bff287743b9bca7f9b0f1fbad",
+      "current": "98ae9fa170996be09ac4a73b9830144f756274f05c577c54df867fb9a80e9b14"
+    }
+  ],
+  "integrityThisStage": "Hashes centrais comparados; conferência do manifesto completo desta execução registrada separadamente ao final.",
+  "editorialApproval": "pendente para todos os novos candidatos",
+  "executionIntegrityManifest": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/controle/integridade-execucao-20261113T212213193960Z.json",
+  "executionIntegrityAudit": null,
+  "preexistingBackupsChecked": 166,
+  "allPreviousBackupsIdentical": true,
+  "officialTitleStudiesUnchanged": true,
+  "newStudiesThisExecution": 70,
+  "newChapterMarkdownThisExecution": 51,
+  "technicalErrorsThisExecution": 0,
+  "technicalWarningsThisExecution": 0
+}

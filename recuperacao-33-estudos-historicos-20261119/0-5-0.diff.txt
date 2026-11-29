@@ -1,0 +1,7 @@
+    +  '0-5-0': {
+    +    ref: 'Gênesis 6:1',
+    +    explicacao: 'A população humana cresce, e o narrador introduz a questão das filhas nascidas entre os homens.',
+    +    contexto: 'O versículo abre uma passagem difícil sobre os "filhos de Deus", que antecede a descrição da violência antes do dilúvio.',
+    +    aplicacao: 'O texto chama atenção para as escolhas humanas e para seus efeitos coletivos, que serão avaliados por Deus.',
+    +    conceitos: 'Esta frase prepara o episódio seguinte, mas não explica por si só quem são os grupos mencionados nos versículos posteriores.',
+    +  },

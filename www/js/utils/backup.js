@@ -229,7 +229,11 @@ export async function exportarBackup({ salvarNoAparelho = false } = {}) {
       (estadoFavoritos.status !== 'ok' || !Array.isArray(estadoFavoritos.value))) {
     throw new Error('Não foi possível exportar os favoritos: armazenamento protegido ou inválido.');
   }
-  const favoritos = favoritesRepository.getAll();
+  const estadoFavoritosDetalhado = favoritesRepository.getAllState();
+  if (!estadoFavoritosDetalhado.ok) {
+    throw new Error(estadoFavoritosDetalhado.motivo || 'Não foi possível ler os favoritos para o backup.');
+  }
+  const favoritos = estadoFavoritosDetalhado.items;
   if (!Array.isArray(favoritos) ||
       (estadoFavoritos.status === 'ok' && favoritos.length !== estadoFavoritos.value.length)) {
     throw new Error('Não foi possível exportar os favoritos: há registros inválidos que não podem ser omitidos do backup.');
@@ -360,7 +364,9 @@ export async function importarBackup(arquivo) {
     'favoritos',
     () => favoritesRepository.importItems(itens),
     () => {
-      const idsSalvos = new Set(favoritesRepository.getAll().map((item) => item.id));
+      const estado = favoritesRepository.getAllState();
+      if (!estado.ok) return false;
+      const idsSalvos = new Set(estado.items.map((item) => item.id));
       return itens.every((item) => idsSalvos.has(item.id));
     }
   );

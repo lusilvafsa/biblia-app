@@ -1,0 +1,68 @@
+{
+  "book": "Mateus",
+  "bookIndex": 39,
+  "first": 24,
+  "last": 24,
+  "expected": 136,
+  "producedSoFar": 111,
+  "exported": 5,
+  "pending": 25,
+  "editorialPending": 5,
+  "errors": 0,
+  "warnings": 0,
+  "source": "/data/data/com.termux/files/home/biblia-app/producao-estudos-20261113011230374/mateus/markdown-parcial-024-024",
+  "slug": "mateus",
+  "manifestName": "hashes-parcial-024-024.sha256",
+  "manifestSHA256": "140b88776b573e873fdc787a2949b8b9f917ce635b5f2221ae1fbb5f31b0f3c1",
+  "files": {
+    "mateus-capitulo-24-parcial-lote-0042.md": "372f9d00c8a5e0a3dd34e713fda40dc4da8d5d58c655aacd08660b58af0f47c7",
+    "relatorio-parcial-024-024.md": "923d89d97db2ed036f3518e1d1e9130337c24ecf84cb3631b4697d8f91bd0471"
+  },
+  "entries": [
+    {
+      "key": "39-23-0",
+      "identificacao": "Mateus 24:1–3 — A Destruição do Templo Anunciada",
+      "candidate": "producao-estudos-20261113011230374/mateus/estudos/39-23-0__a-destruicao-do-templo-anunciada/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "c0de2da6e452dc176142b5e621090603e16d309ae9286e4b7fed1f4c8945de73"
+    },
+    {
+      "key": "39-23-3",
+      "identificacao": "Mateus 24:4–14 — Sinais do Fim",
+      "candidate": "producao-estudos-20261113011230374/mateus/estudos/39-23-3__sinais-do-fim/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "0f4689b3ffb6d9410b2760653acf85f16f042e7cb69e8d36ab076e9e321fdf20"
+    },
+    {
+      "key": "39-23-14",
+      "identificacao": "Mateus 24:15–28 — A Grande Tribulação",
+      "candidate": "producao-estudos-20261113011230374/mateus/estudos/39-23-14__a-grande-tribulacao/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "5bbe7995c71d604ad5eac7b4fad3717cc0d54e98b7e3749cb330a6f47b28bf14"
+    },
+    {
+      "key": "39-23-28",
+      "identificacao": "Mateus 24:29–31 — A Vinda do Filho do Homem",
+      "candidate": "producao-estudos-20261113011230374/mateus/estudos/39-23-28__a-vinda-do-filho-do-homem/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "347233c82bcda4b81519c76aa682861f4233bcc7b8c9bd50af61090e905e8706"
+    },
+    {
+      "key": "39-23-31",
+      "identificacao": "Mateus 24:32–35 — A Lição da Figueira",
+      "candidate": "producao-estudos-20261113011230374/mateus/estudos/39-23-31__a-licao-da-figueira/titleStudies.v1.candidate.mjs",
+      "candidateSHA256": "3bf63278b22d866caca704eeee2e7daa59f429791090548020a75594ba9fec7e"
+    }
+  ],
+  "bookComplete": false,
+  "chapterComplete": false,
+  "partial": true,
+  "chapterTitlesExpected": 7,
+  "chapterTitlesProduced": 5,
+  "chapterTitlesPending": [
+    {
+      "key": "39-23-35",
+      "identificacao": "Mateus 24:36–44 — Vigiai"
+    },
+    {
+      "key": "39-23-44",
+      "identificacao": "Mateus 24:45–51 — O Servo Fiel e o Servo Mau"
+    }
+  ]
+}

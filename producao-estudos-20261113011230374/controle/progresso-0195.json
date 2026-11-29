@@ -1,0 +1,34 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    },
+    {
+      "book": "Levítico",
+      "produced": 40,
+      "expected": 40
+    },
+    {
+      "book": "Números",
+      "produced": 56,
+      "expected": 56
+    },
+    {
+      "book": "Deuteronômio",
+      "produced": 18,
+      "expected": 65
+    }
+  ],
+  "produced": 195,
+  "validated": 195,
+  "pending": 1821,
+  "next": {
+    "book": "Deuteronômio",
+    "key": "4-11-0",
+    "identificacao": "Deuteronômio 12:1–32 — O Lugar de Adoração"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

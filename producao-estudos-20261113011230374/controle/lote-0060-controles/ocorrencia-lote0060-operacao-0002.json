@@ -1,0 +1,132 @@
+{
+  "id": "ocorrencia-lote0060-operacao-0002",
+  "type": "exportacao-parcial-interrompida-sem-perda",
+  "error": "EEXIST: file already exists, copyfile .../tiago/markdown-lote-0060/HASHES-MARKDOWN-tiago-LOTE-0060.sha256 -> .../Download/estudos-titulos-biblia/tiago/lote-0060/HASHES-MARKDOWN-tiago-LOTE-0060.sha256",
+  "cause": "A rotina de cópia agrupava o manifesto do livro dentro do laço por capítulo; ao processar o segundo capítulo de Tiago, tentou copiar pela segunda vez o manifesto já entregue no primeiro capítulo.",
+  "effect": "15 Markdown e manifestos-fonte foram gerados no projeto antes da cópia; no momento da falha, os Markdown de Tiago 3 e 4 e o manifesto de Tiago já estavam em Downloads. Nenhum candidato ou arquivo válido foi sobrescrito. A execução não havia criado controles ou pacote final em Downloads.",
+  "recovery": "A cópia foi tornada idempotente: arquivos ausentes são copiados com exclusão mútua; destinos existentes só são aceitos se forem byte a byte idênticos. O manifesto de livro é copiado uma única vez. Em seguida, cópias e SHA-256 são conferidos.",
+  "candidatesRecreated": 0,
+  "officialFilesTouched": false,
+  "recoveredFiles": [
+    {
+      "path": "tiago/lote-0060/tiago-capitulo-03.md",
+      "action": "identical-existing",
+      "sha256": "05634da8cc8401d417436752f3019ae317ec5b2cf624f56074739c288f40bc2d"
+    },
+    {
+      "path": "tiago/lote-0060/tiago-capitulo-04.md",
+      "action": "identical-existing",
+      "sha256": "4c08af6dd55f0dbcd79683506ba86bf3ee5734e330abaf12fb5ce6ab5ea2fe61"
+    },
+    {
+      "path": "tiago/lote-0060/tiago-capitulo-05.md",
+      "action": "copied",
+      "sha256": "d0b58d8297c6faab41ad7f779ebb33f27cda6b9bbcde55f2e2af0209daf85fea"
+    },
+    {
+      "path": "1-pedro/lote-0060/1-pedro-capitulo-01.md",
+      "action": "copied",
+      "sha256": "dfa8505f8cad0818eaf85959117e25c1fb887051c9e01f40ab836212ea176edd"
+    },
+    {
+      "path": "1-pedro/lote-0060/1-pedro-capitulo-02.md",
+      "action": "copied",
+      "sha256": "8d3c7c01dacbc239c5166f843d5df82acda7096996f1f8d28a3fad281d360cc3"
+    },
+    {
+      "path": "1-pedro/lote-0060/1-pedro-capitulo-03.md",
+      "action": "copied",
+      "sha256": "f13cc138d20fda5bf93e90d6602981c5f5bfc72eeab0181375cda9094413f3e7"
+    },
+    {
+      "path": "1-pedro/lote-0060/1-pedro-capitulo-04.md",
+      "action": "copied",
+      "sha256": "43576f6c3948ebff23256247925f9ef1beb76b4b57fe9eff4d690b91486ef8d9"
+    },
+    {
+      "path": "1-pedro/lote-0060/1-pedro-capitulo-05.md",
+      "action": "copied",
+      "sha256": "709a59c96137b5c2df4744ce34dfcb35ea8ad6316a399afd0ebc5dda93d24735"
+    },
+    {
+      "path": "2-pedro/lote-0060/2-pedro-capitulo-01.md",
+      "action": "copied",
+      "sha256": "fa2bed9e20f65f08eaffdca12f12864ada6012799a4c6239bffcedccccf56c32"
+    },
+    {
+      "path": "2-pedro/lote-0060/2-pedro-capitulo-02.md",
+      "action": "copied",
+      "sha256": "303df37cf528d92ae1445c3f33ccc1ff8bf60b82d2fdad556424ab83fc8fe40c"
+    },
+    {
+      "path": "2-pedro/lote-0060/2-pedro-capitulo-03.md",
+      "action": "copied",
+      "sha256": "35cb4e326be725a6a5ff583ebb8fd2794b75fc254914e1f97dabafe26178a05c"
+    },
+    {
+      "path": "1-joao/lote-0060/1-joao-capitulo-01.md",
+      "action": "copied",
+      "sha256": "1f421f90b4dc9b5093b9cf763b1ae312d9a44a35e5559004e10852414a3e66ae"
+    },
+    {
+      "path": "1-joao/lote-0060/1-joao-capitulo-02.md",
+      "action": "copied",
+      "sha256": "a557b3e064ee0a7bb2b8a5f4def60b3c6601b944d5fdac1078c90d5100a2dff7"
+    },
+    {
+      "path": "1-joao/lote-0060/1-joao-capitulo-03.md",
+      "action": "copied",
+      "sha256": "df490bce749d0746fb21053aa62d8b987b086666643c894af41916c0007f2266"
+    },
+    {
+      "path": "1-joao/lote-0060/1-joao-capitulo-04.md",
+      "action": "copied",
+      "sha256": "7210cdc794a1a2da637dee3e70bc0f27573dc486ace59ff91ce11406c9923c94"
+    },
+    {
+      "path": "tiago/lote-0060/HASHES-MARKDOWN-tiago-LOTE-0060.sha256",
+      "action": "identical-existing",
+      "sha256": "7285a1fb353287be0dfcf5e7145a03a0bfba4912b23c5dd0410d929bf6ca2a50"
+    },
+    {
+      "path": "1-pedro/lote-0060/HASHES-MARKDOWN-1-pedro-LOTE-0060.sha256",
+      "action": "copied",
+      "sha256": "2b3af742405ad271135b2bc6b423c06e260e8d97138560afafc3cdf569b60d06"
+    },
+    {
+      "path": "2-pedro/lote-0060/HASHES-MARKDOWN-2-pedro-LOTE-0060.sha256",
+      "action": "copied",
+      "sha256": "849919bc2b4b1a2324e2f9ecb452ce67b7a73b9442518041949aac79e3ac016d"
+    },
+    {
+      "path": "1-joao/lote-0060/HASHES-MARKDOWN-1-joao-LOTE-0060.sha256",
+      "action": "copied",
+      "sha256": "eab973ca4ef2bb021b63a61cbc61797a0832215de7f0c8ce48909988362b2ee1"
+    },
+    {
+      "path": "lote-0060-controles/progresso-1931.json",
+      "action": "copied",
+      "sha256": "69dcea59e7f43c7047eed1de746a9c8c9ac344b63e2d6f809105c04e8565607d"
+    },
+    {
+      "path": "lote-0060-controles/progresso-1941.json",
+      "action": "copied",
+      "sha256": "e9bfdebcf7737f9b980dae987fcfca4faf16a9d2c9eab437dc9c1c6f2327f108"
+    },
+    {
+      "path": "lote-0060-controles/progresso-1951.json",
+      "action": "copied",
+      "sha256": "e1b2bc63c380bc66fdad8f881f5aaca44840c0ba02520fa5d2119173271fcf0c"
+    },
+    {
+      "path": "lote-0060-controles/progresso-1961.json",
+      "action": "copied",
+      "sha256": "1f42cb45eff79878ee346cde98933c27de563f80e5b0e65ec0f94fa5a5afd9d5"
+    },
+    {
+      "path": "lote-0060-controles/HASHES-PROGRESSO-LOTE-0060.sha256",
+      "action": "copied",
+      "sha256": "b36b6e100132937a61925522cea5ba5c64c00925606bce3729f9b0dbed3f160d"
+    }
+  ]
+}

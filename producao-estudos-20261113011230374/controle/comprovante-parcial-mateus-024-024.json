@@ -1,0 +1,14 @@
+{
+  "book": "Mateus",
+  "range": "024-024",
+  "studies": 5,
+  "markdownFiles": 2,
+  "files": {
+    "mateus-capitulo-24-parcial-lote-0042.md": "372f9d00c8a5e0a3dd34e713fda40dc4da8d5d58c655aacd08660b58af0f47c7",
+    "relatorio-parcial-024-024.md": "923d89d97db2ed036f3518e1d1e9130337c24ecf84cb3631b4697d8f91bd0471",
+    "hashes-parcial-024-024.sha256": "140b88776b573e873fdc787a2949b8b9f917ce635b5f2221ae1fbb5f31b0f3c1"
+  },
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/mateus",
+  "hashesVerified": true,
+  "bookComplete": false
+}

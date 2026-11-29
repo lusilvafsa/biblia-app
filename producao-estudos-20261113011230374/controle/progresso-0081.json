@@ -1,0 +1,19 @@
+{
+  "books": [
+    {
+      "book": "Êxodo",
+      "produced": 81,
+      "expected": 81
+    }
+  ],
+  "produced": 81,
+  "validated": 81,
+  "pending": 1935,
+  "next": {
+    "book": "Levítico",
+    "key": "2-0-0",
+    "identificacao": "Levítico 1:1–17 — A Lei do Holocausto"
+  },
+  "downloadsRoot": "/storage/emulated/0/Download/estudos-titulos-biblia",
+  "note": "Livro só concluído após entrega e conferência dos Markdown em Downloads"
+}

@@ -1,0 +1,12 @@
+{
+  "batch": "0050",
+  "successor": "v2",
+  "destination": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0050-controles-v2",
+  "sourceOccurrence": "controle/ocorrencia-lote0050-controles-0001.json",
+  "preservesPartialAttempt": "/storage/emulated/0/Download/estudos-titulos-biblia/lote-0050-controles",
+  "collidingBasenamesResolved": {
+    "john": "hashes-joao-lote-0050.sha256",
+    "acts": "hashes-atos-lote-0050.sha256"
+  },
+  "hashesVerified": true
+}
