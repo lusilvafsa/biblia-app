@@ -2,7 +2,7 @@ name: Security checks
 
 on:
   push:
-    branches: ["security-hardening"]
+    branches: ["security-hardening", "auditoria-integridade-2026-11-29"]
   pull_request:
     branches: ["main"]
 
