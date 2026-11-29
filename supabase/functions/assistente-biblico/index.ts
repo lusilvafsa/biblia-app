@@ -213,7 +213,11 @@ Deno.serve(async (req: Request) => {
   };
 
   try {
-    body = await req.json();
+    const parsed = await req.json();
+    if (parsed === null || typeof parsed !== "object" || Array.isArray(parsed)) {
+      throw new Error("Invalid request body");
+    }
+    body = parsed;
   } catch {
     return Response.json(
       { erro: "Corpo da requisição inválido." },
@@ -470,7 +474,7 @@ Deno.serve(async (req: Request) => {
       console.error(
         "[assistente-biblico] erro Gemini:",
         response.status,
-        data?.error?.message ?? "erro desconhecido",
+        "erro do provedor",
         `(tentativa ${tentativa}/${MAX_TENTATIVAS_GEMINI})`,
       );
 
@@ -514,7 +518,7 @@ Deno.serve(async (req: Request) => {
     );
   } catch (error) {
     await liberarReserva();
-    console.error("[assistente-biblico] erro:", error);
+    console.error("[assistente-biblico] falha interna na geração.");
 
     return Response.json(
       {
