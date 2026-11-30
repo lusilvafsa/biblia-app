@@ -1,4 +1,5 @@
 import { supabase } from '../../supabaseClient.js';
+import { toast } from '../../utils/toast.js';
 import { icons } from '../../components/icons.js';
 import { favoritesRepository } from '../../data-access/favoritesRepository.js';
 import { progressRepository } from '../../data-access/progressRepository.js';
@@ -214,45 +215,52 @@ function template(user = null) {
   const notesCount =
     favoritesRepository.getNotes().length;
 
-  const readVersesCount =
-    statsRepository.getReadVersesCount();
+  const statsState = statsRepository.getStatsState();
+  const stats = statsState.stats;
 
-  const audioVersesCount =
-    statsRepository.getAudioVersesCount();
+  const readVersesCount = statsState.ok ? stats.readVerses.length : null;
+  const audioVersesCount = statsState.ok ? stats.audioVerses.length : null;
+  const prayerCount = statsState.ok ? stats.prayerCount : null;
+  const bestStreakCount = statsState.ok ? stats.bestStreak : null;
+  const perfectQuizCount = statsState.ok ? stats.perfectQuizCount : null;
 
-  const prayerCount =
-    statsRepository.getPrayerCount();
+  const readVersesDisplay = statsState.ok ? readVersesCount : '—';
+  const audioVersesDisplay = statsState.ok ? audioVersesCount : '—';
+  const prayerCountDisplay = statsState.ok ? prayerCount : '—';
+  const streakDisplay = statsState.ok ? statsState.streak : '—';
+  const bestStreakDisplay = statsState.ok ? bestStreakCount : '—';
 
-  const bestStreakCount = statsRepository.getBestStreak();
-  const perfectQuizCount = statsRepository.getPerfectQuizCount();
-
-  const badgesComputados = [
+  const badgesComputados = statsState.ok ? [
     { icon: icons.badgeFirst, name: 'Primeira Leitura', unlocked: readVersesCount >= 1 },
     { icon: icons.badgeStreak, name: '7 Dias Seguidos', unlocked: bestStreakCount >= 7 },
     { icon: icons.prayer, name: 'Guerreiro de Oração', unlocked: prayerCount >= 5 },
     { icon: icons.badgeDouble, name: 'Estudioso da Bíblia', unlocked: readVersesCount >= 50 },
     { icon: icons.badgeQuiz, name: 'Mestre do Quiz', unlocked: perfectQuizCount >= 1 },
     { icon: icons.badgeFull, name: 'Bíblia Completa', unlocked: readVersesCount >= 31100 },
-  ];
+  ] : [];
 
-  const badgesHtml = badgesComputados.map(
-    (b) => `
-      <div class="badge-item ${b.unlocked ? 'unlocked' : ''}">
-        <div class="badge-icon">${b.icon}</div>
-        <div class="badge-name">${b.name}</div>
-      </div>
-    `
-  ).join('');
+  const badgesHtml = statsState.ok
+    ? badgesComputados.map(
+        (b) => `
+          <div class="badge-item ${b.unlocked ? 'unlocked' : ''}">
+            <div class="badge-icon">${b.icon}</div>
+            <div class="badge-name">${b.name}</div>
+          </div>
+        `
+      ).join('')
+    : '<p style="grid-column:1/-1;text-align:center;">Conquistas temporariamente indisponíveis.</p>';
 
-  const weekActivity = statsRepository.getWeekActivity();
-  const weekActivityHtml = weekActivity.map(
-    (d) => `
-      <div class="week-day ${d.active ? 'active' : ''}">
-        <span class="week-day-label">${d.label}</span>
-        <span class="week-day-dot"></span>
-      </div>
-    `
-  ).join('');
+  const weekActivity = statsState.ok ? statsRepository.getWeekActivity() : [];
+  const weekActivityHtml = statsState.ok
+    ? weekActivity.map(
+        (d) => `
+          <div class="week-day ${d.active ? 'active' : ''}">
+            <span class="week-day-label">${d.label}</span>
+            <span class="week-day-dot"></span>
+          </div>
+        `
+      ).join('')
+    : '<p style="text-align:center;">Atividade semanal temporariamente indisponível.</p>';
 
   return `
     ${accountTemplate(user)}
@@ -260,8 +268,8 @@ function template(user = null) {
     <div class="streak-banner">
       <div class="streak-flame">${icons.bible}</div>
       <div class="streak-info">
-        <h4>Sequência de leitura de ${statsRepository.getStreak()} dias</h4>
-        <p>Melhor: ${bestStreakCount} dias</p>
+        <h4>Sequência de leitura de ${streakDisplay} dias</h4>
+        <p>Melhor: ${bestStreakDisplay} dias</p>
       </div>
     </div>
 
@@ -294,7 +302,7 @@ function template(user = null) {
         id="btnProfileBible"
       >
         <div class="menu-icon">${icons.bible}</div>
-        <div class="menu-title">${readVersesCount}</div>
+        <div class="menu-title">${readVersesDisplay}</div>
         <div class="menu-desc">Versículos lidos</div>
       </button>
 
@@ -304,7 +312,7 @@ function template(user = null) {
         id="btnProfileAudio"
       >
         <div class="menu-icon">${icons.audio}</div>
-        <div class="menu-title">${audioVersesCount}</div>
+        <div class="menu-title">${audioVersesDisplay}</div>
         <div class="menu-desc">Áudio ouvido</div>
       </button>
 
@@ -314,7 +322,7 @@ function template(user = null) {
         id="btnProfilePrayer"
       >
         <div class="menu-icon">${icons.prayer}</div>
-        <div class="menu-title">${prayerCount}</div>
+        <div class="menu-title">${prayerCountDisplay}</div>
         <div class="menu-desc">Orações feitas</div>
       </button>
 
@@ -1320,19 +1328,46 @@ async function sincronizarDadosDaConta(user) {
   sincronizacoesEmAndamento.add(userId);
 
   try {
-    await favoritesRepository.syncWithCloud(user);
-    console.log('[Cloud Sync] Favoritos sincronizados.');
+    // Favoritos: o retorno atual não confirma o envio remoto.
+    try {
+      const resultado = await favoritesRepository.syncWithCloud(user);
 
-    await progressRepository.syncWithCloud(user);
-    console.log('[Cloud Sync] Progresso de leitura sincronizado.');
+      if (resultado === null) {
+        console.warn('[Cloud Sync] Favoritos: armazenamento local protegido.');
+      } else {
+        console.info('[Cloud Sync] Favoritos processados; envio remoto não confirmado.');
+      }
+    } catch (error) {
+      console.error('[Cloud Sync] Falha nos favoritos:', error);
+      toast.error('Não foi possível processar os favoritos.');
+    }
 
-    await highlightRepository.syncWithCloud(user);
-    console.log('[Cloud Sync] Grifos sincronizados.');
+    // Progresso: o repositório retorna os dados, não um status de sincronização.
+    try {
+      await progressRepository.syncWithCloud(user);
+      console.info('[Cloud Sync] Rotina de progresso executada; envio remoto não confirmado.');
+    } catch (error) {
+      console.error('[Cloud Sync] Falha no progresso:', error);
+      toast.error('Não foi possível processar o progresso de leitura.');
+    }
 
-    await planProgressRepository.syncWithCloud(user);
-    console.log('[Cloud Sync] Progresso dos planos sincronizado.');
-  } catch (error) {
-    console.error('[Cloud Sync] Falha na sincronização:', error);
+    // Grifos: o retorno atual não distingue sucesso de falha remota.
+    try {
+      await highlightRepository.syncWithCloud(user);
+      console.info('[Cloud Sync] Rotina de grifos executada; envio remoto não confirmado.');
+    } catch (error) {
+      console.error('[Cloud Sync] Falha nos grifos:', error);
+      toast.error('Não foi possível processar os grifos.');
+    }
+
+    // Planos: o retorno atual não confirma o envio remoto.
+    try {
+      await planProgressRepository.syncWithCloud(user);
+      console.info('[Cloud Sync] Rotina de planos executada; envio remoto não confirmado.');
+    } catch (error) {
+      console.error('[Cloud Sync] Falha nos planos:', error);
+      toast.error('Não foi possível processar os planos.');
+    }
   } finally {
     sincronizacoesEmAndamento.delete(userId);
   }
