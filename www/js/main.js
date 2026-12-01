@@ -17,6 +17,7 @@ import { bookListPage } from './features/bible/bookList.js';
 import { chapterGridPage } from './features/bible/chapterGrid.js';
 import { verseGridPage } from './features/bible/verseGrid.js';
 import { readerPage } from './features/bible/reader.js';
+import { readHistoryPage } from './features/bible/readHistory.js';
 import { searchPage } from './features/bible/search.js';
 import { prayerPage } from './features/prayer/prayer.js';
 import { quizPage } from './features/quiz/quiz.js';
@@ -138,6 +139,7 @@ function initRoutes() {
   registerRoute('/diario/:id', diaryThemePage, { title: 'Tema', navKey: 'diary', showBack: true });
   registerRoute('/estudo/:book/:chapter/:verse', studyCornerPage, { title: 'Cantinho de Estudo', navKey: null, showBack: true });
   registerRoute('/perfil', profilePage, { title: 'Meu Perfil', navKey: 'profile' });
+  registerRoute('/versiculos-lidos', readHistoryPage, { title: 'Versículos Lidos', navKey: null, showBack: true });
   registerRoute('/favoritos', reviewPage, { title: 'Meus Marcadores', navKey: null, showBack: true });
   registerRoute('/anotacoes', reviewPage, { title: 'Meus Marcadores', navKey: null, showBack: true });
   registerRoute('/assistente', assistantPage, { title: 'Assistente Bíblico', navKey: null, showBack: true });

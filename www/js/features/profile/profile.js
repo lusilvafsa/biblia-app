@@ -274,7 +274,7 @@ function template(user = null) {
     </div>
 
     <div class="streak-banner" id="perfilUsoAssistente" role="button" style="cursor:pointer;">
-      <div class="streak-flame">✨</div>
+      <div class="streak-flame">${icons.angel}</div>
       <div class="streak-info">
         <h4>Assistente Bíblico</h4>
         <p data-uso-texto>Consultando...</p>
@@ -309,16 +309,6 @@ function template(user = null) {
       <button
         type="button"
         class="menu-item profile-action-item"
-        id="btnProfileAudio"
-      >
-        <div class="menu-icon">${icons.audio}</div>
-        <div class="menu-title">${audioVersesDisplay}</div>
-        <div class="menu-desc">Áudio ouvido</div>
-      </button>
-
-      <button
-        type="button"
-        class="menu-item profile-action-item"
         id="btnProfilePrayer"
       >
         <div class="menu-icon">${icons.prayer}</div>
@@ -336,17 +326,7 @@ function template(user = null) {
         <div class="menu-desc">Meus Marcadores</div>
       </button>
 
-      <button
-        type="button"
-        class="menu-item profile-action-item"
-        id="btnProfileAssistant"
-      >
-        <div class="menu-icon">${icons.explain}</div>
-        <div class="menu-title">Assistente Bíblico</div>
-        <div class="menu-desc">Estude, pesquise e crie ministrações com IA</div>
-      </button>
-
-    </div>
+      </div>
   `;
 }
 
@@ -1239,23 +1219,11 @@ function bindNavigationEvents(container) {
   if (bibleBtn) {
     bibleBtn.addEventListener(
       'click',
-      () => navigateTo('/biblia')
+      () => navigateTo('/versiculos-lidos')
     );
   }
 
-  const audioBtn =
-    container.querySelector(
-      '#btnProfileAudio'
-    );
-
-  if (audioBtn) {
-    audioBtn.addEventListener(
-      'click',
-      () => navigateTo('/audio')
-    );
-  }
-
-  const prayerBtn =
+const prayerBtn =
     container.querySelector(
       '#btnProfilePrayer'
     );
@@ -1279,17 +1247,6 @@ function bindNavigationEvents(container) {
     );
   }
 
-  const assistantBtn =
-    container.querySelector(
-      '#btnProfileAssistant'
-    );
-
-  if (assistantBtn) {
-    assistantBtn.addEventListener(
-      'click',
-      () => navigateTo('/assistente')
-    );
-  }
 }
 
 export const profilePage = {
