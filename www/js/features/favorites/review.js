@@ -105,7 +105,7 @@ export const reviewPage = {
             const cor = corDoGrifo(item.highlightColor);
             return `
               <article class="favorite-card">
-                <button type="button" class="favorite-verse ${cor && filtro !== 'favoritos' ? 'favorite-verse-highlighted' : item.isFavorite && item.note ? 'favorite-verse-favorite-note' : item.isFavorite ? 'favorite-verse-favorite' : item.note ? 'favorite-verse-note' : ''}" ${cor && filtro !== 'favoritos' ? `style="--highlight-color:${cor.hex}"` : ''} data-book="${item.bookIndex}" data-chapter="${item.chapterIndex}" data-verse="${item.verseIndex}">
+                <button type="button" class="favorite-verse ${filtro === 'favoritos' ? 'favorite-verse-favorite' : filtro === 'anotacoes' ? 'favorite-verse-note' : cor ? 'favorite-verse-highlighted' : item.isFavorite && item.note ? 'favorite-verse-favorite-note' : item.isFavorite ? 'favorite-verse-favorite' : item.note ? 'favorite-verse-note' : ''}" ${cor && filtro !== 'favoritos' ? `style="--highlight-color:${cor.hex}"` : ''} data-book="${item.bookIndex}" data-chapter="${item.chapterIndex}" data-verse="${item.verseIndex}">
                   <strong>${escapeHtml(item.reference)}</strong>
                   <span>${escapeHtml(item.text)}</span>
                 </button>
@@ -114,7 +114,7 @@ export const reviewPage = {
                   ${item.note ? '<span class="tag-chip tag-chip-note">📝 Anotação</span>' : ''}
                   ${cor ? `<span class="tag-chip" style="color:${cor.hex}">● ${cor.label}</span>` : ''}
                 </div>
-                ${item.note ? `<div class="favorite-note"><p>${escapeHtml(item.note)}</p></div>` : ''}
+                ${(filtro === 'todos' || filtro === 'anotacoes') && item.note ? `<div class="favorite-note"><p>${escapeHtml(item.note)}</p></div>` : ''}
               </article>
             `;
           }).join('')
