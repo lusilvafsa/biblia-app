@@ -104,17 +104,17 @@ export const reviewPage = {
         ? lista.map((item) => {
             const cor = corDoGrifo(item.highlightColor);
             return `
-              <article class="favorite-card" ${cor ? `style="border-left:4px solid ${cor.hex}"` : ''}>
-                <button type="button" class="favorite-verse" data-book="${item.bookIndex}" data-chapter="${item.chapterIndex}" data-verse="${item.verseIndex}">
+              <article class="favorite-card">
+                <button type="button" class="favorite-verse ${filtro === 'favoritos' ? 'favorite-verse-favorite' : filtro === 'anotacoes' ? 'favorite-verse-note' : cor ? 'favorite-verse-highlighted' : item.isFavorite && item.note ? 'favorite-verse-favorite-note' : item.isFavorite ? 'favorite-verse-favorite' : item.note ? 'favorite-verse-note' : ''}" ${cor && filtro !== 'favoritos' ? `style="--highlight-color:${cor.hex}"` : ''} data-book="${item.bookIndex}" data-chapter="${item.chapterIndex}" data-verse="${item.verseIndex}">
                   <strong>${escapeHtml(item.reference)}</strong>
                   <span>${escapeHtml(item.text)}</span>
                 </button>
                 <div class="favorite-card-tags">
-                  ${item.isFavorite ? '<span class="tag-chip">❤️ Favorito</span>' : ''}
-                  ${item.note ? '<span class="tag-chip">📝 Anotação</span>' : ''}
+                  ${item.isFavorite ? '<span class="tag-chip tag-chip-favorite">❤️ Favorito</span>' : ''}
+                  ${item.note ? '<span class="tag-chip tag-chip-note">📝 Anotação</span>' : ''}
                   ${cor ? `<span class="tag-chip" style="color:${cor.hex}">● ${cor.label}</span>` : ''}
                 </div>
-                ${item.note ? `<div class="favorite-note"><p>${escapeHtml(item.note)}</p></div>` : ''}
+                ${(filtro === 'todos' || filtro === 'anotacoes') && item.note ? `<div class="favorite-note"><p>${escapeHtml(item.note)}</p></div>` : ''}
               </article>
             `;
           }).join('')
@@ -128,13 +128,6 @@ export const reviewPage = {
 
       container.innerHTML = `
         <section class="favorites-page">
-          <div class="favorites-header">
-            <div>
-              <h2>📚 Meus Marcadores</h2>
-              <p>Favoritos, anotações e grifos num só lugar</p>
-            </div>
-          </div>
-
           <div class="bible-nav-tabs">
             <button class="bible-nav-tab ${filtro === 'todos' ? 'active' : ''}" data-filtro="todos">Todos</button>
             <button class="bible-nav-tab ${filtro === 'favoritos' ? 'active' : ''}" data-filtro="favoritos">Favoritos</button>
@@ -161,11 +154,7 @@ export const reviewPage = {
           const chapter = Number(btn.dataset.chapter);
           const verse = Number(btn.dataset.verse);
 
-          navigateTo(`/biblia/${book}/${chapter}`);
-
-          setTimeout(() => {
-            window.dispatchEvent(new CustomEvent('open-verse', { detail: { verseIndex: verse } }));
-          }, 150);
+          navigateTo(`/biblia/${book}/${chapter}/versiculo/${verse}`);
         });
       });
     }

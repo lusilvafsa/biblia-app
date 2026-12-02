@@ -1,5 +1,37 @@
 apply plugin: 'com.android.application'
 
+
+// Remove backups somente da copia Android gerada pelo Capacitor.
+// Os arquivos originais em www/ permanecem intactos.
+def pruneGeneratedWebAssetBackups = tasks.register("pruneGeneratedWebAssetBackups") {
+    doLast {
+        def generatedAssets = file("src/main/assets/public")
+
+        if (generatedAssets.exists()) {
+            def backups = fileTree(dir: generatedAssets).matching {
+                include "**/*.backup*"
+                include "**/*.bak"
+                include "**/*.before-*"
+                include "**/*.candidate*"
+            }.files
+
+            backups.each { backup ->
+                if (!backup.delete()) {
+                    throw new GradleException("Nao foi possivel excluir backup gerado: ${backup}")
+                }
+            }
+
+            println "Backups removidos da copia Android: ${backups.size()}"
+        }
+    }
+}
+
+tasks.configureEach { task ->
+    if (task.name == "mergeDebugAssets" || task.name == "mergeReleaseAssets") {
+        task.dependsOn(pruneGeneratedWebAssetBackups)
+    }
+}
+
 android {
     namespace = "com.biblia.deestudo"
     compileSdk = rootProject.ext.compileSdkVersion

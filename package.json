@@ -4,7 +4,7 @@
   "description": "Aplicativo de estudo bíblico com frontend web responsivo, autenticação e sincronização via Supabase, funções Edge para recursos de IA e aplicativo Android com Capacitor.",
   "main": "sw.js",
   "scripts": {
-    "test": "node --test",
+    "test": "node --test --test-concurrency=1",
     "postinstall": "patch-package"
   },
   "repository": {
@@ -33,5 +33,8 @@
   "devDependencies": {
     "@capacitor/cli": "^8.5.0",
     "patch-package": "^8.0.1"
+  },
+  "overrides": {
+    "tar": "8.0.5"
   }
 }

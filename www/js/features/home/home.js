@@ -174,6 +174,12 @@ function template() {
   prayerIndex = null;
   const oracao = getTodaysPrayer();
   const streak = statsRepository.getStreak();
+  const streakDisplay = streak === null ? '—' : streak;
+  const streakMessage = streak === null
+    ? 'Sequência temporariamente indisponível'
+    : streak > 0
+      ? 'Continue lendo para manter sua sequência'
+      : 'Leia hoje para começar uma sequência';
   const song = getTodaysSong();
   const verse = DAILY_VERSES[verseIndex];
   const plan1 = planCardData('trinta-dias-com-jesus');
@@ -233,8 +239,8 @@ function template() {
     <div class="streak-banner">
       <div class="streak-flame">${icons.bible}</div>
       <div class="streak-info">
-        <h4>Sequência de ${streak} ${streak === 1 ? 'dia' : 'dias'}</h4>
-        <p>${streak > 0 ? 'Continue lendo para manter sua sequência' : 'Leia hoje para começar uma sequência'}</p>
+        <h4>Sequência de ${streakDisplay} ${streak === 1 ? 'dia' : 'dias'}</h4>
+        <p>${streakMessage}</p>
       </div>
     </div>
 

@@ -3,7 +3,7 @@ import { VOZ_MASCULINA_PADRAO } from '../../state/voiceSettings.js';
 // usados em toda leitura por voz do app (versículo do dia, capítulos,
 // narrativa de capítulos, trechos selecionados e o player de "Bíblia em
 // Áudio").
-import { qs, qsa } from '../../utils/dom.js';
+import { qs, qsa, escapeHtml } from '../../utils/dom.js';
 import { toast } from '../../utils/toast.js';
 import {
   speak,
@@ -58,8 +58,9 @@ function voiceOptionsHtml(voices, selectedURI) {
   const autoSelected = !selectedURI ? 'selected' : '';
   let html = `<option value="" ${autoSelected}>Automática (masculina)</option>`;
   voices.forEach((v) => {
+    const uri = escapeHtml(v.voiceURI ?? '');
     const sel = v.voiceURI === selectedURI ? 'selected' : '';
-    html += `<option value="${v.voiceURI}" ${sel}>${v.voiceURI}${v.voiceURI === VOZ_MASCULINA_PADRAO ? ' — masculina (padrão)' : ''}</option>`;
+    html += `<option value="${uri}" ${sel}>${uri}${v.voiceURI === VOZ_MASCULINA_PADRAO ? ' — masculina (padrão)' : ''}</option>`;
   });
   return html;
 }
@@ -573,8 +574,13 @@ export const settingsPage = {
         btnSalvar.disabled = true;
         try {
           const r = await exportarBackup({ salvarNoAparelho: true });
-          if (r.cancelado) toast.info('Salvamento cancelado.');
-          else toast.success('Backup salvo no aparelho.');
+          if (r.cancelado) {
+            toast.info('Operação de salvamento cancelada.');
+          } else if (r.compartilhado) {
+            toast.info('Compartilhamento encerrado. Verifique o aplicativo de destino para confirmar o recebimento.');
+          } else {
+            toast.success('Backup salvo no aparelho.');
+          }
         } catch (err) {
           toast.error(err && err.message ? err.message : 'Não foi possível salvar o backup.');
         } finally {
@@ -591,7 +597,29 @@ export const settingsPage = {
       btnImp.disabled = true;
       try {
         const r = await importarBackup(arquivo);
-        toast.success(`Importado: ${r.favoritos.adicionados} novos, ${r.favoritos.atualizados} atualizados, ${r.grifos.adicionados} grifos novos, ${r.planos.adicionados} dias de planos, ${r.leitura.adicionados} dias de leitura.`);
+        toast.success(`Importação local concluída: ${r.favoritos.adicionados} favoritos novos, ${r.favoritos.atualizados} atualizados, ${r.grifos.adicionados} grifos novos, ${r.planos.adicionados} dias de planos e ${r.leitura.adicionados} dias de leitura.`);
+
+        const avisos = [];
+
+        if (r.descartados > 0) {
+          avisos.push(`${r.descartados} registro(s) inválido(s) ou excedente(s) não foram importados.`);
+        }
+
+        const pendencias = [];
+        if (r.grifos?.sincronizacao === 'pendente') pendencias.push('grifos');
+        if (r.planos?.sincronizacao === 'pendente') pendencias.push('planos');
+
+        if (pendencias.length > 0) {
+          avisos.push(`Sincronização com a nuvem pendente para: ${pendencias.join(' e ')}.`);
+        }
+
+        if (r.favoritos.adicionados > 0 || r.favoritos.atualizados > 0) {
+          avisos.push('A sincronização dos favoritos com a nuvem não fornece confirmação de status.');
+        }
+
+        if (avisos.length > 0) {
+          toast.info(avisos.join(' '));
+        }
       } catch (err) {
         toast.error(err && err.message ? err.message : 'Não foi possível importar o backup.');
       } finally {

@@ -48,10 +48,21 @@ async function reagendarLembretes() {
     const config = getDailyNotificationConfig();
     const ids = [NOTIFICATION_ID_ANTIGO];
     for (let i = 0; i < DIAS_NA_FILA; i++) ids.push(ID_BASE + i);
-    await ln.cancel({ notifications: ids.map((id) => ({ id })) });
+
     if (!config.enabled) {
+      await ln.cancel({ notifications: ids.map((id) => ({ id })) });
       registrarStatus({ ok: true, desligado: true, agendados: 0 });
       return true;
+    }
+
+    const lidoHoje = statsRepository.hasReadToday();
+    if (typeof lidoHoje !== 'boolean') {
+      registrarStatus({
+        ok: false,
+        motivo: 'estatisticas-indisponiveis',
+        lidoHoje: null,
+      });
+      return false;
     }
 
     let permissao = await ln.checkPermissions();
@@ -63,7 +74,8 @@ async function reagendarLembretes() {
       }
     }
 
-    const lidoHoje = statsRepository.hasReadToday();
+    await ln.cancel({ notifications: ids.map((id) => ({ id })) });
+
     let exato = false;
     try {
       if (typeof ln.checkExactNotificationSetting === 'function') {
@@ -73,6 +85,7 @@ async function reagendarLembretes() {
     } catch (_e) {
       /* sem informação: segue com alarme aproximado */
     }
+
     const agora = new Date();
     const fila = [];
     for (let i = 0; i < DIAS_NA_FILA; i++) {
@@ -91,6 +104,7 @@ async function reagendarLembretes() {
         schedule: { at: quando, allowWhileIdle: true },
       });
     }
+
     let resultado = null;
     if (fila.length > 0) resultado = await ln.schedule({ notifications: fila });
     registrarStatus({

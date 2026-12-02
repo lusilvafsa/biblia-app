@@ -2,8 +2,9 @@
 // O arquivo é um .json com versão, para o formato poder crescer sem quebrar
 // backups antigos. Importar NUNCA apaga nada.
 import { favoritesRepository } from '../data-access/favoritesRepository.js';
-import { highlightRepository } from '../data-access/highlightRepository.js';
+import { highlightRepository, HIGHLIGHT_COLORS } from '../data-access/highlightRepository.js';
 import { usuarioAtual } from '../supabaseAuth.js';
+import { getItemStatus, STORAGE_KEYS } from '../utils/storage.js';
 import { planProgressRepository } from '../data-access/planProgressRepository.js';
 import { statsRepository } from '../data-access/statsRepository.js';
 import { getReadingPlan } from '../../data/readingPlans.js';
@@ -21,94 +22,228 @@ function limpaTexto(valor, max) {
     .slice(0, max);
 }
 
+function indiceValido(valor) {
+  return Number.isInteger(valor) && valor >= 0 && valor < 1000;
+}
+
+function dataValida(valor) {
+  return typeof valor === 'string' &&
+    valor.length > 0 &&
+    !Number.isNaN(Date.parse(valor));
+}
+
+function dataISOValida(valor) {
+  if (typeof valor !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(valor)) return false;
+  const [ano, mes, dia] = valor.split('-').map(Number);
+  const data = new Date(Date.UTC(ano, mes - 1, dia));
+  return data.getUTCFullYear() === ano &&
+    data.getUTCMonth() === mes - 1 &&
+    data.getUTCDate() === dia;
+}
+
 function limparItem(bruto) {
   if (!bruto || typeof bruto !== 'object' || Array.isArray(bruto)) return null;
-  if (typeof bruto.id !== 'string' || !bruto.id || bruto.id.length > 100) return null;
-  const item = {};
-  for (const [chave, valor] of Object.entries(bruto)) {
-    if (chave.length > 40 || CHAVES_PERIGOSAS.includes(chave)) continue;
-    if (typeof valor === 'string') {
-      item[chave] = limpaTexto(valor, chave === 'text' || chave === 'note' ? 5000 : 300);
-    } else if (typeof valor === 'number' && Number.isFinite(valor)) {
-      item[chave] = valor;
-    } else if (typeof valor === 'boolean' || valor === null) {
-      item[chave] = valor;
-    }
+
+  if (
+    !indiceValido(bruto.bookIndex) ||
+    !indiceValido(bruto.chapterIndex) ||
+    !indiceValido(bruto.verseIndex)
+  ) return null;
+
+  const idEsperado = `${bruto.bookIndex}-${bruto.chapterIndex}-${bruto.verseIndex}`;
+  if (typeof bruto.id !== 'string' || bruto.id !== idEsperado) return null;
+
+  if (
+    typeof bruto.bookName !== 'string' ||
+    !bruto.bookName.trim() ||
+    bruto.bookName.length > 100
+  ) return null;
+
+  if (
+    typeof bruto.reference !== 'string' ||
+    !bruto.reference.trim() ||
+    bruto.reference.length > 200
+  ) return null;
+
+  if (
+    typeof bruto.text !== 'string' ||
+    !bruto.text.trim() ||
+    bruto.text.length > 5000
+  ) return null;
+
+  if (typeof bruto.favorite !== 'boolean') return null;
+
+  if (
+    typeof bruto.note !== 'string' ||
+    bruto.note.length > 5000
+  ) return null;
+
+  if (!dataValida(bruto.createdAt) || !dataValida(bruto.updatedAt)) {
+    return null;
   }
-  for (const chave of ['bookIndex', 'chapterIndex', 'verseIndex']) {
-    if (chave in item && !(Number.isInteger(item[chave]) && item[chave] >= 0 && item[chave] < 1000)) return null;
+
+  const item = {
+    id: bruto.id,
+    bookIndex: bruto.bookIndex,
+    bookName: limpaTexto(bruto.bookName, 100),
+    chapterIndex: bruto.chapterIndex,
+    verseIndex: bruto.verseIndex,
+    reference: limpaTexto(bruto.reference, 200),
+    text: limpaTexto(bruto.text, 5000),
+    favorite: bruto.favorite,
+    note: limpaTexto(bruto.note, 5000),
+    createdAt: bruto.createdAt,
+    updatedAt: bruto.updatedAt,
+  };
+
+  if (!item.bookName.trim() || !item.reference.trim() || !item.text.trim()) {
+    return null;
   }
-  for (const chave of ['createdAt', 'updatedAt']) {
-    if (typeof item[chave] === 'string' && Number.isNaN(Date.parse(item[chave]))) {
-      item[chave] = new Date().toISOString();
-    }
-  }
+
+  if (!item.favorite && !item.note.trim()) return null;
+
   return item;
 }
 
 function limparGrifos(bruto) {
-  if (!bruto || typeof bruto !== 'object' || Array.isArray(bruto)) return null;
-  const grifos = {};
-  for (const [chave, cor] of Object.entries(bruto)) {
-    if (!/^\d{1,3}-\d{1,3}-\d{1,3}$/.test(chave)) continue;
-    const corOk = (typeof cor === 'string' && /^[A-Za-z0-9_-]{1,30}$/.test(cor)) || Number.isInteger(cor);
-    if (corOk) grifos[chave] = cor;
+  if (!bruto || typeof bruto !== 'object' || Array.isArray(bruto)) {
+    return { dados: {}, descartados: bruto == null ? 0 : 1 };
   }
-  return grifos;
+  const grifos = {};
+  let descartados = 0;
+  const cores = new Set(HIGHLIGHT_COLORS.map((item) => item.id));
+  for (const [chave, cor] of Object.entries(bruto)) {
+    if (!/^(0|[1-9]\d{0,2})-(0|[1-9]\d{0,2})-(0|[1-9]\d{0,2})$/.test(chave) ||
+        !cores.has(cor)) {
+      descartados++;
+      continue;
+    }
+    grifos[chave] = cor;
+  }
+  return { dados: grifos, descartados };
 }
 
 function limparPlanos(bruto) {
   const planos = {};
-  if (!bruto || typeof bruto !== 'object' || Array.isArray(bruto)) return planos;
+  let descartados = 0;
+  if (!bruto || typeof bruto !== 'object' || Array.isArray(bruto)) {
+    return { dados: planos, descartados: bruto == null ? 0 : 1 };
+  }
   for (const [planId, valor] of Object.entries(bruto)) {
-    if (CHAVES_PERIGOSAS.includes(planId) || !/^[A-Za-z0-9_-]{1,60}$/.test(planId)) continue;
+    if (CHAVES_PERIGOSAS.includes(planId) || !/^[A-Za-z0-9_-]{1,60}$/.test(planId)) {
+      descartados++;
+      continue;
+    }
     const plano = getReadingPlan(planId);
-    if (!plano || !Array.isArray(plano.dias)) continue;
+    if (!plano || !Array.isArray(plano.dias) || !valor ||
+        typeof valor !== 'object' || Array.isArray(valor) ||
+        !Array.isArray(valor.diasConcluidos)) {
+      descartados++;
+      continue;
+    }
     const validos = new Set(plano.dias.map((d) => d.dia));
-    const dias = Array.isArray(valor && valor.diasConcluidos) ? valor.diasConcluidos : [];
+    const dias = valor.diasConcluidos;
     const limpos = [...new Set(dias.filter((d) => Number.isInteger(d) && validos.has(d)))];
+    descartados += dias.length - limpos.length;
     if (limpos.length > 0) planos[planId] = { diasConcluidos: limpos };
   }
-  return planos;
+  return { dados: planos, descartados };
 }
 
 function limparLeitura(bruto) {
   const vazio = { readDays: [], bestStreak: 0 };
-  if (!bruto || typeof bruto !== 'object' || Array.isArray(bruto)) return vazio;
-  const limite = new Date(Date.now() + 2 * 86400000).toISOString().slice(0, 10);
-  const dias = Array.isArray(bruto.readDays) ? bruto.readDays.slice(0, 5000) : [];
-  const validos = [...new Set(dias.filter((d) =>
-    typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d)) &&
-    d >= '2020-01-01' && d <= limite))];
-  const melhor = Number.isInteger(bruto.bestStreak) && bruto.bestStreak >= 0 && bruto.bestStreak <= 5000
-    ? bruto.bestStreak : 0;
-  return { readDays: validos, bestStreak: melhor };
+  if (!bruto || typeof bruto !== 'object' || Array.isArray(bruto)) {
+    return { dados: vazio, descartados: bruto == null ? 0 : 1 };
+  }
+  const limiteData = new Date();
+  limiteData.setDate(limiteData.getDate() + 2);
+  const limiteFinal = `${limiteData.getFullYear()}-${String(limiteData.getMonth() + 1).padStart(2, '0')}-${String(limiteData.getDate()).padStart(2, '0')}`;
+  const diasPresentes = Object.prototype.hasOwnProperty.call(bruto, 'readDays');
+  const diasOriginais = Array.isArray(bruto.readDays) ? bruto.readDays : [];
+  const dias = diasOriginais.slice(0, 5000);
+  let descartados = diasOriginais.length - dias.length;
+  if (diasPresentes && !Array.isArray(bruto.readDays)) descartados++;
+  const validos = [];
+  const vistos = new Set();
+  for (const dia of dias) {
+    if (!dataISOValida(dia) || dia < '2020-01-01' || dia > limiteFinal || vistos.has(dia)) {
+      descartados++;
+      continue;
+    }
+    vistos.add(dia);
+    validos.push(dia);
+  }
+  const melhorPresente = Object.prototype.hasOwnProperty.call(bruto, 'bestStreak');
+  const melhorValida = !melhorPresente ||
+    (Number.isInteger(bruto.bestStreak) && bruto.bestStreak >= 0 && bruto.bestStreak <= 5000);
+  if (!melhorValida) descartados++;
+  return {
+    dados: {
+      readDays: validos,
+      bestStreak: melhorPresente && melhorValida ? bruto.bestStreak : 0,
+    },
+    descartados,
+  };
 }
 
 async function lerArquivo(arquivo) {
   if (!arquivo) throw new Error('Nenhum arquivo escolhido.');
-  if (arquivo.size > MAX_BYTES) throw new Error('Arquivo grande demais para ser um backup.');
+
+  if (!Number.isFinite(arquivo.size) || arquivo.size < 0) {
+    throw new Error('Não foi possível verificar o tamanho do arquivo.');
+  }
+  if (arquivo.size > MAX_BYTES) {
+    throw new Error('Arquivo grande demais para ser um backup.');
+  }
+  if (typeof arquivo.text !== 'function') {
+    throw new Error('Não foi possível ler o arquivo selecionado.');
+  }
+
   let dados;
   try {
     dados = JSON.parse(await arquivo.text());
   } catch (_e) {
     throw new Error('O arquivo não é um backup válido.');
   }
+
   if (!dados || dados.formato !== FORMATO) {
     throw new Error('Este arquivo não é um backup da Bíblia de Estudo.');
   }
-  if (typeof dados.versao !== 'number' || dados.versao > VERSAO) {
+
+  if (!Number.isInteger(dados.versao) || dados.versao < 1) {
+    throw new Error('A versão informada no backup é inválida.');
+  }
+  if (dados.versao > VERSAO) {
     throw new Error('Backup de uma versão mais nova do app. Atualize o app e tente de novo.');
   }
+
   return dados;
 }
 
 export async function exportarBackup({ salvarNoAparelho = false } = {}) {
   if (!usuarioAtual()) throw new Error('Entre na sua conta para gerar o backup.');
+  const usuario = usuarioAtual();
+  const chaveFavoritos = `${STORAGE_KEYS.favorites}:${usuario.id}`;
+  const estadoFavoritos = getItemStatus(chaveFavoritos);
+  if (estadoFavoritos.status !== 'missing' &&
+      (estadoFavoritos.status !== 'ok' || !Array.isArray(estadoFavoritos.value))) {
+    throw new Error('Não foi possível exportar os favoritos: armazenamento protegido ou inválido.');
+  }
   const favoritos = favoritesRepository.getAll();
-  const grifos = highlightRepository.getAll() || {};
+  if (!Array.isArray(favoritos) ||
+      (estadoFavoritos.status === 'ok' && favoritos.length !== estadoFavoritos.value.length)) {
+    throw new Error('Não foi possível exportar os favoritos: há registros inválidos que não podem ser omitidos do backup.');
+  }
+  // Os métodos exportAll/exportReading lançam erro quando o armazenamento está protegido.
+  const grifos = highlightRepository.exportAll();
   const planos = planProgressRepository.exportAll();
   const leitura = statsRepository.exportReading();
+  if (!grifos || typeof grifos !== 'object' || Array.isArray(grifos) ||
+      !planos || typeof planos !== 'object' || Array.isArray(planos) ||
+      !leitura || !Array.isArray(leitura.readDays) ||
+      !Number.isInteger(leitura.bestStreak)) {
+    throw new Error('Não foi possível gerar o backup: um conjunto de dados está inválido.');
+  }
   const backup = {
     formato: FORMATO,
     versao: VERSAO,
@@ -150,8 +285,9 @@ export async function exportarBackup({ salvarNoAparelho = false } = {}) {
       });
     } catch (err) {
       if (!/cancel/i.test(String(err && err.message))) throw err;
+      return { ...resumo, cancelado: true };
     }
-    return resumo;
+    return { ...resumo, cancelado: false, compartilhado: true };
   }
 
   const blob = new Blob([json], { type: 'application/json' });
@@ -169,18 +305,97 @@ export async function exportarBackup({ salvarNoAparelho = false } = {}) {
 export async function importarBackup(arquivo) {
   if (!usuarioAtual()) throw new Error('Entre na sua conta para importar um backup.');
   const dados = await lerArquivo(arquivo);
-  const bruto = Array.isArray(dados.favoritos) ? dados.favoritos.slice(0, MAX_ITENS) : [];
+  const todosFavoritos = Array.isArray(dados.favoritos) ? dados.favoritos : [];
+  const bruto = todosFavoritos.slice(0, MAX_ITENS);
   const itens = bruto.map(limparItem).filter(Boolean);
-  const grifos = limparGrifos(dados.grifos) || {};
-  const planos = limparPlanos(dados.planos);
-  const leitura = limparLeitura(dados.leitura);
-  if (itens.length === 0 && Object.keys(grifos).length === 0 && Object.keys(planos).length === 0 && leitura.readDays.length === 0) {
+  const descartadosPorLimite = Math.max(0, todosFavoritos.length - bruto.length);
+  const grifosLimpos = limparGrifos(dados.grifos);
+  const planosLimpos = limparPlanos(dados.planos);
+  const leituraLimpa = limparLeitura(dados.leitura);
+  const grifos = grifosLimpos.dados;
+  const planos = planosLimpos.dados;
+  const leitura = leituraLimpa.dados;
+  const descartadosNaValidacao = grifosLimpos.descartados +
+    planosLimpos.descartados + leituraLimpa.descartados;
+  if (itens.length === 0 && Object.keys(grifos).length === 0 &&
+      Object.keys(planos).length === 0 && leitura.readDays.length === 0 &&
+      leitura.bestStreak === 0) {
     throw new Error('O backup não tem nenhum item válido para importar.');
   }
-  const rFav = await favoritesRepository.importItems(itens);
-  const rGri = await highlightRepository.importMap(grifos);
-  const rPla = await planProgressRepository.importPlans(planos);
-  const rLei = statsRepository.importReading(leitura);
-  if (!rFav.ok || !rGri.ok || !rPla.ok) throw new Error('Entre na sua conta para importar um backup.');
-  return { favoritos: rFav, grifos: rGri, planos: rPla, leitura: rLei, descartados: bruto.length - itens.length };
+  const resultados = {};
+
+  async function executarEtapa(nome, operacao, verificar = null) {
+    try {
+      const resultado = await operacao();
+      if (!resultado || resultado.ok === false) {
+        const motivo = resultado && resultado.motivo
+          ? ` (${resultado.motivo})`
+          : '';
+        throw new Error(`A etapa "${nome}" não foi concluída${motivo}.`);
+      }
+      if (verificar && !(await verificar(resultado))) {
+        throw new Error(`A etapa "${nome}" não foi confirmada na leitura local após a gravação.`);
+      }
+      resultados[nome] = resultado;
+      return resultado;
+    } catch (erro) {
+      const concluidas = Object.keys(resultados);
+      const resumo = concluidas.length
+        ? ` Etapas concluídas antes da falha: ${concluidas.join(', ')}.`
+        : ' Nenhuma etapa foi confirmada como concluída.';
+      const mensagem = erro && erro.message
+        ? erro.message
+        : 'Falha inesperada durante a importação.';
+      const parcial = new Error(
+        `Importação interrompida em "${nome}": ${mensagem}${resumo} A etapa que falhou pode ter gravado dados antes da falha de confirmação. Os dados gravados não foram revertidos; confira o conteúdo antes de tentar novamente.`
+      );
+      parcial.name = 'BackupImportError';
+      parcial.etapa = nome;
+      parcial.resultadosParciais = { ...resultados };
+      throw parcial;
+    }
+  }
+
+  const rFav = await executarEtapa(
+    'favoritos',
+    () => favoritesRepository.importItems(itens),
+    () => {
+      const idsSalvos = new Set(favoritesRepository.getAll().map((item) => item.id));
+      return itens.every((item) => idsSalvos.has(item.id));
+    }
+  );
+  const rGri = await executarEtapa('grifos',
+    () => highlightRepository.importMap(grifos),
+    () => {
+      const salvos = highlightRepository.exportAll();
+      return Object.entries(grifos).every(([chave, cor]) =>
+        salvos[chave] === cor);
+    });
+  const rPla = await executarEtapa('planos',
+    () => planProgressRepository.importPlans(planos),
+    () => {
+      const salvos = planProgressRepository.exportAll();
+      return Object.entries(planos).every(([planId, info]) =>
+        info.diasConcluidos.every((dia) =>
+          salvos[planId]?.diasConcluidos?.includes(dia)));
+    });
+  const rLei = await executarEtapa('leitura',
+    () => statsRepository.importReading(leitura),
+    () => {
+      const salvos = statsRepository.exportReading();
+      return leitura.readDays.every((dia) => salvos.readDays.includes(dia)) &&
+        salvos.bestStreak >= leitura.bestStreak;
+    });
+
+  return {
+    ok: true,
+    parcial: false,
+    favoritos: rFav,
+    grifos: rGri,
+    planos: rPla,
+    leitura: rLei,
+    descartados: descartadosPorLimite + bruto.length - itens.length +
+      descartadosNaValidacao + (rFav.descartados || 0) +
+      (rGri.descartados || 0) + (rPla.descartados || 0),
+  };
 }

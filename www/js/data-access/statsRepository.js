@@ -1,4 +1,4 @@
-import { getItem, setItem } from '../utils/storage.js';
+import { getItemStatus, setItem } from '../utils/storage.js';
 
 const STORAGE_KEY = 'bibliaAppStats';
 
@@ -11,44 +11,92 @@ const DEFAULT_STATS = {
   perfectQuizCount: 0,
 };
 
-function readStats() {
-  const saved = getItem(STORAGE_KEY, null);
+function clone(value) {
+  return JSON.parse(JSON.stringify(value));
+}
 
-  if (!saved || typeof saved !== 'object') {
-    return { ...DEFAULT_STATS };
+function isPlainObject(value) {
+  return value !== null && typeof value === 'object' &&
+    !Array.isArray(value);
+}
+
+function isValidDate(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) {
+    return false;
+  }
+
+  const date = new Date(`${value}T00:00:00.000Z`);
+  return !Number.isNaN(date.getTime()) &&
+    date.toISOString().slice(0, 10) === value;
+}
+
+function validateStats(saved) {
+  if (!isPlainObject(saved)) {
+    return { ok: false, motivo: 'estrutura-invalida' };
+  }
+
+  const stats = { ...DEFAULT_STATS, ...saved };
+
+  if (
+    !Array.isArray(stats.readVerses) ||
+    !stats.readVerses.every(item => typeof item === 'string') ||
+    !Array.isArray(stats.audioVerses) ||
+    !stats.audioVerses.every(item => typeof item === 'string') ||
+    !Array.isArray(stats.readDays) ||
+    !stats.readDays.every(isValidDate)
+  ) {
+    return { ok: false, motivo: 'listas-invalidas' };
+  }
+
+  for (const key of ['prayerCount', 'bestStreak', 'perfectQuizCount']) {
+    if (
+      !Number.isSafeInteger(stats[key]) ||
+      stats[key] < 0
+    ) {
+      return { ok: false, motivo: `contador-invalido-${key}` };
+    }
+  }
+
+  return { ok: true, stats };
+}
+
+function readStatsState() {
+  const result = getItemStatus(STORAGE_KEY);
+
+  if (result.status === 'unavailable') {
+    return { ok: false, stats: null, raw: null, motivo: 'storage-indisponivel' };
+  }
+
+  if (result.status === 'corrupt') {
+    return { ok: false, stats: null, raw: result.raw, motivo: 'dados-corrompidos' };
+  }
+
+  if (result.status === 'missing') {
+    return {
+      ok: true,
+      stats: clone(DEFAULT_STATS),
+      raw: null,
+      motivo: null,
+    };
+  }
+
+  const validated = validateStats(result.value);
+
+  if (!validated.ok) {
+    return {
+      ok: false,
+      stats: null,
+      raw: result.raw,
+      motivo: validated.motivo,
+    };
   }
 
   return {
-    readVerses: Array.isArray(saved.readVerses) ? saved.readVerses : [],
-    audioVerses: Array.isArray(saved.audioVerses) ? saved.audioVerses : [],
-    prayerCount:
-      typeof saved.prayerCount === 'number' && saved.prayerCount >= 0
-        ? saved.prayerCount
-        : 0,
-    readDays: Array.isArray(saved.readDays) ? saved.readDays : [],
-    bestStreak:
-      typeof saved.bestStreak === 'number' && saved.bestStreak >= 0
-        ? saved.bestStreak
-        : 0,
-    perfectQuizCount:
-      typeof saved.perfectQuizCount === 'number' && saved.perfectQuizCount >= 0
-        ? saved.perfectQuizCount
-        : 0,
+    ok: true,
+    stats: validated.stats,
+    raw: result.raw,
+    motivo: null,
   };
-}
-
-function writeStats(stats) {
-  setItem(STORAGE_KEY, stats);
-}
-
-function verseId(bookIndex, chapterIndex, verseIndex) {
-  return `${bookIndex}-${chapterIndex}-${verseIndex}`;
-}
-
-function hojeISO() {
-  const d = new Date();
-  d.setHours(0, 0, 0, 0);
-  return d.toISOString().slice(0, 10);
 }
 
 function calcularStreak(readDays) {
@@ -76,137 +124,256 @@ function calcularStreak(readDays) {
   return contagem;
 }
 
+function writeStats(stats, expectedRaw) {
+  const current = getItemStatus(STORAGE_KEY);
+
+  if (current.status === 'unavailable' || current.status === 'corrupt') {
+    return false;
+  }
+
+  if (current.raw !== expectedRaw) {
+    return false;
+  }
+
+  const validated = validateStats(stats);
+  if (!validated.ok) return false;
+
+  if (!setItem(STORAGE_KEY, validated.stats)) {
+    return false;
+  }
+
+  const confirmation = getItemStatus(STORAGE_KEY);
+  if (confirmation.status !== 'ok') return false;
+
+  return JSON.stringify(confirmation.value) ===
+    JSON.stringify(validated.stats);
+}
+
+function verseId(bookIndex, chapterIndex, verseIndex) {
+  return `${bookIndex}-${chapterIndex}-${verseIndex}`;
+}
+
+function hojeISO() {
+  const d = new Date();
+  d.setHours(0, 0, 0, 0);
+  return d.toISOString().slice(0, 10);
+}
+
+function notifyReadingToday() {
+  try {
+    window.dispatchEvent(new CustomEvent('biblia:leitura-do-dia'));
+  } catch (_e) {
+    // Ambiente sem eventos do navegador.
+  }
+}
+
+function getReadableStats() {
+  const state = readStatsState();
+  return state.ok ? state.stats : null;
+}
+
 export const statsRepository = {
+  getStatsState() {
+    const state = readStatsState();
+
+    if (!state.ok) {
+      return {
+        ok: false,
+        stats: null,
+        streak: null,
+        motivo: state.motivo,
+      };
+    }
+
+    return {
+      ok: true,
+      stats: clone(state.stats),
+      streak: calcularStreak(state.stats.readDays),
+      motivo: null,
+    };
+  },
 
   getStats() {
-    return readStats();
+    const stats = getReadableStats();
+    return stats ? clone(stats) : null;
   },
 
   getReadVersesCount() {
-    return readStats().readVerses.length;
+    const stats = getReadableStats();
+    return stats ? stats.readVerses.length : null;
   },
 
   markVerseRead(bookIndex, chapterIndex, verseIndex) {
-    const stats = readStats();
+    const state = readStatsState();
+    if (!state.ok) return null;
+
+    const stats = state.stats;
     const id = verseId(bookIndex, chapterIndex, verseIndex);
 
     if (!stats.readVerses.includes(id)) {
       stats.readVerses.push(id);
-      writeStats(stats);
+      if (!writeStats(stats, state.raw)) return null;
     }
 
     return stats.readVerses.length;
   },
 
   getAudioVersesCount() {
-    return readStats().audioVerses.length;
+    const stats = getReadableStats();
+    return stats ? stats.audioVerses.length : null;
   },
 
   markAudioVerse(bookIndex, chapterIndex, verseIndex) {
-    const stats = readStats();
+    const state = readStatsState();
+    if (!state.ok) return null;
+
+    const stats = state.stats;
     const id = verseId(bookIndex, chapterIndex, verseIndex);
 
     if (!stats.audioVerses.includes(id)) {
       stats.audioVerses.push(id);
-      writeStats(stats);
+      if (!writeStats(stats, state.raw)) return null;
     }
 
     return stats.audioVerses.length;
   },
 
   incrementPrayerCount() {
-    const stats = readStats();
+    const state = readStatsState();
+    if (!state.ok) return null;
+
+    const stats = state.stats;
     stats.prayerCount += 1;
-    writeStats(stats);
-    return stats.prayerCount;
+
+    return writeStats(stats, state.raw) ? stats.prayerCount : null;
   },
 
   getPrayerCount() {
-    return readStats().prayerCount;
+    const stats = getReadableStats();
+    return stats ? stats.prayerCount : null;
   },
 
-  /** Registra que houve leitura hoje e atualiza a melhor sequência já
-   * alcançada, se a atual for maior. Chamado ao abrir um capítulo. */
   registerActivityToday() {
-    const stats = readStats();
-    const hoje = hojeISO();
+    const state = readStatsState();
+    if (!state.ok) return false;
 
-    let novoDia = false;
-    if (!stats.readDays.includes(hoje)) {
-      stats.readDays.push(hoje);
-      novoDia = true;
-    }
+    const stats = state.stats;
+    const hoje = hojeISO();
+    const novoDia = !stats.readDays.includes(hoje);
+
+    if (novoDia) stats.readDays.push(hoje);
 
     const streakAtual = calcularStreak(stats.readDays);
     if (streakAtual > stats.bestStreak) {
       stats.bestStreak = streakAtual;
     }
 
-    writeStats(stats);
-    if (novoDia) {
-      try { window.dispatchEvent(new CustomEvent('biblia:leitura-do-dia')); } catch (_e) { /* ignora */ }
-    }
+    if (!writeStats(stats, state.raw)) return false;
+
+    if (novoDia) notifyReadingToday();
+    return true;
   },
 
   exportReading() {
-    const s = readStats();
-    return { readDays: [...s.readDays], bestStreak: s.bestStreak };
+    const stats = getReadableStats();
+    if (!stats) return null;
+
+    return {
+      readDays: [...stats.readDays],
+      bestStreak: stats.bestStreak,
+    };
   },
 
   importReading(incoming) {
-    const stats = readStats();
+    if (
+      !isPlainObject(incoming) ||
+      !Array.isArray(incoming.readDays) ||
+      !incoming.readDays.every(isValidDate) ||
+      !Number.isSafeInteger(incoming.bestStreak) ||
+      incoming.bestStreak < 0
+    ) {
+      return { adicionados: 0, ok: false, motivo: 'dados-de-importacao-invalidos' };
+    }
+
+    const state = readStatsState();
+    if (!state.ok) {
+      return { adicionados: 0, ok: false, motivo: state.motivo };
+    }
+
+    const stats = state.stats;
     const hoje = hojeISO();
+    const diasAnteriores = new Set(stats.readDays);
     const uniao = new Set(stats.readDays);
-    let adicionados = 0;
-    for (const dia of incoming.readDays) {
-      if (!uniao.has(dia)) {
-        uniao.add(dia);
-        adicionados++;
-      }
-    }
+
+    for (const dia of incoming.readDays) uniao.add(dia);
+
+    const adicionados = uniao.size - diasAnteriores.size;
+
     if (adicionados === 0 && incoming.bestStreak <= stats.bestStreak) {
-      return { adicionados: 0 };
+      return { adicionados: 0, ok: true };
     }
-    const hojeEntrou = uniao.has(hoje) && !stats.readDays.includes(hoje);
+
+    const hojeEntrou = uniao.has(hoje) && !diasAnteriores.has(hoje);
     stats.readDays = Array.from(uniao).sort();
-    stats.bestStreak = Math.max(stats.bestStreak, incoming.bestStreak, calcularStreak(stats.readDays));
-    writeStats(stats);
-    if (hojeEntrou) {
-      try { window.dispatchEvent(new CustomEvent('biblia:leitura-do-dia')); } catch (_e) { /* ignora */ }
+    stats.bestStreak = Math.max(
+      stats.bestStreak,
+      incoming.bestStreak,
+      calcularStreak(stats.readDays)
+    );
+
+    if (!writeStats(stats, state.raw)) {
+      return { adicionados: 0, ok: false, motivo: 'falha-ao-gravar' };
     }
-    return { adicionados };
+
+    if (hojeEntrou) notifyReadingToday();
+
+    return { adicionados, ok: true };
   },
 
   hasReadToday() {
-    return readStats().readDays.includes(hojeISO());
+    const stats = getReadableStats();
+    return stats ? stats.readDays.includes(hojeISO()) : null;
   },
 
   getStreak() {
-    return calcularStreak(readStats().readDays);
+    const stats = getReadableStats();
+    return stats ? calcularStreak(stats.readDays) : null;
   },
 
   getBestStreak() {
-    return readStats().bestStreak;
+    const stats = getReadableStats();
+    return stats ? stats.bestStreak : null;
   },
 
-  /** Registra o resultado de um quiz concluído; conta como "perfeito"
-   * quando o usuário acerta todas as perguntas. */
   registerQuizResult(score, total) {
-    const stats = readStats();
-    if (total > 0 && score === total) {
-      stats.perfectQuizCount += 1;
-      writeStats(stats);
+    const state = readStatsState();
+    if (!state.ok) return false;
+
+    if (
+      !Number.isSafeInteger(score) ||
+      !Number.isSafeInteger(total) ||
+      total <= 0 ||
+      score !== total
+    ) {
+      return true;
     }
+
+    const stats = state.stats;
+    stats.perfectQuizCount += 1;
+
+    return writeStats(stats, state.raw);
   },
 
   getPerfectQuizCount() {
-    return readStats().perfectQuizCount;
+    const stats = getReadableStats();
+    return stats ? stats.perfectQuizCount : null;
   },
 
-  /** Retorna os últimos 7 dias (do mais antigo ao de hoje), indicando se
-   * houve leitura em cada um — usado no resumo "Sua Semana" do Perfil. */
   getWeekActivity() {
-    const dias = new Set(readStats().readDays);
+    const stats = getReadableStats();
+    if (!stats) return [];
+
+    const dias = new Set(stats.readDays);
     const nomes = ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'];
     const resultado = [];
 
@@ -215,7 +382,11 @@ export const statsRepository = {
       d.setHours(0, 0, 0, 0);
       d.setDate(d.getDate() - i);
       const iso = d.toISOString().slice(0, 10);
-      resultado.push({ iso, label: nomes[d.getDay()], active: dias.has(iso) });
+      resultado.push({
+        iso,
+        label: nomes[d.getDay()],
+        active: dias.has(iso),
+      });
     }
 
     return resultado;
