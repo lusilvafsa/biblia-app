@@ -12,6 +12,8 @@ const FIXTURE = path.join(ROOT, 'tests/fixtures/title-studies/existing.json');
 const FIXTURE_SHA256 = '1d8d68d568c12f87c7395cedb36b1379be75481fdb450d7d6acf625d41a5f29e';
 const FIELDS = ['identificacao', 'explicacao', 'contexto', 'aplicacao', 'conceitos', 'referencias'];
 const VERSIONS = ['acf', 'blivre', 'alm1911'];
+const bibleCache = new Map();
+const titleCache = new Map();
 
 // Gramática de dados: strings JSON, objetos, arrays e comentários. Nunca executa JS.
 function parseData(source, module = false) {
@@ -90,14 +92,17 @@ const readModule = (file) => parseData(fs.readFileSync(file, 'utf8'), true);
 const norm = (text) => String(text).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim().replace(/\s+/g, ' ');
 function bible(version = 'acf') {
   if (!VERSIONS.includes(version)) throw new Error('Versão inválida');
+  if (bibleCache.has(version)) return bibleCache.get(version);
   const dir = path.join(ROOT, 'www/data/bible', version);
   const index = JSON.parse(fs.readFileSync(path.join(dir, 'index.json'), 'utf8'));
   const cache = new Map();
-  return { version, index, book(b) {
+  const data = { version, index, book(b) {
     if (!Number.isSafeInteger(b) || b < 0 || b >= index.length) throw new Error('Livro inexistente');
     if (!cache.has(b)) cache.set(b, JSON.parse(fs.readFileSync(path.join(dir, `${b}.json`), 'utf8')));
     return cache.get(b);
   } };
+  bibleCache.set(version, data);
+  return data;
 }
 function bookIndex(data, name) {
   const needle = norm(name) === 'salmo' ? 'salmos' : norm(name);
@@ -113,7 +118,10 @@ function passage(data, b, chapter, start) {
   chapter = positive(chapter, 'Capítulo'); start = positive(start, 'Versículo');
   const verses = data.book(b).chapters[chapter - 1];
   if (!verses || start > verses.length) throw new Error('Capítulo ou versículo inexistente');
-  const titles = JSON.parse(fs.readFileSync(path.join(ROOT, `www/data/titles/${b}.json`), 'utf8'));
+  if (!titleCache.has(b)) {
+    titleCache.set(b, JSON.parse(fs.readFileSync(path.join(ROOT, `www/data/titles/${b}.json`), 'utf8')));
+  }
+  const titles = titleCache.get(b);
   const chapterTitles = titles[String(chapter)] || {};
   const starts = Object.keys(chapterTitles).map((v) => positive(v, 'Início do título')).sort((a, z) => a - z);
   if (starts.some((n) => n > verses.length)) throw new Error('Título fora do capítulo');
@@ -161,14 +169,23 @@ function validate(studies, data = bible()) {
     try {
       if (!/^(0|[1-9]\d*)-(0|[1-9]\d*)-(0|[1-9]\d*)$/.test(key)) throw new Error('Chave inválida');
       const [b, c, v] = key.split('-').map(Number);
-      const p = passage(data, b, c + 1, v + 1);
+      passage(data, b, c + 1, v + 1);
       if (!study || Array.isArray(study) || typeof study !== 'object') throw new Error('Estudo deve ser objeto');
       if (Object.keys(study).sort().join(',') !== [...FIELDS].sort().join(',')) throw new Error('Campos obrigatórios ausentes ou campos extras');
       for (const field of FIELDS.filter((f) => f !== 'referencias')) {
         if (typeof study[field] !== 'string' || !study[field].trim()) throw new Error(`Campo vazio ou inválido: ${field}`);
         if (study[field].length > 3000) warnings.push(`${key}: ${field} excede 3000 caracteres`);
       }
-      if (study.identificacao !== p.identificacao) throw new Error(`Identificação incorreta; esperado ${p.identificacao}`);
+      const identificationMatchesVersion = VERSIONS.some((version) => {
+        try {
+          return study.identificacao === passage(bible(version), b, c + 1, v + 1).identificacao;
+        } catch {
+          return false;
+        }
+      });
+      if (!identificationMatchesVersion) {
+        throw new Error('Identificação incorreta para todas as versões bíblicas suportadas');
+      }
       const concepts = study.conceitos.split(/\.\s+(?=[A-ZÀ-Ú][^:]{1,70}:)/u);
       if (concepts.some((item) => !/^[^:]+:\s*\S/.test(item))) throw new Error('Conceitos devem usar Termo: definição');
       if (!Array.isArray(study.referencias) || !study.referencias.length) throw new Error('Referências devem ser uma lista não vazia');

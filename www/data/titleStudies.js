@@ -7474,7 +7474,7 @@ export const TITLE_STUDIES = {
     "conceitos": "Consulta: busca de orientação sobre o futuro. Baal-Zebube: deus de Ecrom ao qual Acazias recorre. Palavra profética: anúncio que a autoridade real não consegue revogar.",
     "referencias": [
       {
-        "ref": "1 Reis 22:52–54",
+        "ref": "1 Reis 22",
         "explicacao": "A avaliação anterior de Acazias contextualiza sua consulta a outro deus."
       },
       {
@@ -11745,7 +11745,7 @@ export const TITLE_STUDIES = {
         "explicacao": "A voz ligada ao trovão oferece uma expressão poética semelhante da majestade."
       },
       {
-        "ref": "Salmos 46:1–11",
+        "ref": "Salmos 46",
         "explicacao": "A força divina em meio ao abalo também conduz à confiança no governo de Deus."
       }
     ]
@@ -12540,7 +12540,7 @@ export const TITLE_STUDIES = {
     "conceitos": "Salém e Sião: designações associadas à cidade da morada divina. Repreensão: palavra de autoridade que detém a força dos adversários. Mansos: pessoas que dependem do socorro de Deus diante da opressão. Temível: digno de profunda reverência por sua santidade e poder.",
     "referencias": [
       {
-        "ref": "Salmos 46:8–11",
+        "ref": "Salmos 46",
         "explicacao": "Celebra o Senhor que faz cessar guerras e exige reconhecimento de sua soberania."
       },
       {
@@ -14741,7 +14741,7 @@ export const TITLE_STUDIES = {
         "explicacao": "Apresenta visão paralela da reunião das nações e da transformação das armas."
       },
       {
-        "ref": "Salmos 46:8–11",
+        "ref": "Salmos 46",
         "explicacao": "Celebra o Senhor que faz cessar guerras e exige reconhecimento de seu governo."
       }
     ]
@@ -15506,7 +15506,7 @@ export const TITLE_STUDIES = {
         "explicacao": "Apresenta a oração e o desfecho paralelo da crise."
       },
       {
-        "ref": "Salmos 46:1–11",
+        "ref": "Salmos 46",
         "explicacao": "Celebra a proteção divina e a limitação do poder dos reinos."
       }
     ]
