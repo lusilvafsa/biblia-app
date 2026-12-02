@@ -36755,4 +36755,1290 @@ export const TITLE_STUDIES = {
       }
     ]
   }
+,
+
+    "0-1-17": {
+      "identificacao": "Gênesis 2:18–25 — A Criação da Mulher",
+      "explicacao": "Deus identifica a solidão do homem como algo que não é bom e anuncia uma ajudadora idônea. A apresentação e a nomeação dos animais tornam evidente que nenhum deles corresponde ao homem nessa relação. O relato não reduz a necessidade humana a companhia indiferenciada: prepara o reconhecimento da mulher como alguém da mesma humanidade.\n\nDeus faz Adão adormecer, toma uma costela e forma a mulher, que ele próprio traz ao homem. Adão a reconhece como osso de seus ossos e carne de sua carne. Essa linguagem afirma proximidade e pertencimento, sem transformar a mulher em objeto produzido pelo homem. A ação formadora pertence a Deus.\n\nO versículo 24 relaciona essa origem ao vínculo conjugal: deixar pai e mãe, apegar-se à mulher e tornar-se uma carne. A nudez sem vergonha encerra a unidade com uma relação ainda não marcada pelo esconderijo de Gênesis 3. O texto valoriza comunhão, compromisso e correspondência entre homem e mulher; não autoriza violência ou desconsideração da pessoa.",
+      "contexto": "O jardim já havia sido apresentado como lugar de provisão, trabalho e mandamento. Agora o foco é a relação humana. A formação da mulher completa essa cena antes da transgressão; em seguida, a narrativa mostrará como a desobediência afeta também a convivência.",
+      "aplicacao": "A comunhão recebida de Deus exige reconhecer o outro como pessoa, e não como instrumento para satisfazer interesses. No casamento, o apego descrito envolve lealdade e uma vida compartilhada que reorganiza vínculos anteriores sem justificar abandono de responsabilidades familiares. A passagem também corrige o desprezo pela mulher: a correspondência reconhecida por Adão pede respeito. Não se deve concluir que quem não se casa tenha humanidade incompleta.",
+      "conceitos": "Ajudadora idônea: companhia correspondente ao homem na relação apresentada. Uma carne: união conjugal descrita como vínculo de vida compartilhada. Apegar-se: estabelecer ligação comprometida. Nudez sem vergonha: condição relacional anterior à transgressão.",
+      "referencias": [
+        {
+          "ref": "Gênesis 1:27",
+          "explicacao": "Apresenta homem e mulher como criados à imagem de Deus, fundamento para compreender a humanidade compartilhada."
+        },
+        {
+          "ref": "Mateus 19:4–6",
+          "explicacao": "Jesus retoma a criação e a expressão uma carne ao ensinar sobre a seriedade da união conjugal."
+        }
+      ]
+    },
+    "0-2-0": {
+      "identificacao": "Gênesis 3:1–13 — A Queda do Homem",
+      "explicacao": "A serpente introduz a tentação questionando a palavra de Deus e negando a consequência anunciada. A promessa de ser como Deus desloca a atenção da provisão do jardim para a possibilidade de obter entendimento pela desobediência. A mulher considera o fruto bom, agradável e desejável; come e o entrega ao marido, que também come. O relato atribui participação a ambos.\n\nOs olhos se abrem, mas o resultado imediato é consciência da nudez, cobertura improvisada e medo. A pretensão de ganho produz afastamento: ao ouvir Deus, o casal se esconde. As perguntas divinas trazem à luz o ato e a relação rompida; não devem ser tratadas como simples falta de informação de Deus.\n\nAdão aponta a mulher e menciona que Deus a dera; a mulher aponta o engano da serpente. O texto registra confissões do ato acompanhadas de transferência de responsabilidade. A unidade termina antes das sentenças, distinguindo a sedução, a transgressão e a exposição de suas consequências relacionais.",
+      "contexto": "A proibição de Gênesis 2:16–17 fornece o critério para compreender a queda. A nudez antes sem vergonha passa a motivar esconderijo. O interrogatório de 3:9–13 prepara as consequências pronunciadas a partir do versículo 14.",
+      "aplicacao": "A tentação pode envolver distorcer o que Deus disse e apresentar a autonomia como caminho de realização. A resposta espiritual requer atenção à palavra efetivamente recebida, em vez de selecionar apenas o que parece desejável. Quando há erro, reconhecer a própria ação é diferente de explicar tudo pela influência alheia. O trecho convida à verdade diante de Deus, sem autorizar a exposição humilhante de outras pessoas.",
+      "conceitos": "Tentação: convite a desconfiar da palavra divina e transgredi-la. Transgressão: violação da proibição recebida. Vergonha: experiência que passa a acompanhar a nudez. Responsabilidade: reconhecimento da própria participação no ato.",
+      "referencias": [
+        {
+          "ref": "Gênesis 2:16–17",
+          "explicacao": "Registra a permissão e a proibição que a serpente questiona."
+        },
+        {
+          "ref": "Tiago 1:14–15",
+          "explicacao": "Relaciona desejo, pecado e morte, oferecendo uma reflexão posterior sobre a dinâmica da tentação."
+        }
+      ]
+    },
+    "0-2-13": {
+      "identificacao": "Gênesis 3:14–21 — As Consequências do Pecado",
+      "explicacao": "As palavras de juízo alcançam serpente, mulher e homem, mostrando que a transgressão não é sem consequências. À serpente são anunciadas humilhação e inimizade entre sua descendência e a da mulher, com ferimentos na cabeça e no calcanhar. A passagem inaugura um conflito cuja leitura cristã posterior deve ser relacionada ao desenvolvimento das Escrituras, sem apagar sua formulação narrativa.\n\nÀ mulher são anunciadas dor ligada à gestação e uma relação conjugal marcada por tensão e domínio. O domínio descrito integra as consequências da queda; não é autorização para opressão. Ao homem, a terra amaldiçoada produzirá sustento em meio a esforço, espinhos e cardos. O trabalho já existia; sua condição penosa é aqui destacada.\n\nO retorno ao pó retoma a formação humana e anuncia a morte. Contudo, o nome Eva remete à continuidade da vida, e Deus faz vestes para o casal. Juízo e cuidado aparecem juntos: as túnicas não anulam a sentença, mas o casal não é deixado apenas com sua cobertura improvisada.",
+      "contexto": "O interrogatório anterior expôs a desobediência. Agora aparecem seus efeitos sobre convivência, trabalho e vida. A expulsão, narrada depois, completa o afastamento do jardim. A origem do homem do pó em 2:7 esclarece a linguagem de 3:19.",
+      "aplicacao": "Levar o pecado a sério inclui reconhecer danos que ultrapassam o momento do ato. As consequências relacionais não devem ser convertidas em modelos de convivência: a dor ou o domínio não legitimam abusos. O cuidado de Deus ao vestir o casal permite considerar sua misericórdia sem minimizar o juízo. A passagem tampouco permite explicar cada sofrimento individual como punição direta por uma falta identificável.",
+      "conceitos": "Inimizade: oposição anunciada entre a serpente e a mulher e suas descendências. Terra amaldiçoada: solo cujo cultivo passa a ser penoso. Retorno ao pó: anúncio da mortalidade humana. Vestes: cuidado de Deus no contexto do juízo.",
+      "referencias": [
+        {
+          "ref": "Gênesis 2:7",
+          "explicacao": "A formação do pó é retomada no anúncio de retorno à terra."
+        },
+        {
+          "ref": "Romanos 5:12",
+          "explicacao": "Relaciona a entrada do pecado à morte no desenvolvimento apostólico do tema."
+        },
+        {
+          "ref": "Romanos 16:20",
+          "explicacao": "Apresenta a derrota de Satanás pela ação do Deus de paz, em relação temática com a derrota da serpente."
+        }
+      ]
+    },
+    "0-3-24": {
+      "identificacao": "Gênesis 4:25–26 — Sete e Enos",
+      "explicacao": "Eva reconhece o nascimento de Sete como dádiva de Deus em lugar de Abel, morto por Caim. A afirmação não torna a perda irrelevante: o homicídio é explicitamente lembrado quando a continuidade familiar é celebrada. A vida recebida não apaga a violência sofrida.\n\nO nascimento de Enos prolonga essa linha, e o texto registra que então se começou a invocar o nome do Senhor. O versículo destaca o dirigir-se a Deus pelo seu nome, mas não descreve um rito detalhado nem afirma que ninguém antes houvesse tido qualquer relação de culto com ele.\n\nDepois do discurso de vingança de Lameque, a passagem encerra o capítulo com nascimento, gratidão e invocação. A sequência prepara a genealogia de Adão a Noé sem transformar cada descendente em personagem de conduta já conhecida.",
+      "contexto": "O capítulo contrasta a violência entre irmãos e a continuidade das famílias. Sete liga o relato à genealogia seguinte. A invocação do nome do Senhor constitui um destaque de culto, diferente da exaltação pessoal presente na fala de Lameque.",
+      "aplicacao": "A gratidão por uma nova dádiva pode coexistir com a memória dolorosa de uma perda. Não é necessário tratar o sofrimento como inexistente para reconhecer o cuidado de Deus. A invocação de seu nome convida a cultivar oração e dependência no cotidiano familiar, sem supor que pertencer a determinada linhagem assegure automaticamente fidelidade espiritual.",
+      "conceitos": "Sete: filho recebido por Eva após a morte de Abel. Dádiva: vida reconhecida como recebida de Deus. Invocação: ato de dirigir-se ao Senhor. Continuidade: prosseguimento da história familiar apesar da violência.",
+      "referencias": [
+        {
+          "ref": "Gênesis 5:3–8",
+          "explicacao": "Retoma Sete na genealogia e acompanha sua descendência."
+        },
+        {
+          "ref": "Gênesis 12:8",
+          "explicacao": "Mostra Abrão edificando altar e invocando o nome do Senhor, dando continuidade ao tema do culto."
+        }
+      ]
+    },
+    "0-4-0": {
+      "identificacao": "Gênesis 5:1–32 — De Adão a Noé",
+      "explicacao": "A genealogia começa recordando a criação de homem e mulher à semelhança de Deus e a bênção recebida. O nascimento de Sete à semelhança de Adão mostra continuidade humana entre gerações. O registro repetido de vida, filhos e morte acompanha a história até Noé; as idades pertencem à apresentação do texto e não autorizam cálculos cronológicos além dos dados oferecidos.\n\nA expressão de que cada personagem morreu faz eco à mortalidade anunciada no Éden. Enoque constitui a exceção narrativa: andou com Deus e não apareceu mais, porque Deus o tomou. O texto concentra-se nessa relação e nessa ação divina, sem descrever o modo pelo qual ocorreu.\n\nO nome de Noé vem acompanhado da expectativa de consolo diante do trabalho e da terra amaldiçoada. Ao terminar com Sem, Cão e Jafé, a lista prepara o dilúvio. A genealogia une a persistência da vida, o peso da morte e a esperança de alívio, em vez de oferecer apenas uma coleção de nomes.",
+      "contexto": "O capítulo desenvolve a descendência de Sete após 4:25–26. A memória da criação e da maldição sobre a terra conecta as gerações ao início do livro. Noé passa a ocupar o foco do relato sobre corrupção e preservação nos capítulos seguintes.",
+      "aplicacao": "A repetição da morte chama à sobriedade sobre a duração da vida; a continuidade das gerações convida à responsabilidade por quem vem depois. Enoque destaca comunhão com Deus em meio à vida familiar, não uma técnica para escapar da mortalidade. A esperança de consolo pode orientar o trabalho sem produzir promessas de facilidade que a passagem não faz.",
+      "conceitos": "Genealogia: encadeamento de gerações apresentado pelo relato. Semelhança: relação de continuidade humana ligada à criação. Andar com Deus: vida de comunhão destacada em Enoque. Consolo: esperança associada ao nascimento de Noé.",
+      "referencias": [
+        {
+          "ref": "Gênesis 3:17–19",
+          "explicacao": "Esclarece a referência ao trabalho penoso e à terra amaldiçoada."
+        },
+        {
+          "ref": "Hebreus 11:5–6",
+          "explicacao": "Retoma Enoque em relação à fé e ao agrado de Deus."
+        }
+      ]
+    },
+    "0-5-0": {
+      "identificacao": "Gênesis 6:1–8 — A Maldade dos Homens",
+      "explicacao": "O crescimento da humanidade é acompanhado por uniões entre os chamados filhos de Deus e as filhas dos homens. A identidade exata desses grupos não é explicada nesta unidade; o estudo não precisa resolver essa questão para perceber a direção do relato. A escolha orientada pela aparência e pela vontade própria é colocada num cenário de maldade crescente.\n\nDeus anuncia um limite de cento e vinte anos, cuja relação precisa com a duração da vida ou com o juízo não é explicitada aqui. Os gigantes e homens de fama não são apresentados como solução para a corrupção. A avaliação decisiva recai sobre a imaginação do coração humano, continuamente inclinada ao mal.\n\nO pesar de Deus expressa a gravidade relacional da perversidade, não indiferença diante do sofrimento. A decisão de destruir é seguida pela afirmação de que Noé achou graça. A passagem não atribui valor salvador à fama ou ao poder; encerra-se com favor divino em meio ao anúncio de juízo.",
+      "contexto": "A genealogia anterior mostrou a multiplicação da humanidade. Aqui, o crescimento numérico é contrastado com corrupção moral. A graça encontrada por Noé prepara a apresentação de sua vida e a ordem para construir a arca.",
+      "aplicacao": "Desenvolvimento e reputação pública não bastam para medir a saúde de uma sociedade. A avaliação do coração chama a examinar desejos, decisões e a violência que podem sustentar realizações admiradas. Questões difíceis do trecho pedem humildade interpretativa. A graça destacada em Noé convida à dependência de Deus, sem minimizar o mal que provoca seu juízo.",
+      "conceitos": "Corrupção: deterioração moral que alcança pensamentos e conduta. Pesar divino: linguagem que expressa a gravidade do mal diante de Deus. Graça: favor encontrado por Noé. Juízo: resposta divina à maldade disseminada.",
+      "referencias": [
+        {
+          "ref": "Gênesis 6:11–13",
+          "explicacao": "Explicita a violência que caracteriza a corrupção mencionada nesta passagem."
+        },
+        {
+          "ref": "Mateus 24:37–39",
+          "explicacao": "Retoma os dias de Noé como advertência sobre desatenção ao juízo."
+        }
+      ]
+    },
+    "0-5-8": {
+      "identificacao": "Gênesis 6:9–22 — Noé e a Arca",
+      "explicacao": "Noé é descrito como justo, perfeito em suas gerações e alguém que andava com Deus. Essa avaliação é contrastada com uma terra corrompida e cheia de violência. O texto apresenta sua fidelidade no contexto de sua geração, sem declarar que ele jamais pecaria.\n\nDeus anuncia o fim e determina a construção da arca, com material, compartimentos, revestimento, medidas e andares. A descrição ressalta uma resposta concreta à palavra recebida. Não há necessidade de converter cada detalhe construtivo em símbolo espiritual independente.\n\nA aliança anunciada inclui a entrada de Noé e sua família, a preservação de animais e a reunião de alimento. O juízo não elimina o propósito de conservar vida. A frase final resume a resposta de Noé: fez conforme tudo o que Deus mandou. Sua obediência envolve trabalho prolongado e preparação responsável, enquanto a iniciativa e as condições da preservação vêm de Deus.",
+      "contexto": "A graça de 6:8 é seguida pela apresentação de Noé e pela ordem da arca. A narrativa desenvolve o contraste entre violência e comunhão com Deus, preparando a entrada e o dilúvio descritos no capítulo 7.",
+      "aplicacao": "A fidelidade toma forma em ações verificáveis, não apenas em afirmações de confiança. Noé reúne materiais e alimento e segue instruções. Como aplicação, ouvir a palavra de Deus pede responsabilidade no que efetivamente foi confiado. O relato não permite tratar projetos pessoais como revelações equivalentes nem assegurar proteção física contra todo sofrimento a quem obedece.",
+      "conceitos": "Arca: embarcação determinada para preservar pessoas e animais. Aliança: compromisso que Deus anuncia a Noé. Justiça: conduta de Noé contrastada com a violência da geração. Obediência: execução das instruções recebidas.",
+      "referencias": [
+        {
+          "ref": "Hebreus 11:7",
+          "explicacao": "Interpreta a construção da arca como resposta de fé à advertência divina."
+        },
+        {
+          "ref": "Gênesis 9:8–17",
+          "explicacao": "Desenvolve a aliança após o dilúvio e apresenta seu sinal."
+        }
+      ]
+    },
+    "0-6-0": {
+      "identificacao": "Gênesis 7:1–24 — O Dilúvio",
+      "explicacao": "A entrada na arca ocorre por ordem de Deus e reúne Noé, sua família e os animais. As distinções entre animais limpos e não limpos aparecem na preparação, e a obediência de Noé é novamente registrada. O texto enfatiza que a preservação da vida acompanha instruções específicas, não uma fuga improvisada.\n\nA chuva e o rompimento das fontes do abismo descrevem a chegada das águas. Deus fecha Noé dentro da arca; ela é elevada e passa a flutuar, enquanto as águas cobrem os montes. A progressão amplia a cena até a morte dos seres em terra seca que tinham fôlego de vida.\n\nNoé e os que estavam com ele permanecem. A distinção central não é entre pessoas fortes e fracas, mas entre a vida preservada pelo meio determinado por Deus e a terra alcançada pelo juízo. O capítulo termina com as águas prevalecendo por cento e cinquenta dias, deixando a saída e o recomeço ainda por vir.",
+      "contexto": "O anúncio de 6:13–22 torna-se acontecimento. O fechamento da arca encerra a preparação; o capítulo seguinte começará com Deus lembrando-se de Noé. O relato mantém juntos juízo sobre a corrupção e conservação de vida.",
+      "aplicacao": "A seriedade do juízo impede reduzir o pecado a problema sem consequências. A obediência de Noé também chama à prontidão diante da palavra recebida. Contudo, a segurança da arca pertence a esse acontecimento e não deve ser usada para prometer imunidade a desastres atuais. A leitura pede reverência pela vida perdida e gratidão pela vida preservada, sem transformar tragédia em espetáculo.",
+      "conceitos": "Dilúvio: juízo descrito por águas que cobrem a terra. Animais limpos: categoria distinguida nas instruções de entrada. Preservação: vida mantida na arca. Fôlego de vida: expressão que destaca a condição dos seres vivos.",
+      "referencias": [
+        {
+          "ref": "Gênesis 6:17–22",
+          "explicacao": "Contém o anúncio e as instruções cumpridos durante a entrada na arca."
+        },
+        {
+          "ref": "2 Pedro 2:5",
+          "explicacao": "Retoma Noé e o dilúvio numa reflexão sobre juízo e preservação."
+        }
+      ]
+    },
+    "0-7-0": {
+      "identificacao": "Gênesis 8:1–19 — O Fim do Dilúvio",
+      "explicacao": "Deus lembra-se de Noé e dos seres na arca e faz passar um vento sobre a terra. Lembrar-se, aqui, não descreve recuperação de uma informação esquecida: a ação seguinte demonstra cuidado e continuidade do propósito de preservar. As fontes se fecham e as águas diminuem até a arca repousar nos montes de Ararate.\n\nA retirada das águas é acompanhada por observação e espera. Noé envia um corvo e depois uma pomba; a folha de oliveira e a ausência de retorno da pomba indicam mudança nas condições. O relato distingue sinais de melhora, superfície enxuta e a ordem efetiva de sair.\n\nQuando Deus manda deixar a arca, pessoas e animais saem para povoar a terra. O recomeço não é apenas sobrevivência individual: inclui reprodução e continuidade das criaturas. As etapas mostram que a preservação prossegue até a vida poder ser retomada fora da arca.",
+      "contexto": "As águas ainda prevaleciam ao fim do capítulo 7. Esta unidade acompanha sua retirada até a saída ordenada por Deus. A bênção de multiplicação retoma o horizonte da criação e prepara o altar e a aliança.",
+      "aplicacao": "Esperar pode envolver observação cuidadosa e ação gradual, como mostram as aves enviadas. Fé e atenção às condições concretas não são opostas. O exemplo não estabelece prazos universais para respostas de Deus; ensina a não confundir um primeiro sinal favorável com a conclusão de todo processo. O cuidado com os animais também impede reduzir a preservação apenas ao interesse humano.",
+      "conceitos": "Lembrança divina: ação de cuidado em favor de Noé. Recuo das águas: processo que torna possível a saída. Espera: tempo acompanhado de observação e atenção à ordem divina. Recomeço: retomada da vida e da multiplicação.",
+      "referencias": [
+        {
+          "ref": "Gênesis 1:22",
+          "explicacao": "Apresenta a bênção de multiplicação das criaturas, retomada no recomeço."
+        },
+        {
+          "ref": "Gênesis 9:1",
+          "explicacao": "Prossegue com a bênção sobre Noé e seus filhos após a saída."
+        }
+      ]
+    },
+    "0-8-0": {
+      "identificacao": "Gênesis 9:1–17 — A Aliança com Noé",
+      "explicacao": "A bênção sobre Noé e seus filhos retoma a multiplicação humana e apresenta condições para a vida após o dilúvio. Os animais são entregues como alimento, mas o sangue, associado à vida, recebe um limite. A dádiva de alimento não significa domínio humano sem responsabilidade.\n\nO derramamento do sangue humano é tratado com gravidade porque Deus fez o homem conforme sua imagem. A proteção da vida tem fundamento que ultrapassa utilidade ou posição social. O texto não oferece licença para vingança privada, mas afirma que matar exige prestação de contas.\n\nDeus estabelece sua aliança com Noé, sua descendência e os seres vivos, comprometendo-se a não destruir toda a carne novamente por águas de dilúvio. O arco nas nuvens é dado como sinal desse compromisso. A repetição de que Deus verá e lembrará ressalta sua fidelidade; não sugere que dependa de alerta humano para manter a palavra. A amplitude da aliança inclui o mundo vivo, e sua promessa deve ser lida segundo o alcance declarado.",
+      "contexto": "O recomeço após a arca é organizado por bênção, limites e aliança. A imagem de Deus, apresentada em Gênesis 1, reaparece como razão para a proteção da vida. A passagem antecede o episódio familiar que mostrará a persistência de fragilidades humanas.",
+      "aplicacao": "Valorizar a vida implica resistir à banalização do sangue derramado e reconhecer dignidade mesmo em quem não possui poder ou prestígio. A aliança também convida ao cuidado com outras criaturas. O sinal do arco conduz à confiança na palavra de Deus, sem permitir transformar a promessa contra um novo dilúvio universal em garantia de ausência de enchentes ou de qualquer sofrimento.",
+      "conceitos": "Aliança com Noé: compromisso divino com descendentes e seres vivos. Sangue: elemento relacionado à vida. Imagem de Deus: fundamento da dignidade e da proteção humana. Arco: sinal da aliança colocado nas nuvens.",
+      "referencias": [
+        {
+          "ref": "Gênesis 1:27–28",
+          "explicacao": "Apresenta a imagem de Deus e a bênção de multiplicação retomadas após o dilúvio."
+        },
+        {
+          "ref": "Gênesis 8:21–22",
+          "explicacao": "Anuncia a continuidade da terra que a aliança desenvolve."
+        }
+      ]
+    },
+    "0-8-17": {
+      "identificacao": "Gênesis 9:18–29 — Noé e Seus Filhos",
+      "explicacao": "Noé planta uma vinha, bebe vinho e se embriaga, ficando descoberto em sua tenda. A narrativa mostra vulnerabilidade no homem antes apresentado como justo; a preservação na arca não o torna incapaz de falhar. Cão vê a nudez e conta aos irmãos, enquanto Sem e Jafé a cobrem sem olhar.\n\nAo despertar e saber o ocorrido, Noé pronuncia maldição sobre Canaã, filho de Cão, e bênçãos relacionadas a Sem e Jafé. O texto registra essas palavras, mas não explica todos os motivos pelos quais Canaã é nomeado. Não há fundamento na passagem para inventar uma agressão não descrita ou converter a maldição em classificação racial da humanidade.\n\nO contraste imediato está entre expor e cobrir a vergonha. As palavras sobre descendências apontam para relações que o livro continuará a desenvolver. A notícia da morte de Noé encerra sua história e prepara a apresentação das nações.",
+      "contexto": "Depois da aliança abrangente, a narrativa retorna à família de Noé e revela desordem dentro do recomeço. Canaã e Sem serão importantes para a compreensão das famílias e territórios apresentados em seguida.",
+      "aplicacao": "A dignidade de alguém vulnerável não deve ser tratada como oportunidade de ridicularização. Proteger essa dignidade não significa encobrir crimes ou impedir prestação de contas; o gesto dos irmãos responde à nudez descrita. A queda de Noé também chama à sobriedade e impede idealizar líderes. É necessário rejeitar usos racistas ou escravistas dessa passagem, que acrescentam categorias que ela não apresenta.",
+      "conceitos": "Embriaguez: perda de domínio associada ao excesso de vinho. Cobertura: gesto de Sem e Jafé para preservar a dignidade do pai. Canaã: descendente expressamente nomeado na maldição. Descendência: continuidade familiar que estrutura a sequência do livro.",
+      "referencias": [
+        {
+          "ref": "Gênesis 10:6–20",
+          "explicacao": "Situa Canaã entre os descendentes de Cão e descreve povos e territórios."
+        },
+        {
+          "ref": "Provérbios 20:1",
+          "explicacao": "Adverte sobre os efeitos enganadores e desordenadores da bebida."
+        }
+      ]
+    },
+    "0-10-0": {
+      "identificacao": "Gênesis 11:1–9 — A Torre de Babel",
+      "explicacao": "Uma mesma língua favorece o projeto de cidade e torre na terra de Sinar. A narrativa registra cooperação técnica, tijolos e betume, mas revela também o objetivo declarado: fazer um nome e evitar a dispersão. O problema não é a mera existência de construção ou linguagem comum, e sim a concentração humana organizada em torno da própria exaltação.\n\nO Senhor desce para ver o que os homens edificam. A diferença entre a torre pretendida até os céus e a ação de Deus relativiza a grandiosidade do empreendimento. Ao confundir a língua, Deus interrompe a capacidade de cooperação naquele projeto e espalha os construtores.\n\nA cidade recebe o nome Babel em relação à confusão, e a dispersão encerra o episódio. O resultado confronta precisamente o objetivo de permanecer reunido a qualquer custo. O texto não descreve a diversidade linguística como inferioridade de determinados povos nem condena toda forma de trabalho coletivo.",
+      "contexto": "Após o panorama das nações, esta unidade focaliza uma dispersão. A ordem de encher a terra em 9:1 ajuda a perceber a tensão com o desejo de não ser espalhado. A história de Abrão começará depois com um nome engrandecido pela ação de Deus.",
+      "aplicacao": "Projetos comuns precisam ser avaliados também por seus fins. Cooperação pode servir ao cuidado mútuo ou à manutenção de poder e prestígio. A passagem chama a submeter ambições coletivas a Deus e a respeitar povos e línguas. A unidade desejável não exige apagar diferenças, e a excelência técnica não torna automaticamente justo o propósito de uma obra.",
+      "conceitos": "Babel: cidade associada à confusão das línguas. Nome: reputação que os construtores pretendem conquistar. Dispersão: espalhamento que interrompe a concentração do projeto. Exaltação: pretensão de assegurar grandeza pela própria obra.",
+      "referencias": [
+        {
+          "ref": "Gênesis 9:1",
+          "explicacao": "A bênção de encher a terra contrasta com o propósito de evitar a dispersão."
+        },
+        {
+          "ref": "Gênesis 12:1–3",
+          "explicacao": "Apresenta Deus prometendo engrandecer o nome de Abrão e abençoar famílias da terra."
+        }
+      ]
+    },
+    "0-11-0": {
+      "identificacao": "Gênesis 12:1–9 — O Chamado de Abrão",
+      "explicacao": "O chamado exige que Abrão deixe terra, parentela e casa paterna para seguir à terra que Deus mostrará. A promessa reúne descendência, bênção, nome engrandecido e alcance para todas as famílias da terra. O benefício recebido não termina nele: ser bênção faz parte do propósito anunciado.\n\nAbrão parte de Harã com Sarai, Ló e os que o acompanham, chegando a Canaã. A informação de que os cananeus estavam na terra mostra que a promessa não equivale a posse imediata de um território vazio. Deus promete a terra à descendência, e Abrão responde edificando altar.\n\nTendas, deslocamentos e invocação do nome do Senhor caracterizam essa primeira etapa. A fé aparece como resposta à palavra recebida em condições ainda incompletas. O contraste com Babel é significativo: ali os homens pretendiam fazer um nome; aqui Deus promete engrandecê-lo em direção à bênção de outros.",
+      "contexto": "A família de Terá já iniciara a migração e permanecera em Harã. O chamado agora focaliza Abrão. A esterilidade de Sarai, registrada antes, torna a promessa de grande nação uma expectativa ainda sem realização visível.",
+      "aplicacao": "A confiança em Deus pode exigir desprendimento, mas o chamado particular de Abrão não transforma qualquer mudança de cidade em obrigação espiritual. A aplicação está em acolher a palavra divina com disposição e compreender dons como oportunidade de abençoar outros. Altares e invocação mostram que caminhar inclui comunhão, sem garantir ausência de dificuldades no percurso.",
+      "conceitos": "Chamado: palavra divina que orienta a partida de Abrão. Promessa: compromisso de Deus sobre terra, descendência e bênção. Peregrinação: vida em deslocamento sem posse plena. Bênção: favor recebido com alcance para outras famílias.",
+      "referencias": [
+        {
+          "ref": "Gênesis 11:27–32",
+          "explicacao": "Apresenta a família e a migração que antecedem a partida de Abrão."
+        },
+        {
+          "ref": "Hebreus 11:8–10",
+          "explicacao": "Retoma a obediência de Abraão e sua condição de peregrino."
+        }
+      ]
+    },
+    "0-11-9": {
+      "identificacao": "Gênesis 12:10–20 — Abrão no Egito",
+      "explicacao": "A fome leva Abrão ao Egito, mostrando que a chegada à terra da promessa não elimina carência. Temendo ser morto por causa de Sarai, ele pede que ela seja apresentada como irmã, para que lhe vá bem. O plano coloca a segurança dele em primeiro plano e deixa a mulher exposta à tomada pela casa de Faraó.\n\nAbrão recebe bens, mas o ganho material acompanha uma situação de risco e ocultação. O texto não apresenta o enriquecimento como aprovação da estratégia. A intervenção do Senhor, mediante pragas sobre Faraó e sua casa, impede que a situação permaneça.\n\nFaraó questiona Abrão, devolve Sarai e determina a saída. A repreensão vem de quem foi privado da informação. O episódio mostra a preservação de Sarai e da história da promessa apesar da ação temerosa do patriarca, não por virtude de seu engano.",
+      "contexto": "Logo depois do chamado e dos altares, uma crise de alimento conduz ao Egito. A narrativa recusa uma imagem idealizada de Abrão. O retorno à terra e ao lugar de culto será descrito no capítulo 13.",
+      "aplicacao": "O medo precisa ser reconhecido antes que se torne justificativa para expor outra pessoa. Benefícios obtidos em uma situação não comprovam a retidão dos meios empregados. A proteção de Deus não deve ser usada para absolver escolhas prejudiciais. O trecho convida a unir prudência e verdade, com atenção especial à segurança de quem tem menos poder de decisão.",
+      "conceitos": "Fome: crise que motiva a ida ao Egito. Ocultação: informação apresentada de modo a esconder a relação conjugal. Preservação: intervenção que devolve Sarai. Temor: preocupação de Abrão que orienta sua estratégia.",
+      "referencias": [
+        {
+          "ref": "Gênesis 12:1–3",
+          "explicacao": "A promessa anterior ajuda a compreender o que permanece em jogo durante a crise."
+        },
+        {
+          "ref": "Gênesis 20:1–18",
+          "explicacao": "Relata outro episódio em que a apresentação de Sara como irmã coloca o casamento em risco."
+        }
+      ]
+    },
+    "0-12-0": {
+      "identificacao": "Gênesis 13:1–18 — Abrão e Ló se Separam",
+      "explicacao": "O retorno do Egito leva Abrão ao lugar do altar, onde volta a invocar o Senhor. Os bens de Abrão e Ló, porém, tornam insuficiente a área comum de pastagem. A abundância material gera uma dificuldade de convivência, agravada pela presença de outros habitantes.\n\nAbrão propõe separação sem contenda, reconhecendo o parentesco e cedendo a primeira escolha a Ló. Este privilegia a campina bem regada, mas o narrador acrescenta a maldade de Sodoma. A atratividade de um lugar não esgota sua avaliação moral.\n\nDepois da separação, Deus reafirma terra e descendência a Abrão. A promessa não decorre de ele ter escolhido a melhor parcela. O deslocamento até Manre e o novo altar encerram o capítulo com confiança e culto, enquanto o caminho de Ló prepara os conflitos seguintes.",
+      "contexto": "A riqueza obtida e os deslocamentos anteriores conduzem a uma decisão familiar. A promessa de 12:7 é ampliada após Ló partir. A proximidade de Sodoma prepara o cativeiro de Ló e, mais adiante, o juízo sobre a cidade.",
+      "aplicacao": "Resolver conflitos pode exigir reorganizar a convivência, e não vencer toda disputa. Abrão oferece espaço para a paz sem negar o problema concreto. A escolha de Ló chama a avaliar decisões além de vantagens visíveis. A passagem não ensina que toda renúncia será recompensada com patrimônio maior, mas mostra que a confiança em Deus pode libertar da necessidade de assegurar tudo por competição.",
+      "conceitos": "Contenda: conflito entre os responsáveis pelos rebanhos. Separação: reorganização territorial para evitar disputa. Promessa de terra: compromisso reafirmado por Deus. Discernimento: avaliação que inclui consequências além da aparência favorável.",
+      "referencias": [
+        {
+          "ref": "Gênesis 12:7–8",
+          "explicacao": "Apresenta o altar e a promessa retomados no retorno."
+        },
+        {
+          "ref": "Gênesis 14:12–16",
+          "explicacao": "Mostra Ló atingido pelos conflitos de Sodoma e socorrido por Abrão."
+        }
+      ]
+    },
+    "0-13-0": {
+      "identificacao": "Gênesis 14:1–17 — Abrão Liberta Ló",
+      "explicacao": "O conflito entre reis envolve tributo, rebelião e campanha militar. A derrota dos reis da campina resulta na tomada de bens, alimento e pessoas. Ló é levado porque habitava em Sodoma; a escolha territorial anterior agora o insere numa crise que não controla.\n\nAbrão recebe a notícia e reúne trezentos e dezoito homens de sua casa, contando também com aliados. A ação noturna e a perseguição resultam no resgate de Ló, seus bens, mulheres e outras pessoas. O cuidado não se limita à recuperação patrimonial do parente.\n\nA vitória conduz ao encontro com o rei de Sodoma, preparando a discussão sobre bens e reconhecimento no restante do capítulo. O relato apresenta uma intervenção concreta de socorro, mas não oferece mandamento universal para guerras privadas nem transforma Abrão em fonte autônoma de segurança.",
+      "contexto": "A separação de Gênesis 13 não extinguiu a responsabilidade de Abrão por Ló. O cenário de reinos e disputas interrompe a vida de peregrinação. A bênção de Melquisedeque interpretará a vitória como concessão do Deus Altíssimo.",
+      "aplicacao": "Distanciamento e escolhas anteriores não precisam produzir indiferença diante do sofrimento de um familiar. O resgate mostra atenção às pessoas atingidas, inclusive além do círculo mais próximo. A aplicação deve preservar o objetivo de socorro e não legitimar violência indiscriminada. Capacidade e recursos podem ser empregados para proteger vulneráveis, com avaliação responsável dos meios.",
+      "conceitos": "Cativeiro: condição das pessoas levadas na campanha. Aliança humana: cooperação de Abrão com seus confederados. Resgate: recuperação de pessoas e bens. Socorro: ação que responde a uma necessidade concreta.",
+      "referencias": [
+        {
+          "ref": "Gênesis 13:10–13",
+          "explicacao": "Explica a aproximação de Ló de Sodoma antes de seu cativeiro."
+        },
+        {
+          "ref": "Gênesis 14:18–24",
+          "explicacao": "Interpreta a vitória em relação à ação de Deus e ao destino dos bens."
+        }
+      ]
+    },
+    "0-13-17": {
+      "identificacao": "Gênesis 14:18–24 — Melquisedeque",
+      "explicacao": "Melquisedeque reúne as funções de rei de Salém e sacerdote do Deus Altíssimo. Ele traz pão e vinho e abençoa Abrão, atribuindo a vitória ao Deus que possui céus e terra. Abrão lhe entrega o dízimo de tudo. O encontro desloca o foco do desempenho militar para o reconhecimento do Senhor como fonte da vitória.\n\nA oferta do rei de Sodoma propõe que Abrão retenha os bens e devolva as pessoas. Abrão recusa até o menor objeto, porque não quer que esse rei reivindique ser o responsável por sua riqueza. Sua palavra ao Deus Altíssimo orienta o limite colocado à vantagem econômica.\n\nA recusa pessoal não apaga a comida consumida pelos jovens nem o direito dos aliados à sua parte. Abrão distingue seu compromisso daquilo que pertence a outros. O episódio registra uma entrega particular de dízimo; a formulação de obrigações posteriores exige leitura de seus próprios contextos.",
+      "contexto": "O resgate anterior termina em dois encontros contrastantes: bênção sacerdotal e proposta sobre despojos. A identidade de Deus como possuidor de tudo retoma o tema da criação e fundamenta a resposta de Abrão.",
+      "aplicacao": "A gratidão a Deus impede que a conquista seja atribuída apenas ao próprio mérito. Integridade também inclui avaliar de quem se aceita vantagem e que dependências ela pode produzir. O limite assumido por Abrão não é imposto aos aliados, ensinando respeito ao que cabe a outros. Ofertas religiosas não devem ser usadas para comprar proteção ou reproduzir automaticamente cada detalhe desse encontro.",
+      "conceitos": "Melquisedeque: rei de Salém e sacerdote do Deus Altíssimo. Dízimo: décima parte entregue por Abrão. Despojos: bens recuperados no conflito. Integridade: coerência entre compromisso declarado e decisão material.",
+      "referencias": [
+        {
+          "ref": "Salmo 110:4",
+          "explicacao": "Retoma Melquisedeque como referência sacerdotal."
+        },
+        {
+          "ref": "Hebreus 7:1–10",
+          "explicacao": "Desenvolve a importância do encontro, da bênção e do dízimo na argumentação sobre sacerdócio."
+        }
+      ]
+    },
+    "0-14-0": {
+      "identificacao": "Gênesis 15:1–21 — A Aliança de Deus com Abrão",
+      "explicacao": "Deus se apresenta como escudo e galardão, mas Abrão expõe a dificuldade de permanecer sem filho. A resposta divina não censura a pergunta por si mesma: esclarece que o herdeiro procederá dele e usa as estrelas para expressar a multidão da descendência. Abrão crê no Senhor, e isso lhe é imputado por justiça.\n\nA pergunta sobre a terra conduz à preparação de animais e a uma experiência de sono, temor e escuridão. Deus anuncia escravidão e aflição para os descendentes, mas também juízo sobre a nação opressora e retorno posterior. A promessa inclui espera histórica; não se resume ao conforto imediato de Abrão.\n\nO forno de fumaça e a tocha que passam entre as partes acompanham a aliança em que Deus declara conceder a terra. O texto destaca a iniciativa divina e também o tempo do juízo sobre os habitantes. A fidelidade da promessa não elimina complexidade, sofrimento ou demora.",
+      "contexto": "Depois da vitória militar e da recusa dos bens de Sodoma, Abrão recebe segurança diretamente de Deus. A promessa de 12:1–7 ganha especificação sobre herdeiro e terra. O anúncio prepara o desenvolvimento posterior da história de Israel.",
+      "aplicacao": "É possível levar a Deus perguntas concretas sem abandonar a confiança. A fé de Abrão se apoia na palavra recebida, não em capacidade de resolver sozinho sua esterilidade familiar. A aflição anunciada corrige expectativas de cumprimento sempre rápido e indolor. O texto chama à confiança perseverante, sem autorizar apropriar-se de promessas territoriais particulares como garantias pessoais.",
+      "conceitos": "Imputação por justiça: reconhecimento relacionado à fé de Abrão no Senhor. Aliança: compromisso divino formalizado na cena. Peregrinação: condição futura da descendência em terra alheia. Espera: intervalo entre promessa e realização.",
+      "referencias": [
+        {
+          "ref": "Gênesis 12:7",
+          "explicacao": "Contém a promessa de terra que esta unidade desenvolve."
+        },
+        {
+          "ref": "Romanos 4:1–5",
+          "explicacao": "Retoma a fé de Abraão e a justiça imputada, distinguindo-a de uma relação de salário por obras."
+        }
+      ]
+    },
+    "0-15-0": {
+      "identificacao": "Gênesis 16:1–16 — Agar e Ismael",
+      "explicacao": "Sarai propõe que Abrão tenha um filho por meio de Agar, sua serva egípcia, diante da ausência de filhos. A concepção gera desprezo, disputa e aflição; Abrão devolve a decisão a Sarai, e Agar foge. O relato registra uma solução familiar que expõe a serva a relações de poder e sofrimento, sem transformá-la em modelo a imitar.\n\nO anjo do Senhor encontra Agar junto à fonte, pergunta por sua origem e destino e manda que retorne. A essa ordem particular se somam promessa de descendência e o nome Ismael, relacionado ao fato de Deus ouvir sua aflição. A pessoa socialmente subordinada recebe atenção e palavra próprias.\n\nAgar reconhece o Deus que a vê, e o poço preserva essa memória. O nascimento de Ismael encerra a unidade. A descrição de seus conflitos futuros não deve ser aplicada como condenação de povos atuais. O texto mantém juntos a falha da estratégia familiar e o cuidado de Deus pela mulher afligida.",
+      "contexto": "A promessa de herdeiro em Gênesis 15 antecede a iniciativa de Sarai. O nascimento de Ismael não encerra a questão da promessa, que será esclarecida em Gênesis 17. A voz de Agar impede que a história seja reduzida aos interesses de Abrão e Sarai.",
+      "aplicacao": "A espera não autoriza instrumentalizar pessoas para realizar expectativas. Ouvir a aflição de quem possui menos poder é parte da responsabilidade espiritual. A ordem específica de retorno dada a Agar não deve ser generalizada para obrigar vítimas a permanecer em situações de abuso. O cuidado de Deus visto no relato chama à proteção e à escuta, não à legitimação da violência doméstica.",
+      "conceitos": "Agar: serva egípcia que recebe atenção divina no deserto. Ismael: filho cujo nome é relacionado à aflição ouvida por Deus. Aflição: sofrimento provocado pela relação de poder. Deus que vê: reconhecimento expresso por Agar.",
+      "referencias": [
+        {
+          "ref": "Gênesis 15:2–6",
+          "explicacao": "Expõe a promessa de descendência diante da qual surge a estratégia familiar."
+        },
+        {
+          "ref": "Gênesis 21:14–21",
+          "explicacao": "Retoma Agar e Ismael no deserto e o cuidado de Deus por eles."
+        }
+      ]
+    },
+    "0-16-0": {
+      "identificacao": "Gênesis 17:1–27 — A Aliança da Circuncisão",
+      "explicacao": "Deus chama Abrão a andar em sua presença e estabelece a aliança com ele e sua descendência. A mudança para Abraão acompanha a promessa de paternidade de muitas nações. Terra, fecundidade e relação com Deus são reunidas num compromisso que ultrapassa a vida de uma geração.\n\nA circuncisão é dada como sinal da aliança para os homens da casa, incluindo os nascidos ali e os adquiridos de estrangeiros. A seriedade do sinal é expressa na consequência para quem o recusa. O texto trata de uma obrigação específica da aliança apresentada, não de simples costume sem significado.\n\nSarai passa a chamar-se Sara, e Deus anuncia Isaque como filho dela e portador da linha da aliança. Abraão ri e intercede por Ismael, que também recebe promessa de multiplicação. Há distinção entre a bênção sobre Ismael e a aliança estabelecida com Isaque. Abraão responde circuncidando a casa naquele mesmo dia, antes do nascimento prometido.",
+      "contexto": "A promessa de descendência é esclarecida depois do nascimento de Ismael. A idade avançada de Abraão e Sara torna evidente a dificuldade humana. O capítulo prepara o anúncio reiterado pelos visitantes e o nascimento de Isaque.",
+      "aplicacao": "O compromisso com Deus envolve uma vida diante dele e uma resposta concreta à sua palavra. Ao mesmo tempo, o sinal não deve ser transferido automaticamente como obrigação a todos os leitores sem considerar o desenvolvimento bíblico posterior. A atenção de Deus a Ismael impede confundir eleição de uma linha de promessa com ausência de cuidado por outros.",
+      "conceitos": "Circuncisão: sinal corporal da aliança determinado neste capítulo. Aliança: compromisso de Deus com Abraão e a descendência designada. Isaque: filho prometido a Sara. Mudança de nome: marca narrativa da promessa ampliada.",
+      "referencias": [
+        {
+          "ref": "Gênesis 15:4–6",
+          "explicacao": "Antecede a especificação de que o filho prometido virá de Sara."
+        },
+        {
+          "ref": "Romanos 4:9–12",
+          "explicacao": "Considera a relação entre fé, justiça e circuncisão na história de Abraão."
+        }
+      ]
+    },
+    "0-17-0": {
+      "identificacao": "Gênesis 18:1–15 — Os Três Visitantes",
+      "explicacao": "Abraão recebe três visitantes com prontidão, oferecendo água, descanso e alimento preparado com a participação de Sara e de um servo. A hospitalidade é concreta e generosa. A narrativa começa falando da aparição do Senhor e desenvolve o encontro sem explicar toda a natureza dos visitantes em termos sistemáticos.\n\nA pergunta por Sara e o anúncio de um filho deslocam a cena da refeição para a promessa. A velhice do casal e a condição de Sara tornam o nascimento humanamente improvável. Seu riso interior é confrontado pela pergunta sobre haver algo difícil para o Senhor.\n\nO anúncio inclui um tempo determinado e se dirige à situação particular dessa família. Sara nega ter rido por medo, mas sua reação é exposta. Deus reafirma a palavra sem depender de uma resposta humana já livre de perplexidade. O texto distingue a limitação do casal da capacidade de quem promete.",
+      "contexto": "Depois da aliança e do anúncio de Isaque em Gênesis 17, a promessa é reiterada junto à tenda. A segunda parte do capítulo mudará o foco para Sodoma. A refeição e a fala sobre Sara unem acolhimento cotidiano e intervenção divina.",
+      "aplicacao": "Acolher pessoas envolve tempo, trabalho e partilha, não apenas intenção. A reação de Sara permite reconhecer que o temor pode acompanhar a surpresa diante de Deus. A promessa particular de um filho não deve ser convertida em garantia universal de gravidez. A aplicação está em não reduzir a capacidade de Deus às possibilidades que conseguimos prever, mantendo fidelidade ao que ele efetivamente promete.",
+      "conceitos": "Hospitalidade: acolhimento por meio de cuidado e provisão. Promessa reiterada: confirmação de que Sara terá um filho. Perplexidade: reação diante da distância entre idade e anúncio. Tempo determinado: ocasião indicada para o cumprimento.",
+      "referencias": [
+        {
+          "ref": "Gênesis 17:15–21",
+          "explicacao": "Apresenta Sara e Isaque no anúncio da aliança."
+        },
+        {
+          "ref": "Gênesis 21:1–7",
+          "explicacao": "Narra o nascimento no tempo anunciado e retoma o tema do riso."
+        }
+      ]
+    },
+    "0-17-15": {
+      "identificacao": "Gênesis 18:16–33 — Abraão Intercede por Sodoma",
+      "explicacao": "O Senhor relaciona sua comunicação com Abraão à vocação de conduzir a casa em justiça e juízo. A promessa de bênção às nações não dispensa formação moral. O clamor contra Sodoma e Gomorra introduz o exame de sua maldade, descrito por linguagem de descida e verificação.\n\nAbraão pergunta se o justo será destruído com o ímpio e apela ao caráter do Juiz de toda a terra. A sequência de cinquenta até dez justos mostra intercessão persistente, acompanhada da consciência de ser pó e cinza. Não é imposição sobre Deus, mas pedido fundado na justiça que ele reconhece no Senhor.\n\nDeus aceita poupar por causa dos justos nas condições perguntadas. A conversa termina sem afirmar que dez serão encontrados. A unidade preserva tanto a seriedade do pecado coletivo quanto a legitimidade de pedir misericórdia, sem fazer da oração uma técnica numérica para controlar o juízo.",
+      "contexto": "A visita à tenda é seguida pelo anúncio sobre as cidades. Abraão acompanha os visitantes e permanece diante do Senhor. O capítulo 19 mostrará a situação de Sodoma e relacionará a retirada de Ló à lembrança de Abraão.",
+      "aplicacao": "Interceder por uma comunidade pede mais que defender interesses próprios. Abraão solicita preservação de vidas e confia que Deus não age injustamente. Essa postura convida a orar com persistência e humildade, sem presumir conhecimento completo dos fatos. A justiça que ele pede para outros também deve orientar a própria casa, conforme o início da passagem.",
+      "conceitos": "Intercessão: pedido apresentado em favor de outros. Clamor: expressão da gravidade da injustiça diante de Deus. Justiça divina: caráter ao qual Abraão apela. Humildade: reconhecimento de sua condição de pó e cinza.",
+      "referencias": [
+        {
+          "ref": "Gênesis 12:3",
+          "explicacao": "A vocação de bênção às famílias da terra ajuda a compreender o interesse de Abraão por outros."
+        },
+        {
+          "ref": "Gênesis 19:27–29",
+          "explicacao": "Relaciona a preservação de Ló à lembrança de Abraão após o juízo."
+        }
+      ]
+    },
+    "0-18-0": {
+      "identificacao": "Gênesis 19:1–29 — A Destruição de Sodoma",
+      "explicacao": "Ló acolhe os mensageiros, mas a casa é cercada por uma multidão que exige acesso a eles para violência sexual. A proposta de entregar suas filhas também é grave e não recebe aprovação por constar do relato. A proteção efetiva vem dos visitantes, que recolhem Ló e impedem o ataque.\n\nO anúncio da destruição encontra descrença entre os futuros genros e demora no próprio Ló. Os mensageiros o retiram com sua mulher e filhas, e o texto atribui essa ação à misericórdia do Senhor. A concessão de refúgio em Zoar acompanha a ordem de fugir sem olhar para trás.\n\nA destruição por fogo e enxofre alcança as cidades e a campina. A mulher de Ló olha para trás e se torna estátua de sal. Abraão observa a fumaça, e o narrador encerra explicando que Deus se lembrou dele ao retirar Ló. Juízo e misericórdia estruturam o episódio; o resgate não torna todas as ações de Ló exemplares.",
+      "contexto": "A intercessão de Abraão antecede a exposição da violência de Sodoma. A chegada dos mensageiros torna concreto o clamor mencionado em 18:20. A saída de Ló preserva vida, mas não encerra os problemas de sua família.",
+      "aplicacao": "A maldade coletiva inclui a disposição de violentar quem deveria ser protegido. O texto exige atenção às vítimas, inclusive às filhas expostas pela proposta do pai. A misericórdia que retira Ló não deve legitimar sua falha. A advertência sobre a fuga chama a levar a sério o juízo sem usar a narrativa para celebrar sofrimento ou atribuir desastres atuais a pecados específicos.",
+      "conceitos": "Misericórdia: cuidado que retira Ló mesmo em sua demora. Juízo: destruição anunciada diante do clamor da cidade. Hospitalidade violada: agressão dirigida aos acolhidos. Fuga: resposta urgente à advertência.",
+      "referencias": [
+        {
+          "ref": "Gênesis 18:20–33",
+          "explicacao": "Apresenta o clamor e a intercessão anteriores à destruição."
+        },
+        {
+          "ref": "Lucas 17:28–32",
+          "explicacao": "Jesus retoma os dias de Ló e a lembrança de sua mulher como advertência."
+        }
+      ]
+    },
+    "0-18-29": {
+      "identificacao": "Gênesis 19:30–38 — Ló e Suas Filhas",
+      "explicacao": "Ló deixa Zoar por medo e passa a viver numa caverna com as duas filhas. A mais velha apresenta a falta de homens como razão para preservar descendência por meio do pai. A fala expressa a avaliação delas na situação de isolamento; não informa que toda a humanidade tenha desaparecido.\n\nAs filhas embriagam o pai em noites sucessivas e se deitam com ele sem que perceba. A narrativa descreve incesto e comprometimento da consciência, não um procedimento aprovado para garantir futuro familiar. O motivo de conservar descendência não transforma os meios em justos.\n\nOs filhos recebem os nomes Moabe e Ben-Ami e são relacionados à origem de moabitas e amonitas. A explicação genealógica situa povos que reaparecerão nas Escrituras. Não autoriza atribuir culpa pessoal a todos os descendentes nem negar a possibilidade de fé e acolhimento entre esses povos.",
+      "contexto": "A família escapa de Sodoma, mas medo e isolamento continuam a marcar sua história. O episódio encerra a atenção prolongada a Ló, enquanto o livro retorna a Abraão. A preservação física anterior não equivale a plena restauração das decisões familiares.",
+      "aplicacao": "O medo do futuro pode estreitar o discernimento e produzir justificativas para ações destrutivas. Cuidar de pessoas isoladas inclui ajudá-las a perceber alternativas e limites. A passagem não deve ser romantizada como engenhosidade para preservar uma família. Também não permite estigmatizar alguém por sua origem: a responsabilidade moral não é herdada automaticamente de um episódio ancestral.",
+      "conceitos": "Isolamento: condição em que Ló e as filhas vivem na caverna. Incesto: relação sexual entre parentes próximos descrita no episódio. Embriaguez: meio usado para comprometer a percepção do pai. Genealogia: relação dos nascimentos com Moabe e Amom.",
+      "referencias": [
+        {
+          "ref": "Gênesis 19:15–22",
+          "explicacao": "Mostra o resgate e a concessão de Zoar antes do novo isolamento."
+        },
+        {
+          "ref": "Rute 1:16–17",
+          "explicacao": "A confissão de Rute, moabita, impede reduzir todos os descendentes de Moabe a um juízo sobre sua origem."
+        }
+      ]
+    },
+    "0-19-0": {
+      "identificacao": "Gênesis 20:1–18 — Abraão e Abimeleque",
+      "explicacao": "Abraão volta a apresentar Sara como irmã, e Abimeleque a toma para sua casa. Deus o adverte em sonho, reconhece que agira sem conhecer o casamento e afirma ter impedido o contato. A preservação de Sara vem da intervenção divina, não da prudência do plano de Abraão.\n\nConfrontado, Abraão admite que temia a falta de temor de Deus no lugar. A explicação de parentesco não elimina o caráter enganoso da informação usada para ocultar o casamento. Abimeleque devolve Sara, oferece bens e expõe a gravidade do risco criado.\n\nAbraão, chamado profeta por Deus, ora, e a casa de Abimeleque é restaurada. O papel de intercessor não significa que sua conduta anterior tenha sido correta. O episódio associa preservação da promessa, reconhecimento da verdade e oração por quem foi prejudicado.",
+      "contexto": "A promessa de um filho por Sara está próxima do cumprimento, mas a família volta a experimentar risco por ocultação do casamento. O episódio retoma Gênesis 12 e prepara o nascimento de Isaque.",
+      "aplicacao": "Concluir antecipadamente que outras pessoas não temem a Deus pode justificar atitudes injustas. Abraão é corrigido por alguém que ele julgara perigoso. A verdade inclui considerar o efeito da informação, não apenas sua exatidão parcial. A oração não substitui o reconhecimento do dano causado, e uma função religiosa não torna desnecessária a correção.",
+      "conceitos": "Profeta: designação de Abraão na palavra dirigida a Abimeleque. Integridade: sinceridade reconhecida por Deus no rei. Restituição: devolução de Sara. Intercessão: oração de Abraão pela casa atingida.",
+      "referencias": [
+        {
+          "ref": "Gênesis 12:10–20",
+          "explicacao": "O episódio do Egito oferece antecedente da ocultação do casamento."
+        },
+        {
+          "ref": "Gênesis 21:1–7",
+          "explicacao": "Mostra a continuidade da promessa preservada e o nascimento de Isaque."
+        }
+      ]
+    },
+    "0-20-7": {
+      "identificacao": "Gênesis 21:8–21 — Agar e Ismael São Expulsos",
+      "explicacao": "O banquete do desmame é seguido por conflito: Sara vê Ismael zombando e exige sua saída com Agar, recusando a partilha da herança. Abraão sofre por causa do filho. Deus confirma que a linha designada passará por Isaque, mas também promete fazer de Ismael uma nação.\n\nNo deserto, a água acaba e Agar se afasta para não assistir à morte do filho. Deus ouve a voz do menino, fala com Agar e a chama a levantá-lo. Ao abrir-lhe os olhos para um poço, oferece sustento concreto e reafirma o futuro do filho.\n\nIsmael cresce no deserto acompanhado pelo cuidado divino. A distinção na linha da promessa não significa abandono da outra família. A narrativa não deve ser reduzida a disputa de herdeiros: inclui uma mãe em desespero e um filho cuja vida Deus ouve e preserva.",
+      "contexto": "A tensão iniciada em Gênesis 16 retorna após o nascimento de Isaque. A promessa sobre Ismael, reafirmada em 17:20, esclarece sua preservação. A casa de Abraão se divide, mas o cuidado de Deus não se restringe ao filho que permanecerá com ele.",
+      "aplicacao": "Conflitos familiares e decisões patrimoniais atingem pessoas vulneráveis. A atenção divina a Agar e Ismael exige que sua dor não seja tratada como detalhe dispensável. A aplicação espiritual inclui escutar quem sofre e oferecer ajuda concreta. A ordem particular dada a Abraão não fornece autorização geral para expulsar dependentes ou negar obrigações de cuidado.",
+      "conceitos": "Herança: bem e continuidade familiar em disputa. Deserto: lugar de desamparo e preservação. Escuta divina: atenção de Deus à voz do menino. Poço: provisão concreta que permite continuar a vida.",
+      "referencias": [
+        {
+          "ref": "Gênesis 16:7–13",
+          "explicacao": "Apresenta o primeiro encontro de Agar no deserto e o Deus que ouve sua aflição."
+        },
+        {
+          "ref": "Gênesis 17:20",
+          "explicacao": "Contém a promessa de multiplicação de Ismael reafirmada nesta crise."
+        }
+      ]
+    },
+    "0-20-21": {
+      "identificacao": "Gênesis 21:22–34 — A Aliança com Abimeleque",
+      "explicacao": "Abimeleque reconhece que Deus está com Abraão e pede compromisso de lealdade para si e seus descendentes. O juramento trata da convivência entre grupos, mas Abraão apresenta uma queixa concreta: servos do rei haviam tomado um poço à força.\n\nA conversa distingue reconhecimento da ação de Deus e resolução de injustiça material. Animais são entregues na aliança, e sete cordeiras servem como testemunho de que Abraão cavara o poço. O acordo não depende apenas de palavras gerais de amizade; registra o direito relacionado à água.\n\nBerseba é associada ao juramento, e Abraão invoca ali o nome do Senhor, Deus eterno. O relato termina com sua permanência como peregrino. A convivência pactuada não é posse de toda a terra nem realização final da promessa, mas uma condição concreta de paz durante a caminhada.",
+      "contexto": "A relação com Abimeleque, antes marcada pela crise envolvendo Sara, passa por um acordo. A água é essencial à vida de quem possui rebanhos. O episódio antecede a prova de Abraão, mantendo a alternância entre acontecimentos cotidianos e palavra divina.",
+      "aplicacao": "Promover paz não exige silenciar sobre apropriação injusta. Abraão pode jurar lealdade e reivindicar o poço na mesma conversa. A aplicação inclui clareza em acordos, reconhecimento de direitos e disposição para resolver conflitos sem ampliar hostilidade. A invocação do Deus eterno não dispensa atenção às condições materiais da vida comum.",
+      "conceitos": "Juramento: compromisso de lealdade assumido diante de Deus. Testemunho: função das sete cordeiras no reconhecimento do poço. Peregrino: condição de Abraão na terra. Deus eterno: nome invocado no encerramento.",
+      "referencias": [
+        {
+          "ref": "Gênesis 20:14–17",
+          "explicacao": "Mostra o antecedente de restituição e convivência com Abimeleque."
+        },
+        {
+          "ref": "Gênesis 26:26–33",
+          "explicacao": "Relata posteriormente outro acordo envolvendo poços e relações de paz."
+        }
+      ]
+    },
+    "0-21-0": {
+      "identificacao": "Gênesis 22:1–19 — O Sacrifício de Isaque",
+      "explicacao": "O narrador informa desde o início que Deus prova Abraão. A ordem envolve Isaque, filho amado e portador da promessa, tornando explícita a dificuldade da prova. Abraão prepara a viagem, e a pergunta de Isaque sobre o cordeiro concentra a tensão entre os elementos presentes e a oferta ainda ausente.\n\nNo monte, Abraão prepara o altar e chega a estender a mão, mas o anjo do Senhor o impede: não deve fazer nada ao filho. Um carneiro é oferecido em lugar de Isaque. O desenlace é indispensável para interpretar a cena: Deus interrompe a morte do menino e provê outra oferta.\n\nA declaração sobre o temor de Deus e a reafirmação da promessa encerram a prova. O nome dado ao lugar associa sua memória à provisão do Senhor. O episódio particular não autoriza sacrifício humano nem obediência a vozes que ordenem ferir filhos. A leitura bíblica posterior considera a confiança de Abraão no Deus que prometera descendência por Isaque.",
+      "contexto": "O nascimento prometido e a preservação de Isaque tornam a prova especialmente intensa. A promessa de bênção às nações é reiterada ao final. A sequência não permite reduzir Isaque a mero bem material que Abraão precisaria abandonar.",
+      "aplicacao": "A fé não é posse sobre os dons recebidos, mas confiança em Deus. Essa aplicação precisa ser inseparável do impedimento de ferir Isaque. Nenhuma experiência religiosa pessoal autoriza violência contra crianças ou outras pessoas. O texto também não oferece fórmula para receber de volta tudo o que se entrega; o centro narrativo é a prova particular, a preservação do filho e a provisão divina.",
+      "conceitos": "Prova: situação em que a confiança de Abraão é posta em evidência. Temor de Deus: reverência reconhecida no episódio. Provisão: carneiro oferecido em lugar do filho. Promessa: compromisso reafirmado com a descendência.",
+      "referencias": [
+        {
+          "ref": "Gênesis 21:12",
+          "explicacao": "Identifica Isaque como a linha da descendência prometida."
+        },
+        {
+          "ref": "Hebreus 11:17–19",
+          "explicacao": "Interpreta a prova à luz da confiança no poder de Deus sobre a morte."
+        }
+      ]
+    },
+    "0-22-0": {
+      "identificacao": "Gênesis 23:1–20 — A Morte e o Sepultamento de Sara",
+      "explicacao": "A morte de Sara é acompanhada de lamento de Abraão. O homem da promessa não é apresentado como alguém acima do luto. Depois de chorar, ele procura um lugar para sepultá-la, reconhecendo-se estrangeiro e peregrino entre os filhos de Hete.\n\nA negociação com Efrom ocorre publicamente e distingue a oferta verbal da efetiva aquisição. Abraão insiste em pagar, pesa a prata e recebe o campo, a cova e suas árvores como possessão de sepultura. O detalhamento confirma a legitimidade da transação, sem exigir que se inventem costumes não descritos.\n\nSara é sepultada em Macpela, na terra de Canaã. A posse funerária é concreta, mas ainda limitada diante da amplitude da promessa. O capítulo reúne perda, dignidade, relacionamento com habitantes da terra e uma aquisição que será lembrada nos sepultamentos da família.",
+      "contexto": "O nascimento de Isaque e sua preservação não impedem a morte de Sara. O campo adquirido será referência para Abraão, Isaque, Rebeca, Lia e Jacó. A promessa de terra permanece maior que a propriedade então obtida.",
+      "aplicacao": "A fé permite lamentar sem considerar as lágrimas uma negação da promessa. O cuidado com o sepultamento mostra respeito pela pessoa e responsabilidade com procedimentos públicos. A integridade em negociações é parte da vida espiritual, sobretudo em momentos de vulnerabilidade. Não é necessário espiritualizar a perda para reconhecer a esperança que acompanha a história.",
+      "conceitos": "Luto: expressão de dor pela morte de Sara. Peregrino: condição declarada por Abraão. Macpela: cova adquirida para sepultura. Aquisição pública: transação confirmada diante dos habitantes.",
+      "referencias": [
+        {
+          "ref": "Gênesis 25:8–10",
+          "explicacao": "Mostra Abraão sepultado no campo adquirido para Sara."
+        },
+        {
+          "ref": "Gênesis 49:29–32",
+          "explicacao": "Retoma a compra e os sepultamentos familiares ao registrar o pedido de Jacó."
+        }
+      ]
+    },
+    "0-23-0": {
+      "identificacao": "Gênesis 24:1–67 — Uma Esposa para Isaque",
+      "explicacao": "Abraão encarrega o servo de buscar esposa para Isaque em sua parentela, sem fazê-lo retornar à terra de onde saíra. O compromisso considera a promessa de Canaã e inclui a possibilidade de a mulher não querer seguir o servo. A missão não autoriza coerção.\n\nJunto ao poço, o servo ora e observa a disposição de Rebeca para oferecer água também aos camelos. Sua hospitalidade é ação trabalhosa, não apenas resposta verbal. Ao conhecer sua família, ele adora e reconhece direção divina. A longa repetição de sua experiência diante da casa de Betuel funciona como testemunho que explica o pedido.\n\nA família reconhece a procedência do acontecimento, mas, antes da partida, pergunta-se diretamente a Rebeca se irá. Ela responde que sim, recebe bênção e parte. O encontro com Isaque culmina em casamento, amor e consolo após a morte de Sara. O relato articula oração, diligência, confirmação familiar e decisão pessoal; não estabelece um método universal de sinais para escolher cônjuge.",
+      "contexto": "A notícia sobre a descendência de Naor preparou a apresentação de Rebeca. Após o sepultamento de Sara, a continuidade da família de Isaque passa ao primeiro plano. O caminho de ida e retorno respeita a permanência do herdeiro na terra prometida.",
+      "aplicacao": "Decisões relacionais pedem oração, observação do caráter e respeito à vontade da pessoa envolvida. A resposta de Rebeca impede tratar o casamento como simples negociação entre terceiros. O servo também demonstra fidelidade à missão sem esconder seus objetivos. A aplicação não é reproduzir um teste de palavras ou circunstâncias, mas unir confiança em Deus, transparência e consentimento.",
+      "conceitos": "Juramento: compromisso do servo com a missão recebida. Hospitalidade: cuidado concreto demonstrado por Rebeca. Providência: direção de Deus reconhecida no percurso. Consentimento: resposta de Rebeca à pergunta sobre sua partida.",
+      "referencias": [
+        {
+          "ref": "Gênesis 22:20–23",
+          "explicacao": "Apresenta os vínculos familiares que explicam a filiação de Rebeca."
+        },
+        {
+          "ref": "Gênesis 25:19–21",
+          "explicacao": "Prossegue com o casamento e a oração de Isaque por Rebeca."
+        }
+      ]
+    },
+    "0-24-0": {
+      "identificacao": "Gênesis 25:1–18 — Abraão e Quetura",
+      "explicacao": "A unidade começa com os filhos de Quetura e distingue a herança dada a Isaque dos presentes entregues aos outros filhos. O registro não apaga esses descendentes, mas mantém a linha em que a promessa será acompanhada. A distribuição ocorre ainda durante a vida de Abraão.\n\nAbraão morre em boa velhice e é sepultado por Isaque e Ismael em Macpela, junto de Sara. A presença de ambos no sepultamento deve ser respeitada sem inventar uma reconciliação detalhada que o texto não narra. Depois da morte do pai, Deus abençoa Isaque.\n\nA passagem inclui também a genealogia de Ismael, seus doze príncipes, sua morte e a área em que seus descendentes habitam. Embora o título destaque Quetura, o intervalo cobre o encerramento de Abraão e a continuidade de Ismael. A bênção divina sobre Isaque não torna irrelevante a história dos demais filhos.",
+      "contexto": "O casamento de Isaque antecede o encerramento da vida de Abraão. As promessas de multiplicação e de príncipes para Ismael ajudam a compreender sua genealogia. O foco retornará à família de Isaque no versículo 19.",
+      "aplicacao": "A continuidade de uma família exige decisões responsáveis sobre bens e relações, sem reduzir pessoas à parte que recebem. O sepultamento lembra a importância de honrar a vida que termina. A passagem também convida a reconhecer que Deus não depende da permanência de um líder para prosseguir sua obra. O cuidado com descendências diferentes impede leitura estreita ou desprezo por outros povos.",
+      "conceitos": "Quetura: mulher cujos filhos abrem a unidade. Herança: patrimônio distinguido dos presentes aos outros filhos. Macpela: sepultura de Abraão e Sara. Doze príncipes: chefes registrados entre os filhos de Ismael.",
+      "referencias": [
+        {
+          "ref": "Gênesis 17:20–21",
+          "explicacao": "Distingue a bênção de Ismael e a linha da aliança com Isaque."
+        },
+        {
+          "ref": "Gênesis 23:17–20",
+          "explicacao": "Registra a aquisição da sepultura em que Abraão é colocado."
+        }
+      ]
+    },
+    "0-24-18": {
+      "identificacao": "Gênesis 25:19–28 — O Nascimento de Esaú e Jacó",
+      "explicacao": "A apresentação das gerações de Isaque começa com o casamento e a esterilidade de Rebeca. Isaque ora insistentemente, e ela concebe. O dom de filhos é narrado como resposta particular de Deus, não como resultado automático de um procedimento religioso.\n\nA luta no ventre leva Rebeca a consultar o Senhor. A resposta fala de dois povos e anuncia que o maior servirá ao menor. A história dos gêmeos já é relacionada a um futuro coletivo, sem que isso determine cada decisão moral que eles tomarão.\n\nO nascimento destaca a aparência de Esaú e a mão de Jacó no calcanhar do irmão. Na vida adulta, diferentes ocupações são acompanhadas por preferências dos pais. A observação sobre Isaque e Rebeca prepara os conflitos; o favoritismo não é apresentado como virtude. A promessa atravessará uma família real, com oração, perplexidade e relações desiguais.",
+      "contexto": "O livro retorna à linha de Isaque depois de encerrar Abraão e apresentar Ismael. A palavra recebida por Rebeca fornece contexto para a primogenitura e a bênção disputadas nos relatos seguintes.",
+      "aplicacao": "A oração pode acolher desejos profundos sem transformar filhos em prova de mérito espiritual. A pergunta de Rebeca também mostra espaço para levar a Deus experiências difíceis. Nas relações familiares, afeições não devem tornar-se distribuição desigual de dignidade. O conhecimento de uma promessa não legitima manipulação para realizá-la nem elimina responsabilidade por escolhas posteriores.",
+      "conceitos": "Esterilidade: condição de Rebeca antes da concepção. Consulta ao Senhor: busca de compreensão diante da luta no ventre. Gêmeos: irmãos cuja história é ligada a dois povos. Favoritismo: preferência parental que prepara tensões.",
+      "referencias": [
+        {
+          "ref": "Gênesis 27:1–29",
+          "explicacao": "Desenvolve o conflito em torno da bênção e a atuação dos pais."
+        },
+        {
+          "ref": "Romanos 9:10–13",
+          "explicacao": "Retoma os gêmeos na argumentação sobre o propósito e a eleição de Deus."
+        }
+      ]
+    },
+    "0-24-28": {
+      "identificacao": "Gênesis 25:29–34 — Esaú Vende a Primogenitura",
+      "explicacao": "Esaú chega cansado do campo e deseja o alimento que Jacó preparou. Jacó condiciona a entrega à venda da primogenitura e exige juramento. A necessidade imediata é transformada em ocasião de negociação de um bem familiar duradouro.\n\nEsaú avalia a primogenitura a partir da fome do momento e a vende. A sequência de comer, beber, levantar e sair torna marcante o contraste entre a rapidez da satisfação e a importância do que foi abandonado. O narrador conclui expressamente que ele desprezou sua primogenitura.\n\nO julgamento sobre Esaú não exige aprovar o aproveitamento de Jacó. A passagem mostra irmãos que se relacionam por desejo e vantagem, preparando a disputa pela bênção. Também não identifica automaticamente primogenitura e todos os aspectos da promessa, que devem ser considerados nos demais textos.",
+      "contexto": "A palavra sobre os dois povos e o favoritismo dos pais antecedem o episódio. O capítulo 27 retomará a perda na reclamação de Esaú. O alimento torna-se instrumento de um conflito familiar já em formação.",
+      "aplicacao": "Decisões tomadas sob pressão precisam considerar mais que o alívio imediato. Bens relacionais e compromissos podem ser desprezados quando tudo é medido pelo presente. A outra face do episódio adverte contra explorar a fraqueza alheia para obter vantagem. O discernimento espiritual envolve tanto valorizar o que se recebeu quanto recusar negociações predatórias.",
+      "conceitos": "Primogenitura: posição e direitos ligados ao primeiro filho. Juramento: compromisso exigido por Jacó na venda. Desprezo: avaliação explícita da atitude de Esaú. Imediatismo: prioridade dada à satisfação do momento.",
+      "referencias": [
+        {
+          "ref": "Gênesis 27:36",
+          "explicacao": "Esaú recorda a primogenitura ao lamentar a perda da bênção."
+        },
+        {
+          "ref": "Hebreus 12:16–17",
+          "explicacao": "Usa a venda por alimento como advertência sobre desprezar o que é valioso."
+        }
+      ]
+    },
+    "0-25-0": {
+      "identificacao": "Gênesis 26:1–33 — Isaque em Gerar",
+      "explicacao": "Diante da fome, Isaque recebe ordem de permanecer e a confirmação das promessas feitas a Abraão. Sua permanência, porém, convive com medo: ele apresenta Rebeca como irmã. Abimeleque descobre a relação, repreende o risco criado e determina proteção ao casal. A promessa não aprova a ocultação.\n\nA colheita abundante e o enriquecimento provocam inveja e expulsão. Isaque reabre poços e enfrenta novas disputas, deslocando-se em vez de transformar cada conflito em confronto. Eseque, Sitna e Reobote preservam a memória de contenda e de espaço finalmente encontrado.\n\nEm Berseba, Deus reafirma sua presença; Isaque edifica altar e arma a tenda. O acordo com Abimeleque reconhece a bênção, mas Isaque lembra a hostilidade sofrida. Banquete, juramento e notícia de água encerram o capítulo. A trajetória une provisão, falha, trabalho e paz negociada, não uma sucessão de vantagens sem resistência.",
+      "contexto": "O capítulo concentra a história de Isaque como herdeiro das promessas. Repetições de fome, ocultação do casamento e poços ligam sua trajetória à de Abraão, mas a narrativa acompanha suas decisões próprias.",
+      "aplicacao": "A paz pode exigir renunciar a uma disputa específica sem abandonar trabalho e direitos. A atitude de Isaque não legitima a tomada dos poços; mostra outra forma de responder à hostilidade. Sua colheita não deve virar garantia universal de enriquecimento. A aplicação une gratidão pela provisão, verdade nas relações e perseverança sem fazer da rivalidade o centro da vida.",
+      "conceitos": "Poço: recurso de água em torno do qual surgem disputas. Reobote: nome associado ao espaço encontrado. Aliança humana: acordo de não agressão com Abimeleque. Presença divina: segurança reafirmada a Isaque.",
+      "referencias": [
+        {
+          "ref": "Gênesis 12:10–20",
+          "explicacao": "Oferece antecedente do medo e da ocultação da relação conjugal."
+        },
+        {
+          "ref": "Gênesis 21:22–34",
+          "explicacao": "Apresenta outro acordo envolvendo poço e convivência com Abimeleque."
+        }
+      ]
+    },
+    "0-25-33": {
+      "identificacao": "Gênesis 26:34–35 — Esaú Casa-se com Mulheres Hetéias",
+      "explicacao": "O registro breve informa que Esaú, aos quarenta anos, toma Judite e Basemate, mulheres heteias, e que elas se tornam amargura de espírito para Isaque e Rebeca. O narrador apresenta a repercussão familiar, mas não descreve episódios específicos que expliquem toda essa dor.\n\nEssa concisão impõe um limite à interpretação: não é adequado inventar práticas das mulheres ou reduzir seus povos a características morais supostas. A informação faz parte da tensão sobre casamento e continuidade da família patriarcal.\n\nNos capítulos seguintes, Rebeca retomará a dificuldade ao tratar do futuro casamento de Jacó, e Isaque o enviará à parentela. Assim, dois versículos curtos preparam uma decisão de grande alcance. O texto registra desordem familiar sem oferecer uma regra racial para a escolha de cônjuge.",
+      "contexto": "A narrativa de Isaque em Gerar é seguida por uma nota sobre Esaú. O tema prepara 27:46 e 28:1–9, em que casamento e deslocamento de Jacó se tornam questões explícitas.",
+      "aplicacao": "Escolhas conjugais afetam mais que os indivíduos envolvidos, mas esse fato não elimina dignidade ou consentimento. O texto convida a considerar valores e consequências com seriedade. A falta de detalhes impede julgamentos sobre pessoas ou culturas inteiras. Também não autoriza pais a transformar preferências em coerção ou tratar a origem étnica como medida de caráter.",
+      "conceitos": "Casamento: vínculo de Esaú com as mulheres nomeadas. Heteias: identificação de origem registrada no relato. Amargura de espírito: sofrimento atribuído aos pais. Preparação narrativa: função da nota para os acontecimentos seguintes.",
+      "referencias": [
+        {
+          "ref": "Gênesis 27:46",
+          "explicacao": "Rebeca retoma a amargura ao considerar o casamento de Jacó."
+        },
+        {
+          "ref": "Gênesis 28:1–9",
+          "explicacao": "Apresenta a orientação de Isaque e a reação de Esaú à questão das esposas."
+        }
+      ]
+    },
+    "0-26-0": {
+      "identificacao": "Gênesis 27:1–40 — Jacó Recebe a Bênção de Isaque",
+      "explicacao": "Isaque, com a visão enfraquecida, pede caça a Esaú antes de abençoá-lo. Rebeca ouve e prepara um plano para que Jacó se apresente como o irmão. Roupas, alimento e peles compõem uma encenação que explora a limitação do pai. Jacó chega a atribuir a Deus a rapidez da suposta caça, envolvendo linguagem religiosa no engano.\n\nIsaque percebe a tensão entre voz e mãos, mas confia nos sinais apresentados e pronuncia a bênção de provisão, domínio e proteção. Quando Esaú chega, o engano é exposto e o pai estremece. A bênção já pronunciada não é tratada como palavra sem peso.\n\nO lamento de Esaú reúne a memória da primogenitura e a perda presente. Isaque lhe anuncia vida marcada por espada e serviço, com perspectiva de ruptura do jugo. A narrativa não transforma a fraude em virtude por causa do lugar posterior de Jacó. Promessa divina e meios humanos devem ser distinguidos.",
+      "contexto": "O favoritismo dos pais e a venda da primogenitura preparam a crise. A palavra de 25:23 não é apresentada como autorização para a encenação. A fuga de Jacó será consequência imediata da hostilidade produzida.",
+      "aplicacao": "O desejo de assegurar algo valioso pode levar à manipulação de quem deveria ser cuidado. A fragilidade de Isaque é usada contra ele, e a família inteira é ferida. A aplicação exige rejeitar mentiras praticadas em nome de um resultado supostamente espiritual. Uma promessa não dispensa integridade, e uma bênção recebida não torna justos todos os caminhos percorridos.",
+      "conceitos": "Bênção paterna: palavra solene sobre provisão e futuro. Engano: falsa identidade construída por Jacó e Rebeca. Favoritismo: preferência que agrava a disputa. Jugo: imagem do domínio anunciado na relação entre os irmãos.",
+      "referencias": [
+        {
+          "ref": "Gênesis 25:23–34",
+          "explicacao": "Apresenta a palavra sobre os irmãos, o favoritismo e a venda da primogenitura."
+        },
+        {
+          "ref": "Gênesis 28:1–4",
+          "explicacao": "Mostra Isaque posteriormente abençoando Jacó de modo consciente e explícito."
+        }
+      ]
+    },
+    "0-26-40": {
+      "identificacao": "Gênesis 27:41–46 — Esaú Odeia Jacó",
+      "explicacao": "A perda da bênção gera em Esaú a intenção de matar Jacó após a morte do pai. O luto esperado é convertido em oportunidade de vingança. Rebeca recebe a notícia e orienta o filho a refugiar-se com Labão, imaginando uma ausência de poucos dias até que a ira passe.\n\nO plano de preservar Jacó revela o custo da fraude anterior: a família se separa sob ameaça. A expectativa de uma demora breve não deve ser confundida com o que a narrativa efetivamente mostrará; a permanência longe será longa.\n\nRebeca apresenta a Isaque sua angústia com as mulheres heteias e o futuro casamento de Jacó. A conversa prepara a forma como a partida será autorizada no capítulo seguinte. O texto mostra uma família que tenta administrar consequências sem que a confiança entre seus membros esteja restaurada.",
+      "contexto": "A bênção obtida por engano desencadeia ódio e risco de fratricídio. O casamento de Esaú, mencionado em 26:34–35, volta à discussão. A saída para Padã-Arã será simultaneamente deslocamento familiar e fuga de uma ameaça.",
+      "aplicacao": "Quando a ira assume intenção homicida, é necessário levar a ameaça a sério e proteger a vida. A passagem não recomenda permanecer perto de um agressor para provar confiança. Também mostra que estratégias de encobrimento podem multiplicar rupturas. A reconciliação não nasce simplesmente da passagem do tempo; exigirá uma história que o livro ainda desenvolverá.",
+      "conceitos": "Vingança: intenção de Esaú de matar o irmão. Refúgio: afastamento proposto para proteger Jacó. Ruptura familiar: separação produzida pelo conflito. Consequência: efeito persistente do engano anterior.",
+      "referencias": [
+        {
+          "ref": "Gênesis 27:30–40",
+          "explicacao": "Apresenta o lamento que antecede o ódio de Esaú."
+        },
+        {
+          "ref": "Gênesis 33:1–11",
+          "explicacao": "Mostra o reencontro posterior, contrastando com a ameaça que motivou a fuga."
+        }
+      ]
+    },
+    "0-27-0": {
+      "identificacao": "Gênesis 28:1–9 — Jacó Vai a Padã-Arã",
+      "explicacao": "Isaque chama Jacó, abençoa-o conscientemente e ordena que procure esposa na casa de Labão. A bênção de Abraão é explicitamente invocada: multiplicação, povos e herança da terra de peregrinação. O futuro da promessa não depende apenas da bênção recebida sob disfarce no capítulo anterior.\n\nJacó parte para Padã-Arã obedecendo aos pais. A ordem conjugal está ligada à história particular da família e da promessa; não deve ser transformada em afirmação de superioridade racial.\n\nEsaú percebe o desagrado paterno com suas esposas e toma também Maalate, filha de Ismael. O texto diz que ela se acrescenta às anteriores. Sua reação tenta responder ao que observou, mas não informa restauração do conflito com Jacó. A passagem mantém distintas a continuidade da promessa e as tentativas familiares de obter aprovação.",
+      "contexto": "A ameaça de Esaú e a conversa de Rebeca prepararam a partida. Agora ela recebe bênção e orientação paterna. O sonho em Betel mostrará Deus dirigindo-se pessoalmente a Jacó durante a viagem.",
+      "aplicacao": "Heranças espirituais precisam ser recebidas de modo consciente, e não apenas disputadas como vantagens. A bênção de Isaque liga a caminhada de Jacó à promessa anterior. A reação de Esaú também chama a distinguir mudança profunda de decisões feitas somente para agradar alguém. Relações familiares não se reparam por um gesto externo isolado.",
+      "conceitos": "Bênção de Abraão: promessa de descendência e terra transmitida a Jacó. Padã-Arã: destino na parentela de Rebeca. Peregrinação: condição da família na terra. Aprovação: reconhecimento paterno buscado na reação de Esaú.",
+      "referencias": [
+        {
+          "ref": "Gênesis 17:4–8",
+          "explicacao": "Fornece o conteúdo da promessa de povos e terra retomada na bênção."
+        },
+        {
+          "ref": "Gênesis 28:13–15",
+          "explicacao": "Apresenta Deus confirmando pessoalmente a promessa a Jacó."
+        }
+      ]
+    },
+    "0-27-9": {
+      "identificacao": "Gênesis 28:10–22 — O Sonho de Jacó em Betel",
+      "explicacao": "Durante a viagem, Jacó dorme num lugar onde usa uma pedra como apoio. No sonho, vê ligação entre terra e céus e anjos subindo e descendo. A palavra do Senhor, mais que o objeto visto, explica o sentido do encontro: Deus se identifica como o Deus de Abraão e Isaque e promete terra, descendência e bênção às famílias.\n\nA promessa inclui presença, guarda e retorno. Jacó ainda está fugindo de uma crise que ajudou a produzir, mas Deus não limita sua ação à casa deixada para trás. Isso não absolve a fraude; inaugura uma caminhada sob a palavra divina.\n\nAo despertar, Jacó reconhece a presença que ignorava, ergue a pedra, derrama azeite e chama o lugar Betel. Seu voto menciona alimento, vestes, retorno e dízimo. O relato registra sua resposta particular; não apresenta uma técnica de barganha em que ofertas obriguem Deus a cumprir desejos.",
+      "contexto": "A partida para a casa de Labão ocorre sob conflito e bênção paterna. Em Betel, a promessa é reafirmada pelo próprio Senhor. O retorno a esse lugar será importante após os anos de permanência longe da família.",
+      "aplicacao": "A presença de Deus pode ser reconhecida em situações de deslocamento e insegurança, sem que isso torne corretas todas as decisões anteriores. A resposta de Jacó convida à reverência e à memória agradecida. Seu voto não deve ser usado como fórmula comercial de prosperidade. A confiança se apoia no caráter de quem promete, e não no poder de um objeto ou lugar.",
+      "conceitos": "Betel: nome associado à casa de Deus no reconhecimento de Jacó. Presença: companhia divina prometida na viagem. Voto: compromisso verbal assumido em resposta. Coluna: pedra erguida como marco do encontro.",
+      "referencias": [
+        {
+          "ref": "Gênesis 12:1–3",
+          "explicacao": "A bênção às famílias da terra é retomada na palavra a Jacó."
+        },
+        {
+          "ref": "Gênesis 35:1–7",
+          "explicacao": "Narra o retorno a Betel e a construção de altar em memória da resposta de Deus."
+        }
+      ]
+    },
+    "0-28-0": {
+      "identificacao": "Gênesis 29:1–14 — Jacó Chega a Harã",
+      "explicacao": "Jacó chega a uma região de pastores e encontra rebanhos junto a um poço coberto por grande pedra. As perguntas sobre origem e família levam à notícia de que Labão está bem e de que Raquel se aproxima com as ovelhas. A chegada ao destino é construída por informações e encontros concretos.\n\nAo ver a parenta, Jacó remove a pedra, dá água ao rebanho e a saúda com emoção. Ele explica a relação com Rebeca, e a notícia chega a Labão. A identificação familiar abre espaço para acolhimento e permanência.\n\nLabão o reconhece como osso e carne, e Jacó fica um mês. A acolhida inicial não permite antecipar que toda a relação será harmoniosa. O relato prepara o vínculo de trabalho e casamento que revelará novas tensões. O poço é lugar de encontro e cuidado, sem precisar receber significado simbólico para cada elemento.",
+      "contexto": "A promessa de guarda em Betel acompanha a chegada à parentela. O encontro lembra outras cenas junto a poços, mas possui sua sequência própria. A negociação por Raquel começará depois desse primeiro mês.",
+      "aplicacao": "Quem chega deslocado depende de informação, reconhecimento e acolhida. A participação de Jacó no cuidado do rebanho mostra que hospitalidade pode ser acompanhada por serviço. Contudo, parentesco não dispensa clareza em compromissos posteriores. A aplicação combina gratidão pelo acolhimento com prudência diante de relações que ainda serão construídas.",
+      "conceitos": "Poço: lugar de abastecimento e encontro entre pastores. Parentesco: vínculo confirmado por Jacó ao mencionar Rebeca. Hospitalidade: acolhida na casa de Labão. Serviço: cuidado concreto com o rebanho de Raquel.",
+      "referencias": [
+        {
+          "ref": "Gênesis 24:15–27",
+          "explicacao": "Apresenta outro encontro junto à água na mesma rede familiar."
+        },
+        {
+          "ref": "Gênesis 28:15",
+          "explicacao": "Contém a promessa de companhia e guarda anterior à chegada."
+        }
+      ]
+    },
+    "0-28-14": {
+      "identificacao": "Gênesis 29:15–30 — Jacó Serve por Raquel",
+      "explicacao": "Labão propõe salário a Jacó, e este oferece sete anos de serviço por Raquel, a quem ama. A duração é apresentada como suportável pelo afeto, mas a ocasião do casamento revela manipulação: Labão entrega Lia no lugar da irmã.\n\nJacó denuncia o engano e ouve a justificativa de que a menor não se casa antes da primogênita. O costume alegado aparece depois do acordo, não como condição esclarecida desde o início. A referência à primogenitura produz forte contraste com a história em que Jacó obtivera a bênção de seu irmão.\n\nApós a semana de Lia, Raquel também lhe é dada, com obrigação de outros sete anos de serviço. O texto não diz que ele esperou os segundos sete anos para recebê-la. A preferência por Raquel encerra a unidade e prepara o sofrimento de Lia. O relato descreve essa estrutura familiar sem apresentá-la como modelo de paz conjugal.",
+      "contexto": "O acolhimento na casa de Labão dá lugar a relações de trabalho e casamento. O engano sofrido por Jacó se soma ao passado de engano em sua própria família. As duas mulheres passam a viver numa relação marcada por desigualdade afetiva.",
+      "aplicacao": "Afeto e esforço não tornam dispensável a verdade nos acordos. A conduta de Labão mostra como relações de dependência podem ser exploradas. Também é necessário perceber o custo para Lia e Raquel, e não apenas a frustração de Jacó. A narrativa convida à transparência, ao respeito e à recusa de usar pessoas como instrumentos de negociação.",
+      "conceitos": "Salário: compensação do serviço de Jacó. Engano: substituição não informada de Raquel por Lia. Semana de Lia: período concluído antes de receber Raquel. Preferência afetiva: desigualdade que prepara o conflito seguinte.",
+      "referencias": [
+        {
+          "ref": "Gênesis 27:15–24",
+          "explicacao": "O engano de Jacó contra Isaque oferece contraste narrativo com o que ele sofre."
+        },
+        {
+          "ref": "Gênesis 29:31–35",
+          "explicacao": "Mostra o sofrimento de Lia na família formada."
+        }
+      ]
+    },
+    "0-28-30": {
+      "identificacao": "Gênesis 29:31–35 — Os Filhos de Jacó",
+      "explicacao": "O Senhor vê que Lia é desprezada e lhe concede filhos, enquanto Raquel permanece estéril. O narrador destaca a atenção divina à mulher menos amada, sem fazer da maternidade uma medida universal do favor de Deus.\n\nNos nomes de Rúben, Simeão e Levi, Lia expressa aflição ouvida e esperança de que o marido a ame e se una a ela. Os nascimentos dão voz à dor de uma pessoa que procura reconhecimento dentro de uma relação desigual. Filhos não devem ser tratados como meios para garantir afeto conjugal.\n\nAo nascer Judá, Lia declara que louvará ao Senhor. A mudança no modo de nomear é significativa, mas o texto não afirma que todas as tensões tenham terminado. O intervalo inclui apenas esses quatro nascimentos; os demais filhos aparecem no capítulo 30, cujo contexto deve ser lido sem alterar o limite do título.",
+      "contexto": "O amor preferencial de Jacó por Raquel encerrou a unidade anterior. Agora a atenção se volta a Lia. Os capítulos seguintes desenvolverão rivalidade, esterilidade e crescimento da família que dará origem às tribos.",
+      "aplicacao": "Deus não ignora quem é diminuído dentro de uma relação. A leitura pede atenção à dor de Lia, em vez de celebrar apenas o aumento da descendência. A aplicação inclui não exigir que filhos reparem um casamento ou garantam aceitação. O louvor pode nascer em meio à aflição, sem obrigar a pessoa a negar a injustiça que continua vivendo.",
+      "conceitos": "Desprezo: condição afetiva de Lia segundo o relato. Nomeação: expressão de memória, desejo e gratidão nos nomes dos filhos. Judá: nome ligado à declaração de louvor. Reconhecimento: necessidade que atravessa as falas de Lia.",
+      "referencias": [
+        {
+          "ref": "Gênesis 29:30",
+          "explicacao": "Explicita a preferência de Jacó que dá contexto à dor de Lia."
+        },
+        {
+          "ref": "Gênesis 30:22–24",
+          "explicacao": "Prossegue com a lembrança de Raquel e o nascimento de José."
+        }
+      ]
+    },
+    "0-29-24": {
+      "identificacao": "Gênesis 30:25–43 — Jacó Enriquece com os Rebanhos",
+      "explicacao": "Após o nascimento de José, Jacó pede para retornar à sua terra com a família. Labão reconhece que foi beneficiado por sua presença e negocia um novo salário. Jacó procura constituir patrimônio próprio, distinguindo o serviço prestado ao sogro da necessidade de prover para sua casa.\n\nO acordo separa animais por características visíveis, permitindo verificar a origem de sua remuneração. Labão afasta parte dos rebanhos, e Jacó permanece cuidando do restante. A narrativa descreve varas descascadas, acasalamento e seleção entre animais fortes e fracos, encerrando com o aumento de seus bens.\n\nEssas ações não são prescritas como técnica científica ou prática espiritual para enriquecer. O relato seguinte apresentará Jacó atribuindo a Deus sua preservação diante das mudanças de salário. Aqui, a questão central é a passagem de dependência econômica para condições de retorno, ainda num ambiente de negociação e vantagem disputada.",
+      "contexto": "O contexto anterior registra os nascimentos na família, incluindo José. O título começa em 30:25, sem abranger 30:1–24 como estudo próprio. A prosperidade de Jacó provocará hostilidade na casa de Labão no capítulo seguinte.",
+      "aplicacao": "Trabalho e vínculos familiares precisam de acordos claros. O cuidado com a própria casa não exige negar o bem feito ao empregador, mas também não justifica exploração continuada. A passagem pede discernimento sobre remuneração e dependência. Não autoriza transformar varas, cores ou estratégias de criação em fórmulas religiosas de prosperidade.",
+      "conceitos": "Salário: parte do rebanho acordada como remuneração. Patrimônio próprio: bens que permitem a Jacó prover sua casa. Seleção: distinção de animais descrita no manejo. Retorno: objetivo que motiva a renegociação.",
+      "referencias": [
+        {
+          "ref": "Gênesis 29:15–30",
+          "explicacao": "Apresenta o período anterior de serviço de Jacó e o engano no casamento."
+        },
+        {
+          "ref": "Gênesis 31:4–13",
+          "explicacao": "Registra a interpretação de Jacó sobre mudanças de salário e cuidado de Deus."
+        }
+      ]
+    },
+    "0-30-0": {
+      "identificacao": "Gênesis 31:1–42 — Jacó Foge de Labão",
+      "explicacao": "A mudança de atitude de Labão e as acusações de seus filhos acompanham a ordem divina de retorno. Jacó conversa com Raquel e Lia, relembra o serviço prestado e atribui sua preservação ao Deus de seu pai. As mulheres também denunciam o modo como foram tratadas por Labão e concordam com a partida.\n\nA saída ocorre sem aviso. Raquel furta os ídolos do pai, fato que Jacó desconhece, e Labão os persegue. Deus o adverte em sonho, limitando sua ação contra Jacó. No encontro, acusações sobre a fuga se misturam à busca dos objetos escondidos por Raquel.\n\nJacó, sem conhecer o furto, protesta contra a perseguição e expõe anos de trabalho penoso, perdas assumidas e salários alterados. Sua defesa termina reconhecendo a atenção divina à aflição e ao trabalho. A proteção de Deus não significa aprovação de todo engano presente na família; o texto distingue ações e responsabilidades.",
+      "contexto": "A prosperidade do capítulo 30 intensificou a disputa. A ordem de voltar retoma a promessa de Betel. O encontro com Labão prepara um acordo de separação e, depois, o reencontro ainda temido com Esaú.",
+      "aplicacao": "Sair de uma relação exploradora pode envolver medo e necessidade de proteção. O relato dá espaço à voz das filhas e à memória do trabalho, não apenas à versão de Labão. A aplicação inclui clareza sobre responsabilidades e atenção à vulnerabilidade. A fala impensada de Jacó sobre quem tivesse os ídolos adverte contra sentenças graves baseadas em conhecimento incompleto.",
+      "conceitos": "Retorno: ordem divina para voltar à parentela. Exploração: trabalho penoso e remuneração alterada denunciados por Jacó. Ídolos domésticos: objetos furtados por Raquel. Proteção: limite imposto por Deus à perseguição.",
+      "referencias": [
+        {
+          "ref": "Gênesis 28:15",
+          "explicacao": "A promessa de guarda e retorno é retomada na saída de Padã-Arã."
+        },
+        {
+          "ref": "Gênesis 30:25–43",
+          "explicacao": "Apresenta o acordo de remuneração e o crescimento dos bens que antecedem a crise."
+        }
+      ]
+    },
+    "0-30-42": {
+      "identificacao": "Gênesis 31:43–55 — A Aliança entre Jacó e Labão",
+      "explicacao": "Labão continua reivindicando filhas, filhos e rebanhos, mas propõe uma aliança. Jacó ergue uma coluna, e os presentes ajuntam pedras e partilham alimento. O marco visível acompanha um compromisso que limita a hostilidade entre os grupos.\n\nA referência ao Senhor como testemunha não é uma declaração sentimental de proximidade. Surge num contexto de desconfiança, proteção das filhas e proibição de atravessar o limite para fazer mal. A distância não remove responsabilidade, porque Deus vê quando não há observadores humanos.\n\nJacó jura pelo temor de Isaque, oferece sacrifício e acolhe a refeição. Pela manhã, Labão se despede e retorna. O acordo não apaga todos os conflitos, mas torna possível uma separação sem ataque. A paz aqui envolve fronteiras e compromissos claros, não convivência forçada.",
+      "contexto": "A perseguição e a discussão sobre bens conduzem ao estabelecimento de limites. O retorno a Canaã exige encerrar a relação de dependência com Labão. A próxima etapa trará outra tensão familiar, agora com Esaú.",
+      "aplicacao": "Alguns conflitos são melhor tratados com limites verificáveis e separação responsável. Invocar Deus como testemunha exige seriedade com o que se promete, especialmente na proteção de pessoas vulneráveis. Não é adequado usar a fórmula de Mispá como ameaça religiosa ou controle sobre outra pessoa. O acordo chama a impedir o mal, não a manter vigilância possessiva.",
+      "conceitos": "Aliança de separação: compromisso que limita agressões entre os grupos. Testemunha: função do marco e da referência a Deus. Fronteira: limite contra passagem para fazer mal. Temor de Isaque: expressão ligada ao Deus reverenciado pelo pai de Jacó.",
+      "referencias": [
+        {
+          "ref": "Gênesis 31:24–29",
+          "explicacao": "A advertência divina anterior explica o limite colocado à ação de Labão."
+        },
+        {
+          "ref": "Gênesis 21:22–32",
+          "explicacao": "Outro acordo patriarcal mostra juramento e testemunho em favor da convivência."
+        }
+      ]
+    },
+    "0-31-0": {
+      "identificacao": "Gênesis 32:1–21 — Jacó Se Prepara para Encontrar Esaú",
+      "explicacao": "A presença de anjos leva Jacó a reconhecer o exército de Deus, mas a notícia de Esaú acompanhado de quatrocentos homens desperta medo. A promessa não o torna emocionalmente indiferente ao passado. Ele divide o grupo para reduzir perdas e apresenta a Deus sua aflição.\n\nNa oração, Jacó recorda a ordem de retorno, reconhece-se menor que as misericórdias recebidas e pede livramento para a família. A lembrança do cajado com que atravessara o Jordão contrasta com os bens e pessoas que agora o acompanham. A gratidão convive com temor real.\n\nPresentes são enviados em grupos, com instruções de respeito e pedido de aceitação. O objetivo declarado é aplacar o irmão antes do encontro. A narrativa não confirma ainda a intenção de Esaú nem transforma os presentes em preço automático do perdão. A espera permanece aberta ao que acontecerá.",
+      "contexto": "A despedida de Labão não encerra as consequências do engano em Canaã. A ameaça de Gênesis 27 explica o receio de Jacó. A noite seguinte o levará à luta junto ao Jaboque, antes do encontro com o irmão.",
+      "aplicacao": "É possível orar com fé e admitir medo, sem fingir segurança que não se possui. A oração de Jacó une memória, gratidão e pedido específico. Medidas prudentes também podem acompanhar a confiança. Presentes ou gestos de reparação não devem ser usados para comprar a vontade de quem foi ferido; reconciliação exige liberdade e verdade.",
+      "conceitos": "Maanaim: nome ligado ao reconhecimento do exército de Deus. Humildade: reconhecimento da misericórdia recebida. Livramento: pedido diante do risco temido. Presente: gesto de aproximação enviado a Esaú.",
+      "referencias": [
+        {
+          "ref": "Gênesis 27:41–45",
+          "explicacao": "Registra a ameaça que está por trás do medo de Jacó."
+        },
+        {
+          "ref": "Gênesis 33:1–11",
+          "explicacao": "Mostra o encontro cuja resposta ainda é desconhecida nesta preparação."
+        }
+      ]
+    },
+    "0-31-21": {
+      "identificacao": "Gênesis 32:22–32 — Jacó Luta com Deus",
+      "explicacao": "Depois de fazer a família e os bens atravessarem o Jaboque, Jacó permanece só e luta com um homem até a manhã. O toque que desloca sua coxa mostra que a força do adversário não se reduz aos limites aparentes do combate. A narrativa preserva o caráter extraordinário do encontro.\n\nJacó pede bênção e responde ao ser perguntado por seu nome. Recebe o nome Israel, relacionado no texto à luta com Deus e com homens. Ao perguntar o nome do outro, não recebe a informação desejada, mas é abençoado. A relação não é transformada em controle de Jacó sobre Deus.\n\nEle chama o lugar Peniel, reconhecendo que viu Deus e teve a vida preservada. Sai ao nascer do sol, mancando, e o relato explica uma prática alimentar de seus descendentes. A bênção não elimina a marca de fragilidade. O encontro deve ser lido como acontecimento particular, não como técnica de vencer Deus pela insistência física.",
+      "contexto": "O temor de Esaú e os presentes antecedem a noite de luta. O novo nome acompanhará a história da família. O capítulo 33 mostrará Jacó aproximando-se do irmão depois dessa bênção recebida na vulnerabilidade.",
+      "aplicacao": "A dependência pode tornar-se mais clara quando a autossuficiência é abalada. Jacó recebe bênção sem obter todas as respostas e segue com uma limitação. A aplicação não é buscar experiências violentas ou considerar toda deficiência resultado de encontro divino. O texto convida a reconhecer que graça e fragilidade podem coexistir, sem transformar perseverança em domínio sobre Deus.",
+      "conceitos": "Jaboque: ribeiro atravessado antes da luta. Israel: nome recebido por Jacó no encontro. Peniel: nome ligado à visão de Deus e à preservação da vida. Bênção na fragilidade: dom recebido sem eliminação da marca corporal.",
+      "referencias": [
+        {
+          "ref": "Oseias 12:3–5",
+          "explicacao": "Retoma a luta de Jacó e sua busca da bênção."
+        },
+        {
+          "ref": "Gênesis 35:9–12",
+          "explicacao": "Reafirma o nome Israel e as promessas de descendência e terra."
+        }
+      ]
+    },
+    "0-32-0": {
+      "identificacao": "Gênesis 33:1–20 — Jacó e Esaú se Reconciliam",
+      "explicacao": "Jacó organiza a família e vai à frente, inclinando-se repetidamente. Esaú, porém, corre, abraça-o e chora com ele. O encontro contrasta com a morte que Jacó temia. O texto não atribui a aceitação simplesmente à quantidade dos presentes; destaca o acolhimento efetivo do irmão.\n\nJacó apresenta os filhos como dádivas da graça de Deus e insiste para que Esaú receba sua oferta. A linguagem sobre ver seu rosto expressa o alívio de ser recebido, não identifica Esaú como divindade. A história de bênção e disputa ganha uma cena de reconhecimento e partilha.\n\nA proposta de caminhar juntos é ajustada à fragilidade dos filhos e dos animais. Esaú retorna a Seir, e Jacó segue até Sucote e depois Siquém, onde adquire campo e edifica altar. A reconciliação não exige residência ou ritmo idênticos. A chegada a Canaã é marcada por culto, mas ainda não encerra todos os conflitos da família.",
+      "contexto": "A preparação temerosa e a luta de Peniel antecedem o reencontro. A antiga ameaça dá lugar a abraço e choro. O estabelecimento próximo de Siquém preparará a crise de Diná.",
+      "aplicacao": "Reconciliação pode contrariar expectativas alimentadas por anos de medo. Ela pede aproximação humilde e disposição de receber o outro. Também pode coexistir com limites de percurso e atenção aos mais frágeis. O gesto de Esaú não deve ser usado para exigir reconciliação imediata de vítimas sem condições de segurança; aqui o acolhimento é efetivamente demonstrado.",
+      "conceitos": "Reconciliação: acolhimento que interrompe a hostilidade esperada. Graça: modo como Jacó reconhece filhos e bens recebidos. Ritmo responsável: cuidado com crianças e rebanhos. Altar: expressão de culto na chegada.",
+      "referencias": [
+        {
+          "ref": "Gênesis 27:41",
+          "explicacao": "A antiga intenção de matar torna significativo o abraço de Esaú."
+        },
+        {
+          "ref": "Gênesis 32:9–12",
+          "explicacao": "Registra o pedido de livramento que antecede o encontro."
+        }
+      ]
+    },
+    "0-33-0": {
+      "identificacao": "Gênesis 34:1–31 — Diná e os Siquemitas",
+      "explicacao": "Siquém viola Diná e depois manifesta desejo de casar-se com ela. A afeição declarada não desfaz a violência inicial. Hamor propõe alianças matrimoniais e econômicas, enquanto os irmãos, indignados, respondem com engano e exigem circuncisão.\n\nA aceitação da proposta pelos homens da cidade inclui expectativa de ganho com os bens da família de Jacó. Simeão e Levi aproveitam a dor dos circuncidados para matar os homens, retirar Diná e, com os demais, saquear bens e levar mulheres e crianças. O sinal da aliança é instrumentalizado para vingança coletiva.\n\nJacó denuncia o risco imposto à família, e os irmãos respondem lembrando a dignidade da irmã. A pergunta final não resolve a injustiça dos meios usados. O texto registra violência sofrida e violência praticada; a defesa de Diná não transforma massacre e cativeiro em justiça. Sua dor deve permanecer visível, sem ser absorvida apenas pela disputa entre homens.",
+      "contexto": "A família recém-chegada habita perto de Siquém. A crise expõe a vulnerabilidade de Diná e o uso de religião, poder e patrimônio na negociação. Gênesis 49 retomará a violência de Simeão e Levi de modo crítico.",
+      "aplicacao": "Proteger vítimas exige reconhecer a agressão sem culpá-las por estar no lugar do encontro. Afeto posterior ou proposta de casamento não apagam abuso. Ao mesmo tempo, vingança contra uma coletividade amplia vítimas e não repara a dignidade ferida. A aplicação chama à proteção, à verdade e à justiça responsável, recusando usar sinais religiosos para encobrir violência.",
+      "conceitos": "Violação: agressão sofrida por Diná. Engano: condição religiosa usada como armadilha. Vingança coletiva: violência que alcança a cidade inteira. Justiça: resposta que não deve ser confundida com saque e massacre.",
+      "referencias": [
+        {
+          "ref": "Gênesis 17:9–14",
+          "explicacao": "O significado da circuncisão contrasta com seu uso como instrumento de ataque."
+        },
+        {
+          "ref": "Gênesis 49:5–7",
+          "explicacao": "Jacó condena a ira e a violência de Simeão e Levi."
+        }
+      ]
+    },
+    "0-34-0": {
+      "identificacao": "Gênesis 35:1–15 — Jacó Volta a Betel",
+      "explicacao": "Deus ordena a Jacó que suba a Betel e edifique altar ao Deus que lhe apareceu na fuga. A resposta inclui convocar a casa a abandonar deuses estranhos, purificar-se e mudar as vestes. O retorno é acompanhado por uma reorganização do culto, não apenas por deslocamento geográfico.\n\nOs objetos são entregues e deixados junto a Siquém; o grupo parte sob proteção divina. Em Betel, Jacó constrói o altar. A morte e o sepultamento de Débora mostram que o caminho de renovação também contém perda e memória.\n\nDeus reafirma o nome Israel, a multiplicação, os reis e a terra prometida a Abraão e Isaque. Jacó ergue coluna e oferece libação e azeite. O foco permanece na palavra de Deus que sustenta a continuidade da família, não em poder autônomo da pedra ou do lugar.",
+      "contexto": "A crise de Siquém antecede a ordem de retorno. Betel retoma o encontro de Gênesis 28 e o voto feito por Jacó. As promessas são reafirmadas antes de novas perdas no percurso.",
+      "aplicacao": "A memória do cuidado de Deus pode exigir revisão de práticas incompatíveis com o culto a ele. A resposta envolve a casa inteira e não apenas a devoção privada de Jacó. A aplicação deve voltar-se à fidelidade e à responsabilidade, sem transformar limpeza exterior em garantia de pureza interior. Renovação espiritual não elimina automaticamente luto ou dificuldades.",
+      "conceitos": "Betel: lugar do encontro divino retomado no retorno. Deuses estranhos: objetos de culto abandonados pela casa. Purificação: preparação para a ida ao altar. Libação: oferta derramada no marco do encontro.",
+      "referencias": [
+        {
+          "ref": "Gênesis 28:10–22",
+          "explicacao": "Apresenta a promessa, a coluna e o voto aos quais o retorno se relaciona."
+        },
+        {
+          "ref": "Gênesis 31:13",
+          "explicacao": "Contém a lembrança de Betel na ordem de voltar à parentela."
+        }
+      ]
+    },
+    "0-34-15": {
+      "identificacao": "Gênesis 35:16–29 — A Morte de Raquel",
+      "explicacao": "Raquel entra em trabalho de parto difícil e morre ao nascer seu filho. Ela o chama Benoni; Jacó lhe dá o nome Benjamim e ergue um marco sobre a sepultura. O nascimento e a perda aparecem juntos, sem que a continuidade da família anule o luto.\n\nO intervalo inclui também a relação de Rúben com Bila, fato de que Israel toma conhecimento. O texto não desenvolve aqui a resposta, mas o episódio voltará na avaliação de Rúben. Em seguida, são enumerados os doze filhos, organizados por suas mães; a unidade alcança mais que a morte anunciada no título.\n\nJacó chega a Isaque, e o capítulo termina com a morte do pai e seu sepultamento por Esaú e Jacó. A promessa continua em meio a perdas, transgressões e vínculos familiares preservados. O retorno prometido não deve ser confundido com uma vida sem sofrimento.",
+      "contexto": "A reafirmação da promessa em Betel antecede uma sequência de mortes e notícias familiares. O nascimento de Benjamim completa o grupo dos doze filhos. O encerramento de Isaque prepara o foco nas gerações seguintes.",
+      "aplicacao": "O luto não é incompatível com a fidelidade de Deus. A sepultura marcada reconhece uma pessoa que não deve ser apagada pela alegria do nascimento. O episódio de Rúben também lembra que proximidade com a promessa não elimina responsabilidade moral. Cuidar da memória e reconhecer transgressões são tarefas distintas, ambas necessárias à vida familiar.",
+      "conceitos": "Benjamim: filho nascido no parto em que Raquel morre. Memorial: coluna colocada sobre a sepultura. Doze filhos: grupo familiar que estrutura a continuidade de Israel. Luto: experiência presente mesmo no retorno abençoado.",
+      "referencias": [
+        {
+          "ref": "Gênesis 30:22–24",
+          "explicacao": "Apresenta Raquel pedindo outro filho após o nascimento de José."
+        },
+        {
+          "ref": "Gênesis 49:3–4",
+          "explicacao": "Retoma a ação de Rúben e suas consequências na avaliação paterna."
+        }
+      ]
+    },
+    "0-35-0": {
+      "identificacao": "Gênesis 36:1–43 — Os Descendentes de Esaú",
+      "explicacao": "A genealogia identifica Esaú com Edom e acompanha suas mulheres, filhos e deslocamento para Seir. A separação de Jacó é relacionada à quantidade de bens e à insuficiência da terra para os rebanhos de ambos, e não a uma nova cena de hostilidade.\n\nO registro apresenta descendentes, príncipes, famílias de Seir e reis que governaram Edom antes da monarquia de Israel. A variedade de listas mostra organização familiar, territorial e política. Nem todos os nomes são acompanhados de histórias pessoais, e não é necessário atribuir significados ocultos a cada um.\n\nAo concluir com os príncipes segundo suas habitações, o capítulo situa o povo aparentado a Israel como realidade histórica dentro da narrativa. O fato de a promessa ser acompanhada pela linha de Jacó não apaga a multiplicação de Esaú. A genealogia também não fornece base para identificar sem reservas cada grupo com povos modernos.",
+      "contexto": "O sepultamento de Isaque por ambos os filhos antecede a apresentação ampla de Edom. Depois de encerrar essa linha, o livro voltará às gerações de Jacó e à história de José.",
+      "aplicacao": "A história da família que não ocupa o centro da promessa também merece atenção. O registro contraria a tendência de tratar outros povos apenas como cenário ou inimigos. A separação por recursos mostra ainda que relações pacificadas podem necessitar de organização territorial. Eleição e identidade espiritual não autorizam desprezo pela dignidade de outros.",
+      "conceitos": "Edom: identificação de Esaú e de sua descendência. Seir: região de estabelecimento registrada no capítulo. Príncipes: chefes de grupos familiares e territoriais. Genealogia: memória organizada de descendência e governo.",
+      "referencias": [
+        {
+          "ref": "Gênesis 25:23–26",
+          "explicacao": "Relaciona Esaú e Jacó a dois povos desde seu nascimento."
+        },
+        {
+          "ref": "Deuteronômio 2:4–5",
+          "explicacao": "Trata os descendentes de Esaú em Seir como parentes e reconhece sua terra."
+        }
+      ]
+    },
+    "0-36-0": {
+      "identificacao": "Gênesis 37:1–11 — José e Seus Sonhos",
+      "explicacao": "José é apresentado aos dezessete anos, ligado ao trabalho com os irmãos e ao relato de más notícias ao pai. Israel o ama de modo preferencial e lhe dá uma túnica distintiva. Os irmãos percebem o tratamento e passam a odiá-lo, perdendo a capacidade de falar pacificamente.\n\nOs sonhos de feixes e de astros inclinados anunciam uma posição que os irmãos interpretam como domínio. A comunicação intensifica a hostilidade. O pai o repreende, mas guarda o assunto; os irmãos reagem com inveja. A narrativa registra essas respostas sem exigir que se julgue todo o caráter de José a partir de motivos não informados.\n\nO início prepara o contraste entre a perspectiva de elevação e a humilhação que virá. Ainda não há explicação detalhada do cumprimento. Os sonhos não legitimam orgulho, e a preferência paterna não autoriza a violência dos irmãos.",
+      "contexto": "A genealogia de Edom cede lugar às gerações de Jacó. O favoritismo já conhecido na história dos patriarcas reaparece entre seus filhos. A venda de José será o próximo desenvolvimento da hostilidade.",
+      "aplicacao": "Preferências manifestadas de modo desigual podem ferir a convivência, mas não retiram dos outros a responsabilidade por suas reações. Sonhos e expectativas não devem ser usados como instrumento de superioridade pessoal. A aplicação chama a cultivar comunicação responsável e a enfrentar a inveja antes que ela se torne agressão, sem culpar a vítima pela violência posterior.",
+      "conceitos": "Favoritismo: amor paterno expresso de maneira desigual. Túnica: sinal visível da distinção recebida por José. Sonhos: imagens que antecipam o desenvolvimento do relato. Inveja: reação dos irmãos diante da posição percebida.",
+      "referencias": [
+        {
+          "ref": "Gênesis 25:28",
+          "explicacao": "Apresenta um antecedente de preferência parental na família."
+        },
+        {
+          "ref": "Gênesis 42:6–9",
+          "explicacao": "Mostra os irmãos inclinando-se diante de José e a lembrança dos sonhos."
+        }
+      ]
+    },
+    "0-36-11": {
+      "identificacao": "Gênesis 37:12–36 — José Vendido por Seus Irmãos",
+      "explicacao": "Enviado para saber dos irmãos, José os encontra após procurar sua localização. Eles planejam matá-lo e encobrir a morte como ataque de animal. Rúben intervém para evitar o sangue e pretende devolvê-lo ao pai, mas José é despido e lançado numa cova vazia.\n\nA chegada dos mercadores leva Judá a propor a venda. Evitar o homicídio não torna justa a escravização. O relato menciona ismaelitas e midianitas na transferência de José e termina com sua venda a Potifar no Egito. Não é necessário resolver por conjectura todos os detalhes da movimentação para reconhecer a responsabilidade dos irmãos.\n\nA túnica ensanguentada é usada para induzir Jacó a concluir que o filho morreu. O pai lamenta, enquanto os responsáveis participam de tentativas de consolo. A violência alcança a pessoa vendida e também quem é mantido numa mentira. O capítulo encerra-se com José vivo, mas longe e sem liberdade.",
+      "contexto": "O ódio surgido no início do capítulo se transforma em ação. A túnica que marcava preferência vira instrumento de encobrimento. A chegada ao Egito prepara a história de José na casa de Potifar.",
+      "aplicacao": "A agressão pode avançar por etapas, com propostas aparentemente menos graves preservando a injustiça central. Não matar não torna aceitável vender ou desumanizar alguém. A aplicação inclui reconhecer participação em decisões coletivas e recusar encobrimentos. O desenvolvimento posterior da providência de Deus não transforma a maldade praticada em meio moralmente aprovado.",
+      "conceitos": "Escravização: perda de liberdade na venda de José. Encobrimento: uso da túnica para sustentar falsa conclusão. Cumplicidade: participação no plano e na manutenção da mentira. Luto induzido: sofrimento de Jacó diante da notícia fabricada.",
+      "referencias": [
+        {
+          "ref": "Gênesis 37:3–11",
+          "explicacao": "Expõe o favoritismo e a inveja que antecedem a agressão."
+        },
+        {
+          "ref": "Gênesis 50:20",
+          "explicacao": "Distingue a intenção maligna dos irmãos do bem realizado por Deus no desenvolvimento da história."
+        }
+      ]
+    },
+    "0-37-0": {
+      "identificacao": "Gênesis 38:1–30 — Judá e Tamar",
+      "explicacao": "A história de Judá inclui morte de Er por sua maldade e recusa de Onã em dar descendência ao irmão. Onã mantém a relação com Tamar, mas evita deliberadamente o resultado que cumpriria a responsabilidade assumida. O foco narrativo é essa recusa, não uma condenação abstrata de toda questão reprodutiva.\n\nJudá manda Tamar aguardar Selá, mas não a entrega quando o filho cresce. Ela se disfarça e concebe do próprio sogro, recebendo selo, cordão e cajado como penhor. A narrativa expõe uma mulher privada da solução prometida, sem converter toda a estratégia em regra a imitar.\n\nAo saber da gravidez, Judá exige punição; os objetos, porém, o identificam e o levam a reconhecer que ela é mais justa do que ele. Sua responsabilidade retida é revelada. O nascimento de Perez e Zerá encerra a unidade com uma nova disputa de precedência. A continuidade da linhagem atravessa falhas graves e reconhecimento de culpa.",
+      "contexto": "Entre a venda e a vida de José no Egito, o livro acompanha Judá e sua descendência. A posição de Tamar e o nascimento de Perez serão importantes para genealogias posteriores. A história também prepara a possibilidade de mudança na conduta de Judá.",
+      "aplicacao": "A responsabilidade assumida não pode ser adiada indefinidamente enquanto a pessoa dependente sofre. A prontidão de Judá para punir contrasta com sua demora em reconhecer a própria falta. A aplicação chama a examinar dois pesos e duas medidas, ouvir provas e reconhecer culpa. O texto não autoriza executar punições violentas nem idealizar os meios usados no conflito.",
+      "conceitos": "Descendência do irmão: responsabilidade que Onã recusa. Penhor: objetos deixados como garantia e depois usados como prova. Reconhecimento: admissão de Judá sobre sua falta. Perez e Zerá: gêmeos que encerram o relato.",
+      "referencias": [
+        {
+          "ref": "Rute 4:18–22",
+          "explicacao": "Situa Perez na genealogia que conduz a Davi."
+        },
+        {
+          "ref": "Mateus 1:3",
+          "explicacao": "Menciona Tamar e os filhos na genealogia de Jesus."
+        }
+      ]
+    },
+    "0-38-0": {
+      "identificacao": "Gênesis 39:1–6 — José na Casa de Potifar",
+      "explicacao": "José chega ao Egito como pessoa vendida, mas o Senhor está com ele. Potifar percebe que seu trabalho prospera e lhe entrega progressivamente a administração da casa. A confiança recebida se torna responsabilidade sobre bens e atividades, não liberdade plena.\n\nA bênção alcança a casa do egípcio por causa de José. O texto apresenta a presença de Deus produzindo benefício além da família da promessa. José serve com eficácia em condição injusta, sem que a narrativa declare justa a instituição que o mantém como propriedade.\n\nO encerramento menciona sua aparência, preparando a investida da mulher de Potifar. A situação favorável não é o fim da história: confiança administrativa e vulnerabilidade pessoal coexistem. O êxito descrito não garante que ele será protegido de toda acusação ou abuso.",
+      "contexto": "A venda de Gênesis 37 é retomada após a história de Judá. A presença divina acompanha José longe do pai. O próximo título mostrará a crise que interrompe sua posição na casa.",
+      "aplicacao": "É possível exercer responsabilidade em condições que não foram livremente escolhidas. O cuidado com o trabalho e com bens alheios é valioso, mas não justifica exploração. A presença de Deus não deve ser medida apenas por ascensão de posição. O benefício dado à casa de Potifar também convida a servir sem restringir o cuidado ao próprio grupo.",
+      "conceitos": "Presença divina: companhia do Senhor expressamente afirmada. Administração: responsabilidade pelos bens da casa. Confiança: delegação feita por Potifar. Vulnerabilidade: condição de José apesar de sua posição de serviço.",
+      "referencias": [
+        {
+          "ref": "Gênesis 37:36",
+          "explicacao": "Apresenta a venda a Potifar que dá origem à situação."
+        },
+        {
+          "ref": "Gênesis 39:20–23",
+          "explicacao": "Mostra a presença do Senhor continuando após a perda da posição doméstica."
+        }
+      ]
+    },
+    "0-38-6": {
+      "identificacao": "Gênesis 39:7–19 — A Tentação de José",
+      "explicacao": "A mulher de Potifar pressiona José a deitar-se com ela. Ele recusa com duas razões articuladas: a confiança do senhor e a gravidade de pecar contra Deus. A fidelidade não é tratada apenas como risco de ser descoberto, mas como responsabilidade diante de relações e de Deus.\n\nA insistência se repete até que ela o segura pela roupa. José deixa a peça e foge. A roupa retida é então usada numa acusação que inverte os fatos e mobiliza sua condição de estrangeiro e servo. O narrador permite distinguir claramente a denúncia falsa deste caso de uma regra para desacreditar relatos de violência.\n\nPotifar ouve a versão e se ira; a prisão virá no versículo seguinte. O intervalo termina sem vindicação imediata. A recusa correta de José não impede sofrimento, e a história não deve ser lida como promessa de recompensa rápida por integridade.",
+      "contexto": "A aparência e a confiança mencionadas antes introduzem a pressão sofrida. A roupa, assim como a túnica em Gênesis 37, torna-se instrumento de uma narrativa falsa. A prisão continuará a mostrar o cuidado divino sem negar a injustiça.",
+      "aplicacao": "Integridade pode exigir recusar propostas e afastar-se fisicamente de uma situação de coerção. Fugir não é necessariamente covardia. A passagem também chama a cuidado com o poder de fabricar provas e usar preconceito contra vulneráveis. Como o texto informa a falsidade deste caso, não se pode generalizar a suspeita a todas as denúncias nem prometer que a inocência será reconhecida de imediato.",
+      "conceitos": "Integridade: fidelidade à confiança recebida e à responsabilidade diante de Deus. Coerção: pressão insistente exercida sobre José. Fuga: retirada que interrompe o contato imposto. Falsa acusação: inversão dos acontecimentos explicitada pelo narrador.",
+      "referencias": [
+        {
+          "ref": "Gênesis 37:31–33",
+          "explicacao": "Outra roupa de José é usada para sustentar uma versão falsa."
+        },
+        {
+          "ref": "1 Coríntios 6:18",
+          "explicacao": "Exorta a afastar-se da imoralidade sexual, em relação temática com a recusa de José."
+        }
+      ]
+    },
+    "0-38-19": {
+      "identificacao": "Gênesis 39:20–23 — José na Prisão",
+      "explicacao": "Potifar entrega José ao cárcere onde ficam presos do rei. O relato não transforma a acusação em verdade ao narrar a punição. José perde posição e liberdade, embora sua recusa tenha sido íntegra.\n\nO Senhor, porém, continua com ele, estende benignidade e lhe dá favor diante do carcereiro. Aos poucos, recebe responsabilidade pelos presos e pelo que se faz no lugar. A semelhança com a administração da casa mostra continuidade de confiança e serviço em circunstância pior.\n\nA presença divina é afirmada dentro da prisão, não apenas na futura saída. Isso impede identificar cuidado de Deus exclusivamente com ausência de sofrimento. O texto também não chama a prisão de justa: a capacidade de servir ali não apaga o mal que o levou ao cárcere.",
+      "contexto": "A falsa acusação encerrou a posição na casa. Agora a narrativa prepara o encontro com os oficiais de Faraó, que terão papel no desenvolvimento posterior. A mesma afirmação de presença atravessa as duas condições.",
+      "aplicacao": "Quem sofre injustiça não deve ser considerado abandonado por Deus apenas porque perdeu posição. José continua exercendo cuidado, mas a aplicação não exige que vítimas chamem sua opressão de boa. É possível reconhecer oportunidades de servir e, ao mesmo tempo, buscar libertação e justiça, como ele fará ao pedir que o copeiro se lembre dele.",
+      "conceitos": "Cárcere: lugar de prisão de José. Benignidade: cuidado divino que o acompanha. Delegação: confiança do carcereiro em sua administração. Fidelidade no sofrimento: responsabilidade exercida sem negar a injustiça.",
+      "referencias": [
+        {
+          "ref": "Gênesis 39:2–6",
+          "explicacao": "Mostra a presença e a confiança anteriores na casa de Potifar."
+        },
+        {
+          "ref": "Gênesis 40:14–15",
+          "explicacao": "José pede ajuda para sair e afirma a injustiça de sua prisão."
+        }
+      ]
+    },
+    "0-39-0": {
+      "identificacao": "Gênesis 40:1–23 — José Interpreta os Sonhos dos Presos",
+      "explicacao": "José percebe a tristeza do copeiro e do padeiro e pergunta por ela. A atenção às pessoas antecede a interpretação dos sonhos. Ele atribui as interpretações a Deus, recusando apresentar-se como fonte autônoma de conhecimento.\n\nO sonho do copeiro anuncia restauração ao ofício; o do padeiro anuncia morte. José não adapta a segunda resposta ao desejo de ouvir algo favorável. Os acontecimentos no aniversário de Faraó correspondem ao que fora anunciado, confirmando a diferença entre os destinos.\n\nAo copeiro, José pede lembrança e compaixão, explicando que fora roubado e não fizera algo que justificasse a prisão. O pedido mostra que fé e busca de auxílio humano não se excluem. O capítulo termina com esquecimento, não com libertação. A espera continuará, embora a palavra sobre os sonhos se tenha cumprido.",
+      "contexto": "A responsabilidade no cárcere leva José a servir dois oficiais do rei. O esquecimento do copeiro prepara a demora até os sonhos de Faraó. A narrativa aproxima José do governo sem dar-lhe controle sobre o tempo da saída.",
+      "aplicacao": "Notar a aflição alheia é uma forma concreta de serviço, mesmo em sofrimento próprio. Atribuir a Deus o dom recebido pede humildade e verdade, não produção de respostas sempre agradáveis. O pedido de José também legitima buscar ajuda contra injustiça. A demora de quem prometia uma possibilidade de saída não deve ser confundida com falta de valor da pessoa esquecida.",
+      "conceitos": "Interpretação: sentido dos sonhos atribuído por José a Deus. Compaixão: ajuda solicitada ao copeiro. Restauração: retorno de um oficial ao serviço. Esquecimento: omissão que prolonga a prisão de José.",
+      "referencias": [
+        {
+          "ref": "Gênesis 39:21–23",
+          "explicacao": "Explica a responsabilidade de José sobre os presos."
+        },
+        {
+          "ref": "Gênesis 41:9–14",
+          "explicacao": "Mostra o copeiro finalmente lembrando-se de José diante de Faraó."
+        }
+      ]
+    },
+    "0-40-0": {
+      "identificacao": "Gênesis 41:1–36 — Os Sonhos de Faraó",
+      "explicacao": "Dois anos após o episódio dos oficiais, Faraó sonha com vacas e espigas em que a aparência consumida não produz melhora nas figuras magras. A incapacidade dos intérpretes leva o copeiro a recordar José. Ele sai do cárcere, prepara-se e comparece diante do rei, mas recusa atribuir a si a resposta: ela vem de Deus.\n\nJosé explica que os dois sonhos anunciam um mesmo acontecimento: sete anos de fartura seguidos de fome severa. A repetição indica a determinação do que foi mostrado a Faraó. O texto fornece a interpretação desses sonhos específicos; não estabelece um dicionário universal para imagens oníricas.\n\nA explicação é acompanhada de conselho administrativo: escolher alguém sábio, estabelecer responsáveis e recolher a quinta parte nos anos bons para sustentar a terra durante a fome. A revelação conduz à preparação e ao cuidado com a vida, não à passividade. A unidade termina antes da nomeação de José, distinguindo a palavra sobre o futuro da decisão política que virá.",
+      "contexto": "O esquecimento do copeiro prolongou a prisão. Agora sua memória liga a experiência anterior à crise de Faraó. A interpretação prepara a ascensão de José e o futuro encontro com seus irmãos, que também precisarão de alimento.",
+      "aplicacao": "Reconhecer um dom como recebido de Deus deve produzir humildade e serviço. A previsão de necessidade chama à preparação responsável, especialmente quando estão em jogo vidas de muitos. O episódio não autoriza apresentar todo sonho como revelação nem usar suposto conhecimento espiritual para controlar pessoas. A sabedoria proposta combina entendimento, planejamento e finalidade de preservação.",
+      "conceitos": "Interpretação: explicação dos sonhos atribuída a Deus. Fartura: período de produção abundante anunciado. Reserva: alimento guardado para a crise. Sabedoria administrativa: capacidade de organizar recursos em favor da vida.",
+      "referencias": [
+        {
+          "ref": "Gênesis 40:8–23",
+          "explicacao": "Apresenta a interpretação anterior e o esquecimento que antecede a lembrança do copeiro."
+        },
+        {
+          "ref": "Gênesis 41:47–57",
+          "explicacao": "Mostra o cumprimento dos períodos e a execução da reserva."
+        }
+      ]
+    },
+    "0-40-36": {
+      "identificacao": "Gênesis 41:37–57 — José, Governador do Egito",
+      "explicacao": "Faraó reconhece entendimento em José e o coloca sobre o Egito, subordinado apenas ao trono. Anel, roupas, colar e carro tornam pública sua nova autoridade. A mudança é extraordinária, mas o texto a relaciona ao conhecimento que Deus concedeu, não a um direito geral de todo justo alcançar o poder.\n\nJosé percorre a terra e recolhe alimento nos anos de fartura, organizando depósitos nas cidades. A responsabilidade exige execução contínua, não apenas a interpretação inicial. Os nomes Manassés e Efraim registram sua relação com a aflição passada e o crescimento recebido em terra estrangeira.\n\nQuando a fome chega, o Egito possui reservas e José vende mantimento. Pessoas de outras terras também vêm comprar. O alcance da administração prepara o reencontro familiar, mas a grandeza da função deve ser avaliada pelo objetivo de conservar vida. A subida ao governo não apaga a memória da condição em que ele chegou.",
+      "contexto": "A proposta de preparação é acolhida e leva à nomeação de José. Os sonhos de Gênesis 37 ainda não são conhecidos por Faraó, mas o desenvolvimento se aproxima de seu cumprimento. A fome conduzirá os filhos de Jacó ao Egito.",
+      "aplicacao": "Receber autoridade exige transformar conhecimento em cuidado efetivo, com trabalho e organização. A abundância não deve ser consumida sem atenção à necessidade futura. Os nomes dos filhos lembram que crescimento e memória da dor podem coexistir. A passagem não oferece garantia de carreira ou riqueza; chama a empregar recursos e poder para preservar pessoas.",
+      "conceitos": "Autoridade delegada: governo confiado a José por Faraó. Depósitos: reservas organizadas durante a fartura. Manassés e Efraim: nomes associados à experiência de aflição e crescimento. Provisão: alimento disponível durante a fome.",
+      "referencias": [
+        {
+          "ref": "Gênesis 41:25–36",
+          "explicacao": "Contém a interpretação e o plano que fundamentam a nomeação."
+        },
+        {
+          "ref": "Gênesis 45:5–11",
+          "explicacao": "José interpreta posteriormente sua posição em relação à preservação da família."
+        }
+      ]
+    },
+    "0-41-0": {
+      "identificacao": "Gênesis 42:1–38 — Os Irmãos de José Vão ao Egito",
+      "explicacao": "A fome leva dez irmãos ao Egito, enquanto Jacó conserva Benjamim perto de si por medo de outra perda. Diante de José, eles se inclinam sem reconhecê-lo; ele os identifica e recorda os sonhos. A acusação de espionagem inicia uma prova relacionada à verdade sobre a família e à presença do irmão mais novo.\n\nApós três dias de prisão, José mantém Simeão e permite que os outros levem alimento. Ao falar que teme a Deus, modifica o arranjo de modo a permitir sustento às casas. Os irmãos associam a angústia presente àquela que ignoraram quando José lhes rogava; o reconhecimento de culpa emerge antes de saberem quem os ouve.\n\nJosé chora em particular e manda devolver o dinheiro nos sacos. O gesto aumenta o temor ao ser descoberto. De volta, Jacó recusa enviar Benjamim, e a proposta extrema de Rúben sobre seus filhos não resolve a crise. O capítulo encerra o primeiro encontro sem revelação nem reconciliação concluída.",
+      "contexto": "A autoridade de José e as reservas se tornam parte da sobrevivência da família. A separação de Gênesis 37 volta à consciência dos irmãos. A necessidade de nova compra forçará uma decisão sobre Benjamim.",
+      "aplicacao": "A consciência pode ser despertada pela lembrança da dor antes ignorada. Reconhecer culpa é mais que temer punição: envolve admitir o sofrimento causado. A passagem não permite aprovar automaticamente todo teste aplicado por José como método de aconselhamento. Também chama a não usar crianças como garantia de compromissos adultos, como na proposta de Rúben.",
+      "conceitos": "Reconhecimento oculto: José identifica os irmãos sem revelar-se. Prova: exigência que verifica a palavra e a conduta deles. Culpa: admissão do mal feito ao irmão. Retenção: permanência de Simeão enquanto os demais retornam.",
+      "referencias": [
+        {
+          "ref": "Gênesis 37:18–28",
+          "explicacao": "Expõe a agressão cuja angústia os irmãos agora recordam."
+        },
+        {
+          "ref": "Gênesis 43:1–15",
+          "explicacao": "Prossegue com a decisão de enviar Benjamim e a responsabilidade assumida por Judá."
+        }
+      ]
+    },
+    "0-42-0": {
+      "identificacao": "Gênesis 43:1–34 — A Segunda Viagem ao Egito",
+      "explicacao": "A falta de alimento obriga a família a reconsiderar a viagem. Judá explica a exigência sobre Benjamim e se oferece como fiador, assumindo responsabilidade pessoal por seu retorno. Jacó envia presentes, dinheiro para nova compra e o valor devolvido, reconhecendo a possibilidade de erro e pedindo misericórdia ao Deus Todo-Poderoso.\n\nNo Egito, o convite à casa de José provoca medo de escravização. Os irmãos esclarecem o dinheiro ao administrador, recebem palavra de paz e reencontram Simeão. Água, cuidado com os animais e refeição contrastam com a ameaça que imaginavam.\n\nJosé pergunta pelo pai, vê Benjamim e chora longe dos convidados. A disposição dos lugares por idade causa admiração, e Benjamim recebe porção maior. O texto não afirma ainda que os irmãos compreenderam a identidade do anfitrião. A refeição aproxima a família, mas uma nova prova ainda ocorrerá.",
+      "contexto": "O primeiro retorno terminou na recusa de Jacó. A continuidade da fome conduz à confiança acompanhada de medidas concretas. A presença de Benjamim permite o desenvolvimento que culminará no discurso de Judá.",
+      "aplicacao": "Responsabilidade pode ser assumida sem transferir o risco a terceiros. Judá oferece a própria palavra, enquanto Jacó combina prudência financeira e oração. O episódio também mostra como o medo pode interpretar acolhimento como ameaça. Esclarecer fatos com transparência ajuda, mas não exige negar a vulnerabilidade real de quem depende de uma autoridade desconhecida.",
+      "conceitos": "Fiador: quem assume responsabilidade pelo outro. Restituição: devolução do dinheiro encontrado. Hospitalidade: cuidado e refeição oferecidos aos visitantes. Misericórdia: favor pedido por Jacó diante do risco.",
+      "referencias": [
+        {
+          "ref": "Gênesis 42:25–38",
+          "explicacao": "Explica o dinheiro devolvido, o temor e a resistência de Jacó."
+        },
+        {
+          "ref": "Gênesis 44:18–34",
+          "explicacao": "Mostra Judá levando sua responsabilidade até a oferta de permanecer no lugar de Benjamim."
+        }
+      ]
+    },
+    "0-43-0": {
+      "identificacao": "Gênesis 44:1–34 — O Copo de José",
+      "explicacao": "José manda colocar seu copo no saco de Benjamim e depois faz o grupo ser perseguido. O leitor conhece a montagem, enquanto os irmãos negam o furto e fazem uma declaração precipitada de pena. O administrador reduz a consequência à servidão de quem estiver com o objeto; ao encontrá-lo, todos retornam.\n\nA menção à adivinhação integra a fala usada na prova e não estabelece instrução religiosa aprovada. José propõe reter apenas Benjamim, oferecendo aos demais uma saída que repetiria o abandono de um irmão. Judá, porém, aproxima-se e reconta a ligação entre o pai e o filho mais novo.\n\nSeu pedido final é permanecer como escravo no lugar do jovem. A transformação narrativa está no contraste com o homem que sugerira vender José: agora ele oferece a própria liberdade para evitar nova perda ao pai. A reconciliação se aproxima por uma responsabilidade demonstrada em ação, não apenas por afirmação de inocência.",
+      "contexto": "A promessa de Judá em Gênesis 43 encontra uma situação concreta de risco. A prova retoma temas de dinheiro, falsa evidência e possível escravização. O capítulo seguinte começará com José não conseguindo mais conter sua emoção.",
+      "aplicacao": "Palavras precipitadas podem comprometer vidas quando se presume conhecer todos os fatos. A passagem também distingue arrependimento de simples desejo de escapar: Judá considera o sofrimento do pai e do irmão. Essa responsabilidade não torna a montagem de acusações um modelo a reproduzir. A aplicação está no cuidado que aceita custo pessoal, sem legitimar coerção ou manipulação.",
+      "conceitos": "Copo: objeto colocado para criar a prova. Fiança: compromisso de Judá pelo retorno de Benjamim. Substituição: oferta de permanecer no lugar do irmão. Responsabilidade transformada: contraste entre vender José e proteger Benjamim.",
+      "referencias": [
+        {
+          "ref": "Gênesis 37:26–27",
+          "explicacao": "A proposta anterior de Judá fornece o contraste com sua disposição atual."
+        },
+        {
+          "ref": "Gênesis 43:8–9",
+          "explicacao": "Registra a responsabilidade que ele procura cumprir diante de José."
+        }
+      ]
+    },
+    "0-44-0": {
+      "identificacao": "Gênesis 45:1–28 — José se Dá a Conhecer",
+      "explicacao": "José revela sua identidade em meio ao choro, e os irmãos ficam sem resposta. Ele nomeia o que fizeram: foi o irmão que venderam ao Egito. Em seguida interpreta sua presença ali como ação de Deus para conservar vida durante os anos restantes de fome. A providência não apaga o ato humano, mas mostra que ele não teve a última palavra.\n\nA revelação é acompanhada de convite concreto: trazer o pai, habitar em Gósen e receber sustento. Abraços, lágrimas e conversa tornam a aproximação visível. Faraó oferece recursos para a mudança, e José envia carros, roupas e alimento, recomendando que não contendam no caminho.\n\nJacó inicialmente não acredita. Ao ouvir as palavras e ver os carros, recupera ânimo e decide encontrar o filho. A reconciliação alcança também a história mantida em luto. O episódio reúne verdade, cuidado material e restauração de vínculos, sem exigir que o mal anterior seja renomeado como bem.",
+      "contexto": "O discurso de Judá encerrou a prova. A identidade de José explica os acontecimentos recentes e muda o futuro da família. A migração ao Egito será confirmada por palavra de Deus a Jacó no capítulo seguinte.",
+      "aplicacao": "A reconciliação não precisa negar a verdade para oferecer futuro. José reconhece o dano e, ao mesmo tempo, usa sua posição para sustentar quem o feriu. Essa resposta é particular e não deve ser imposta a vítimas como obrigação de conviver sem segurança. O relato convida a não fazer da vingança o destino inevitável do poder recebido.",
+      "conceitos": "Providência: ação de Deus que conduz à preservação apesar do mal humano. Revelação de identidade: momento em que José se dá a conhecer. Sustento: ajuda concreta oferecida à família. Reconciliação: retomada de proximidade e diálogo.",
+      "referencias": [
+        {
+          "ref": "Gênesis 44:30–34",
+          "explicacao": "A oferta de Judá antecede a revelação de José."
+        },
+        {
+          "ref": "Gênesis 50:19–21",
+          "explicacao": "Reafirma a distinção entre a intenção maligna e o propósito preservador de Deus."
+        }
+      ]
+    },
+    "0-45-0": {
+      "identificacao": "Gênesis 46:1–34 — Jacó Desce ao Egito",
+      "explicacao": "Antes da descida, Israel oferece sacrifícios em Berseba. Deus se identifica como o Deus de seu pai e lhe diz que não tema ir ao Egito: ali fará dele uma grande nação e o acompanhará. A promessa de subida mantém a ligação com a terra anteriormente jurada, mesmo durante a mudança.\n\nA genealogia apresenta a casa que participa dessa história, incluindo os filhos de José já nascidos no Egito. Os números e nomes devem ser lidos conforme as distinções da própria lista, sem acrescentar familiares ou datas para harmonizações não necessárias ao estudo.\n\nJudá vai à frente para encaminhar a chegada a Gósen. O encontro de Jacó e José é marcado por choro prolongado. Em seguida, José prepara a apresentação a Faraó, orientando a família a declarar sua atividade pastoril. O cuidado combina palavra divina, transporte, reencontro e organização de uma permanência concreta.",
+      "contexto": "A notícia de que José vive e o convite de Faraó motivam a viagem. A ida ao Egito é autorizada nesta situação, enquanto a promessa de Canaã permanece. O capítulo 47 mostrará a instalação e o sustento da casa.",
+      "aplicacao": "Grandes mudanças envolvem esperança e temor. Jacó busca a Deus antes da viagem e recebe uma palavra específica para sua situação. A aplicação não é declarar que toda migração possua a mesma promessa, mas levar decisões a Deus e cuidar das pessoas afetadas. O reencontro também mostra que a provisão inclui restauração de vínculos, não só transporte e alimento.",
+      "conceitos": "Descida ao Egito: migração autorizada nesta palavra a Jacó. Gósen: região preparada para a família. Genealogia da casa: registro das pessoas ligadas à mudança. Presença divina: promessa de companhia fora de Canaã.",
+      "referencias": [
+        {
+          "ref": "Gênesis 15:13–16",
+          "explicacao": "Anuncia uma permanência da descendência em terra alheia e o retorno posterior."
+        },
+        {
+          "ref": "Gênesis 45:9–20",
+          "explicacao": "Contém o convite e os recursos que antecedem a viagem."
+        }
+      ]
+    },
+    "0-46-0": {
+      "identificacao": "Gênesis 47:1–12 — Jacó e Faraó",
+      "explicacao": "José informa a chegada da família e apresenta cinco irmãos a Faraó. Eles declaram ser pastores e pedem permanência por causa da falta de pasto em Canaã. O pedido é formulado como peregrinação, não como renúncia definitiva à história da promessa.\n\nFaraó permite que habitem em Gósen e considera usar homens capazes no cuidado do gado real. Jacó também é apresentado e abençoa o rei. Sua fala sobre poucos e maus dias não apaga a vida longa: expressa a experiência de aflições que marcou sua peregrinação.\n\nJosé instala a família e lhe dá alimento conforme suas necessidades. O poder recebido é empregado em sustento e acolhimento. A cena mostra provisão durante a crise, mas não deve levar a supor que a relação futura entre Egito e Israel permanecerá sempre favorável.",
+      "contexto": "A chegada descrita em Gênesis 46 recebe reconhecimento público. O capítulo continuará com a crise econômica dos egípcios, oferecendo contraste entre o assentamento da família e a fome generalizada.",
+      "aplicacao": "Receber ajuda exige por vezes declarar necessidades e competências com clareza. A família não esconde sua ocupação. A bênção de Jacó mostra que dignidade espiritual não depende de superioridade política. O cuidado de José também convida a usar posições de responsabilidade para sustentar dependentes, sem confundir o benefício atual com garantia de estabilidade permanente.",
+      "conceitos": "Peregrinação: permanência declarada em terra que não é o destino final da promessa. Gósen: local concedido à família. Sustento: alimento distribuído segundo as casas. Bênção: palavra de Jacó dirigida a Faraó.",
+      "referencias": [
+        {
+          "ref": "Gênesis 46:31–34",
+          "explicacao": "Prepara a apresentação da atividade pastoril diante do rei."
+        },
+        {
+          "ref": "Êxodo 1:8–14",
+          "explicacao": "Mostra a mudança posterior das condições de Israel no Egito."
+        }
+      ]
+    },
+    "0-46-12": {
+      "identificacao": "Gênesis 47:13–27 — A Fome no Egito",
+      "explicacao": "A fome esgota o dinheiro dos compradores e leva à troca de animais por alimento. Depois, os egípcios oferecem terra e a si mesmos em dependência de Faraó para sobreviver. José adquire as terras para o rei e desloca a população para as cidades, enquanto as terras sacerdotais permanecem em situação distinta.\n\nA concessão de sementes permite retomar o cultivo com uma quinta parte destinada a Faraó. O povo reconhece a preservação da vida, e o arranjo se torna estatuto. O relato registra simultaneamente sobrevivência e concentração de terra e poder; não é necessário negar um desses aspectos para perceber o outro.\n\nA unidade encerra com Israel estabelecido em Gósen, frutificando e multiplicando-se. Esse contraste deve ser notado sem transformar a política econômica descrita em mandamento universal. A providência que conserva vidas não faz de cada estrutura administrativa um modelo obrigatório de justiça para todos os tempos.",
+      "contexto": "A instalação da casa de Jacó antecede a exposição da fome entre os egípcios. As reservas de Gênesis 41 tornam possível a venda, mas a crise altera profundamente a propriedade e a dependência da população.",
+      "aplicacao": "Administração em emergência precisa ser avaliada pelo sustento das pessoas e também pelas relações de poder que deixa depois. A passagem chama a não romantizar a pobreza nem a dependência produzida pela fome. A aplicação espiritual envolve cuidado com quem perde recursos e responsabilidade por decisões que podem preservar vidas enquanto aumentam desigualdades.",
+      "conceitos": "Fome severa: crise que esgota recursos de compra. Dependência de Faraó: condição assumida para obter alimento e semente. Quinto: parcela das colheitas destinada ao rei. Concentração: aumento de terras sob o poder real.",
+      "referencias": [
+        {
+          "ref": "Gênesis 41:33–36",
+          "explicacao": "Apresenta o plano de reserva cujo propósito declarado era impedir a morte pela fome."
+        },
+        {
+          "ref": "Êxodo 1:8–14",
+          "explicacao": "A opressão posterior ajuda a perceber que poder estatal e preservação momentânea não são equivalentes."
+        }
+      ]
+    },
+    "0-46-27": {
+      "identificacao": "Gênesis 47:28–31 — Jacó Pede para Ser Sepultado em Canaã",
+      "explicacao": "Depois de dezessete anos no Egito, Jacó se aproxima da morte e chama José. A vida sustentada em Gósen não altera seu desejo de ser sepultado com os pais em Canaã. O pedido envolve bondade, verdade e juramento, dando à obrigação caráter solene.\n\nJosé promete cumprir a vontade do pai, e Jacó se inclina sobre a cabeceira da cama. O texto destaca confiança no compromisso assumido, não tentativa de negar que vivera sob provisão no Egito.\n\nO sepultamento solicitado mantém a memória da terra prometida e do túmulo familiar. A esperança ultrapassa a duração de Jacó, mas não despreza seu corpo ou os cuidados devidos na morte. A realização do pedido será narrada apenas depois, permitindo distinguir palavra dada e execução.",
+      "contexto": "A família prospera no Egito, enquanto a vida de Jacó chega ao fim. A aquisição de Macpela por Abraão fornece o fundamento concreto do pedido. Os capítulos seguintes registrarão bênçãos e instruções antes da morte.",
+      "aplicacao": "Cuidar de alguém inclui ouvir desejos responsáveis sobre o fim da vida e cumprir compromissos possíveis. A gratidão pelo lugar de acolhimento não exige apagar vínculos e esperança. O pedido de Jacó também chama à verdade em promessas solenes: palavras dadas diante da vulnerabilidade de outro não devem ser tratadas como formalidade sem consequência.",
+      "conceitos": "Juramento funerário: compromisso de José sobre o sepultamento. Bondade e verdade: atitudes pedidas no cuidado final. Sepultura dos pais: vínculo de Jacó com a memória familiar. Esperança: relação mantida com a terra da promessa.",
+      "referencias": [
+        {
+          "ref": "Gênesis 23:17–20",
+          "explicacao": "Registra a aquisição de Macpela como sepultura."
+        },
+        {
+          "ref": "Gênesis 50:4–13",
+          "explicacao": "Narra o cumprimento do juramento por José e seus irmãos."
+        }
+      ]
+    },
+    "0-47-0": {
+      "identificacao": "Gênesis 48:1–22 — Jacó Abençoa Efraim e Manassés",
+      "explicacao": "Jacó recorda a aparição de Deus em Luz e recebe Efraim e Manassés como seus, colocando-os na herança ao lado dos próprios filhos. A lembrança de Raquel introduz a memória de perda no momento de reconhecer os netos que José teve no Egito.\n\nEmbora a vista esteja enfraquecida, Jacó cruza as mãos deliberadamente e põe a direita sobre o mais novo. José tenta corrigir a posição, mas o pai esclarece que sabe o que faz. Ambos receberão grandeza; a precedência de Efraim não significa exclusão de Manassés.\n\nA bênção reconhece Deus como aquele que sustentou Jacó ao longo da vida e o livrou do mal. O encerramento anuncia sua morte, mas reafirma que Deus estará com a família e a fará retornar. A porção adicional dada a José é mencionada sem detalhes suficientes para reconstruir aqui todo o episódio de aquisição. A promessa permanece maior que o discernimento e a vida do patriarca.",
+      "contexto": "O pedido de sepultamento antecede a visita de José com os filhos. A inclusão dos netos ajuda a compreender sua posição posterior em Israel. A inversão de precedência retoma um tema frequente na história dos irmãos de Gênesis.",
+      "aplicacao": "A bênção não precisa seguir automaticamente expectativas de posição e idade. O texto não autoriza novos favoritismos arbitrários, mas relativiza a pretensão de controlar a ação de Deus por convenções humanas. A memória de Jacó reúne sustento e perdas, ensinando gratidão sem apagar sofrimento. A responsabilidade pela próxima geração pode ser exercida mesmo em fraqueza.",
+      "conceitos": "Acolhimento na herança: inclusão dos filhos de José como filhos de Jacó. Mãos cruzadas: gesto deliberado que dá precedência a Efraim. Sustento divino: cuidado reconhecido ao longo da vida. Retorno: esperança reafirmada além da morte.",
+      "referencias": [
+        {
+          "ref": "Gênesis 35:9–12",
+          "explicacao": "Contém a bênção em Betel que Jacó recorda."
+        },
+        {
+          "ref": "Hebreus 11:21",
+          "explicacao": "Retoma a bênção dos filhos de José como expressão de fé."
+        }
+      ]
+    },
+    "0-48-0": {
+      "identificacao": "Gênesis 49:1–28 — Jacó Abençoa Seus Filhos",
+      "explicacao": "Jacó reúne os filhos para falar sobre os dias futuros, combinando memória de condutas e palavras sobre as tribos. Rúben perde a excelência por sua ação contra o leito paterno. Simeão e Levi recebem condenação de sua violência e anúncio de dispersão. A pertença à família não apaga responsabilidade.\n\nJudá recebe linguagem de liderança, leão, cetro e congregação dos povos, com abundância figurada em vinho e leite. A referência a Siló deve ser mantida na formulação da ACF e relacionada com cautela ao desenvolvimento bíblico da realeza e da esperança messiânica, sem inventar uma etimologia decisiva.\n\nZebulom é associado ao porto; Issacar, ao trabalho sob tributo; Dã, ao juízo e à ação inesperada figurada pela serpente. A exclamação pela salvação do Senhor interrompe a sequência. Gade enfrenta tropas, Aser é ligado à fartura, e Naftali a uma gazela e palavras formosas.\n\nJosé é ramo frutífero que sofre ataques, mas é fortalecido pelo Valente de Jacó e recebe bênçãos de fecundidade. Benjamim é figurado como lobo. As imagens não autorizam determinar o caráter de cada descendente individual. O encerramento identifica as doze tribos e suas bênçãos distintas: a unidade familiar não exige destinos idênticos.",
+      "contexto": "O patriarca já abençoara os filhos de José. Agora fala aos doze filhos, retomando fatos dos capítulos 34 e 35 e abrindo o horizonte das tribos. Em seguida dará a instrução de sepultamento e morrerá.",
+      "aplicacao": "A memória moral importa: violência e abuso não se tornam irrelevantes por posição familiar. Ao mesmo tempo, as figuras poéticas precisam ser lidas como linguagem de bênção e anúncio, não como rótulos para julgar pessoas atuais por origem. A oração pela salvação e o reconhecimento do fortalecimento divino colocam o futuro nas mãos de Deus.",
+      "conceitos": "Bênção tribal: palavra sobre a continuidade coletiva dos filhos. Cetro: imagem de governo ligada a Judá. Linguagem figurada: uso de animais e plantas para caracterizar destinos. Salvação: auxílio esperado do Senhor.",
+      "referencias": [
+        {
+          "ref": "Gênesis 34:25–30",
+          "explicacao": "Explica a referência crítica à violência de Simeão e Levi."
+        },
+        {
+          "ref": "Gênesis 35:22",
+          "explicacao": "Fornece o antecedente da palavra dirigida a Rúben."
+        },
+        {
+          "ref": "Apocalipse 5:5",
+          "explicacao": "Retoma a imagem do leão da tribo de Judá em referência a Cristo."
+        }
+      ]
+    },
+    "0-48-28": {
+      "identificacao": "Gênesis 49:29–33 — A Morte de Jacó",
+      "explicacao": "Jacó reúne suas instruções finais em torno do sepultamento na cova de Macpela. Identifica o campo, sua localização e a compra feita por Abraão, distinguindo o desejo de uma referência vaga ou apenas sentimental. O pedido está ligado a uma posse reconhecida na terra de Canaã.\n\nA enumeração dos sepultados recorda Abraão e Sara, Isaque e Rebeca, e Lia, que ele próprio sepultara. A família é lembrada por gerações e por pessoas concretas. A ausência de Raquel na lista corresponde ao sepultamento no caminho já relatado, não ao apagamento de sua história.\n\nDepois de dar as instruções, Jacó recolhe os pés e morre. A expressão de ser congregado ao povo acompanha o fim da vida antes de o corpo ser transportado. A narrativa não desenvolve aqui uma descrição completa do estado após a morte. Seu foco é o encerramento do patriarca e o compromisso que fica com os filhos.",
+      "contexto": "As palavras sobre as tribos são seguidas pelo pedido final. A compra de Gênesis 23 é retomada como fundamento. O capítulo 50 mostrará luto, preparação e execução das instruções.",
+      "aplicacao": "Preparar o fim da vida pode incluir clareza sobre desejos e respeito pela memória familiar. A esperança não elimina procedimentos concretos nem a dignidade do corpo. A aplicação pede responsabilidade de quem escuta instruções possíveis, sem transformar o local de sepultamento em condição universal de comunhão com Deus ou de salvação.",
+      "conceitos": "Macpela: sepultura familiar adquirida por Abraão. Memória de gerações: recordação dos parentes ali sepultados. Instrução final: compromisso deixado aos filhos. Congregado ao povo: expressão que acompanha a morte de Jacó.",
+      "referencias": [
+        {
+          "ref": "Gênesis 23:17–20",
+          "explicacao": "Documenta narrativamente a compra que Jacó menciona."
+        },
+        {
+          "ref": "Gênesis 50:12–13",
+          "explicacao": "Mostra os filhos cumprindo exatamente o pedido sobre a sepultura."
+        }
+      ]
+    },
+    "0-49-0": {
+      "identificacao": "Gênesis 50:1–14 — O Sepultamento de Jacó",
+      "explicacao": "José chora, beija o pai e determina que médicos embalsamem o corpo. O relato distingue o período de preparação e os dias em que os egípcios lamentam Jacó. A dignidade da despedida envolve afeição pessoal e reconhecimento público.\n\nJosé pede autorização para cumprir o juramento de sepultar o pai em Canaã e promete voltar. Faraó consente, e um grande cortejo acompanha a família, enquanto crianças e rebanhos permanecem em Gósen. A viagem é funerária, não a saída definitiva do povo do Egito.\n\nO pranto na eira de Atade é notado pelos habitantes, e o corpo é levado à cova adquirida por Abraão. Os filhos cumprem a ordem e retornam ao Egito. A fidelidade aparece no cuidado com um compromisso assumido antes da morte; a esperança da terra é preservada sem antecipar o acontecimento futuro do êxodo.",
+      "contexto": "As instruções de Gênesis 49 encontram execução. A casa de Jacó permanece no Egito mesmo após levar o corpo a Canaã. A morte do pai abrirá ainda uma questão de confiança entre José e os irmãos.",
+      "aplicacao": "A expressão do luto não precisa ser apressada para demonstrar fé. Lágrimas, tempo e cuidado material acompanham a despedida. Cumprir promessas feitas a quem morreu também é uma forma de verdade. O relato permite valorizar práticas de cuidado sem transformar o embalsamamento ou a duração do lamento em obrigações religiosas gerais.",
+      "conceitos": "Luto público: reconhecimento coletivo da perda. Embalsamamento: preparação do corpo feita pelos médicos. Juramento cumprido: transporte e sepultamento conforme a palavra dada. Cortejo: grupo que acompanha a despedida.",
+      "referencias": [
+        {
+          "ref": "Gênesis 47:29–31",
+          "explicacao": "Registra o juramento de José que fundamenta a viagem."
+        },
+        {
+          "ref": "Gênesis 49:29–32",
+          "explicacao": "Especifica a sepultura e a memória familiar a serem respeitadas."
+        }
+      ]
+    },
+    "0-49-14": {
+      "identificacao": "Gênesis 50:15–21 — José Perdoa Seus Irmãos",
+      "explicacao": "Após a morte de Jacó, os irmãos temem que José tenha apenas adiado a vingança. Enviam um pedido de perdão atribuído ao pai e depois se apresentam como servos. O narrador registra a mensagem, mas não oferece informação suficiente para decidir se essa ordem paterna foi formulada exatamente como eles dizem.\n\nJosé chora e pergunta se está no lugar de Deus. Recusa assumir o papel de juiz vingador e distingue as intenções: os irmãos quiseram o mal, mas Deus conduziu a história para conservar vidas. A providência não muda o nome da ação deles nem faz do pecado um bem necessário.\n\nA resposta inclui sustento para eles e seus filhos e palavras de consolo. O perdão ganha expressão em cuidado, não apenas em ausência de punição. A continuidade da família é preservada sem depender da presença do pai como barreira à violência. O texto encerra o conflito com uma afirmação de confiança e responsabilidade.",
+      "contexto": "A morte de Jacó testa a segurança da reconciliação iniciada em Gênesis 45. A memória da venda continua atuando nos irmãos. Antes de encerrar a vida de José, o livro esclarece sua postura diante do poder que possui.",
+      "aplicacao": "O medo de retaliação pode persistir mesmo depois de uma aproximação. A resposta de José une verdade sobre o mal e recusa de vingança. Essa postura não autoriza exigir de toda vítima convivência imediata ou ajuda material ao agressor; o caso mostra uma decisão livre de quem tem poder de responder. A aplicação chama a não usurpar o lugar de Deus nem usar cuidado como instrumento de ameaça.",
+      "conceitos": "Perdão: resposta que não retribui o mal com vingança. Providência: ação divina que conserva vida apesar da intenção humana. Lugar de Deus: autoridade que José recusa usurpar. Consolo: palavra acompanhada de compromisso de sustento.",
+      "referencias": [
+        {
+          "ref": "Gênesis 37:23–28",
+          "explicacao": "Apresenta a venda que José continua reconhecendo como mal."
+        },
+        {
+          "ref": "Gênesis 45:4–11",
+          "explicacao": "Antecede a interpretação providencial e a oferta de sustento à família."
+        }
+      ]
+    },
+    "0-49-21": {
+      "identificacao": "Gênesis 50:22–26 — A Morte de José",
+      "explicacao": "José permanece no Egito e acompanha gerações dos filhos de Efraim e Manassés. A notícia de vida prolongada e descendência situa seu fim dentro da continuidade familiar que ajudara a preservar. A autoridade política não é o único elemento destacado no encerramento.\n\nAo anunciar a própria morte, ele afirma que Deus visitará o povo e o fará subir à terra jurada a Abraão, Isaque e Jacó. A esperança depende da fidelidade de Deus, não da permanência de José. O juramento sobre transportar seus ossos liga o cuidado com sua memória ao futuro retorno.\n\nJosé morre, é embalsamado e colocado num caixão no Egito. O livro termina com uma promessa ainda aguardada, não com a posse plena da terra. O caixão marca a realidade da morte, enquanto a palavra sobre visitação mantém aberto o horizonte da ação divina. A história que começou com criação continua além da vida de seus personagens.",
+      "contexto": "A família foi preservada e o conflito entre irmãos recebeu resposta. O encerramento antecipa a ligação com Êxodo, onde a multiplicação e a saída do Egito serão desenvolvidas. O pedido de José mantém os patriarcas e a terra na memória do povo.",
+      "aplicacao": "Transmitir esperança à próxima geração inclui reconhecer a própria finitude. José não se apresenta como indispensável ao futuro. A aplicação chama a confiar na fidelidade de Deus além de resultados que podemos ver em vida e a cuidar de compromissos que ultrapassam nossa presença. Não se trata de prometer retorno geográfico individual, mas de ler a promessa particular que sustenta essa comunidade.",
+      "conceitos": "Visitação: intervenção futura de Deus anunciada por José. Juramento dos ossos: compromisso de transportar seus restos no retorno. Continuidade: vida das gerações que prosseguem. Esperança: confiança na promessa ainda não plenamente realizada.",
+      "referencias": [
+        {
+          "ref": "Êxodo 13:19",
+          "explicacao": "Narra Moisés levando os ossos de José em cumprimento do juramento."
+        },
+        {
+          "ref": "Hebreus 11:22",
+          "explicacao": "Retoma a ordem sobre os ossos como expressão da fé de José."
+        }
+      ]
+    }
+
 };
