@@ -34,67 +34,72 @@ th { color:var(--gold); font-weight:600; }
 <div class="resumo">
 <h2 style="margin-top:12px">Em poucas palavras</h2>
 <ul>
-<li>O aplicativo é <strong>gratuito, não tem anúncios, não rastreia você e não vende dados</strong>.</li>
-<li>Guardamos só o que o aplicativo precisa para funcionar: sua conta, seus favoritos, anotações, grifos e progresso.</li>
-<li>As perguntas feitas ao <strong>Assistente Bíblico</strong> são enviadas ao Google (Gemini). <strong>Não escreva dados pessoais nelas.</strong></li>
-<li>Você pode <strong>excluir sua conta e todos os seus dados</strong> a qualquer momento, dentro do próprio aplicativo.</li>
+<li>O aplicativo usa serviços de autenticação, sincronização e hospedagem para oferecer seus recursos.</li>
+<li>Quando você está autenticado, alguns dados podem ser sincronizados com o Supabase e também permanecer no aparelho.</li>
+<li>As perguntas enviadas ao Assistente Bíblico são encaminhadas ao Google Gemini. Nas conversas com histórico, perguntas e respostas podem ficar associadas à sua conta.</li>
+<li>Outros dados, como o Diário de Estudo e preferências, podem ficar no aparelho. O backup disponível é parcial e não é criptografado.</li>
 </ul>
 </div>
 
 <h2>1. Quem é o responsável</h2>
-<p>A Bíblia de Estudo LS é um aplicativo gratuito e sem fins lucrativos, criado para facilitar o estudo da Palavra de Deus. O responsável pelo tratamento dos dados é <strong>Luciano da Silva Pereira</strong>. Contato para qualquer assunto de privacidade: <a href="mailto:lusilvafs@gmail.com">lusilvafs@gmail.com</a>.</p>
+<p>A Bíblia de Estudo LS é um aplicativo gratuito e sem fins lucrativos, criado para facilitar o estudo da Palavra de Deus. O responsável pelo tratamento dos dados é <strong>Luciano da Silva Pereira</strong>. Contato para assuntos de privacidade: <a href="mailto:lusilvafs@gmail.com">lusilvafs@gmail.com</a>.</p>
 
 <h2>2. Quais dados tratamos e para quê</h2>
 <table>
-<tr><th>Dado</th><th>Para quê</th></tr>
-<tr><td><strong>E-mail e senha</strong> (ou, no login com Google, o e-mail e, se o Google informar, nome e foto)</td><td>Criar e proteger a sua conta. A senha é protegida pelo serviço de autenticação e não fica visível para nós.</td></tr>
-<tr><td><strong>Favoritos, anotações, grifos, progresso de leitura e dos planos</strong></td><td>Guardar o que você produz e sincronizar entre aparelhos.</td></tr>
-<tr><td><strong>Perguntas ao Assistente Bíblico</strong></td><td>Gerar a resposta. Também guardamos uma contagem diária de uso (identificador da conta, dia e número de perguntas) para aplicar o limite de 10 perguntas por dia.</td></tr>
-<tr><td><strong>Denúncias de respostas</strong> (a pergunta, a resposta e o motivo que você escolher)</td><td>Melhorar o Assistente e corrigir respostas inadequadas. Só existem se você tocar em &ldquo;Reportar&rdquo;.</td></tr>
-<tr><td><strong>Dados que ficam só no seu aparelho</strong>: sequência de leitura, estatísticas, temas e passagens do Diário de Estudo, configurações de voz, letra e versão, horário do lembrete</td><td>Fazer o aplicativo funcionar do seu jeito. Esses dados <strong>não saem do aparelho</strong>, a não ser que você gere um arquivo de backup.</td></tr>
-<tr><td><strong>Dados técnicos de conexão</strong>, como o endereço IP</td><td>Os serviços que usamos (Supabase, Google e GitHub) podem registrá-los por segurança e para funcionar, como acontece em qualquer serviço na internet.</td></tr>
+<tr><th>Dado</th><th>Onde pode ficar e para quê</th></tr>
+<tr><td><strong>Cadastro e login por e-mail</strong>: e-mail e senha informados para criar ou acessar a conta; <strong>login Google</strong>: código de autorização retornado ao endereço de retorno do OAuth</td><td>O Supabase Auth gerencia o cadastro e o login por e-mail e senha. No login Google, o cliente solicita ao Supabase Auth que inicie o fluxo OAuth com PKCE. Após a autorização no Google, o cliente recebe e processa o código retornado ao endereço de retorno e conclui, por meio do Supabase Auth, a troca desse código por uma sessão. O aplicativo usa os dados da sessão necessários para manter o usuário autenticado; não solicita nem recebe a senha da conta Google.</td></tr>
+<tr><td><strong>Favoritos e anotações, grifos, posição de leitura e dias concluídos dos planos</strong></td><td>Quando você está autenticado, esses dados são sincronizados com sua conta no Supabase. O aplicativo também mantém cópias locais para permitir o uso dos recursos no aparelho; portanto, alguns dados existem nas duas modalidades.</td></tr>
+<tr><td><strong>Sequência e estatísticas de leitura; planos iniciados ou parcialmente concluídos</strong></td><td>São mantidos no aparelho. A posição atual de leitura e os dias de plano já concluídos são categorias separadas e podem ser sincronizadas com a conta conforme descrito acima.</td></tr>
+<tr><td><strong>Diário de Estudo, preferências, lembretes, esboços de ministração e contas lembradas</strong></td><td>São usados para manter recursos e escolhas disponíveis no aparelho. A localização pode variar conforme o recurso; alguns dados podem permanecer no dispositivo após sair da conta ou solicitar sua exclusão.</td></tr>
+<tr><td><strong>Uso do Assistente Bíblico</strong>: perguntas enviadas e, nas conversas com histórico, mensagens e respostas associadas à conta; identificador da conta, data e contagem diária de uso</td><td>Processar pedidos de estudo, manter o histórico quando usado e aplicar o limite diário. A regra definida para o produto é de até 10 perguntas por usuário autenticado, por dia civil de Brasília (UTC−3). A configuração vigente do Assistente ainda pode não refletir essa regra; o limite efetivamente aplicado é o informado pelo próprio recurso.</td></tr>
+<tr><td><strong>Denúncias de respostas</strong>: pergunta, resposta, motivo escolhido e identificador da conta</td><td>Permitir a análise de uma resposta reportada e apoiar a melhoria do Assistente. A denúncia é enviada quando você escolhe a opção “Reportar”.</td></tr>
+<tr><td><strong>Dados técnicos de conexão</strong></td><td>Ao acessar serviços pela internet, informações técnicas da conexão, que podem incluir endereço IP, podem ser processadas pelos serviços envolvidos. O aplicativo não define os prazos de registro desses fornecedores.</td></tr>
 </table>
-<p>As explicações de versículos e capítulos geradas pelo Assistente ficam guardadas para todos os usuários e <strong>não têm nome nem e-mail</strong> associados.</p>
+<p>Nas conversas com histórico, perguntas e respostas podem ficar associadas à conta. A explicação pontual de um versículo ou trecho também envia ao serviço de IA o texto necessário para responder ao pedido. Não afirmamos que todo o histórico seja anônimo ou compartilhado entre usuários.</p>
 
 <h2>3. Com quem os dados são compartilhados</h2>
 <ul>
-<li><strong>Supabase</strong>: autenticação e banco de dados. Os servidores ficam nos Estados Unidos (região de Ohio). Cada pessoa só consegue acessar os próprios dados, por regras de segurança do banco.</li>
-<li><strong>Google</strong>: o serviço Gemini processa as perguntas do Assistente, e o login com Google, quando você o escolhe, passa pelo Google. O aplicativo usa uma biblioteca do Firebase (do Google) apenas para obter a credencial do login com Google, que é entregue ao Supabase.</li>
-<li><strong>GitHub</strong>: hospeda o site do aplicativo e esta página.</li>
+<li><strong>Supabase</strong>: autenticação, banco de dados e processamento de funções usadas pelo aplicativo. O projeto está hospedado na região Ohio, nos Estados Unidos.</li>
+<li><strong>Google</strong>: participa do login Google como provedor OAuth e recebe, por meio da função do Supabase, as perguntas e os trechos enviados ao Assistente Bíblico para gerar respostas com o Gemini. Quando você escolhe uma busca externa, o texto de pesquisa ou o trecho selecionado pode ser enviado ao serviço de busca correspondente.</li>
+<li><strong>GitHub</strong>: hospeda o site e esta página. Informações técnicas podem ser processadas ao carregar o site, de acordo com as práticas do provedor.</li>
+<li><strong>Serviço de voz do aparelho ou navegador</strong>: a leitura em voz alta usa a síntese de fala disponível no Android ou no navegador. O processamento pode depender da voz e do serviço configurados no dispositivo.</li>
 </ul>
-<p>Não vendemos seus dados, não os usamos para publicidade e não os compartilhamos com outras empresas além das citadas acima.</p>
+<p>Os fornecedores podem processar dados técnicos necessários ao funcionamento de seus serviços. Os dados enviados dependem do recurso que você escolher usar.</p>
 
 <h2>4. Assistente Bíblico e inteligência artificial</h2>
 <ul>
 <li>As respostas são geradas por inteligência artificial e <strong>podem conter erros</strong>. Confira sempre na Bíblia.</li>
-<li>Usamos o plano gratuito da API do Gemini. Pelos termos desse plano, <strong>o Google pode usar o que é enviado e as respostas para melhorar seus produtos, e pessoas podem revisar esse conteúdo</strong>. Por isso, <strong>não escreva nomes, endereços, dados de saúde, de outras pessoas ou qualquer informação sensível</strong> nas perguntas.</li>
-<li>Se uma resposta for ofensiva ou incorreta, toque em &ldquo;Reportar&rdquo; embaixo dela.</li>
+<li>As perguntas e os textos incluídos no pedido são enviados ao Google Gemini por uma função do Supabase. O histórico das conversas pode ser armazenado no Supabase associado à conta. Não inclua informações pessoais ou sensíveis que não sejam necessárias ao pedido.</li>
+<li>O tratamento de conteúdo pelo Google depende dos termos e das configurações aplicáveis ao serviço. Não afirmamos nesta política que o conteúdo será usado para treinamento, melhoria de modelos ou revisão humana.</li>
+<li>Se uma resposta for ofensiva ou incorreta, você pode tocar em “Reportar”. A denúncia pode incluir a pergunta, a resposta, o motivo escolhido e o identificador da conta.</li>
 </ul>
 
 <h2>5. Transferência internacional</h2>
-<p>Como os servidores do Supabase e do Google ficam fora do Brasil, seus dados são transferidos para outros países. Isso é necessário para o funcionamento do aplicativo. Ao usar a conta ou o Assistente, você concorda com essa transferência.</p>
+<p>O projeto Supabase usado pelo aplicativo está hospedado na região Ohio, nos Estados Unidos. Outros fornecedores podem processar dados em suas próprias infraestruturas. Não atribuímos aqui um país ou região a esses processamentos sem confirmação. A localização, os contratos aplicáveis e as salvaguardas de cada serviço dependem das configurações e condições vigentes do fornecedor.</p>
 
-<h2>6. Por quanto tempo guardamos</h2>
-<p>Enquanto a sua conta existir. Quando você a exclui, são apagados definitivamente: a conta, os favoritos e anotações, os grifos, o progresso de leitura e dos planos, o contador de uso do Assistente e as denúncias que você enviou. Veja como em <a href="excluir-conta.html">Como excluir sua conta</a>.</p>
+<h2>6. Retenção e solicitação de exclusão</h2>
+<p>O aplicativo permite solicitar a exclusão da conta pelo Perfil. A solicitação é encaminhada à função remota <code>excluir-conta</code>. O aplicativo também oferece a exclusão de conversas individuais no histórico. A conclusão e o alcance da exclusão dependem do processamento dos serviços envolvidos. Esta política não promete a remoção imediata ou definitiva de todos os registros técnicos, logs, backups ou cópias mantidas por fornecedores.</p>
+<p>Dados e preferências armazenados no aparelho podem permanecer após a solicitação de exclusão da conta. A remoção desses dados locais é separada da exclusão da conta e pode exigir limpar os dados do aplicativo ou desinstalá-lo. Os prazos de retenção de cada serviço externo seguem as informações e condições próprias desses serviços.</p>
+<p>Para instruções sobre a solicitação, consulte <a href="excluir-conta.html">Como excluir sua conta</a> ou fale com o contato de privacidade indicado nesta página.</p>
 
-<h2>7. Seus direitos</h2>
-<p>Pela Lei Geral de Proteção de Dados (LGPD), você pode pedir a confirmação de que tratamos seus dados, acesso a eles, correção, eliminação, portabilidade e informação sobre com quem os compartilhamos, além de retirar seu consentimento. No aplicativo, você mesmo pode <strong>exportar seus dados</strong> (Ajustes &rarr; Backup) e <strong>excluir sua conta</strong> (Perfil). Para qualquer pedido, escreva para <a href="mailto:lusilvafs@gmail.com">lusilvafs@gmail.com</a>.</p>
+<h2>7. Seus direitos e backup</h2>
+<p>Você pode encaminhar uma solicitação pelo contato de privacidade indicado nesta página. O pedido será analisado conforme os direitos aplicáveis ao titular e a legislação, incluindo confirmação da existência de tratamento, acesso, correção, anonimização, bloqueio ou eliminação quando cabíveis, portabilidade, informação sobre compartilhamento e possibilidade de revogar consentimento quando essa for a base aplicável. Quando houver decisão tomada unicamente com base em tratamento automatizado que afete seus interesses, você também pode solicitar sua revisão, nos casos previstos pela legislação. O envio de uma solicitação não implica atendimento automático; não há nesta página um prazo de resposta definido.</p>
+<p>Em Ajustes &rarr; Backup, o aplicativo permite exportar parte dos dados: favoritos e anotações, grifos, progresso de planos e um resumo da sequência de leitura. Esse arquivo não inclui o histórico do Assistente, denúncias, sessão de autenticação nem todos os dados do aplicativo. O arquivo JSON não é criptografado; guarde-o em local seguro e tenha cuidado ao compartilhá-lo.</p>
 
-<h2>8. Permissões do aplicativo no Android</h2>
+<h2>8. Recursos e permissões no Android</h2>
 <ul>
-<li><strong>Internet e estado da rede</strong>: entrar na conta, sincronizar e usar o Assistente.</li>
-<li><strong>Notificações</strong>: o lembrete diário de leitura, que é agendado no próprio aparelho.</li>
-<li><strong>Alarmes e lembretes</strong>: autorização do Android para o lembrete diário chegar na hora que você escolheu.</li>
-<li><strong>Serviço em primeiro plano e manter o aparelho acordado</strong>: continuar a narração em áudio com a tela apagada.</li>
-<li><strong>Receber o aviso de reinício</strong>: recolocar o lembrete diário depois que o aparelho é ligado de novo.</li>
+<li><strong>Internet</strong>: necessária para autenticação, sincronização e uso do Assistente.</li>
+<li><strong>Notificações</strong>: no Android, o lembrete diário é agendado localmente no aparelho e pode exigir autorização de notificações.</li>
+<li><strong>Alarmes e lembretes</strong>: algumas configurações do Android podem ser necessárias para entregar um lembrete no horário selecionado.</li>
+<li><strong>Reprodução de áudio</strong>: a narração pode usar serviço de reprodução em primeiro plano para continuar com o aplicativo em segundo plano.</li>
 </ul>
-<p>O aplicativo não pede acesso à localização, aos contatos, à câmera, ao microfone nem às suas fotos.</p>
+<p>As permissões podem variar conforme a versão do Android, os plugins incluídos e o recurso utilizado. A leitura em voz alta usa síntese de fala; o aplicativo não precisa gravar sua voz para esse recurso.</p>
 
 <h2>9. Segurança</h2>
-<p>A comunicação com os servidores usa conexão protegida (HTTPS) e cada conta só acessa os próprios dados. Nenhum sistema é totalmente seguro, mas nos esforçamos para proteger suas informações. O arquivo de backup que você gera <strong>não é criptografado</strong>: guarde-o em local seguro.</p>
+<p>As conexões de autenticação e Assistente examinadas usam HTTPS. O acesso aos dados depende das configurações dos serviços e controles de conta aplicáveis; nenhum sistema pode ter segurança absoluta. O arquivo JSON de backup <strong>não é criptografado</strong>: guarde-o em local seguro.</p>
 
 <h2>10. Crianças</h2>
-<p>O aplicativo não é direcionado a crianças menores de 13 anos e não coleta intencionalmente dados delas. Se você é responsável por uma criança que criou uma conta, escreva para nós e a excluiremos.</p>
+<p>O aplicativo não foi projetado para crianças menores de 13 anos e não possui verificação de idade no cadastro. Se você tiver dúvidas sobre dados de uma criança, entre em contato pelo endereço indicado nesta página para que a solicitação seja analisada.</p>
 
 <h2>11. Mudanças nesta política</h2>
 <p>Se esta política mudar, a nova versão será publicada nesta página, com a data de atualização no topo.</p>
