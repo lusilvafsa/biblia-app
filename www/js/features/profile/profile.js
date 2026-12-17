@@ -12,6 +12,7 @@ import {
   criarConta,
   entrar,
   entrarComGoogle,
+  observarEstadoOAuthGoogle,
   sair,
   excluirContaAtual,
   observarUsuario,
@@ -25,10 +26,11 @@ const BADGES = [
   { icon: icons.prayer, name: 'Guerreiro de Oração', unlocked: true },
   { icon: icons.badgeDouble, name: 'Estudioso da Bíblia', unlocked: false },
   { icon: icons.badgeQuiz, name: 'Mestre do Quiz', unlocked: false },
-  { icon: icons.badgeFull, name: 'Bíblia Completa', unlocked: false },
+  { icon: icons.bibleNav, name: 'Bíblia Completa', unlocked: false },
 ];
 
 let currentContainer = null;
+let authModalOAuthUnsubscribe = null;
 
 function escapeHtml(value) {
   return String(value ?? '')
@@ -46,8 +48,8 @@ function accountTemplate(user = null) {
     return `
       <div class="section-title">Minha Conta</div>
 
-      <div class="menu-item" style="margin-bottom:16px;">
-        <div class="menu-icon">👤</div>
+      <div class="menu-item profile-account-summary" style="margin-bottom:16px;">
+        <div class="menu-icon" aria-hidden="true">${icons.profile}</div>
         <div class="menu-title">
           ${escapeHtml(user.email || 'Usuário')}
         </div>
@@ -108,8 +110,8 @@ function accountTemplate(user = null) {
   return `
     <div class="section-title">Minha Conta</div>
 
-    <div class="menu-item" style="margin-bottom:16px;">
-      <div class="menu-icon">👤</div>
+    <div class="menu-item profile-account-summary" style="margin-bottom:16px;">
+      <div class="menu-icon" aria-hidden="true">${icons.profile}</div>
       <div class="menu-title">Sincronize seus dados</div>
       <div class="menu-desc">
         Entre ou crie uma conta para sincronizar
@@ -236,7 +238,7 @@ function template(user = null) {
     { icon: icons.prayer, name: 'Guerreiro de Oração', unlocked: prayerCount >= 5 },
     { icon: icons.badgeDouble, name: 'Estudioso da Bíblia', unlocked: readVersesCount >= 50 },
     { icon: icons.badgeQuiz, name: 'Mestre do Quiz', unlocked: perfectQuizCount >= 1 },
-    { icon: icons.badgeFull, name: 'Bíblia Completa', unlocked: readVersesCount >= 31100 },
+    { icon: icons.bibleNav, name: 'Bíblia Completa', unlocked: readVersesCount >= 31100 },
   ] : [];
 
   const badgesHtml = statsState.ok
@@ -266,7 +268,7 @@ function template(user = null) {
     ${accountTemplate(user)}
 
     <div class="streak-banner">
-      <div class="streak-flame">${icons.bible}</div>
+      <div class="streak-flame">${icons.bibleNav}</div>
       <div class="streak-info">
         <h4>Sequência de leitura de ${streakDisplay} dias</h4>
         <p>Melhor: ${bestStreakDisplay} dias</p>
@@ -301,7 +303,7 @@ function template(user = null) {
         class="menu-item profile-action-item"
         id="btnProfileBible"
       >
-        <div class="menu-icon">${icons.bible}</div>
+        <div class="menu-icon">${icons.bibleNav}</div>
         <div class="menu-title">${readVersesDisplay}</div>
         <div class="menu-desc">Versículos lidos</div>
       </button>
@@ -321,7 +323,7 @@ function template(user = null) {
         class="menu-item profile-action-item"
         id="btnProfileMarcadores"
       >
-        <div class="menu-icon">📚</div>
+        <div class="menu-icon">${icons.bookmark}</div>
         <div class="menu-title">${favoritesCount}</div>
         <div class="menu-desc">Meus Marcadores</div>
       </button>
@@ -342,7 +344,13 @@ function createAuthModal({
     'bibliaAuthModal'
   );
 
-  if (old) old.remove();
+  if (old) {
+    if (authModalOAuthUnsubscribe) {
+      authModalOAuthUnsubscribe();
+      authModalOAuthUnsubscribe = null;
+    }
+    old.remove();
+  }
 
   const isCreate = mode === 'create';
 
@@ -584,6 +592,14 @@ function createAuthModal({
 
   document.body.appendChild(modal);
 
+  const closeAuthModal = () => {
+    if (authModalOAuthUnsubscribe) {
+      authModalOAuthUnsubscribe();
+      authModalOAuthUnsubscribe = null;
+    }
+    modal.remove();
+  };
+
   const emailInput =
     modal.querySelector('#bibliaAuthEmail');
 
@@ -612,7 +628,7 @@ function createAuthModal({
         const currentEmail =
           emailInput.value.trim();
 
-        modal.remove();
+        closeAuthModal();
 
         createAuthModal({
           mode: nextMode,
@@ -628,6 +644,40 @@ function createAuthModal({
 
   const errorBox =
     modal.querySelector('#bibliaAuthError');
+
+  authModalOAuthUnsubscribe = observarEstadoOAuthGoogle((state) => {
+    if (!modal.isConnected) {
+      if (authModalOAuthUnsubscribe) {
+        authModalOAuthUnsubscribe();
+        authModalOAuthUnsubscribe = null;
+      }
+      return;
+    }
+
+    if (state.status === 'processing') {
+      googleLogin.disabled = true;
+      googleLogin.textContent = 'Finalizando login...';
+      return;
+    }
+
+    if (state.status === 'authenticated') {
+      closeAuthModal();
+      renderCurrentUser();
+      showMessage('Login com Google realizado com sucesso.');
+      return;
+    }
+
+    if (state.status === 'cancelled' || state.status === 'error') {
+      googleLogin.disabled = false;
+      googleLogin.innerHTML =
+        '<img src="./assets/icons/google.svg" width="18" height="18" alt="Google" style="vertical-align:middle;margin-right:8px;"> Continuar com Google';
+
+      errorBox.textContent = state.status === 'cancelled'
+        ? 'Login com Google cancelado. Você pode tentar novamente.'
+        : 'Não foi possível concluir o login com Google. Tente novamente.';
+      errorBox.style.display = 'block';
+    }
+  });
 
   togglePassword.addEventListener(
     'click',
@@ -664,7 +714,7 @@ function createAuthModal({
         // Não anunciar sucesso nem fechar o modal antes do retorno do Google.
         if (!usuario) return;
 
-        modal.remove();
+        closeAuthModal();
         renderCurrentUser();
 
         showMessage(
@@ -702,16 +752,6 @@ function createAuthModal({
         ) {
           message =
             'Este e-mail já possui uma conta usando outro método de login.';
-        } else if (
-          error.code === 'auth/unauthorized-domain'
-        ) {
-          message =
-            'Este endereço do aplicativo ainda não está autorizado no Firebase.';
-        } else if (
-          error.code === 'auth/operation-not-allowed'
-        ) {
-          message =
-            'O login com Google ainda não está habilitado no Firebase.';
         }
 
         errorBox.textContent = message;
@@ -722,7 +762,7 @@ function createAuthModal({
 
   cancel.addEventListener(
     'click',
-    () => modal.remove()
+    () => closeAuthModal()
   );
 
   submit.addEventListener(
@@ -771,7 +811,7 @@ function createAuthModal({
           );
         }
 
-        modal.remove();
+        closeAuthModal();
 
         renderCurrentUser();
 
