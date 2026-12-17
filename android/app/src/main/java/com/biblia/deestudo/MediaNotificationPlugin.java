@@ -85,6 +85,61 @@ public class MediaNotificationPlugin extends Plugin {
     }
 
     @PluginMethod
+    public void startTitleStudyNarration(PluginCall call) {
+        String title = call.getString("title", "Estudo bíblico");
+        String artist = call.getString("artist", "Bíblia de Estudo LS");
+        Double rate = call.getDouble("rate", 0.85);
+        String voiceName = call.getString("voiceName", "");
+        String sessionId = call.getString("sessionId", "");
+        Integer studyOrdinal = call.getInt("studyOrdinal");
+        String studyKey = call.getString("studyKey", "");
+        String versionId = call.getString("versionId", "");
+        Integer startSegmentIndex = call.getInt("startSegmentIndex", 0);
+
+        java.util.ArrayList<String> segmentos = new java.util.ArrayList<>();
+        try {
+            org.json.JSONArray arr = call.getArray("segments");
+            if (arr != null) {
+                for (int i = 0; i < arr.length(); i++) {
+                    segmentos.add(arr.getString(i));
+                }
+            }
+
+        } catch (Exception e) {
+            call.reject("Segmentos do estudo inválidos: " + e.getMessage());
+            return;
+        }
+
+        boolean nativeProgressive = studyOrdinal != null && studyOrdinal.intValue() >= 0 &&
+                !studyKey.isEmpty() && !versionId.isEmpty();
+        if (!nativeProgressive && segmentos.isEmpty()) {
+            call.reject("Nenhum segmento para narrar");
+            return;
+        }
+
+        Intent intent = new Intent(getContext(), MediaNotificationService.class);
+        intent.setAction(MediaNotificationService.ACTION_START_NARRATION);
+        intent.putExtra(MediaNotificationService.EXTRA_TITLE, title);
+        intent.putExtra(MediaNotificationService.EXTRA_ARTIST, artist);
+        if (!nativeProgressive) intent.putStringArrayListExtra(MediaNotificationService.EXTRA_VERSES, segmentos);
+        intent.putExtra(MediaNotificationService.EXTRA_START_INDEX,
+                nativeProgressive ? startSegmentIndex.intValue() : 0);
+        intent.putExtra(MediaNotificationService.EXTRA_RATE, rate.floatValue());
+        intent.putExtra(MediaNotificationService.EXTRA_VOICE, voiceName);
+        intent.putExtra(MediaNotificationService.EXTRA_QUEUE_TYPE, "title-study");
+        intent.putExtra(MediaNotificationService.EXTRA_SESSION_ID, sessionId);
+        if (nativeProgressive) {
+            intent.putExtra(MediaNotificationService.EXTRA_STUDY_ORDINAL, studyOrdinal.intValue());
+            intent.putExtra(MediaNotificationService.EXTRA_STUDY_KEY, studyKey);
+            intent.putExtra(MediaNotificationService.EXTRA_VERSION_ID, versionId);
+        }
+
+        isNarrating = true;
+        enviarAoServico(intent, true);
+        call.resolve();
+    }
+
+    @PluginMethod
     public void pauseNarration(PluginCall call) {
         Intent intent = new Intent(getContext(), (Class<?>) MediaNotificationService.class);
         intent.setAction(MediaNotificationService.ACTION_PAUSE);
