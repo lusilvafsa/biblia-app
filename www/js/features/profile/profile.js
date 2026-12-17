@@ -1312,12 +1312,10 @@ export const profilePage = {
 const sincronizacoesEmAndamento = new Set();
 
 async function sincronizarDadosDaConta(user) {
-  if (!user?.id || sincronizacoesEmAndamento.has(user.id)) {
-    return;
-  }
+  if (!user?.id || sincronizacoesEmAndamento.has(user.id)) return;
 
   if (typeof navigator !== 'undefined' && !navigator.onLine) {
-    console.log('[Cloud Sync] Sem internet. Sincronização adiada.');
+    console.info('[Cloud Sync] Sem internet; alterações locais aguardam reconexão.');
     return;
   }
 
@@ -1325,42 +1323,50 @@ async function sincronizarDadosDaConta(user) {
   sincronizacoesEmAndamento.add(userId);
 
   try {
-    // Favoritos: o retorno atual não confirma o envio remoto.
     try {
-      const resultado = await favoritesRepository.syncWithCloud(user);
-
-      if (resultado === null) {
-        console.warn('[Cloud Sync] Favoritos: armazenamento local protegido.');
-      } else {
-        console.info('[Cloud Sync] Favoritos processados; envio remoto não confirmado.');
+      const result = await favoritesRepository.syncWithCloud(user, true);
+      if (result?.synchronized !== true) {
+        if (result?.reason === 'offline') {
+          console.info('[Cloud Sync] Favoritos aguardam reconexão.');
+        } else {
+          console.warn('[Cloud Sync] Favoritos não sincronizados:', result?.reason || 'resultado inválido');
+          toast.error('Não foi possível sincronizar favoritos; os dados locais foram preservados.');
+        }
       }
     } catch (error) {
       console.error('[Cloud Sync] Falha nos favoritos:', error);
-      toast.error('Não foi possível processar os favoritos.');
+      toast.error('Não foi possível sincronizar favoritos; os dados locais foram preservados.');
     }
 
-    // Progresso: o repositório retorna os dados, não um status de sincronização.
     try {
-      await progressRepository.syncWithCloud(user);
-      console.info('[Cloud Sync] Rotina de progresso executada; envio remoto não confirmado.');
+      const result = await progressRepository.syncWithCloud(user, true);
+      if (result?.synchronized !== true) {
+        const reason = result?.reason;
+        if (reason === 'offline') {
+          console.info('[Cloud Sync] Progresso aguarda reconexão.');
+        } else if (reason === 'conflito_sem_data_local') {
+          toast.info('Há um conflito no progresso. Seu progresso local foi preservado.');
+        } else {
+          console.warn('[Cloud Sync] Progresso não sincronizado:', reason || 'resultado inválido');
+          toast.error('Não foi possível sincronizar o progresso; o valor local foi preservado.');
+        }
+      }
     } catch (error) {
       console.error('[Cloud Sync] Falha no progresso:', error);
-      toast.error('Não foi possível processar o progresso de leitura.');
+      toast.error('Não foi possível sincronizar o progresso; o valor local foi preservado.');
     }
 
-    // Grifos: o retorno atual não distingue sucesso de falha remota.
     try {
       await highlightRepository.syncWithCloud(user);
-      console.info('[Cloud Sync] Rotina de grifos executada; envio remoto não confirmado.');
+      console.info('[Cloud Sync] Rotina de grifos executada; resultado remoto não informado pelo repositório.');
     } catch (error) {
       console.error('[Cloud Sync] Falha nos grifos:', error);
       toast.error('Não foi possível processar os grifos.');
     }
 
-    // Planos: o retorno atual não confirma o envio remoto.
     try {
       await planProgressRepository.syncWithCloud(user);
-      console.info('[Cloud Sync] Rotina de planos executada; envio remoto não confirmado.');
+      console.info('[Cloud Sync] Rotina de planos executada; resultado remoto não informado pelo repositório.');
     } catch (error) {
       console.error('[Cloud Sync] Falha nos planos:', error);
       toast.error('Não foi possível processar os planos.');
