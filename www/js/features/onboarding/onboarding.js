@@ -1,6 +1,7 @@
 // Tour de boas-vindas e "Novidades". Quem abre o app pela primeira vez vê o
 // tour completo; quem já viu uma versão anterior vê só o que é novo, uma vez.
 import { getItem, setItem, STORAGE_KEYS } from '../../utils/storage.js';
+import { icons } from '../../components/icons.js';
 
 const VERSAO_ATUAL = 2;
 const CHAVE_VERSAO = 'biblia:onboarding-version';
@@ -27,7 +28,7 @@ const STEPS = [
   },
   {
     desde: 1,
-    icon: '✨',
+    icon: icons.angel,
     title: 'Assistente Bíblico',
     text: 'Peça explicações de versículos e capítulos inteiros, e gere esboços de ministração com IA. Há um limite de perguntas por dia, mostrado na tela.',
   },
