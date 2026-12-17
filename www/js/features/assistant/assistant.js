@@ -1,4 +1,5 @@
 import { icons } from '../../components/icons.js';
+import { observarAutoAlturaTextarea, submeterNoEnter } from '../../utils/textareaAutoGrow.js';
 import { supabase } from '../../supabaseClient.js';
 import {
   aguardarAuthInicial,
@@ -119,7 +120,7 @@ function template() {
           <textarea
             id="assistantInput"
             class="assistant-input"
-            rows="3"
+            rows="2"
             maxlength="8000"
             placeholder="Digite sua pergunta..."
             autocomplete="off"
@@ -141,6 +142,10 @@ function template() {
                 alt=""
                 aria-hidden="true"
               />
+              <svg class="assistant-send-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 2 11 13" />
+                <path d="m22 2-7 20-4-9-9-4 20-7Z" />
+              </svg>
             </button>
           </div>
         </form>
@@ -574,6 +579,7 @@ async function enviarPergunta({
   pergunta,
   messagesEl,
   input,
+  ajustarAlturaPergunta,
   sendButton,
   statusEl,
   usoEl,
@@ -612,6 +618,7 @@ async function enviarPergunta({
   }
 
   input.value = '';
+  ajustarAlturaPergunta();
   input.disabled = true;
   sendButton.disabled = true;
   statusEl.textContent = 'Salvando conversa...';
@@ -750,6 +757,8 @@ export const assistantPage = {
     const historyList = container.querySelector('#assistantHistoryList');
 
     if (!messagesEl || !form || !input || !sendButton || !statusEl) return;
+
+    const ajustarAlturaPergunta = observarAutoAlturaTextarea(input);
 
     let usoEl = null;
 
@@ -895,6 +904,7 @@ export const assistantPage = {
         state.persistenciaAviso = '';
         restaurarBoasVindas(messagesEl);
         input.value = '';
+        ajustarAlturaPergunta();
         statusEl.textContent = 'Nova conversa pronta.';
         input.focus();
       });
@@ -908,6 +918,7 @@ export const assistantPage = {
         pergunta: input.value,
         messagesEl,
         input,
+        ajustarAlturaPergunta,
         sendButton,
         statusEl,
         usoEl,
@@ -921,10 +932,7 @@ export const assistantPage = {
     input.addEventListener('keydown', (event) => {
       if (!isCurrent()) return;
 
-      if (event.key === 'Enter' && !event.shiftKey) {
-        event.preventDefault();
-        form.requestSubmit();
-      }
+      submeterNoEnter(event, form);
     });
 
     container.querySelectorAll('[data-suggestion]').forEach((button) => {
@@ -937,6 +945,7 @@ export const assistantPage = {
         if (!sugestao) return;
 
         input.value = sugestao;
+        ajustarAlturaPergunta();
         input.focus();
       });
     });
