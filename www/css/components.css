@@ -2570,9 +2570,14 @@
   max-height: 40px !important;
 }
 
-/* Aumenta o desenho (emoji) do botão de estudo do capítulo */
-.read-toolbar #btnExplainChapter {
-  font-size: 20px !important;
+/* Ícone compartilhado do Assistente Bíblico no botão de estudo do capítulo */
+.read-toolbar #btnExplainChapter .assistant-angel-image {
+  display: block;
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+  border-radius: 50%;
 }
 
 /* Reduz somente o desenho do raio (velocidade), mantendo o botão do mesmo tamanho */
@@ -3073,6 +3078,12 @@ img.icon-glyph {
 .selection-toolbar .sel-ico svg {
   width: 28px !important;
   height: 28px !important;
+}
+.selection-toolbar .sel-ico .assistant-angel-image {
+  width: 28px;
+  height: 28px;
+  object-fit: cover;
+  border-radius: 50%;
 }
 
 

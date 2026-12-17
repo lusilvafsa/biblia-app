@@ -183,7 +183,7 @@ function template() {
           ⚡ <span id="btnSpeedLabel" aria-hidden="true"></span>
         </button>
         <button class="tool-btn" id="btnSleep" title="Temporizador para dormir" aria-label="Temporizador para dormir">🌙</button>
-        <button class="tool-btn" id="btnExplainChapter" title="Estudo do capitulo com IA" aria-label="Pedir estudo do capitulo ao Assistente">✨</button>
+        <button class="tool-btn assistant-chapter-btn" id="btnExplainChapter" title="Estudo do capitulo com IA" aria-label="Pedir estudo do capitulo ao Assistente">${icons.angel}</button>
       </div>
     </div>
     <div id="readContent" class="read-content"></div>

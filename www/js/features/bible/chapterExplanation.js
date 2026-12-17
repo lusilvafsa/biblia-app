@@ -43,7 +43,7 @@ export function showChapterExplanation({ bookName, chapterNumber, bookIndex, cha
     <div class="verse-explain-panel" role="dialog" aria-modal="true" aria-label="Estudo de ${ref}">
       <div class="verse-explain-handle"></div>
       <button class="verse-explain-close" id="btnCloseChapterExplain" aria-label="Fechar">${icons.close}</button>
-      <div class="verse-explain-ref">✨ Estudo de ${ref}</div>
+      <div class="verse-explain-ref"><span class="ministry-ai-icon">${icons.angel}</span> Estudo de ${ref}</div>
       <div id="chapterExplainResult"><p>Consultando o Assistente Bíblico...</p></div>
     </div>
   `;

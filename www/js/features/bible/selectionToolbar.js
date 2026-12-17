@@ -80,7 +80,7 @@ export function attachSelectionToolbar(containerEl, { onShare, onExplain, onNarr
         ? { icon: '📓', label: 'Diário', handler: () => onDiary(context) }
         : null,
       { icon: icons.share, label: 'Compartilhar', handler: abrirSubmenu },
-      temVersiculo ? null : { icon: '✨', label: 'Explicar', handler: onExplain },
+      temVersiculo ? null : { icon: icons.angel, label: 'Explicar', handler: onExplain },
     ].filter(Boolean);
 
     actions.forEach(({ icon, label, handler }) => {
