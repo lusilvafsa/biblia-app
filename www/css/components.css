@@ -4899,3 +4899,119 @@ img.icon-glyph {
 .read-history-card:last-child {
   margin-bottom: 0;
 }
+
+/* Avatares do Assistente no tema claro: moldura creme e recorte circular. */
+[data-theme="light"] .assistant-page .assistant-message-avatar {
+  box-sizing: border-box;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+[data-theme="light"] .assistant-page .assistant-message-avatar .assistant-angel-image {
+  content: url("../assets/icons/assistant-angel-gold.png");
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+/* Paleta clara da caixa do Assistente Bíblico. */
+[data-theme="light"] .assistant-page .assistant-intro {
+  color: #1a2744;
+  background: linear-gradient(155deg, #fffdf8, #f4eee3);
+  border-color: rgba(26, 39, 68, 0.13);
+  box-shadow: 0 8px 24px rgba(26, 39, 68, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+[data-theme="light"] .assistant-page .assistant-intro h3,
+[data-theme="light"] .assistant-page .assistant-message-role {
+  color: #8a6426;
+}
+
+[data-theme="light"] .assistant-page .assistant-message--bot {
+  color: #1a2744;
+  background: #fff8eb;
+  border-color: rgba(138, 100, 38, 0.28);
+  box-shadow: 0 2px 8px rgba(138, 100, 38, 0.07);
+}
+
+[data-theme="light"] .assistant-page .assistant-form {
+  background: #f8f4ec;
+  border-color: rgba(26, 39, 68, 0.16);
+  box-shadow: 0 2px 8px rgba(26, 39, 68, 0.05);
+}
+
+[data-theme="light"] .assistant-page .assistant-form:focus-within {
+  border-color: #8a6426;
+  box-shadow: 0 0 0 3px rgba(138, 100, 38, 0.18);
+}
+
+[data-theme="light"] .assistant-page .assistant-form .assistant-input {
+  color: #1a2744;
+  caret-color: #8a6426;
+  background: #fffdfa;
+  border-radius: 9px;
+}
+
+[data-theme="light"] .assistant-page .assistant-form .assistant-input::placeholder {
+  color: #596579;
+  opacity: 1;
+}
+
+[data-theme="light"] .assistant-page .assistant-form .assistant-input:focus {
+  border: 0;
+  outline: none;
+  box-shadow: none;
+}
+
+[data-theme="light"] .assistant-page .assistant-form .assistant-history-button {
+  color: #8a6426;
+}
+
+[data-theme="light"] .assistant-page .assistant-form .assistant-history-button--primary {
+  color: #8a6426;
+  background: rgba(138, 100, 38, 0.08);
+}
+
+[data-theme="light"] .assistant-page .assistant-form .assistant-history-button:focus-visible,
+[data-theme="light"] .assistant-page .assistant-form .btn-primary:focus-visible {
+  outline: 2px solid #8a6426;
+  outline-offset: 2px;
+}
+
+[data-theme="light"] .assistant-page .assistant-form .assistant-send-image {
+  display: none;
+}
+
+.assistant-page .assistant-form .btn-primary .assistant-send-svg {
+  display: none;
+}
+
+[data-theme="light"] .assistant-page .assistant-form .btn-primary .assistant-send-svg {
+  display: block;
+  width: 29px;
+  height: 29px;
+  fill: none;
+  stroke: #805d24;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Caixa de pergunta com altura automática, mantendo envio alinhado no mesmo grid. */
+.assistant-page .assistant-form {
+  grid-template-rows: minmax(56px, auto) auto;
+}
+
+.assistant-page .assistant-form .assistant-input {
+  min-height: 56px;
+  height: 56px;
+  max-height: 140px;
+  resize: none;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
