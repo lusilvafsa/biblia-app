@@ -1,7 +1,7 @@
 // Visualização independente do texto bíblico e estudo associado ao título.
 import { el } from '../../utils/dom.js';
 import { navigateTo } from '../../router.js';
-import { getTitleEntry } from '../../data-access/titleRepository.js';
+import { getTitleEntry, getTitleIndex } from '../../data-access/titleRepository.js';
 import { getChapter } from '../../data-access/bibleRepository.js';
 import { icons } from '../../components/icons.js';
 import { speak, stopSpeech, isSpeechSupported } from '../../utils/speech.js';
@@ -147,6 +147,21 @@ export const titleStudyDetailPage = {
       return;
     }
 
+    let titleEntries = [];
+    let titleIndexError = false;
+    try {
+      const data = await getTitleIndex();
+      if (!Array.isArray(data?.entries)) throw new TypeError('Índice de títulos inválido.');
+      titleEntries = data.entries;
+    } catch (_error) {
+      titleIndexError = true;
+    }
+
+    if (!isCurrent()) return;
+
+    const titlePosition = titleEntries.findIndex((item) => item.key === entry.key);
+    const navigationUnavailable = titleIndexError || titlePosition < 0;
+
     let verses = null;
     let passageError = false;
 
@@ -252,19 +267,44 @@ export const titleStudyDetailPage = {
       }
     }
 
+    const navigateToTitle = (target) => {
+      if (!target || !isCurrent()) return;
+      stopSpeech();
+      navigateTo(`/indice-titulos/estudo/${target.bookIndex}/${target.chapterIndex}/${target.startVerseIndex}`);
+    };
+
+    if (navigationUnavailable) {
+      article.appendChild(el('p', {
+        className: 'title-detail-unavailable title-detail-navigation-error',
+        role: 'status',
+      }, 'Não foi possível carregar a ordem do índice. A navegação entre títulos está indisponível.'));
+    }
+
+    const currentEntry = entry;
+    const position = titleEntries.findIndex((item) => item.key === entry.key);
+    const previous = position > 0 ? titleEntries[position - 1] : null;
+    const next = position >= 0 && position < titleEntries.length - 1 ? titleEntries[position + 1] : null;
+
     article.appendChild(el('div', { className: 'title-detail-actions' }, [
       el('button', {
-        type: 'button',
-        className: 'read-btn read-btn--primary',
+        type: 'button', className: 'read-btn', disabled: previous ? null : true,
+        title: navigationUnavailable ? 'Navegação indisponível' : 'Título anterior',
+        onClick: () => navigateToTitle(previous),
+      }, 'Título anterior'),
+      el('button', {
+        type: 'button', className: 'read-btn', disabled: next ? null : true,
+        title: navigationUnavailable ? 'Navegação indisponível' : 'Próximo título',
+        onClick: () => navigateToTitle(next),
+      }, 'Próximo título'),
+      el('button', {
+        type: 'button', className: 'read-btn read-btn--primary',
         onClick: () => {
           stopSpeech();
-          navigateTo(`/biblia/${entry.bookIndex}/${entry.chapterIndex}/versiculo/${entry.startVerseIndex}`);
+          navigateTo(`/biblia/${currentEntry.bookIndex}/${currentEntry.chapterIndex}/versiculo/${currentEntry.startVerseIndex}`);
         },
       }, 'Abrir no leitor'),
       el('button', {
-        type: 'button',
-        className: 'read-btn',
-        onClick: () => {
+        type: 'button', className: 'read-btn', onClick: () => {
           stopSpeech();
           navigateTo('/indice-titulos');
         },
