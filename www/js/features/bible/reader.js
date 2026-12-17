@@ -31,6 +31,7 @@ import { openVerseNoteEditor } from './verseNote.js';
 import { openDiaryPicker } from '../diary/diaryPicker.js';
 import { getVerseCommentary } from '../../../data/verseCommentary.js';
 import { TITLE_STUDIES } from '../../../data/titleStudies.js';
+import { audioPlaybackController } from '../audio/audioPlaybackController.mjs';
 
 // Texto curto da explicação para ser lido depois do versículo (vazio se a opção estiver desligada
 // ou se o versículo não tiver explicação).
@@ -142,6 +143,7 @@ import { favoritesRepository } from '../../data-access/favoritesRepository.js';
 import { requestWakeLock, releaseWakeLock, setupWakeLockReacquire } from '../../utils/wakeLock.js';
 import { startKeepAlive, stopKeepAlive } from '../../utils/keepAlive.js';
 import {
+  isMediaSessionSupported,
   setMediaSessionMetadata,
   setMediaSessionPlaybackState,
   setMediaSessionHandlers,
@@ -407,7 +409,10 @@ export const readerPage = {
             const estudo = TITLE_STUDIES[chaveEstudo];
 
             if (estudo) {
-              const card = el('div', { className: 'title-study-card' }, []);
+              const card = el('div', {
+                className: 'title-study-card',
+                'data-title-study-key': chaveEstudo,
+              }, []);
               card.style.cssText =
                 'margin:22px 0 28px;padding:16px;border-left:3px solid var(--gold);' +
                 'background:rgba(201,169,110,.08);border-radius:0 10px 10px 0;';
@@ -525,8 +530,19 @@ export const readerPage = {
     const playPauseBtn = qs('#btnPlayPause', container);
     const stopBtn = qs('#btnStop', container);
 
-    let readingState = 'idle'; // 'idle' | 'playing' | 'paused'
+    let readingState = 'idle'; // 'idle' | 'starting' | 'playing' | 'paused'
+    let mediaSessionOwner = null;
+    let mediaSessionOwnerCanBeReacquired = true;
     let pendingTitleStudyText = '';
+    let pendingTitleStudyKey = '';
+    let activeTitleStudyHighlightRunId = null;
+    let pendingFreshStart = null;
+    let webSpeechRunId = 0;
+    let webSpeechInterrupted = false;
+    let interruptionNoticePending = false;
+    let backgroundPlaybackSyncId = 0;
+    let backgroundPlaybackDesired = false;
+    let backgroundPlaybackSync = Promise.resolve();
 
     const hasRequestedVerse =
       Number.isInteger(requestedVerse) &&
@@ -554,6 +570,10 @@ export const readerPage = {
         playPauseBtn.innerHTML = `${icons.listen}`;
         playPauseBtn.setAttribute("aria-label", "Continuar leitura");
         playPauseBtn.title = 'Continuar leitura';
+      } else if (readingState === 'starting') {
+        playPauseBtn.innerHTML = `${icons.listen}`;
+        playPauseBtn.setAttribute("aria-label", "Iniciando leitura");
+        playPauseBtn.title = 'Iniciando leitura';
       } else {
         const label = readingIndex > 0 ? 'Continuar' : 'Iniciar';
         playPauseBtn.innerHTML = `${icons.listen}`;
@@ -566,14 +586,67 @@ export const readerPage = {
       verseEls.forEach((v) => v.classList.remove('reading'));
     }
 
+    function clearTitleStudyHighlight(expectedRunId) {
+      if (expectedRunId !== undefined && activeTitleStudyHighlightRunId !== expectedRunId) return;
+      readContent.querySelectorAll('.title-study-card.audio-reading-current').forEach((card) => {
+        card.classList.remove('audio-reading-current');
+      });
+      activeTitleStudyHighlightRunId = null;
+    }
+
+    function highlightTitleStudyCard(studyKey, runId) {
+      if (runId !== webSpeechRunId || nativeNarrationActive || !studyKey) return;
+      const card = readContent.querySelector(
+        `.title-study-card[data-title-study-key="${studyKey}"]`
+      );
+      if (!card) return;
+      clearTitleStudyHighlight();
+      card.classList.add('audio-reading-current');
+      activeTitleStudyHighlightRunId = runId;
+      card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function confirmTitleStudySpeechStarted(studyKey, runId) {
+      if (runId !== webSpeechRunId || nativeNarrationActive ||
+          (readingState !== 'starting' && readingState !== 'playing')) return;
+      confirmWebSpeechStarted(runId);
+      highlightTitleStudyCard(studyKey, runId);
+    }
+
     function highlightVerse(idx) {
       verseEls.forEach((v, i) => v.classList.toggle('reading', i === idx));
       if (verseEls[idx]) verseEls[idx].scrollIntoView({ behavior: 'smooth', block: 'center' });
+      setReaderMediaMetadata(idx, mediaSessionOwner);
+    }
+
+    function setReaderMediaMetadata(idx, owner) {
       setMediaSessionMetadata({
         title: `${book.name} ${chapterIndex + 1}:${idx + 1}`,
         artist: 'Narrativa em voz alta',
         album: 'Bíblia de Estudo LS',
-      });
+      }, owner);
+    }
+
+    function ensureMediaSessionOwner() {
+      if (mediaSessionOwner) return mediaSessionOwner;
+      if (!mediaSessionOwnerCanBeReacquired) return null;
+      mediaSessionOwner = setMediaSessionHandlers(mediaSessionHandlers);
+      mediaSessionOwnerCanBeReacquired = false;
+      // Android não usa a Media Session Web: os metadados da notificação
+      // continuam exclusivamente sob controle do serviço nativo.
+      if (isMediaSessionSupported()) {
+        setReaderMediaMetadata(readingIndex, mediaSessionOwner);
+        setMediaSessionPlaybackState(readingState, mediaSessionOwner);
+      }
+      return mediaSessionOwner;
+    }
+
+    function clearOwnedMediaSession() {
+      const owner = mediaSessionOwner;
+      mediaSessionOwner = null;
+      const cleared = owner ? clearMediaSession(owner) : false;
+      if (cleared) mediaSessionOwnerCanBeReacquired = true;
+      return cleared;
     }
 
     // Se o leitor foi aberto diretamente por um versículo,
@@ -590,21 +663,90 @@ export const readerPage = {
     // mídia em reprodução, e liga os controles de mídia na tela de
     // bloqueio. Nenhuma dessas técnicas garante 100% em todo aparelho —
     // é o melhor possível para um app web (sem instalar nada nativo).
-    async function syncBackgroundPlayback(isPlaying) {
-      if (isPlaying) {
-        await requestWakeLock();
-        await startKeepAlive();
-        setMediaSessionPlaybackState('playing');
-      } else {
-        await releaseWakeLock();
-        stopKeepAlive();
-        setMediaSessionPlaybackState('paused');
-      }
+    function syncBackgroundPlayback(isPlaying) {
+      backgroundPlaybackDesired = isPlaying;
+      const syncId = ++backgroundPlaybackSyncId;
+      const owner = mediaSessionOwner;
+      backgroundPlaybackSync = backgroundPlaybackSync.catch(() => {}).then(async () => {
+        if (syncId !== backgroundPlaybackSyncId) return;
+        if (isPlaying) {
+          await requestWakeLock();
+          if (syncId !== backgroundPlaybackSyncId) return;
+          if (owner !== mediaSessionOwner) {
+            await releaseWakeLock();
+            return;
+          }
+          await startKeepAlive();
+          if (syncId !== backgroundPlaybackSyncId) {
+            if (!backgroundPlaybackDesired) {
+              stopKeepAlive();
+              await releaseWakeLock();
+            }
+            return;
+          }
+          if (owner !== mediaSessionOwner) {
+            stopKeepAlive();
+            await releaseWakeLock();
+            return;
+          }
+        } else {
+          await releaseWakeLock();
+          if (syncId !== backgroundPlaybackSyncId) return;
+          stopKeepAlive();
+        }
+        if (syncId !== backgroundPlaybackSyncId || owner !== mediaSessionOwner) return;
+        setMediaSessionPlaybackState(isPlaying ? 'playing' : 'paused', owner);
+      });
+      return backgroundPlaybackSync;
     }
 
     function persistVerseProgress() {
       progressRepository.saveProgress({ book: bookIndex, chapter: chapterIndex, verse: readingIndex });
     }
+
+    function confirmWebSpeechStarted(runId) {
+      if (runId !== webSpeechRunId || nativeNarrationActive || readingState !== 'starting') return;
+      readingState = 'playing';
+      updateControlsUI();
+      syncBackgroundPlayback(true);
+    }
+
+    function handleWebSpeechInterruption(runId) {
+      if (runId !== webSpeechRunId || nativeNarrationActive ||
+          (readingState !== 'playing' && readingState !== 'starting')) return;
+
+      clearTitleStudyHighlight(runId);
+      webSpeechInterrupted = true;
+      readingState = 'paused';
+      updateControlsUI();
+      syncBackgroundPlayback(false);
+      persistVerseProgress();
+
+      if (document.visibilityState === 'visible') {
+        toast.info('A narração foi interrompida pelo navegador. Toque em Continuar para retomar.');
+      } else {
+        interruptionNoticePending = true;
+      }
+    }
+
+    function handleWebSpeechError(runId) {
+      if (runId !== webSpeechRunId || nativeNarrationActive ||
+          (readingState !== 'playing' && readingState !== 'starting')) return;
+      clearTitleStudyHighlight(runId);
+      readingState = 'paused';
+      updateControlsUI();
+      syncBackgroundPlayback(false);
+      persistVerseProgress();
+      toast.error('A leitura em voz alta falhou. O versículo atual foi preservado; toque em Continuar para tentar novamente.');
+    }
+
+    function handleSpeechVisibilityChange() {
+      if (document.visibilityState !== 'visible' || !interruptionNoticePending || !webSpeechInterrupted) return;
+      interruptionNoticePending = false;
+      toast.info('A narração foi interrompida. Toque em Continuar para retomar do versículo atual.');
+    }
+
+    document.addEventListener('visibilitychange', handleSpeechVisibilityChange);
 
         // ============================================================
     // NARRAÇÃO NATIVA (APK): o serviço Android lê vários capítulos
@@ -733,7 +875,8 @@ export const readerPage = {
       const p = getNativeNarrator();
       if (!p || !p.startChapterNarration) return false;
       pendingTitleStudyText = '';
-      readingState = 'playing';
+      webSpeechRunId++;
+      readingState = 'starting';
       readingIndex = fromVerse;
       nativeNarrationActive = true;
       window.__nativeNarr = { active: true, bookIndex: bookIndex, map: [], finishedPending: false, paused: false, follow: null };
@@ -833,27 +976,30 @@ export const readerPage = {
     })();
 
     function falarEstudoPendente() {
-      if (!pendingTitleStudyText || readingState !== 'playing') return;
+      if (!pendingTitleStudyText || (readingState !== 'playing' && readingState !== 'starting')) return;
+
+      const runId = ++webSpeechRunId;
+      const studyKey = pendingTitleStudyKey;
 
       speak(pendingTitleStudyText, {
+        onStart: () => confirmTitleStudySpeechStarted(studyKey, runId),
         onEnd: () => {
-          if (readingState !== 'playing') return;
+          if (runId !== webSpeechRunId || readingState !== 'playing') return;
+          clearTitleStudyHighlight(runId);
           pendingTitleStudyText = '';
+          pendingTitleStudyKey = '';
           readingIndex++;
           persistVerseProgress();
           setTimeout(readLoop, VERSE_PAUSE_MS);
         },
-        onError: () => {
-          if (readingState !== 'playing') return;
-          toast.error('A leitura do estudo foi interrompida.');
-          stopReading();
-        },
+        onError: () => handleWebSpeechError(runId),
+        onInterruption: () => handleWebSpeechInterruption(runId),
       });
     }
 
     function readLoop() {
       if (nativeNarrationActive) return;
-      if (readingState !== 'playing') return;
+      if (readingState !== 'playing' && readingState !== 'starting') return;
 
       // Se houve pausa durante o estudo, retoma o estudo antes de avançar.
       if (pendingTitleStudyText) {
@@ -871,9 +1017,11 @@ export const readerPage = {
       const tituloLido = (getVoiceSettings().readTitles !== false) ? chapterTitles[String(readingIndex + 1)] : null;
       if (tituloLido) text = tituloLido + '. ' + text;
 
+      const runId = ++webSpeechRunId;
       speak(text, {
+        onStart: () => confirmWebSpeechStarted(runId),
         onEnd: () => {
-          if (readingState !== 'playing') return; // foi pausado/parado durante a fala
+          if (runId !== webSpeechRunId || readingState !== 'playing') return; // foi pausado/parado durante a fala
 
           // Conta o versículo uma única vez, após terminar sua narração.
           statsRepository.markAudioVerse(
@@ -891,24 +1039,29 @@ export const readerPage = {
           );
 
           if (pendingTitleStudyText) {
+            const titleStart = titleStarts.filter((n) => n <= readingIndex + 1).pop();
+            pendingTitleStudyKey = titleStart
+              ? `${bookIndex}-${chapterIndex}-${titleStart - 1}`
+              : '';
             falarEstudoPendente();
             return;
           }
 
+          clearTitleStudyHighlight(runId);
+          pendingTitleStudyKey = '';
           readingIndex++;
           persistVerseProgress();
           setTimeout(readLoop, VERSE_PAUSE_MS);
         },
-        onError: () => {
-          if (readingState !== 'playing') return;
-          toast.error('A leitura em voz alta foi interrompida.');
-          stopReading();
-        },
+        onError: () => handleWebSpeechError(runId),
+        onInterruption: () => handleWebSpeechInterruption(runId),
       });
     }
 
     function onChapterFinished() {
+      clearTitleStudyHighlight();
       pendingTitleStudyText = '';
+      pendingTitleStudyKey = '';
       try { planProgressRepository.markChapterRead(bookIndex, chapterIndex); } catch (e) { /* plano é opcional */ }
       readingState = 'idle';
       readingIndex = 0;
@@ -936,7 +1089,7 @@ export const readerPage = {
         } catch (err) {
           console.error('Erro ao carregar a lista de livros:', err);
           toast.error('Não foi possível localizar o próximo livro.');
-          clearMediaSession();
+          clearOwnedMediaSession();
           return;
         }
 
@@ -945,7 +1098,7 @@ export const readerPage = {
         if (!nextBook) {
           toast.success('Você concluiu o último livro da Bíblia.');
           speak('Você concluiu o último livro da Bíblia.', {});
-          clearMediaSession();
+          clearOwnedMediaSession();
           return;
         }
 
@@ -971,26 +1124,52 @@ export const readerPage = {
      * conforme pedido — vale tanto para o primeiro play quanto para
      * retomar uma leitura salva de uma sessão anterior. */
     function startFresh(fromVerse) {
-      pendingTitleStudyText = '';
-      if (startNativeNarration(fromVerse)) return;
-      readingState = 'playing';
-      readingIndex = fromVerse;
-      updateControlsUI();
-      syncBackgroundPlayback(true);
-      const announcement = `Vamos iniciar a leitura de ${book.name}, capítulo ${chapterIndex + 1}.`;
-      speak(announcement, {
-        onEnd: () => setTimeout(readLoop, 250),
-        onError: () => setTimeout(readLoop, 250),
+      if (pendingFreshStart) return pendingFreshStart;
+      ensureMediaSessionOwner();
+      const startRequestId = ++webSpeechRunId;
+      pendingFreshStart = (async () => {
+        const activeAudio = audioPlaybackController.getState();
+        if (activeAudio.queueType === 'title-study' && activeAudio.status !== 'idle') {
+          await audioPlaybackController.stop();
+        }
+        if (startRequestId !== webSpeechRunId || !isCurrent()) return;
+
+        pendingTitleStudyText = '';
+        pendingTitleStudyKey = '';
+        if (startNativeNarration(fromVerse)) return;
+        webSpeechInterrupted = false;
+        interruptionNoticePending = false;
+        readingState = 'starting';
+        readingIndex = fromVerse;
+        updateControlsUI();
+        const runId = ++webSpeechRunId;
+        const announcement = `Vamos iniciar a leitura de ${book.name}, capítulo ${chapterIndex + 1}.`;
+        speak(announcement, {
+          onStart: () => confirmWebSpeechStarted(runId),
+          onEnd: () => {
+            if (runId !== webSpeechRunId || readingState !== 'playing') return;
+            setTimeout(readLoop, 250);
+          },
+          onError: () => handleWebSpeechError(runId),
+          onInterruption: () => handleWebSpeechInterruption(runId),
+        });
+      })().finally(() => {
+        pendingFreshStart = null;
       });
+      return pendingFreshStart;
     }
 
     function pauseReading() {
-      if (nativeNarrationActive && readingState === 'playing') {
+      if (nativeNarrationActive &&
+          (readingState === 'playing' || readingState === 'starting')) {
         nativeCall('pauseNarration');
         if (window.__nativeNarr) window.__nativeNarr.paused = true;
       }
-      if (readingState !== 'playing') return;
-      stopSpeech();
+      if (readingState !== 'playing' && readingState !== 'starting') return;
+      webSpeechRunId++;
+      webSpeechInterrupted = false;
+      interruptionNoticePending = false;
+      stopSpeech('pause');
       readingState = 'paused';
       updateControlsUI();
       syncBackgroundPlayback(false);
@@ -1015,22 +1194,31 @@ export const readerPage = {
         return;
       }
       if (readingState !== 'paused') return;
-      readingState = 'playing';
+      webSpeechInterrupted = false;
+      interruptionNoticePending = false;
+      readingState = 'starting';
       updateControlsUI();
-      syncBackgroundPlayback(true);
       readLoop();
     }
 
     function stopReading() {
+      webSpeechRunId++;
+      clearTitleStudyHighlight();
+      webSpeechInterrupted = false;
+      interruptionNoticePending = false;
       pendingTitleStudyText = '';
+      pendingTitleStudyKey = '';
       nativeStop();
-      stopSpeech();
+      stopSpeech('stop');
       readingState = 'idle';
       readingIndex = 0;
       clearHighlights();
       updateControlsUI();
       syncBackgroundPlayback(false);
-      clearMediaSession();
+      clearOwnedMediaSession();
+      // A tela permanece montada após Stop. Readquire uma identidade para
+      // que o Play da Media Session e as próximas atualizações sejam válidos.
+      ensureMediaSessionOwner();
       progressRepository.saveProgress({ book: bookIndex, chapter: chapterIndex, verse: 0 });
     }
 
@@ -1041,7 +1229,10 @@ export const readerPage = {
 
       // Interrompe imediatamente a fala do versículo ou estudo atual.
       pendingTitleStudyText = '';
-      stopSpeech();
+      pendingTitleStudyKey = '';
+      clearTitleStudyHighlight();
+      webSpeechRunId++;
+      stopSpeech('replace');
 
       // Calcula o novo versículo sem sair dos limites do capítulo.
       readingIndex = Math.max(
@@ -1071,7 +1262,10 @@ export const readerPage = {
       const wasPlaying = readingState === 'playing';
 
       pendingTitleStudyText = '';
-      stopSpeech();
+      pendingTitleStudyKey = '';
+      clearTitleStudyHighlight();
+      webSpeechRunId++;
+      stopSpeech('replace');
       readingIndex = 0;
 
       if (wasPlaying) {
@@ -1179,7 +1373,7 @@ export const readerPage = {
 
           // Aplica imediatamente se estiver lendo
           if (readingState !== 'idle') {
-            stopSpeech();
+            stopSpeech('replace');
             startFresh(readingIndex);
           }
         });
@@ -1362,7 +1556,7 @@ export const readerPage = {
     window.addEventListener('media-notification-chapter-complete', nativeChapterComplete);
 
     // Controles de mídia na tela de bloqueio / central de notificações.
-    setMediaSessionHandlers({
+    const mediaSessionHandlers = {
       onPlay: () => {
         if (readingState === 'idle') startFresh(readingIndex);
         else if (readingState === 'paused') continueReading();
@@ -1375,7 +1569,8 @@ export const readerPage = {
       onPrev: () => {
         if (chapterIndex > 0) navigateTo(`/biblia/${bookIndex}/${chapterIndex - 1}`);
       },
-    });
+    };
+    ensureMediaSessionOwner();
 
     // O navegador libera o wake lock sozinho quando a aba fica oculta;
     // readquire ao voltar, se a narrativa ainda estiver tocando.
@@ -1642,7 +1837,8 @@ export const readerPage = {
     // silencioso/media session, e remove os listeners de seleção de
     // texto ao sair da tela.
     return () => {
-      stopSpeech();
+      clearTitleStudyHighlight();
+      stopSpeech('stop');
 
       window.removeEventListener('open-verse', openVerseFromFavorite);
       window.removeEventListener('media-notification-prev', nativeMediaPrev);
@@ -1655,12 +1851,13 @@ export const readerPage = {
       window.removeEventListener('media-notification-next-chapter', nativeMediaNextChapter);
       window.removeEventListener('media-notification-pause', nativeMediaPause);
       window.removeEventListener('media-notification-stop', nativeMediaStop);
+      document.removeEventListener('visibilitychange', handleSpeechVisibilityChange);
 
       detachSelectionToolbar();
       detachWakeLockReacquire();
       releaseWakeLock();
       stopKeepAlive();
-      clearMediaSession();
+      clearOwnedMediaSession();
     };
   },
 };
