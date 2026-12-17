@@ -103,7 +103,7 @@ export const studyCornerPage = {
         <div id="studyCompareResult"><p>Carregando as outras versões...</p></div>
 
         <div class="settings-section-title" style="margin-top:18px;">Assistente Bíblico</div>
-        <button type="button" id="btnStudyAiExplain" class="btn-primary">${icons.sparkles || '✨'} Pedir explicação ao Assistente</button>
+        <button type="button" id="btnStudyAiExplain" class="btn-primary"><span class="ministry-ai-icon">${icons.angel}</span> Pedir explicação ao Assistente</button>
         <div id="studyAiResult" hidden></div>
 
         <button class="read-btn" id="btnBackToReader" style="margin-top:20px; width:100%;">Voltar à leitura</button>

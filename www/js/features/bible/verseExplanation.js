@@ -143,7 +143,7 @@ export function showVerseExplanation({ bookIndex, bookName, chapterIndex, verseI
       <div class="verse-explain-fallback">
         <p>Ainda não temos uma explicação curada para este versículo específico.</p>
         <button type="button" id="btnAiExplain" class="btn-primary">
-          ${icons.sparkles || '✨'} Pedir explicação ao Assistente
+          <span class="ministry-ai-icon">${icons.angel}</span> Pedir explicação ao Assistente
         </button>
         <div class="verse-explain-ai-result" id="aiExplainResult" hidden></div>
         <button type="button" id="btnExternalExplain">${icons.explain} Buscar comentário bíblico externo</button>
