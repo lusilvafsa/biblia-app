@@ -2769,6 +2769,7 @@ img.icon-glyph {
 
 /* Tour de boas-vindas (onboarding) */
 .onboarding-icon { font-size: 48px; text-align: center; margin: 8px 0 12px; }
+.onboarding-icon .assistant-angel-image { width: 48px; height: 48px; object-fit: cover; border-radius: 50%; vertical-align: middle; }
 .onboarding-title { font-family: var(--font-display); font-size: 20px; color: var(--gold); text-align: center; margin: 0 0 10px; }
 .onboarding-text { font-size: 14px; line-height: 1.6; color: var(--text-secondary); text-align: center; margin: 0 0 8px; }
 .onboarding-dots { display: flex; justify-content: center; gap: 6px; margin-top: 12px; }
