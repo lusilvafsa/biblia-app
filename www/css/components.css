@@ -1544,6 +1544,20 @@
   height: 22px !important;
 }
 
+.bottom-nav.compact-menu .nav-item .assistant-angel-image {
+  display: block;
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+  border-radius: 50%;
+  filter: grayscale(1) sepia(0.35) saturate(0.7) hue-rotate(8deg) brightness(0.88) contrast(0.9);
+}
+
+.bottom-nav.compact-menu .nav-item.active .assistant-angel-image {
+  filter: grayscale(0.35) sepia(0.3) saturate(0.8) brightness(0.98) contrast(0.98);
+  box-shadow: 0 0 0 1px rgba(201, 169, 110, 0.65);
+}
+
 .bottom-nav.compact-menu .nav-item span:not(.nav-icon) {
   display: block !important;
   font-size: 9px !important;
@@ -4471,16 +4485,6 @@ img.icon-glyph {
 }
 
 
-/* Anjo do Assistente: mesma cor e dimensao dos demais icones */
-.bottom-nav.compact-menu .bottom-menu-items .assistant-menu-angel {
-  display: block;
-  flex: 0 0 21px;
-  width: 21px;
-  height: 21px;
-  background-color: currentColor;
-  -webkit-mask: url("../assets/icons/assistant-menu-angel.svg") center / contain no-repeat;
-  mask: url("../assets/icons/assistant-menu-angel.svg") center / contain no-repeat;
-}
 
 
 /* Histórico de conversas do Assistente Bíblico */
