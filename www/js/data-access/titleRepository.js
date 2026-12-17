@@ -2,9 +2,10 @@
 // continuam sendo a fonte canônica; este módulo apenas os normaliza em memória.
 import { TITLE_STUDIES } from '../../data/titleStudies.js';
 import { getTitleStudyStatus } from '../../data/titleStudyStatus.js';
-import { getAllBooks, getChapter } from './bibleRepository.js';
+import { getAllBooksFromVersion, getChapterFromVersion, releaseBookFromVersion } from './bibleRepository.js';
+import { getBibleVersionMeta } from '../state/bibleVersion.js';
 
-let titleIndexPromise = null;
+const titleIndexPromises = new Map();
 const chapterLengthCache = new Map();
 
 function normalizeText(value) {
@@ -25,10 +26,16 @@ function parseStudyEnd(study, book, chapterNumber, startVerse) {
   return Number(match[3] || match[2]);
 }
 
-async function getChapterLength(bookIndex, chapterIndex) {
-  const cacheKey = `${bookIndex}-${chapterIndex}`;
+async function getChapterLength(versionId, bookIndex, chapterIndex) {
+  const cacheKey = `${versionId}:${bookIndex}-${chapterIndex}`;
   if (!chapterLengthCache.has(cacheKey)) {
-    chapterLengthCache.set(cacheKey, getChapter(bookIndex, chapterIndex).then((verses) => verses.length));
+    const promise = getChapterFromVersion(versionId, bookIndex, chapterIndex)
+      .then((verses) => verses.length)
+      .catch((error) => {
+        chapterLengthCache.delete(cacheKey);
+        throw error;
+      });
+    chapterLengthCache.set(cacheKey, promise);
   }
   return chapterLengthCache.get(cacheKey);
 }
@@ -40,8 +47,8 @@ async function loadBookTitles(book) {
   return response.json();
 }
 
-async function buildTitleIndex() {
-  const books = await getAllBooks();
+async function buildTitleIndex(versionId) {
+  const books = await getAllBooksFromVersion(versionId);
   const bookTitleData = [];
   const batchSize = 8;
   for (let offset = 0; offset < books.length; offset += batchSize) {
@@ -51,7 +58,8 @@ async function buildTitleIndex() {
 
   const entries = [];
   for (const book of books) {
-    const chapters = bookTitleData[book.index] || {};
+    try {
+      const chapters = bookTitleData[book.index] || {};
     for (const [chapterText, verseTitles] of Object.entries(chapters)) {
       const chapterNumber = Number(chapterText);
       const chapterIndex = chapterNumber - 1;
@@ -67,9 +75,8 @@ async function buildTitleIndex() {
         const study = TITLE_STUDIES[key] || null;
         let endVerse = nextStart ? nextStart - 1 : parseStudyEnd(study, book, chapterNumber, startVerse);
 
-        // Para títulos sem estudo no fim do capítulo, use o comprimento real
-        // da ACF acessada pelo repositório, sem estimar o limite.
-        if (!endVerse) endVerse = await getChapterLength(book.index, chapterIndex);
+        // O limite final usa o comprimento real do capítulo na versão solicitada.
+        if (!endVerse) endVerse = await getChapterLength(versionId, book.index, chapterIndex);
 
         const reference = `${book.name} ${chapterNumber}:${startVerse}` +
           (endVerse > startVerse ? `–${endVerse}` : '');
@@ -94,25 +101,33 @@ async function buildTitleIndex() {
           searchText: normalizeText(`${verseTitles[String(startVerse)]} ${book.name} ${book.abbrev || ''} ${reference}`),
         });
       }
+      }
+    } finally {
+      // O índice já reteve os metadados; não precisamos manter o livro inteiro.
+      releaseBookFromVersion(versionId, book.index);
     }
   }
 
   entries.sort((a, b) => a.bookIndex - b.bookIndex || a.chapterIndex - b.chapterIndex || a.startVerseIndex - b.startVerseIndex);
-  return { books, entries };
+  return { versionId, books, entries };
 }
 
-export function getTitleIndex() {
-  if (!titleIndexPromise) {
-    titleIndexPromise = buildTitleIndex().catch((error) => {
-      titleIndexPromise = null;
-      throw error;
-    });
-  }
-  return titleIndexPromise;
+export function getTitleIndex(versionId = getBibleVersionMeta().id) {
+  if (titleIndexPromises.has(versionId)) return titleIndexPromises.get(versionId);
+
+  const promise = buildTitleIndex(versionId).catch((error) => {
+    if (titleIndexPromises.get(versionId) === promise) {
+      titleIndexPromises.delete(versionId);
+    }
+    throw error;
+  });
+
+  titleIndexPromises.set(versionId, promise);
+  return promise;
 }
 
-export async function getTitleEntry(bookIndex, chapterIndex, startVerseIndex) {
-  const { entries } = await getTitleIndex();
+export async function getTitleEntry(bookIndex, chapterIndex, startVerseIndex, versionId = getBibleVersionMeta().id) {
+  const { entries } = await getTitleIndex(versionId);
   return entries.find((entry) => entry.bookIndex === Number(bookIndex) &&
     entry.chapterIndex === Number(chapterIndex) &&
     entry.startVerseIndex === Number(startVerseIndex)) || null;

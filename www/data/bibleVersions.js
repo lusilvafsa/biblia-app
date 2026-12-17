@@ -9,7 +9,8 @@
 // protegida por direitos autorais de suas editoras/sociedades bíblicas —
 // redistribuir o texto completo sem licença não é apropriado. As versões
 // abaixo foram escolhidas por terem uso livre confirmado:
-// - ACF: já usada no app desde o protótipo original.
+// - ACF: versão padrão já usada no app desde o protótipo original.
+// - ALM1911 (Almeida 1911): texto local incluído em bible/alm1911.
 // - BLIVRE (Bíblia Livre): tradução moderna sob licença Creative Commons
 //   Atribuição (uso livre, inclusive comercial, com menção da fonte).
 export const BIBLE_VERSIONS = [
@@ -17,6 +18,12 @@ export const BIBLE_VERSIONS = [
     id: 'acf',
     label: 'ACF',
     name: 'Almeida Corrigida Fiel',
+    available: true,
+  },
+  {
+    id: 'alm1911',
+    label: 'ALM1911',
+    name: 'Almeida 1911',
     available: true,
   },
   {

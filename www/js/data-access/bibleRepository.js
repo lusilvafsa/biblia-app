@@ -83,6 +83,23 @@ export async function getAllBooks() {
   }));
 }
 
+/** Lista os livros de uma versão específica sem alterar a versão selecionada. */
+export async function getAllBooksFromVersion(versionId) {
+  const meta = getVersionMeta(versionId);
+  if (meta.id !== versionId || !meta.available) {
+    throw new Error(`Versão bíblica indisponível: ${versionId}`);
+  }
+
+  const indice = await loadIndex(versionId);
+  return indice.map((livro, index) => ({
+    index,
+    name: livro.name,
+    abbrev: livro.abbrev,
+    chapterCount: livro.chapterCount,
+    testament: index < 39 ? 'old' : 'new',
+  }));
+}
+
 export async function getBook(bookIndex) {
   const indice = await loadIndex(currentVersionId());
   const livro = indice[bookIndex];
@@ -130,10 +147,44 @@ export async function getChapter(bookIndex, chapterIndex) {
   return verses;
 }
 
+/** Busca um capítulo numa versão específica, sem alterar a versão
+ * atualmente selecionada no aplicativo. */
+export async function getChapterFromVersion(versionId, bookIndex, chapterIndex) {
+  const meta = getVersionMeta(versionId);
+  if (meta.id !== versionId || meta.available === false) {
+    throw new Error(`O arquivo de dados de "${meta.name}" ainda não foi adicionado a este projeto.`);
+  }
+
+  const livro = await loadBook(versionId, bookIndex);
+  const verses = livro.chapters[chapterIndex];
+  if (!verses) throw new Error(`Capítulo inválido: ${bookIndex}/${chapterIndex}`);
+  return verses;
+}
+
+/** Libera do cache um livro de uma versão específica.
+ * Não remove Promises em andamento nem altera a versão selecionada.
+ * Retorna true quando um livro carregado foi removido do cache. */
+export function releaseBookFromVersion(versionId, bookIndex) {
+  const meta = getVersionMeta(versionId);
+  if (meta.id !== versionId || meta.available === false) {
+    throw new Error(`O arquivo de dados de "${meta.name}" ainda não foi adicionado a este projeto.`);
+  }
+
+  const chave = `${versionId}:${bookIndex}`;
+
+  // Não interfere em um carregamento que ainda esteja em andamento.
+  if (bookPromiseCache.has(chave)) return false;
+
+  return bookCache.delete(chave);
+}
+
 /** Busca um único versículo numa versão específica, sem trocar a versão
  * atualmente selecionada no app. Usado pelo comparador de versões. */
 export async function getVerseFromVersion(versionId, bookIndex, chapterIndex, verseIndex) {
-  getVersionMeta(versionId); // valida que a versão existe
+  const meta = getVersionMeta(versionId);
+  if (meta.id !== versionId || meta.available === false) {
+    throw new Error(`Versão bíblica indisponível: ${versionId}`);
+  }
   const livro = await loadBook(versionId, bookIndex);
   const chapter = livro.chapters[chapterIndex];
   if (!chapter) throw new Error(`Capítulo inválido: ${bookIndex}/${chapterIndex}`);

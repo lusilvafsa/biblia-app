@@ -147,7 +147,7 @@ export const studyCornerPage = {
     const compareResult = container.querySelector('#studyCompareResult');
     try {
       const textos = await Promise.all(
-        BIBLE_VERSIONS.filter((v) => v.available).map(async (v) => {
+        BIBLE_VERSIONS.filter((v) => v.available !== false).map(async (v) => {
           try {
             const texto = await getVerseFromVersion(v.id, bookIndex, chapterIndex, verseIndex);
             return { label: v.label, texto };

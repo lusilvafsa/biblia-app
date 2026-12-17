@@ -50,6 +50,7 @@ document.addEventListener('click', (e) => {
 const NAV_ICONS = {
   home: icons.home,
   bible: icons.bibleNav,
+  'title-index': icons.list,
   audio: icons.audio,
   prayer: icons.prayer,
   diary: icons.diary,
@@ -127,8 +128,8 @@ function initRoutes() {
   registerRoute('/biblia/:book', chapterGridPage, { title: 'Bíblia Sagrada', navKey: 'bible', showBack: true, showSearch: true });
   registerRoute('/biblia/:book/:chapter', verseGridPage, { title: 'Bíblia Sagrada', navKey: 'bible', showBack: true, showSearch: true });
   registerRoute('/biblia/:book/:chapter/versiculo/:verse', readerPage, { title: 'Bíblia Sagrada', navKey: 'bible', showBack: true, showSearch: true });
-  registerRoute('/indice-titulos', titleIndexPage, { title: 'Índice de Títulos', navKey: null, showBack: true });
-  registerRoute('/indice-titulos/estudo/:book/:chapter/:verse', titleStudyDetailPage, { title: 'Estudo da Passagem', navKey: null, showBack: true });
+  registerRoute('/indice-titulos', titleIndexPage, { title: 'Índice de Títulos', navKey: 'title-index', showBack: true });
+  registerRoute('/indice-titulos/estudo/:book/:chapter/:verse', titleStudyDetailPage, { title: 'Estudo da Passagem', navKey: 'title-index', showBack: true });
   registerRoute('/oracao', prayerPage, { title: 'Oração Diária', navKey: 'prayer' });
   registerRoute('/quiz', quizPage, { title: 'Quiz Bíblico', navKey: null, showBack: true });
   registerRoute('/ministracao', ministryListPage, { title: 'Guia de Ministração', navKey: null, showBack: true });

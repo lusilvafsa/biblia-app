@@ -1,18 +1,16 @@
 // Registro das versões da Bíblia que o app pode exibir.
 //
-// Cada entrada aponta para um arquivo em data/bible-<id>.json no mesmo
-// formato de data/bible-acf.json (array de livros, cada um com
-// {abbrev, name, chapters: string[][]}). Uma versão com `available: false`
-// aparece no seletor mas mostra uma mensagem explicando que o arquivo
-// ainda não foi adicionado, em vez de quebrar — veja
-// js/data-access/bibleRepository.js.
+// Cada versão usa www/data/bible/<id>/, com index.json e arquivos
+// numerados por livro. O catálogo é mantido sincronizado com
+// www/data/bibleVersions.js.
 //
 // Sobre as versões escolhidas: no Brasil, a maioria das traduções bíblicas
 // modernas mais conhecidas (NVI, ARA, NTLH, Almeida Século 21 etc.) é
 // protegida por direitos autorais de suas editoras/sociedades bíblicas —
 // redistribuir o texto completo sem licença não é apropriado. As versões
 // abaixo foram escolhidas por terem uso livre confirmado:
-// - ACF: já usada no app desde o protótipo original.
+// - ACF: versão padrão já usada no app desde o protótipo original.
+// - ALM1911 (Almeida 1911): texto local incluído em www/data/bible/alm1911.
 // - BLIVRE (Bíblia Livre): tradução moderna sob licença Creative Commons
 //   Atribuição (uso livre, inclusive comercial, com menção da fonte).
 export const BIBLE_VERSIONS = [
@@ -20,14 +18,18 @@ export const BIBLE_VERSIONS = [
     id: 'acf',
     label: 'ACF',
     name: 'Almeida Corrigida Fiel',
-    file: 'bible-acf.json',
+    available: true,
+  },
+  {
+    id: 'alm1911',
+    label: 'ALM1911',
+    name: 'Almeida 1911',
     available: true,
   },
   {
     id: 'blivre',
     label: 'BLIVRE',
     name: 'Bíblia Livre',
-    file: 'bible-blivre.json',
     available: true,
   },
   {
