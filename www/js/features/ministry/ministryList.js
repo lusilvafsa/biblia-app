@@ -9,13 +9,26 @@ import { openExternalExplanation } from '../../utils/externalExplain.js';
 import { MINISTRY_OUTLINES } from '../../../data/ministryOutlines.js';
 import { generatedOutlinesRepository } from '../../data-access/generatedOutlinesRepository.js';
 import { supabase } from '../../supabaseClient.js';
-import { usuarioAtual } from '../../supabaseAuth.js';
+import { aguardarAuthInicial } from '../../supabaseAuth.js';
+import { generateMinistryOutline } from './ministryOutlineGeneration.mjs';
 
 function normalize(text) {
   return text
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, ''); // remove acentos p/ busca mais tolerante
+}
+
+function logAuthDiagnostic(stage, error) {
+  const status = Number(error?.status);
+  const code = typeof error?.code === 'string' && /^[A-Za-z0-9_-]{1,48}$/.test(error.code)
+    ? error.code
+    : undefined;
+  console.warn('[Ministry Outline] Falha de autenticação:', {
+    stage,
+    status: Number.isInteger(status) ? status : undefined,
+    code,
+  });
 }
 
 function escaparHtml(texto) {
@@ -72,7 +85,7 @@ export const ministryListPage = {
         'button',
         { className: 'plan-card', onClick: () => showGeneratedOutline(chave, item) },
         [
-          el('div', { className: 'plan-icon-box', html: icons.sparkles || '✨' }),
+          el('div', { className: 'plan-icon-box', html: icons.angel }),
           el('div', { className: 'plan-info' }, [
             el('h4', {}, item.tema),
             el('p', {}, 'Gerado pelo Assistente'),
@@ -88,7 +101,7 @@ export const ministryListPage = {
       voltarBtn.addEventListener('click', () => renderList(input.value));
 
       const painel = el('div', { className: 'verse-explain-fallback', style: 'text-align:left; padding:8px 4px;' });
-      painel.innerHTML = `<h3 style="color:var(--gold); margin-bottom:12px;">✨ ${item.tema}</h3>` + formatarResposta(item.mensagem);
+      painel.innerHTML = `<h3 class="ministry-generated-title" style="color:var(--gold); margin-bottom:12px;"><span class="ministry-ai-icon">${icons.angel}</span> ${escaparHtml(item.tema)}</h3>` + formatarResposta(item.mensagem);
 
       results.appendChild(voltarBtn);
       results.appendChild(painel);
@@ -102,7 +115,7 @@ export const ministryListPage = {
 
       const aiBtn = el('button', {
         className: 'btn-primary',
-        html: `${icons.sparkles || '✨'} Gerar esboço com o Assistente`,
+        html: `<span class="ministry-ai-icon">${icons.angel}</span> Gerar esboço com o Assistente`,
       });
 
       const resultEl = el('div', { style: 'text-align:left;' });
@@ -124,25 +137,43 @@ export const ministryListPage = {
         resultEl.innerHTML = '<p>Consultando o Assistente Bíblico...</p>';
 
         try {
-          const { data, error } = await supabase.functions.invoke('assistente-biblico', {
-            body: {
-              mensagem: `Crie uma ministração sobre o tema: ${query}`,
-              tipo: 'ministracao',
-              chave,
-            },
-          });
-
-          if (error || !data?.sucesso || !data?.mensagem) {
-            throw new Error(data?.erro || error?.message || 'Sem resposta.');
+          await aguardarAuthInicial();
+          const { data: authData, error: authError } = await supabase.auth.getSession();
+          if (authError) {
+            logAuthDiagnostic('session-read', authError);
+            throw new Error('Não foi possível validar sua sessão. Entre novamente e tente gerar.');
+          }
+          if (!authData?.session?.user?.id) {
+            throw new Error('Entre na sua conta para gerar um esboço com o Assistente Bíblico.');
           }
 
-          generatedOutlinesRepository.save(chave, query, data.mensagem);
+          const { data: verifiedAuth, error: verifyError } = await supabase.auth.getUser();
+          if (verifyError || !verifiedAuth?.user?.id ||
+              verifiedAuth.user.id !== authData.session.user.id) {
+            if (verifyError) logAuthDiagnostic('user-verify', verifyError);
+            throw new Error('Sua sessão expirou ou não está válida. Entre novamente e tente gerar o esboço.');
+          }
+
+          let mensagem;
+          try {
+            mensagem = await generateMinistryOutline(supabase, {
+              tema: query,
+              usuario: verifiedAuth.user,
+            });
+          } catch (error) {
+            resultEl.replaceChildren(el('p', {}, error.message));
+            return;
+          }
+
+          const outline = { tema: query, mensagem };
+          generatedOutlinesRepository.save(chave, query, mensagem);
           input.value = '';
-          renderList('');
-        } catch (_e) {
-          resultEl.innerHTML = '<p>Não foi possível gerar o esboço agora. Tente novamente.</p>';
+          showGeneratedOutline(chave, outline);
+        } catch (error) {
+          resultEl.replaceChildren(el('p', {}, error.message || 'Não foi possível preparar a geração do esboço.'));
+        } finally {
           aiBtn.disabled = false;
-          aiBtn.innerHTML = `${icons.sparkles || '✨'} Gerar esboço com o Assistente`;
+          aiBtn.innerHTML = `<span class="ministry-ai-icon">${icons.angel}</span> Gerar esboço com o Assistente`;
         }
       });
 
