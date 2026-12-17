@@ -29,7 +29,8 @@ public class MainActivity extends BridgeActivity {
             // Estado real da reprodução no serviço nativo.
             if (MediaNotificationService.EVENT_PLAYBACK_STATE.equals(action)) {
                 boolean playing = intent.getBooleanExtra(MediaNotificationService.EXTRA_PLAYING, false);
-                dispatchToWebWithPlaybackState("media-notification-playback-state", playing);
+                String sessionId = intent.getStringExtra(MediaNotificationService.EXTRA_SESSION_ID);
+                dispatchToWebWithPlaybackState("media-notification-playback-state", playing, sessionId);
                 return;
             }
 
@@ -37,6 +38,61 @@ public class MainActivity extends BridgeActivity {
             if (MediaNotificationService.EVENT_VERSE_CHANGED.equals(action)) {
                 int verseIndex = intent.getIntExtra(MediaNotificationService.EXTRA_VERSE_INDEX, 0);
                 dispatchToWebWithVerse("media-notification-verse-changed", verseIndex);
+                return;
+            }
+
+            if (MediaNotificationService.EVENT_STUDY_SEGMENT_CHANGED.equals(action)) {
+                dispatchToWebWithStudySegment(intent);
+                return;
+            }
+
+            if (MediaNotificationService.EVENT_STUDY_ITEM_CHANGED.equals(action)) {
+                dispatchToWebWithStudyItem(intent);
+                return;
+            }
+
+            if (MediaNotificationService.EVENT_STUDY_ERROR.equals(action)) {
+                dispatchToWebWithStudyError(intent);
+                return;
+            }
+
+            if (MediaNotificationService.EVENT_STUDY_QUEUE_COMPLETE.equals(action)) {
+                dispatchToWebWithSessionId(
+                        "media-notification-study-queue-complete",
+                        intent.getStringExtra(MediaNotificationService.EXTRA_SESSION_ID)
+                );
+                return;
+            }
+
+            if (MediaNotificationService.EVENT_REQUEST_PREV_STUDY.equals(action)) {
+                dispatchToWebWithSessionId(
+                        "media-notification-study-previous",
+                        intent.getStringExtra(MediaNotificationService.EXTRA_SESSION_ID)
+                );
+                return;
+            }
+
+            if (MediaNotificationService.EVENT_REQUEST_NEXT_STUDY.equals(action)) {
+                dispatchToWebWithSessionId(
+                        "media-notification-study-next",
+                        intent.getStringExtra(MediaNotificationService.EXTRA_SESSION_ID)
+                );
+                return;
+            }
+
+            if (MediaNotificationService.EVENT_REQUEST_PLAY_STUDY.equals(action)) {
+                dispatchToWebWithSessionId(
+                        "media-notification-study-play",
+                        intent.getStringExtra(MediaNotificationService.EXTRA_SESSION_ID)
+                );
+                return;
+            }
+
+            if (MediaNotificationService.EVENT_STUDY_STOPPED.equals(action)) {
+                dispatchToWebWithSessionId(
+                        "media-notification-study-stopped",
+                        intent.getStringExtra(MediaNotificationService.EXTRA_SESSION_ID)
+                );
                 return;
             }
 
@@ -122,13 +178,83 @@ public class MainActivity extends BridgeActivity {
         });
     }
 
-    private void dispatchToWebWithPlaybackState(final String eventName, final boolean playing) {
+    private void dispatchToWebWithStudySegment(
+            final Intent data
+    ) {
         runOnUiThread(new Runnable() {
             @Override
             public void run() {
                 if (getBridge() == null || getBridge().getWebView() == null) return;
+                String javascript = "window.dispatchEvent(new CustomEvent('media-notification-study-segment-changed', { detail: {"
+                        + "verseIndex:" + data.getIntExtra(MediaNotificationService.EXTRA_VERSE_INDEX, 0)
+                        + ", itemIndex:" + data.getIntExtra(MediaNotificationService.EXTRA_STUDY_ORDINAL, -1)
+                        + ", sessionId:" + quote(data.getStringExtra(MediaNotificationService.EXTRA_SESSION_ID))
+                        + ", studyKey:" + quote(data.getStringExtra(MediaNotificationService.EXTRA_STUDY_KEY))
+                        + ", title:" + quote(data.getStringExtra(MediaNotificationService.EXTRA_STUDY_TITLE))
+                        + ", subtitle:" + quote(data.getStringExtra(MediaNotificationService.EXTRA_STUDY_REFERENCE))
+                        + ", text:" + quote(data.getStringExtra(MediaNotificationService.EXTRA_SEGMENT_TEXT))
+                        + ", target:" + quote(data.getStringExtra(MediaNotificationService.EXTRA_SEGMENT_TARGET))
+                        + "} }));";
+                getBridge().getWebView().evaluateJavascript(javascript, null);
+            }
+        });
+    }
+
+    private void dispatchToWebWithStudyItem(final Intent data) {
+        runOnUiThread(() -> {
+            if (getBridge() == null || getBridge().getWebView() == null) return;
+            String javascript = "window.dispatchEvent(new CustomEvent('media-notification-study-item-changed', { detail: {"
+                    + "itemIndex:" + data.getIntExtra(MediaNotificationService.EXTRA_STUDY_ORDINAL, -1)
+                    + ", sessionId:" + quote(data.getStringExtra(MediaNotificationService.EXTRA_SESSION_ID))
+                    + ", studyKey:" + quote(data.getStringExtra(MediaNotificationService.EXTRA_STUDY_KEY))
+                    + ", title:" + quote(data.getStringExtra(MediaNotificationService.EXTRA_STUDY_TITLE))
+                    + ", subtitle:" + quote(data.getStringExtra(MediaNotificationService.EXTRA_STUDY_REFERENCE))
+                    + "} }));";
+            getBridge().getWebView().evaluateJavascript(javascript, null);
+        });
+    }
+
+    private void dispatchToWebWithStudyError(final Intent data) {
+        runOnUiThread(() -> {
+            if (getBridge() == null || getBridge().getWebView() == null) return;
+            String javascript = "window.dispatchEvent(new CustomEvent('media-notification-study-error', { detail: {"
+                    + "sessionId:" + quote(data.getStringExtra(MediaNotificationService.EXTRA_SESSION_ID))
+                    + ", message:" + quote(data.getStringExtra(MediaNotificationService.EXTRA_ERROR_MESSAGE))
+                    + "} }));";
+            getBridge().getWebView().evaluateJavascript(javascript, null);
+        });
+    }
+
+    private static String quote(String value) {
+        return org.json.JSONObject.quote(value == null ? "" : value);
+    }
+
+    private void dispatchToWebWithSessionId(final String eventName, final String sessionId) {
+        runOnUiThread(new Runnable() {
+            @Override
+            public void run() {
+                if (getBridge() == null || getBridge().getWebView() == null) return;
+                String safeSessionId = org.json.JSONObject.quote(sessionId == null ? "" : sessionId);
+                String javascript = "window.dispatchEvent(new CustomEvent('" + eventName
+                        + "', { detail: { sessionId: " + safeSessionId + " } }));";
+                getBridge().getWebView().evaluateJavascript(javascript, null);
+            }
+        });
+    }
+
+    private void dispatchToWebWithPlaybackState(
+            final String eventName,
+            final boolean playing,
+            final String sessionId
+    ) {
+        runOnUiThread(new Runnable() {
+            @Override
+            public void run() {
+                if (getBridge() == null || getBridge().getWebView() == null) return;
+                String safeSessionId = org.json.JSONObject.quote(sessionId == null ? "" : sessionId);
                 String javascript = "window.dispatchEvent(new CustomEvent(\'" + eventName
-                        + "\', { detail: { playing: " + playing + " } }));";
+                        + "\', { detail: { playing: " + playing
+                        + ", sessionId: " + safeSessionId + " } }));";
                 getBridge().getWebView().evaluateJavascript(javascript, null);
             }
         });
@@ -162,6 +288,14 @@ public class MainActivity extends BridgeActivity {
         filter.addAction(MediaNotificationService.ACTION_NEXT);
         filter.addAction(MediaNotificationService.ACTION_STOP);
         filter.addAction(MediaNotificationService.EVENT_VERSE_CHANGED);
+        filter.addAction(MediaNotificationService.EVENT_STUDY_SEGMENT_CHANGED);
+        filter.addAction(MediaNotificationService.EVENT_STUDY_ITEM_CHANGED);
+        filter.addAction(MediaNotificationService.EVENT_STUDY_ERROR);
+        filter.addAction(MediaNotificationService.EVENT_STUDY_QUEUE_COMPLETE);
+        filter.addAction(MediaNotificationService.EVENT_REQUEST_PREV_STUDY);
+        filter.addAction(MediaNotificationService.EVENT_REQUEST_NEXT_STUDY);
+        filter.addAction(MediaNotificationService.EVENT_REQUEST_PLAY_STUDY);
+        filter.addAction(MediaNotificationService.EVENT_STUDY_STOPPED);
         filter.addAction(MediaNotificationService.EVENT_PLAYBACK_STATE);
         filter.addAction(MediaNotificationService.EVENT_CHAPTER_COMPLETE);
         filter.addAction(MediaNotificationService.EVENT_RATE_CHANGED);
