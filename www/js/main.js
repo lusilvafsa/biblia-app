@@ -56,7 +56,7 @@ const NAV_ICONS = {
   diary: icons.diary,
   profile: icons.profile,
   favorites: '♥',
-  assistant: '<span class="assistant-menu-angel" aria-hidden="true"></span>',
+  assistant: icons.angel,
   settings: icons.settings
 };
 
