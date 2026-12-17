@@ -157,7 +157,7 @@ export function showVerseExplanation({ bookIndex, bookName, chapterIndex, verseI
       <div class="verse-explain-ref">📖 ${ref}</div>
       <blockquote class="verse-explain-text">"${verseText}"</blockquote>
 
-      <button type="button" id="btnCompareVersions" class="btn-primary" style="margin-bottom:16px;">📖 Comparar nas 3 versões</button>
+      <button type="button" id="btnCompareVersions" class="btn-primary" style="margin-bottom:16px;">📖 Comparar nas ${BIBLE_VERSIONS.filter((v) => v.available !== false).length} versões</button>
       <div id="compareVersionsResult" hidden></div>
       <button type="button" id="btnOpenStudyCorner" style="margin-bottom:16px;">🧭 Abrir no Cantinho de Estudo</button>
       <div class="highlight-picker">
@@ -197,7 +197,7 @@ ${HIGHLIGHT_COLORS.map((c) => `<button type="button" class="highlight-dot" data-
 
       try {
         const textos = await Promise.all(
-          BIBLE_VERSIONS.filter((v) => v.available).map(async (v) => {
+          BIBLE_VERSIONS.filter((v) => v.available !== false).map(async (v) => {
             try {
               const texto = await getVerseFromVersion(v.id, bookIndex, chapterIndex, verseIndex);
               return { label: v.label, texto };

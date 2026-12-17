@@ -34,7 +34,7 @@ function normalizeText(text) {
 
 function versionSelectorHtml() {
   const current = getBibleVersion();
-  const buttons = BIBLE_VERSIONS.map((v) => {
+  const buttons = BIBLE_VERSIONS.filter((v) => v.available !== false).map((v) => {
     const active = v.id === current ? 'active' : '';
     const dimmed = v.available ? '' : 'version-pill--unavailable';
     return `<button type="button" class="version-pill ${active} ${dimmed}" data-version="${v.id}">${v.label}</button>`;
@@ -108,7 +108,7 @@ function attachVersionSelector(container, onSwitched) {
       const id = btn.dataset.version;
       if (id === getBibleVersion()) return;
       const meta = BIBLE_VERSIONS.find((v) => v.id === id);
-      if (!meta.available) {
+      if (!meta || meta.available === false) {
         toast.info(`${meta.name}: ${meta.note}`);
         return;
       }
