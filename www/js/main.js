@@ -142,7 +142,7 @@ function initRoutes() {
   registerRoute('/versiculos-lidos', readHistoryPage, { title: 'Versículos Lidos', navKey: null, showBack: true });
   registerRoute('/favoritos', reviewPage, { title: 'Meus Marcadores', navKey: null, showBack: true });
   registerRoute('/anotacoes', reviewPage, { title: 'Meus Marcadores', navKey: null, showBack: true });
-  registerRoute('/assistente', assistantPage, { title: 'Assistente Bíblico', navKey: null, showBack: true });
+  registerRoute('/assistente', assistantPage, { title: 'Assistente Bíblico', navKey: 'assistant', showBack: true });
   registerRoute('/configuracoes', settingsPage, { title: 'Configurações', navKey: 'settings', showBack: true });
   setNotFound(notFoundPage);
 

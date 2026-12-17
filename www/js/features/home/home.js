@@ -247,7 +247,7 @@ function template() {
     </div>
 
     <div class="streak-banner">
-      <div class="streak-flame">${icons.bible}</div>
+      <div class="streak-flame">${icons.bibleNav}</div>
       <div class="streak-info">
         <h4>Sequência de ${streakDisplay} ${streak === 1 ? 'dia' : 'dias'}</h4>
         <p>${streakMessage}</p>
