@@ -18,9 +18,18 @@ import { getBook, getChapter } from '../../data-access/bibleRepository.js';
 import { statsRepository } from '../../data-access/statsRepository.js';
 import { getTodaysSong } from '../../../data/worshipSongs.js';
 import { requestAutoStart } from '../bible/reader.js';
+import { getTheme, onThemeChange } from '../../state/theme.js';
 
 let verseIndex = verseIndexForDate();
 let isSpeakingVerse = false;
+
+const heroImageForTheme = (theme) =>
+  theme === 'light' ? 'assets/hero-light.png' : 'assets/hero.webp';
+
+onThemeChange((theme) => {
+  const hero = document.querySelector('[data-home-hero-image]');
+  if (hero) hero.src = heroImageForTheme(theme);
+});
 
 function homeFavoritesKey(user = usuarioAtual()) {
   return user
@@ -171,6 +180,7 @@ function getTodaysPrayer() {
 }
 
 function template() {
+  const heroImage = heroImageForTheme(getTheme());
   prayerIndex = null;
   const oracao = getTodaysPrayer();
   const streak = statsRepository.getStreak();
@@ -186,7 +196,7 @@ function template() {
   const plan2 = planCardData('salmos-de-conforto');
   return `
     <div class="hero-card">
-      <img src="assets/hero.webp" alt="" aria-hidden="true" decoding="async">
+      <img src="${heroImage}" alt="" aria-hidden="true" decoding="async" data-home-hero-image>
       <div class="hero-overlay"></div>
     </div>
 
@@ -213,7 +223,7 @@ function template() {
 
     
 <div class="verse-card">
-      <div class="verse-label">${icons.bible} Versículo do Dia</div>
+      <div class="verse-label">${icons.bibleNav} Versículo do Dia</div>
       <div class="verse-text" id="verseText">${verse.text}</div>
       <div class="verse-ref" id="verseRef">${verse.ref}</div>
       
@@ -250,7 +260,7 @@ function template() {
     </div>
     <div class="menu-grid">
       <button class="menu-item" data-route="/biblia">
-        <div class="menu-icon">${icons.bible}</div>
+        <div class="menu-icon">${icons.bibleNav}</div>
         <div class="menu-title">Ler Bíblia</div>
         <div class="menu-desc">ACF e mais versões</div>
       </button>
@@ -403,7 +413,7 @@ async function renderPsalmOfDay(container) {
         <div class="prayer-card" style="position:relative;">
           
           <div id="btnOpenPsalm" style="cursor:pointer;">
-            <h4>${icons.bible} Salmos ${chapterIndex + 1}:1</h4>
+            <h4>${icons.bibleNav} Salmos ${chapterIndex + 1}:1</h4>
             <p class="verse-text" style="margin-bottom:16px; color:var(--text-primary); font-size:19px; line-height:1.65;">${texto}</p>
           </div>
           <div class="verse-actions">
