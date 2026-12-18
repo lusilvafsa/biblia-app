@@ -18,6 +18,9 @@ let primeiroEstadoRecebido = false;
 
 const capacitor = typeof window !== "undefined" ? window.Capacitor : null;
 const isNativeApp = capacitor?.isNativePlatform?.() === true;
+// Os bundles oficiais de App/Browser são carregados antes dos módulos em
+// www/index.html. Isso registra os proxies de verdade no runtime Capacitor;
+// não presumimos que o objeto Plugins venha preenchido por um mock global.
 const nativeAppPlugin = isNativeApp
   ? capacitor?.Plugins?.App
   : null;
@@ -31,6 +34,8 @@ let googleOAuthStatus = { status: "idle" };
 const googleOAuthStatusListeners = new Set();
 let browserCancelTimer = null;
 let nativeOAuthInitError = false;
+let nativeOAuthInitPromise = null;
+const nativeOAuthListenerHandles = [];
 
 function setGoogleOAuthStatus(status, errorCode = null) {
   googleOAuthStatus = { status, ...(errorCode ? { errorCode } : {}) };
@@ -74,7 +79,9 @@ async function handleNativeOAuthCallback(rawUrl) {
   if (googleOAuthCallbackInProgress) return;
   // Um callback pode iniciar uma instância fria do app; a intenção OAuth e o
   // verifier PKCE sobrevivem no localStorage privado do WebView.
-  if (parsed.type === "code") googleOAuthPending = true;
+  if (parsed.type === "code" || parsed.type === "error") {
+    googleOAuthPending = true;
+  }
   if (!googleOAuthPending) return;
   if (browserCancelTimer) clearTimeout(browserCancelTimer);
   googleOAuthCallbackInProgress = true;
@@ -95,33 +102,49 @@ async function handleNativeOAuthCallback(rawUrl) {
   }
 }
 
-async function initializeNativeOAuthDeepLinks() {
-  if (!isNativeApp || !nativeAppPlugin || !nativeBrowserPlugin) return;
+async function removeNativeOAuthListenerHandles() {
+  const handles = nativeOAuthListenerHandles.splice(0);
+  await Promise.allSettled(
+    handles.map((handle) => handle?.remove?.())
+  );
+}
 
-  try {
-    // Registrar o evento antes de consultar a URL inicial evita perder retornos
-    // enquanto o WebView está inicializando após um deep link.
-    await nativeAppPlugin.addListener("appUrlOpen", ({ url }) => {
-      void handleNativeOAuthCallback(url);
-    });
-
-    await nativeBrowserPlugin.addListener("browserFinished", () => {
-      if (!googleOAuthPending || googleOAuthCallbackInProgress) return;
-      if (browserCancelTimer) clearTimeout(browserCancelTimer);
-      browserCancelTimer = setTimeout(() => {
-        if (!googleOAuthPending || googleOAuthCallbackInProgress) return;
-        googleOAuthPending = false;
-        setGoogleOAuthStatus("cancelled");
-      }, 1500);
-    });
-
-    const launch = await nativeAppPlugin.getLaunchUrl();
-    if (launch?.url) await handleNativeOAuthCallback(launch.url);
-  } catch {
-    // Não registrar dados do callback nem detalhes potencialmente sensíveis.
-    nativeOAuthInitError = true;
-    setGoogleOAuthStatus("error", "deep_link_listener_unavailable");
+function initializeNativeOAuthDeepLinks() {
+  if (!isNativeApp || !nativeAppPlugin || !nativeBrowserPlugin) {
+    return Promise.resolve();
   }
+  if (nativeOAuthInitPromise) return nativeOAuthInitPromise;
+
+  nativeOAuthInitPromise = (async () => {
+    try {
+      // Registrar o evento antes de consultar a URL inicial evita perder retornos
+      // enquanto o WebView está inicializando após um deep link.
+      const appHandle = await nativeAppPlugin.addListener("appUrlOpen", ({ url }) => {
+        void handleNativeOAuthCallback(url);
+      });
+      nativeOAuthListenerHandles.push(appHandle);
+
+      const browserHandle = await nativeBrowserPlugin.addListener("browserFinished", () => {
+        if (!googleOAuthPending || googleOAuthCallbackInProgress) return;
+        if (browserCancelTimer) clearTimeout(browserCancelTimer);
+        browserCancelTimer = setTimeout(() => {
+          if (!googleOAuthPending || googleOAuthCallbackInProgress) return;
+          googleOAuthPending = false;
+          setGoogleOAuthStatus("cancelled");
+        }, 1500);
+      });
+      nativeOAuthListenerHandles.push(browserHandle);
+
+      const launch = await nativeAppPlugin.getLaunchUrl();
+      if (launch?.url) await handleNativeOAuthCallback(launch.url);
+    } catch {
+      await removeNativeOAuthListenerHandles();
+      nativeOAuthInitError = true;
+      setGoogleOAuthStatus("error", "deep_link_listener_unavailable");
+    }
+  })();
+
+  return nativeOAuthInitPromise;
 }
 
 const nativeOAuthReady = initializeNativeOAuthDeepLinks();

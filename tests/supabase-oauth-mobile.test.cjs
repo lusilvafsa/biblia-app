@@ -5,8 +5,55 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const root = path.resolve(__dirname, '..');
+const vendorDir = path.join(root, 'www/js/vendor/capacitor-oauth');
 
-async function createAuthHarness({ native, plugins = {} }) {
+const officialBundles = [
+  ['node_modules/@capacitor/core/dist/capacitor.js', 'core-8.6.0.js'],
+  ['node_modules/@capacitor/app/dist/plugin.js', 'app-8.1.2.js'],
+  ['node_modules/@capacitor/browser/dist/plugin.js', 'browser-8.0.5.js'],
+];
+
+function loadCapacitorRuntime(windowProperties = {}, { loadPlugins = true } = {}) {
+  const runtime = vm.createContext({
+    document: {
+      hidden: false,
+      addEventListener() {},
+      removeEventListener() {},
+    },
+    navigator: { language: 'pt-BR' },
+    console: { log() {}, warn() {}, error() {} },
+    setTimeout,
+    clearTimeout,
+    URL,
+  });
+  Object.assign(runtime, windowProperties);
+  runtime.window = runtime;
+
+  vm.runInContext(
+    fs.readFileSync(path.join(vendorDir, 'core-8.6.0.js'), 'utf8'),
+    runtime,
+    { filename: 'capacitor-core-8.6.0.js' }
+  );
+
+  if (loadPlugins) {
+    for (const bundle of ['app-8.1.2.js', 'browser-8.0.5.js']) {
+      vm.runInContext(
+        fs.readFileSync(path.join(vendorDir, bundle), 'utf8'),
+        runtime,
+        { filename: bundle }
+      );
+    }
+  }
+
+  return runtime;
+}
+
+async function createAuthHarness({
+  native,
+  loadPlugins = true,
+  launchUrl = '',
+  failLaunchUrl = false,
+} = {}) {
   const { buildGoogleRedirect, createGoogleOAuthCallbackProcessor, parseGoogleOAuthCallback } =
     await import('../www/js/auth/oauthDeepLink.mjs');
   const source = fs.readFileSync(path.join(root, 'www/js/supabaseAuth.js'), 'utf8');
@@ -24,11 +71,72 @@ async function createAuthHarness({ native, plugins = {} }) {
       getItem: (key) => localStorageValues.get(key) || null,
       setItem: (key, value) => localStorageValues.set(key, value),
     },
-    Capacitor: {
-      isNativePlatform: () => native,
-      ...(native ? { Plugins: plugins } : {}),
-    },
   };
+  const appListeners = new Map();
+  const browserListeners = new Map();
+  const pluginState = {
+    appListeners,
+    browserListeners,
+    getLaunchUrlCalls: 0,
+    launchUrl,
+    openedUrls: [],
+    failLaunchUrl,
+  };
+
+  if (native) {
+    window.androidBridge = {};
+    window.Capacitor = {
+      PluginHeaders: [
+        {
+          name: 'App',
+          methods: [
+            { name: 'addListener', rtype: 'callback' },
+            { name: 'removeListener', rtype: 'callback' },
+            { name: 'getLaunchUrl', rtype: 'promise' },
+          ],
+        },
+        {
+          name: 'Browser',
+          methods: [
+            { name: 'addListener', rtype: 'callback' },
+            { name: 'removeListener', rtype: 'callback' },
+            { name: 'open', rtype: 'promise' },
+          ],
+        },
+      ],
+      nativeCallback: (plugin, method, options, callback) => {
+        const listeners = plugin === 'App' ? appListeners : browserListeners;
+        if (method === 'addListener') {
+          listeners.set(options.eventName, callback);
+          return `${plugin}-${options.eventName}`;
+        }
+        if (method === 'removeListener') listeners.delete(options.eventName);
+        return `${plugin}-${options.eventName || 'callback'}`;
+      },
+      nativePromise: async (plugin, method, options) => {
+        if (plugin === 'App' && method === 'getLaunchUrl') {
+          pluginState.getLaunchUrlCalls += 1;
+          if (pluginState.failLaunchUrl) {
+            throw new Error('launch URL unavailable');
+          }
+          return launchUrl ? { url: launchUrl } : { url: '' };
+        }
+        if (plugin === 'Browser' && method === 'open') {
+          pluginState.openedUrls.push(options.url);
+          return;
+        }
+        return;
+      },
+    };
+  }
+
+  const runtime = loadCapacitorRuntime(window, { loadPlugins });
+  const appWindow = runtime.window;
+  const registeredPlugins = appWindow.Capacitor?.Plugins || {};
+  if (native && loadPlugins) {
+    assert.ok(registeredPlugins.App, 'o bundle oficial deve registrar App');
+    assert.ok(registeredPlugins.Browser, 'o bundle oficial deve registrar Browser');
+  }
   const supabase = {
     auth: {
       onAuthStateChange: () => ({ data: { subscription: { unsubscribe() {} } } }),
@@ -53,20 +161,46 @@ async function createAuthHarness({ native, plugins = {} }) {
     .replace(/^import\s+\{\s*supabase\s*\}\s+from\s+["']\.\/supabaseClient\.js["'];\s*/m, '')
     .replace(/^import\s+\{[\s\S]*?\}\s+from\s+["']\.\/auth\/oauthDeepLink\.mjs["'];\s*/m, '')
     .replace(/^export\s+/gm, '')
-    + '\nglobalThis.__authTest = { entrarComGoogle, observarEstadoOAuthGoogle, nativeOAuthReady };';
+    + '\nglobalThis.__authTest = { entrarComGoogle, observarEstadoOAuthGoogle, nativeOAuthReady, initializeNativeOAuthDeepLinks, getOAuthStatus: () => googleOAuthStatus };';
 
-  const context = vm.createContext({
-    window,
+  Object.assign(runtime, {
     supabase,
     buildGoogleRedirect,
     createGoogleOAuthCallbackProcessor,
     parseGoogleOAuthCallback,
-    URL,
-    console: { log() {}, warn() {}, error() {} },
   });
-  vm.runInContext(executable, context, { filename: 'supabaseAuth.js' });
-  return { auth: context.__authTest, calls, location };
+  vm.runInContext(executable, runtime, { filename: 'supabaseAuth.js' });
+  return { auth: runtime.__authTest, calls, location, pluginState };
 }
+
+test('bundles Capacitor servidos são os artefatos oficiais do lockfile e carregam antes da aplicação', () => {
+  for (const [packagePath, bundleName] of officialBundles) {
+    const installed = fs.readFileSync(path.join(root, packagePath));
+    const served = fs.readFileSync(path.join(vendorDir, bundleName));
+    assert.deepEqual(served, installed, `${bundleName} deve corresponder ao pacote instalado`);
+  }
+
+  const html = fs.readFileSync(path.join(root, 'www/index.html'), 'utf8');
+  const corePosition = html.indexOf('js/vendor/capacitor-oauth/core-8.6.0.js');
+  const appPosition = html.indexOf('js/vendor/capacitor-oauth/app-8.1.2.js');
+  const browserPosition = html.indexOf('js/vendor/capacitor-oauth/browser-8.0.5.js');
+  const mainPosition = html.indexOf('type="module" src="js/main.js"');
+  assert.ok(corePosition >= 0 && appPosition > corePosition);
+  assert.ok(browserPosition > appPosition && mainPosition > browserPosition);
+});
+
+test('bundles oficiais registram App e Browser sem Plugins pré-injetados', () => {
+  const runtime = loadCapacitorRuntime({ androidBridge: {} });
+  const window = runtime.window;
+
+  assert.equal(typeof window.Capacitor.isNativePlatform, 'function');
+  assert.equal(window.Capacitor.isNativePlatform(), true);
+  assert.equal(typeof window.Capacitor.Plugins.App.addListener, 'function');
+  assert.equal(typeof window.Capacitor.Plugins.App.getLaunchUrl, 'function');
+  assert.equal(typeof window.Capacitor.Plugins.Browser.addListener, 'function');
+  assert.equal(typeof window.Capacitor.Plugins.Browser.open, 'function');
+  assert.ok(runtime.capacitorExports);
+});
 
 test('redirect Google preserva Android, localhost e GitHub Pages', async () => {
   const { buildGoogleRedirect, GOOGLE_OAUTH_REDIRECT } = await import(
@@ -89,6 +223,14 @@ test('redirect Google preserva Android, localhost e GitHub Pages', async () => {
     buildGoogleRedirect({ isNative: false, location: { hostname: 'biblia-de-estudo-ls.vercel.app', origin: 'https://biblia-de-estudo-ls.vercel.app' } }),
     'https://biblia-de-estudo-ls.vercel.app/'
   );
+});
+
+test('callback Android usa a URI definida para o fluxo Supabase', async () => {
+  const { GOOGLE_OAUTH_REDIRECT } = await import('../www/js/auth/oauthDeepLink.mjs');
+  const redirect = new URL(GOOGLE_OAUTH_REDIRECT);
+  assert.equal(redirect.protocol, 'com.biblia.deestudo:');
+  assert.equal(redirect.hostname, 'auth');
+  assert.equal(redirect.pathname, '/callback');
 });
 
 test('callback só aceita scheme, host, path e parâmetros esperados', async () => {
@@ -156,7 +298,8 @@ test('OAuth nativo usa PKCE, prompt de escolha e listeners App/Browser sem Fireb
 
   assert.match(auth, /capacitor\?\.Plugins\?\.App/);
   assert.match(auth, /capacitor\?\.Plugins\?\.Browser/);
-  assert.doesNotMatch(auth, /capacitor\?\.registerPlugin/);
+  assert.match(auth, /nativeOAuthInitPromise/);
+  assert.match(auth, /removeNativeOAuthListenerHandles/);
   assert.match(auth, /addListener\("appUrlOpen"/);
   assert.match(auth, /addListener\("browserFinished"/);
   assert.match(auth, /getLaunchUrl\(\)/);
@@ -168,34 +311,11 @@ test('OAuth nativo usa PKCE, prompt de escolha e listeners App/Browser sem Fireb
   assert.match(client, /getSupabaseAuthOptions\(isNativeApp,\s*webAuthOptions\)/);
 });
 
-test('Capacitor nativo usa proxies App/Browser para listeners, cold start, Browser.open e callback PKCE', async () => {
-  const appListeners = new Map();
-  const browserListeners = new Map();
-  let getLaunchUrlCalls = 0;
-  const openedUrls = [];
-  const appPlugin = {
-    addListener: async (name, callback) => {
-      appListeners.set(name, callback);
-      return { remove: async () => appListeners.delete(name) };
-    },
-    getLaunchUrl: async () => {
-      getLaunchUrlCalls += 1;
-      return { url: '' };
-    },
-  };
-  const browserPlugin = {
-    addListener: async (name, callback) => {
-      browserListeners.set(name, callback);
-      return { remove: async () => browserListeners.delete(name) };
-    },
-    open: async (options) => openedUrls.push(options.url),
-  };
-  const harness = await createAuthHarness({
-    native: true,
-    plugins: { App: appPlugin, Browser: browserPlugin },
-  });
+test('Capacitor nativo usa proxies oficiais para listeners, Browser.open e callback PKCE', async () => {
+  const harness = await createAuthHarness({ native: true });
 
   await harness.auth.nativeOAuthReady;
+  const { appListeners, browserListeners, getLaunchUrlCalls, openedUrls } = harness.pluginState;
   assert.equal(appListeners.has('appUrlOpen'), true);
   assert.equal(browserListeners.has('browserFinished'), true);
   assert.equal(getLaunchUrlCalls, 1);
@@ -220,16 +340,73 @@ test('Capacitor nativo usa proxies App/Browser para listeners, cold start, Brows
   assert.ok(states.includes('authenticated'));
 });
 
-test('plugins nativos ausentes produzem erro controlado antes de iniciar OAuth', async () => {
-  for (const plugins of [{}, { App: {} }, { Browser: {} }]) {
-    const harness = await createAuthHarness({ native: true, plugins });
-    await harness.auth.nativeOAuthReady;
-    await assert.rejects(
-      harness.auth.entrarComGoogle(),
-      /Os recursos nativos de login não estão disponíveis/
-    );
-    assert.equal(harness.calls.oauth.length, 0);
-  }
+test('fechar o navegador cancela o fluxo pendente sem expor códigos', async () => {
+  const harness = await createAuthHarness({ native: true });
+  await harness.auth.nativeOAuthReady;
+  const states = [];
+  harness.auth.observarEstadoOAuthGoogle((state) => states.push(state.status));
+  await harness.auth.entrarComGoogle();
+
+  harness.pluginState.browserListeners.get('browserFinished')();
+  await new Promise((resolve) => setTimeout(resolve, 1550));
+
+  assert.ok(states.includes('cancelled'));
+  assert.deepEqual(harness.calls.exchangedCodes, []);
+});
+
+test('plugin oficial ausente produz erro controlado sem simular registro global', async () => {
+  const harness = await createAuthHarness({ native: true, loadPlugins: false });
+  await harness.auth.nativeOAuthReady;
+  await assert.rejects(
+    harness.auth.entrarComGoogle(),
+    /Os recursos nativos de login não estão disponíveis/
+  );
+  assert.equal(harness.calls.oauth.length, 0);
+});
+
+test('inicialização repetida é idempotente e não duplica listeners', async () => {
+  const harness = await createAuthHarness({ native: true });
+  await harness.auth.nativeOAuthReady;
+  await harness.auth.initializeNativeOAuthDeepLinks();
+  await harness.auth.initializeNativeOAuthDeepLinks();
+
+  assert.equal(harness.pluginState.appListeners.size, 1);
+  assert.equal(harness.pluginState.browserListeners.size, 1);
+  assert.equal(harness.pluginState.getLaunchUrlCalls, 1);
+});
+
+test('cold start troca callback de launch URL após registrar listener', async () => {
+  const harness = await createAuthHarness({
+    native: true,
+    launchUrl: 'com.biblia.deestudo://auth/callback?code=cold-start-code',
+  });
+  await harness.auth.nativeOAuthReady;
+
+  assert.equal(harness.pluginState.appListeners.has('appUrlOpen'), true);
+  assert.deepEqual(harness.calls.exchangedCodes, ['cold-start-code']);
+  assert.equal(harness.pluginState.getLaunchUrlCalls, 1);
+});
+
+test('cold start de retorno negado pelo provedor conclui como cancelamento', async () => {
+  const harness = await createAuthHarness({
+    native: true,
+    launchUrl: 'com.biblia.deestudo://auth/callback?error=access_denied',
+  });
+  await harness.auth.nativeOAuthReady;
+
+  assert.equal(harness.auth.getOAuthStatus().status, 'cancelled');
+});
+
+test('falha ao consultar launch URL remove os listeners registrados', async () => {
+  const harness = await createAuthHarness({ native: true, failLaunchUrl: true });
+  await harness.auth.nativeOAuthReady;
+
+  assert.equal(harness.pluginState.appListeners.size, 0);
+  assert.equal(harness.pluginState.browserListeners.size, 0);
+  await assert.rejects(
+    harness.auth.entrarComGoogle(),
+    /Os recursos nativos de login não estão disponíveis/
+  );
 });
 
 test('fluxo web não consulta nem exige Capacitor.Plugins', async () => {

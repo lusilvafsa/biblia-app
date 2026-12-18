@@ -151,6 +151,10 @@
 })();
 </script>
 <script src="js/vendor/supabase.js"></script>
+<!-- O app serve módulos estáticos sem bundler; estes builds oficiais registram os proxies Capacitor antes dos módulos da aplicação. -->
+<script src="js/vendor/capacitor-oauth/core-8.6.0.js"></script>
+<script src="js/vendor/capacitor-oauth/app-8.1.2.js"></script>
+<script src="js/vendor/capacitor-oauth/browser-8.0.5.js"></script>
 <script type="module" src="js/main.js"></script>
 </body>
 </html>
