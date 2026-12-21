@@ -1893,11 +1893,11 @@ export const readerPage = {
     // silencioso/media session, e remove os listeners de seleção de
     // texto ao sair da tela.
     return () => {
+      clearTitleStudyHighlight();
       landscapeQuery.removeEventListener('change', syncReadToolbarPosition);
       restoreReadToolbar();
       restoreBookGroup();
 
-      clearTitleStudyHighlight();
       stopSpeech('stop');
 
       window.removeEventListener('open-verse', openVerseFromFavorite);
