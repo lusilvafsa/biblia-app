@@ -262,6 +262,7 @@
   flex-shrink: 0;
 }
 .plan-icon-box svg { width: 22px; height: 22px; }
+.plan-icon-box .assistant-angel-image { width: 30px; height: 30px; object-fit: cover; border-radius: 50%; }
 .plan-info { flex: 1; min-width: 0; }
 .plan-info h4 { font-size: 14px; font-weight: 600; margin: 0 0 4px; color: var(--text-primary); }
 .plan-info p {
@@ -1546,7 +1547,7 @@
   height: 22px !important;
 }
 
-.bottom-nav.compact-menu .nav-item .assistant-angel-image {
+.bottom-nav.compact-menu .nav-item .nav-icon .assistant-angel-image {
   display: block;
   width: 24px;
   height: 24px;
@@ -1555,7 +1556,8 @@
   filter: grayscale(1) sepia(0.35) saturate(0.7) hue-rotate(8deg) brightness(0.88) contrast(0.9);
 }
 
-.bottom-nav.compact-menu .nav-item.active .assistant-angel-image {
+/* Assistente ativo: anjo em destaque, seguindo o estado dourado dos demais ícones */
+.bottom-nav.compact-menu .nav-item.active .nav-icon .assistant-angel-image {
   filter: grayscale(0.35) sepia(0.3) saturate(0.8) brightness(0.98) contrast(0.98);
   box-shadow: 0 0 0 1px rgba(201, 169, 110, 0.65);
 }
@@ -2826,6 +2828,8 @@ img.icon-glyph {
   border: none;
 }
 
+.streak-banner .streak-flame svg { color: var(--gold); }
+
 /* Planos: contador sem girar */
 .plan-progress {
   animation: none;
@@ -3533,6 +3537,25 @@ img.icon-glyph {
 
 .title-detail-page .audio-reading-current {
   border-color: var(--gold) !important;
+  background: var(--gold-soft) !important;
+  box-shadow: 0 0 0 1px var(--gold);
+  transition: background .2s ease, border-color .2s ease;
+}
+
+.title-detail-page .title-detail-text.audio-reading-current {
+  padding: 7px;
+  margin-left: -7px;
+  margin-right: -7px;
+  border-radius: 9px;
+}
+
+.title-detail-page .title-detail-references li.audio-reading-current {
+  padding: 6px 8px;
+  border-radius: 9px;
+}
+
+.read-content .title-study-card.audio-reading-current {
+  border-left-color: var(--gold) !important;
   background: var(--gold-soft) !important;
   box-shadow: 0 0 0 1px var(--gold);
   transition: background .2s ease, border-color .2s ease;
@@ -4504,8 +4527,6 @@ img.icon-glyph {
 }
 
 
-
-
 /* Histórico de conversas do Assistente Bíblico */
 .assistant-page .assistant-history-actions {
   display: flex;
@@ -4940,6 +4961,24 @@ img.icon-glyph {
   border-radius: 0;
 }
 
+[data-theme="light"] #perfilUsoAssistente .streak-flame {
+  box-sizing: border-box;
+  padding: 0;
+  overflow: visible;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+[data-theme="light"] #perfilUsoAssistente .streak-flame .assistant-angel-image {
+  content: url("../assets/icons/assistant-angel-gold.png");
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 0;
+}
+
 /* Paleta clara da caixa do Assistente Bíblico. */
 [data-theme="light"] .assistant-page .assistant-intro {
   color: #1a2744;
@@ -5021,6 +5060,79 @@ img.icon-glyph {
   stroke-width: 1.8;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+
+.profile-account-summary .menu-icon {
+  color: var(--gold-light);
+}
+
+[data-theme="light"] .profile-account-summary .menu-icon {
+  color: #805d24;
+  background: rgba(201, 169, 110, 0.14);
+}
+
+/* Preservar os cartões azul-marinho no tema escuro e clarear a conversa no claro. */
+[data-theme="light"] .assistant-page .assistant-intro {
+  color: #1a2744;
+  background: linear-gradient(155deg, #fffdf8, #f4eee3);
+  border-color: rgba(26, 39, 68, 0.13);
+  box-shadow: 0 8px 24px rgba(26, 39, 68, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+[data-theme="light"] .assistant-page .assistant-intro h3,
+[data-theme="light"] .assistant-page .assistant-message-role {
+  color: #8a6426;
+}
+
+[data-theme="light"] .assistant-page .assistant-message--bot {
+  color: #1a2744;
+  background: #fff8eb;
+  border-color: rgba(138, 100, 38, 0.28);
+  box-shadow: 0 2px 8px rgba(138, 100, 38, 0.07);
+}
+
+[data-theme="light"] .assistant-page .assistant-form {
+  background: #f8f4ec;
+  border-color: rgba(26, 39, 68, 0.16);
+  box-shadow: 0 2px 8px rgba(26, 39, 68, 0.05);
+}
+
+[data-theme="light"] .assistant-page .assistant-form:focus-within {
+  border-color: #8a6426;
+  box-shadow: 0 0 0 3px rgba(138, 100, 38, 0.18);
+}
+
+[data-theme="light"] .assistant-page .assistant-form .assistant-input {
+  color: #1a2744;
+  caret-color: #8a6426;
+  background: #fffdfa;
+  border-radius: 9px;
+}
+
+[data-theme="light"] .assistant-page .assistant-form .assistant-input::placeholder {
+  color: #596579;
+  opacity: 1;
+}
+
+[data-theme="light"] .assistant-page .assistant-form .assistant-input:focus {
+  border: 0;
+  outline: none;
+  box-shadow: none;
+}
+
+[data-theme="light"] .assistant-page .assistant-form .assistant-history-button {
+  color: #8a6426;
+}
+
+[data-theme="light"] .assistant-page .assistant-form .assistant-history-button--primary {
+  color: #8a6426;
+  background: rgba(138, 100, 38, 0.08);
+}
+
+[data-theme="light"] .assistant-page .assistant-form .assistant-history-button:focus-visible,
+[data-theme="light"] .assistant-page .assistant-form .btn-primary:focus-visible {
+  outline: 2px solid #8a6426;
+  outline-offset: 2px;
 }
 
 /* Caixa de pergunta com altura automática, mantendo envio alinhado no mesmo grid. */

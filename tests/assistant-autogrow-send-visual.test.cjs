@@ -52,8 +52,10 @@ test('causa da duplicação é corrigida por especificidade na regra SVG padrão
 
 test('o envio mantém evento, loading, acessibilidade e navegação por teclado', () => {
   assert.match(assistant, /form\.addEventListener\('submit', async \(event\) =>/);
-  assert.match(assistant, /submeterNoEnter\(event, form\)/);
-  assert.match(read('www/js/utils/textareaAutoGrow.js'), /form\.requestSubmit\(\)/);
+  assert.match(
+    assistant,
+    /event\.key !== 'Enter'[\s\S]*?event\.shiftKey[\s\S]*?event\.isComposing[\s\S]*?event\.keyCode === 229[\s\S]*?event\.preventDefault\(\)[\s\S]*?form\.requestSubmit\(\)/
+  );
   assert.match(assistant, /sendButton\.disabled = true/);
   assert.match(assistant, /sendButton\.disabled = false/);
   assert.match(assistant, /id="assistantSendButton"[\s\S]*?aria-label="Enviar pergunta"[\s\S]*?aria-hidden="true"/);
@@ -147,54 +149,32 @@ test('renderização inicial, envio, nova conversa e sugestões recalculam a alt
   assert.match(assistant, /ajustarAlturaPergunta,\s*sendButton/);
 });
 
-test('Enter normal submete o formulário e previne a ação padrão', async () => {
-  const { submeterNoEnter } = await loadAutoGrow();
-  let submits = 0;
-  let prevented = false;
-  const accepted = submeterNoEnter({
-    key: 'Enter', shiftKey: false, isComposing: false, keyCode: 13,
-    preventDefault() { prevented = true; },
-  }, { requestSubmit() { submits++; } });
-  assert.equal(accepted, true);
-  assert.equal(submits, 1);
-  assert.equal(prevented, true);
-});
+test('listener envia com Enter normal e preserva Shift+Enter e composição IME', () => {
+  const start = assistant.indexOf("    input.addEventListener('keydown', (event) => {");
+  assert.notEqual(start, -1);
+  const end = assistant.indexOf('\n    });', start);
+  assert.notEqual(end, -1);
 
-test('Shift+Enter não submete e deixa inserir quebra de linha', async () => {
-  const { submeterNoEnter } = await loadAutoGrow();
-  let submits = 0;
-  let prevented = false;
-  const accepted = submeterNoEnter({
-    key: 'Enter', shiftKey: true, isComposing: false, keyCode: 13,
-    preventDefault() { prevented = true; },
-  }, { requestSubmit() { submits++; } });
-  assert.equal(accepted, false);
-  assert.equal(submits, 0);
-  assert.equal(prevented, false);
-});
+  const listener = assistant.slice(start, end);
 
-test('Enter durante composição IME não submete', async () => {
-  const { submeterNoEnter } = await loadAutoGrow();
-  let submits = 0;
-  let prevented = false;
-  const accepted = submeterNoEnter({
-    key: 'Enter', shiftKey: false, isComposing: true, keyCode: 13,
-    preventDefault() { prevented = true; },
-  }, { requestSubmit() { submits++; } });
-  assert.equal(accepted, false);
-  assert.equal(submits, 0);
-  assert.equal(prevented, false);
-});
+  function simulate(event) {
+    let submits = 0;
+    let prevented = false;
+    const form = { requestSubmit() { submits++; } };
 
-test('Enter com keyCode 229 não submete durante composição móvel', async () => {
-  const { submeterNoEnter } = await loadAutoGrow();
-  let submits = 0;
-  let prevented = false;
-  const accepted = submeterNoEnter({
-    key: 'Enter', shiftKey: false, isComposing: false, keyCode: 229,
-    preventDefault() { prevented = true; },
-  }, { requestSubmit() { submits++; } });
-  assert.equal(accepted, false);
-  assert.equal(submits, 0);
-  assert.equal(prevented, false);
+    const handler = new Function('event', 'form', 'isCurrent', listener
+      .slice(listener.indexOf('{') + 1).replace(/\n\s*\}\);?\s*$/, ''));
+
+    handler({
+      preventDefault() { prevented = true; },
+      ...event,
+    }, form, () => true);
+
+    return { submits, prevented };
+  }
+
+  assert.deepEqual(simulate({ key: 'Enter', shiftKey: false, isComposing: false, keyCode: 13 }), { submits: 1, prevented: true });
+  assert.deepEqual(simulate({ key: 'Enter', shiftKey: true, isComposing: false, keyCode: 13 }), { submits: 0, prevented: false });
+  assert.deepEqual(simulate({ key: 'Enter', shiftKey: false, isComposing: true, keyCode: 13 }), { submits: 0, prevented: false });
+  assert.deepEqual(simulate({ key: 'Enter', shiftKey: false, isComposing: false, keyCode: 229 }), { submits: 0, prevented: false });
 });

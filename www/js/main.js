@@ -39,9 +39,8 @@ import { titleIndexPage } from './features/bible/titleIndex.js';
 import { titleStudyDetailPage } from './features/bible/titleStudyDetail.js';
 import { initBrowserMediaPlaybackSync } from './features/audio/browserMediaPlaybackSync.mjs';
 
-// Keep audio lifecycle synchronized when navigation unmounts the reader.
+// Sincronizador global: permanece ativo mesmo quando a rota de estudo é desmontada.
 initBrowserMediaPlaybackSync();
-
 
 // Fecha o menu flutuante depois de escolher um item.
 document.addEventListener('click', (e) => {

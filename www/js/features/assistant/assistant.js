@@ -1,5 +1,5 @@
 import { icons } from '../../components/icons.js';
-import { observarAutoAlturaTextarea, submeterNoEnter } from '../../utils/textareaAutoGrow.js';
+import { observarAutoAlturaTextarea } from '../../utils/textareaAutoGrow.js';
 import { supabase } from '../../supabaseClient.js';
 import {
   aguardarAuthInicial,
@@ -932,7 +932,15 @@ export const assistantPage = {
     input.addEventListener('keydown', (event) => {
       if (!isCurrent()) return;
 
-      submeterNoEnter(event, form);
+      if (
+        event.key !== 'Enter'
+        || event.shiftKey
+        || event.isComposing
+        || event.keyCode === 229
+      ) return;
+
+      event.preventDefault();
+      form.requestSubmit();
     });
 
     container.querySelectorAll('[data-suggestion]').forEach((button) => {

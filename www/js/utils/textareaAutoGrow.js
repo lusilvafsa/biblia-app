@@ -30,16 +30,3 @@ export function observarAutoAlturaTextarea(textarea) {
   ajustar();
   return ajustar;
 }
-export function submeterNoEnter(event, form) {
-  if (
-    !event
-    || event.key !== 'Enter'
-    || event.shiftKey
-    || event.isComposing
-    || event.keyCode === 229
-  ) return false;
-
-  event.preventDefault();
-  form.requestSubmit();
-  return true;
-}

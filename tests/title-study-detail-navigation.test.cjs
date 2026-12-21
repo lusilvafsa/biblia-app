@@ -61,13 +61,35 @@ test('primeiro e último títulos desabilitam somente a direção sem destino', 
 test('destinos dos quatro botões são preservados e a navegação interrompe a fala anterior', () => {
   assert.match(detail, /'Título anterior'/);
   assert.match(detail, /'Próximo título'/);
-  assert.match(detail, /navigateTo\(`\/indice-titulos\/estudo\/\$\{target\.bookIndex\}\/\$\{target\.chapterIndex\}\/\$\{target\.startVerseIndex\}`\)/);
-  assert.match(detail, /navigateTo\(`\/biblia\/\$\{currentEntry\.bookIndex\}\/\$\{currentEntry\.chapterIndex\}\/versiculo\/\$\{currentEntry\.startVerseIndex\}`\)/);
-  assert.match(detail, /navigateTo\('\/indice-titulos'\)/);
-  const navigation = detail.match(/const navigateToTitle = \(target\) => \{([\s\S]*?)\n\s*\};/);
-  assert.ok(navigation);
-  assert.match(navigation[1], /stopSpeech\(\)/);
-  assert.doesNotMatch(navigation[1], /audioPlaybackController\.stop\(/);
+  assert.match(detail, /onClick: \(\) => navigateToTitle\(previous\)/);
+  assert.match(detail, /onClick: \(\) => navigateToTitle\(next\)/);
+  assert.ok(detail.includes('`/indice-titulos/estudo/${target.bookIndex}/${target.chapterIndex}/${target.startVerseIndex}`'));
+  assert.ok(detail.includes('navigateAfterStoppingAudio(`/biblia/${currentEntry.bookIndex}/${currentEntry.chapterIndex}/versiculo/${currentEntry.startVerseIndex}`)'));
+  assert.ok(detail.includes("navigateAfterStoppingAudio('/indice-titulos')"));
+  assert.match(detail, /const navigateAfterStoppingAudio = async \(path\) => \{/);
+  assert.match(detail, /current\.queueType === 'title-study'/);
+  assert.match(detail, /clearTitleStudyAudioCheckpoint\(current\.studyKey \|\| displayedEntry\.key\)/);
+  assert.match(detail, /restoredCheckpoint = null/);
+  assert.match(detail, /current\.status !== 'idle'/);
+  assert.match(detail, /await audioPlaybackController\.stop\(\)/);
+
+  const navigationHelper = detail.match(
+    /const navigateAfterStoppingAudio = async \(path\) => \{([\s\S]*?)\n\s*\};/
+  );
+  assert.ok(navigationHelper, 'helper de navegação deve existir');
+  assert.ok(
+    navigationHelper[1].indexOf('clearTitleStudyAudioCheckpoint') <
+      navigationHelper[1].indexOf('await audioPlaybackController.stop()'),
+    'checkpoint deve ser limpo antes da parada da narração'
+  );
+  assert.ok(
+    navigationHelper[1].indexOf('await audioPlaybackController.stop()') <
+      navigationHelper[1].indexOf('navigateTo(path)'),
+    'navegação deve aguardar a parada da narração'
+  );
+  assert.match(detail, /return navigateAfterStoppingAudio\(/);
+  assert.ok(detail.includes('onClick: () => navigateAfterStoppingAudio(`/biblia/'));
+  assert.ok(detail.includes("onClick: () => navigateAfterStoppingAudio('/indice-titulos')"));
 });
 
 test('ações ficam em grade 2 × 2 com botões iguais e regra efetiva sem flex-direction column', () => {

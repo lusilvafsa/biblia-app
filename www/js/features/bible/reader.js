@@ -1621,7 +1621,7 @@ export const readerPage = {
         <div class="verse-explain-panel" role="dialog" aria-modal="true" aria-label="Explicação">
           <div class="verse-explain-handle"></div>
           <button class="verse-explain-close" aria-label="Fechar">${icons.close}</button>
-          <div class="verse-explain-ref">✨ Explicação</div>
+          <div class="verse-explain-ref"><span class="ministry-ai-icon">${icons.angel}</span> Explicação</div>
           <blockquote class="verse-explain-text">"${text}"</blockquote>
           <div id="quickAiResult"><p>Consultando o Assistente Bíblico...</p></div>
         </div>

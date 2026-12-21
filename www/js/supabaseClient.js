@@ -1,3 +1,5 @@
+import { getSupabaseAuthOptions } from "./auth/supabaseAuthOptions.mjs";
+
 const createClient = globalThis.supabase?.createClient;
 
 if (typeof createClient !== "function") {
@@ -13,15 +15,19 @@ const isNativeApp =
   typeof window !== "undefined" &&
   window.Capacitor?.isNativePlatform?.() === true;
 
+const webAuthOptions = {
+  persistSession: true,
+  autoRefreshToken: true,
+  detectSessionInUrl: true,
+  flowType: "pkce",
+};
+
 export const supabase = createClient(
   SUPABASE_URL,
   SUPABASE_PUBLISHABLE_KEY,
   {
-    auth: {
-      persistSession: !isNativeApp,
-      autoRefreshToken: true,
-      detectSessionInUrl: true,
-      flowType: "pkce",
-    },
+    // No Android, AppUrlOpen troca o código. Na web, o cliente processa
+    // o retorno na própria URL; ambas as plataformas persistem a sessão.
+    auth: getSupabaseAuthOptions(isNativeApp, webAuthOptions),
   },
 );

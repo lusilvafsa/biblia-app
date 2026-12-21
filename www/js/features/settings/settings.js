@@ -256,7 +256,7 @@ function template(settings) {
     <div class="app-info">
       Bíblia de Estudo LS — v${APP_VERSION} · build ${APP_BUILD}<br>
     Atualizado em ${APP_DATE}<br>
-      Versões disponíveis: ACF, BLIVRE e ONBV<br>
+      Versões disponíveis: ACF, ALM1911, BLIVRE e ONBV<br>
       Referências cruzadas: OpenBible.info (CC BY 4.0)<br>
       <details style="margin:10px auto;max-width:520px;text-align:left;">
         <summary style="cursor:pointer;text-align:center;">Créditos e licença da ONBV</summary>
