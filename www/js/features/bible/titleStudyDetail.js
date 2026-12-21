@@ -204,9 +204,28 @@ export const titleStudyDetailPage = {
       });
     }
 
+    const navigateAfterStoppingAudio = async (path) => {
+      if (!isCurrent()) return;
+
+      const current = audioPlaybackController.getState();
+      if (current.queueType === 'title-study') {
+        clearTitleStudyAudioCheckpoint(current.studyKey || displayedEntry.key);
+        restoredCheckpoint = null;
+
+        if (current.status !== 'idle') {
+          await audioPlaybackController.stop();
+        }
+      }
+
+      if (!isCurrent()) return;
+      navigateTo(path);
+    };
+
     const navigateToTitle = (target) => {
       if (!target || !isCurrent()) return;
-      navigateTo(`/indice-titulos/estudo/${target.bookIndex}/${target.chapterIndex}/${target.startVerseIndex}`);
+      return navigateAfterStoppingAudio(
+        `/indice-titulos/estudo/${target.bookIndex}/${target.chapterIndex}/${target.startVerseIndex}`
+      );
     };
 
     function renderEntryContent(currentEntry, currentVerses) {
@@ -279,10 +298,10 @@ export const titleStudyDetailPage = {
         }, 'Próximo título'),
         el('button', {
           type: 'button', className: 'read-btn read-btn--primary',
-          onClick: () => navigateTo(`/biblia/${currentEntry.bookIndex}/${currentEntry.chapterIndex}/versiculo/${currentEntry.startVerseIndex}`),
+          onClick: () => navigateAfterStoppingAudio(`/biblia/${currentEntry.bookIndex}/${currentEntry.chapterIndex}/versiculo/${currentEntry.startVerseIndex}`),
         }, 'Abrir no leitor'),
         el('button', {
-          type: 'button', className: 'read-btn', onClick: () => navigateTo('/indice-titulos'),
+          type: 'button', className: 'read-btn', onClick: () => navigateAfterStoppingAudio('/indice-titulos'),
         }, 'Voltar ao índice'),
       ]));
       return content;
