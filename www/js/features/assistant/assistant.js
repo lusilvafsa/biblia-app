@@ -932,10 +932,15 @@ export const assistantPage = {
     input.addEventListener('keydown', (event) => {
       if (!isCurrent()) return;
 
-      if (event.key === 'Enter' && !event.shiftKey) {
-        event.preventDefault();
-        form.requestSubmit();
-      }
+      if (
+        event.key !== 'Enter'
+        || event.shiftKey
+        || event.isComposing
+        || event.keyCode === 229
+      ) return;
+
+      event.preventDefault();
+      form.requestSubmit();
     });
 
     container.querySelectorAll('[data-suggestion]').forEach((button) => {
