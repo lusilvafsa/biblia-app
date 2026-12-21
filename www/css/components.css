@@ -828,7 +828,7 @@
   background: var(--navy-deep);
   z-index: 10;
   padding: 16px 0;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 0 !important;
 }
 .read-subtitle { font-size: 13px; color: var(--text-tertiary); text-align: center; margin-top: 4px; }
 .read-toolbar { display: flex; gap: 10px; padding: 8px 16px; justify-content: center; flex-wrap: wrap; }
@@ -1306,7 +1306,7 @@
 @media (max-width: 600px) and (orientation: portrait) {
 
   .read-header {
-    padding: 10px 8px !important;
+    padding: 4px 8px 2px !important;
   }
 
   .read-subtitle {
@@ -1337,7 +1337,7 @@
   }
 
   .read-content {
-    padding: 16px 12px 28px !important;
+    padding: 6px 12px 28px !important;
   }
 
   .verse-line {
@@ -1398,7 +1398,7 @@
 
   .read-content {
     max-width: 1200px !important;
-    padding: 10px 5vw 90px !important;
+    padding: 2px 5vw 90px !important;
   }
 
   .verse-line {
@@ -5149,4 +5149,122 @@ img.icon-glyph {
   overflow-y: hidden;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+}
+
+
+/* LEITOR — CONTROLES NO CABEÇALHO EM PAISAGEM */
+@media (orientation: landscape) {
+  body.reader-toolbar-landscape .app-header {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
+    align-items: center !important;
+    column-gap: 6px !important;
+    padding: max(4px, env(safe-area-inset-top, 0px)) 8px 4px !important;
+  }
+  body.reader-toolbar-landscape .reader-header-book {
+    min-width: 0 !important;
+    display: flex !important;
+    align-items: baseline !important;
+    justify-content: flex-start !important;
+    gap: 8px !important;
+    white-space: nowrap !important;
+  }
+  body.reader-toolbar-landscape .reader-header-book h1,
+  body.reader-toolbar-landscape .app-header h1 {
+    min-width: 0 !important;
+    font-size: clamp(13px, 2.4vw, 18px) !important;
+    line-height: 1.15 !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+  }
+  body.reader-toolbar-landscape .reader-header-book .read-subtitle {
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+    font-size: 11px !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+  }
+  body.reader-toolbar-landscape .app-header > .read-toolbar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-wrap: nowrap !important;
+    gap: 4px !important;
+    width: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  body.reader-toolbar-landscape .app-header > .read-toolbar .tool-btn {
+    box-sizing: border-box !important;
+    flex: 0 0 32px !important;
+    width: 32px !important;
+    min-width: 32px !important;
+    max-width: 32px !important;
+    height: 32px !important;
+    min-height: 32px !important;
+    padding: 0 !important;
+    justify-content: center !important;
+    border-radius: 8px !important;
+  }
+  body.reader-toolbar-landscape .app-header > .header-actions {
+    min-width: 0 !important;
+    justify-self: end !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+  }
+  body.reader-toolbar-landscape .app-header .header-actions button,
+  body.reader-toolbar-landscape .app-header .header-actions .icon-btn {
+    flex: 0 0 32px !important;
+    width: 32px !important;
+    min-width: 32px !important;
+    height: 32px !important;
+    min-height: 32px !important;
+  }
+}
+
+/* LEITOR — LIVRO E CAPÍTULO JUNTOS TAMBÉM EM RETRATO */
+@media (orientation: portrait) {
+  body.reader-header-active .app-header {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+    padding: max(6px, env(safe-area-inset-top, 0px)) 10px 6px !important;
+  }
+  body.reader-header-active .reader-header-book {
+    display: flex !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    align-items: baseline !important;
+    justify-content: flex-start !important;
+    gap: 6px !important;
+    white-space: nowrap !important;
+  }
+  body.reader-header-active .reader-header-book h1 {
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    font-size: clamp(16px, 5vw, 22px) !important;
+    line-height: 1.15 !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+  }
+  body.reader-header-active .reader-header-book .read-subtitle {
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+    font-size: 12px !important;
+    line-height: 1.15 !important;
+    text-align: left !important;
+    white-space: nowrap !important;
+  }
+  body.reader-header-active .app-header > .header-actions {
+    flex: 0 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+  }
 }

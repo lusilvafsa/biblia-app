@@ -225,8 +225,60 @@ export const readerPage = {
 
     if (!isCurrent()) return;
     container.innerHTML = template();
+
+    // Reposiciona a barra original no cabeçalho somente em paisagem.
+    // O placeholder preserva a posição original para restauração.
+    const readToolbar = qs('.read-toolbar', container);
+    const toolbarHome = document.createComment('read-toolbar-home');
+    const appHeader = document.querySelector('.app-header');
+    const headerActions = qs('#headerActions');
+    const bookTitle = qs('#headerTitle');
+    const readSubtitle = qs('#readSubtitle', container);
+    const subtitleHome = document.createComment('read-subtitle-home');
+    const bookGroup = document.createElement('div');
+
+    bookGroup.className = 'reader-header-book';
+    readToolbar.parentNode.insertBefore(toolbarHome, readToolbar);
+    readSubtitle.parentNode.insertBefore(subtitleHome, readSubtitle);
+    appHeader.insertBefore(bookGroup, bookTitle);
+    bookGroup.appendChild(bookTitle);
+    bookGroup.appendChild(readSubtitle);
+
+    const landscapeQuery = window.matchMedia('(orientation: landscape)');
+    document.body.classList.add('reader-header-active');
+
+    function restoreReadToolbar() {
+      if (toolbarHome.parentNode) {
+        toolbarHome.parentNode.insertBefore(readToolbar, toolbarHome);
+      }
+      document.body.classList.remove('reader-toolbar-landscape');
+    }
+
+    function restoreBookGroup() {
+      if (appHeader && bookGroup.parentNode) {
+        appHeader.insertBefore(bookTitle, bookGroup);
+        bookGroup.remove();
+      }
+      if (subtitleHome.parentNode) {
+        subtitleHome.parentNode.insertBefore(readSubtitle, subtitleHome);
+      }
+      document.body.classList.remove('reader-header-active');
+    }
+
+    function syncReadToolbarPosition() {
+      if (!isCurrent()) return;
+
+      if (landscapeQuery.matches && appHeader && headerActions) {
+        appHeader.insertBefore(bookGroup, readToolbar.parentNode === appHeader ? readToolbar : headerActions);
+        appHeader.insertBefore(readToolbar, headerActions);
+        document.body.classList.add('reader-toolbar-landscape');
+      } else {
+        restoreReadToolbar();
+      }
+    }
+
     setHeaderTitle(book.name);
-    qs('#readSubtitle', container).textContent = `${book.name} — Capítulo ${chapterIndex + 1}`;
+    readSubtitle.textContent = `Capítulo ${chapterIndex + 1}`;
 
     const readContent = qs('#readContent', container);
     const verseEls = [];
@@ -1833,11 +1885,19 @@ export const readerPage = {
       onDismiss: limparSelecao,
     });
 
+    // Todos os controles já foram localizados e receberam seus eventos.
+    syncReadToolbarPosition();
+    landscapeQuery.addEventListener('change', syncReadToolbarPosition);
+
     // Cleanup: para a leitura em voz alta, desliga wake lock/áudio
     // silencioso/media session, e remove os listeners de seleção de
     // texto ao sair da tela.
     return () => {
       clearTitleStudyHighlight();
+      landscapeQuery.removeEventListener('change', syncReadToolbarPosition);
+      restoreReadToolbar();
+      restoreBookGroup();
+
       stopSpeech('stop');
 
       window.removeEventListener('open-verse', openVerseFromFavorite);
