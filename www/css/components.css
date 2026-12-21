@@ -1261,6 +1261,11 @@
   box-sizing: border-box;
 }
 
+/* Aproxima o título da seção do cabeçalho no leitor */
+.read-content .pericope-title {
+  margin-top: 12px !important;
+}
+
 /* Cabeçalho da leitura */
 .read-header {
   width: 100%;
@@ -1337,7 +1342,7 @@
   }
 
   .read-content {
-    padding: 6px 12px 28px !important;
+    padding: 0 12px 28px !important;
   }
 
   .verse-line {
@@ -1398,7 +1403,7 @@
 
   .read-content {
     max-width: 1200px !important;
-    padding: 2px 5vw 90px !important;
+    padding: 0 5vw 90px !important;
   }
 
   .verse-line {
@@ -5266,5 +5271,32 @@ img.icon-glyph {
     display: flex !important;
     align-items: center !important;
     gap: 4px !important;
+  }
+}
+
+/* RESPONSIVIDADE — TELA CHEIA EM PAISAGEM COM ALTURA REDUZIDA */
+@media (orientation: landscape) and (max-height: 600px) and (max-width: 1200px) {
+  body {
+    padding: 0 !important;
+    align-items: stretch !important;
+  }
+
+  body .phone-frame {
+    width: 100% !important;
+    max-width: none !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    min-height: 100vh !important;
+    min-height: 100dvh !important;
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  body .bottom-nav {
+    left: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    transform: none !important;
   }
 }
